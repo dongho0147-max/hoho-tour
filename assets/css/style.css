@@ -1113,3 +1113,17 @@ h3.stop{display:flex;align-items:center;gap:.6em;margin:2.4em 0 .8em;padding-top
 h3.stop::before{content:attr(data-n);flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:1.9em;height:1.9em;border-radius:50%;background:var(--stop-blue);color:#fff;font:800 .8em/1 var(--font-sans);box-shadow:0 0 0 3px #fff,0 0 0 4px var(--stop-blue)}
 h3.stop-market{border-top:3px solid var(--stop-orange);padding-top:1.3em;margin-top:3em}
 h3.stop-market::before{background:var(--stop-orange);box-shadow:0 0 0 3px #fff,0 0 0 4px var(--stop-orange)}
+
+/* ---------- Hero band (2026-11-28, from PR #2 rebase): visible H1 + CTAs above the feature pair.
+   The H1 was sr-only so the first screen showed only photos. ---------- */
+.hero-band{padding:44px 0 8px;text-align:center}
+.hero-band .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.hero-title{font-size:clamp(30px,5.4vw,46px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+.hero-lede{color:var(--ink-2);font-size:clamp(16px,2.4vw,18px);line-height:1.6;margin:0 auto 22px;max-width:58ch}
+.cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:0 0 8px}
+.cta-row .btn{min-height:48px;display:inline-flex;align-items:center;padding:0 20px}
+/* Feature pair: shorten the photos so the first screen shows the headline
+   and the start of the guide list (mobile 16/9 instead of 4/3). */
+@media (max-width:767px){
+  .card--feature .thumb{aspect-ratio:16/9}
+}
