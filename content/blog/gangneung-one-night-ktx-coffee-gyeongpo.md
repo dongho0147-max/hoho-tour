@@ -72,9 +72,11 @@ From Anmok, walk or take a short taxi to **Gyeongpo Beach**, the main beach of G
 
 Behind the beach sits Gyeongpo Lake, with the Gyeongpodae Pavilion on its edge. Walk the lake path as the light fades. The loop takes about 40 minutes, and the pavilion is the quiet end to the day. In spring the lake path is lined with cherry blossoms, and in autumn the leaves turn, but the walk works in any season.
 
-{{< figure src="images/photos/gyeongpo-lake-blue-01.webp" alt="Gyeongpo Lake reflecting a blue sky" caption="Gyeongpo Lake reflecting a blue sky. Photo: Mobius6, CC BY-SA 4.0" >}}
+{{< figure src="images/photos/gangneung-gyeongpo-beach-01.webp" alt="Pine-lined boardwalk beside Gyeongpo Beach and the sea" caption="Pine-lined boardwalk beside Gyeongpo Beach. Photo: Mobius6, CC BY-SA 4.0" >}}
 
-{{< collage "images/photos/gangneung-02.webp|Anmok Beach|Mobius6, CC BY-SA 4.0" "images/photos/gyeongpo-lake-blue-01.webp|Gyeongpo Lake reflecting a blue sky|Mobius6, CC BY-SA 4.0" "images/photos/gangneung-04.webp|Jumunjin Beach|Mobius6, CC BY-SA 4.0" >}}
+{{< figure src="images/photos/gangneung-gyeongpo-swing-01.webp" alt="A wooden swing on Gyeongpo Beach" caption="A wooden swing on Gyeongpo Beach. Photo: Mobius6, CC BY-SA 4.0" >}}
+
+{{< collage "images/photos/gangneung-02.webp|Anmok Beach|Mobius6, CC BY-SA 4.0" "images/photos/gangneung-gyeongpo-beach-01.webp|Pine-lined boardwalk beside Gyeongpo Beach|Mobius6, CC BY-SA 4.0" "images/photos/gangneung-04.webp|Jumunjin Beach|Mobius6, CC BY-SA 4.0" >}}
 
 ## 🍽️ What should you eat in Gangneung?
 

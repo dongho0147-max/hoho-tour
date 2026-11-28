@@ -80,9 +80,11 @@ stops:
 
 **해변 뒤에는 경포호가 있고, 호숫가 언덕에는 보물 제2046호 경포대 누각이 있어요.** 경포호둘레길은 약 4.3km로 평지라 걷기 편해요(한국관광공사). 빛이 사그라들 때 호숫길을 걸으세요. 어느 계절에도 걷기 좋아요.
 
-{{< figure src="images/photos/gyeongpo-lake-blue-01.webp" alt="푸른 하늘이 비치는 경포호" caption="푸른 하늘이 비치는 경포호예요. 사진: Mobius6, CC BY-SA 4.0" >}}
+{{< figure src="images/photos/gangneung-gyeongpo-beach-01.webp" alt="경포해변 옆 소나무길과 바다" caption="경포해변 소나무길이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
 
-{{< collage "images/photos/gangneung-02.webp|안목해변|Mobius6, CC BY-SA 4.0" "images/photos/gyeongpo-lake-blue-01.webp|푸른 하늘이 비치는 경포호|Mobius6, CC BY-SA 4.0" "images/photos/gangneung-04.webp|주문진해변|Mobius6, CC BY-SA 4.0" >}}
+{{< figure src="images/photos/gangneung-gyeongpo-swing-01.webp" alt="경포해변의 나무 그네" caption="경포해변의 나무 그네이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
+
+{{< collage "images/photos/gangneung-02.webp|안목해변|Mobius6, CC BY-SA 4.0" "images/photos/gangneung-gyeongpo-beach-01.webp|경포해변 소나무길|Mobius6, CC BY-SA 4.0" "images/photos/gangneung-04.webp|주문진해변|Mobius6, CC BY-SA 4.0" >}}
 
 {{< figure src="images/photos/gangneung-p13-02.webp" alt="해변 뒤로 소나무가 늘어선 강릉 바닷가" caption="해변 뒤로 소나무가 늘어선 강릉 바닷가예요. 사진: Pexels" >}}
 

@@ -492,3 +492,5 @@ Brightened by the photo PM (mild auto-enhance): danyang-garlic-03, skywalk-aeria
 | suwon-paldalmun-01.webp | Suwon gates summer 2016 03.jpg | | Piotrus / Wikimedia Commons | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Suwon_gates_summer_2016_03.jpg |
 | seoul-cafe-pastry-01.webp | Delicious pastry and coffee breakfast (Pexels) | | Sherine / Pexels | Pexels License | https://www.pexels.com/photo/delicious-pastry-and-coffee-breakfast-in-seoul-36812470/ |
 | seoul-cafe-window-01.webp | Restaurant interior (Pexels) | | Nh kim / Pexels | Pexels License | https://www.pexels.com/photo/restaurant-interior-18658223/ |
+| gangneung-gyeongpo-beach-01.webp | Gyeongpo Beach 20220502 018.jpg | | Mobius6 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gyeongpo_Beach_20220502_018.jpg |
+| gangneung-gyeongpo-swing-01.webp | Gyeongpo Beach 20220502 005.jpg | | Mobius6 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gyeongpo_Beach_20220502_005.jpg |
