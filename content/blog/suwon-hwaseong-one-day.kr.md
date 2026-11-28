@@ -68,6 +68,8 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 **수원화성은 개방형이라 매표소가 없어요.** 연중무휴로 야간에도 볼 수 있고, 성곽 {{< mk "관람은 무료예요" >}}. 성곽길은 하나로 이어져 있어서 어느 문에서 시작해도 돼요.
 
+{{< figure src="images/photos/suwon-paldalmun-01.webp" alt="수원화성의 남문 팔달문" caption="수원화성의 남문 팔달문이에요. 사진: Piotrus, CC BY-SA 4.0" >}}
+
 **전체 길이는 약 5.7km예요.** 한 구간만 걷는다면 북문인 장안문에서 동쪽 성벽의 방화수류정까지를 추천해요.
 
 {{< collage "images/photos/suwon-banghwasuryujeong-01.webp|동북쪽 성벽 모서리의 방화수류정, 걷다가 쉬어 가기 좋아요|Photo: Fckmarcsaar, CC BY-SA 4.0" "images/photos/suwon-changnyongmun-01.webp|노을빛이 드는 창룡문과 성곽 길|Photo: Wundermacht, CC BY-SA 4.0" >}}
@@ -79,6 +81,8 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 {{< sticker kind="photo-spot" >}}
 
 {{< figure src="images/photos/suwon-paldalmun-night-01.webp" alt="밤에 불이 켜진 수원화성 팔달문과 성곽" caption="밤에 불이 켜진 수원화성 팔달문과 성곽이에요. 사진: oreum, CC BY-SA 3.0" >}}
+
+{{< figure src="images/photos/suwon-seosangdae-night-01.webp" alt="밤에 불이 켜진 수원화성 서장대" caption="밤에 불이 켜진 수원화성 서장대예요. 사진: Jpbarrass, Public domain" >}}
 
 ## 🏯 화성행궁 안에는 무엇이 있나요?
 

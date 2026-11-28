@@ -488,3 +488,5 @@ Brightened by the photo PM (mild auto-enhance): danyang-garlic-03, skywalk-aeria
 | jeju-west-07.webp | O'Sulloc Tea Fields, Jeju - Osulloc2565.jpg | 1280x853 | lumoplank / Wikimedia Commons | CC0 | https://commons.wikimedia.org/wiki/File:O%27Sulloc_Tea_Fields,_Jeju_-_Osulloc2565.jpg |
 | daegu-suseongmot-autumn-01.webp | Suseong Lake on October 13rd, 2019.jpg | | Choi2451 / Wikimedia Commons | CC0 | https://commons.wikimedia.org/wiki/File:Suseong_Lake_on_October_13rd,_2019.jpg |
 | daegu-suseongmot-lake-01.webp | 수성못.jpg | | Daegu City Official / Wikimedia Commons | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%EC%88%98%EC%84%B1%EB%AA%BB.jpg |
+| suwon-seosangdae-night-01.webp | Seosangdae - Hwaseong Fortress - Nighttime - 2008-10-23.JPG | | Jpbarrass / Wikimedia Commons | Public domain | https://commons.wikimedia.org/wiki/File:Seosangdae_-_Hwaseong_Fortress_-_Nighttime_-_2008-10-23.JPG |
+| suwon-paldalmun-01.webp | Suwon gates summer 2016 03.jpg | | Piotrus / Wikimedia Commons | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Suwon_gates_summer_2016_03.jpg |
