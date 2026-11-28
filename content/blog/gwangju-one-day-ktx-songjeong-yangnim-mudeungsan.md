@@ -132,7 +132,7 @@ The old provincial office building itself reopened on May 18, 2026 after a full 
 
 ## 🏛️ The ACC and the Dongmyeong-dong cafe lanes
 
-Next to the square, the Asia Culture Center is a vast cultural complex built into the slope where the old provincial office stood. It is open 10:00 to 20:00, closed on Mondays, and the Culture Information Center and Culture Creation Center stay open until 20:00 (unconfirmed in part). Admission to the main halls is free, with charges for special exhibitions.
+Next to the square, the Asia Culture Center is a vast cultural complex built into the slope where the old provincial office stood. The indoor halls are open 10:00 to 18:00 and closed on Mondays. The Culture Information Center and Culture Creation Center stay open until 20:00 on Wednesdays and Saturdays, and the outdoor grounds are open 06:00 to 22:00. Admission to the main halls is free, with charges for special exhibitions.
 
 If you want the downtown story told properly, with the square, the old office, and the old town alleys, the Gwangju Soul Walk runs a 6.5-hour English tour that covers them in one afternoon.
 
