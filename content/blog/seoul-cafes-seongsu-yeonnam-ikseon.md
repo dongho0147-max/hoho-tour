@@ -2,8 +2,8 @@
 title: "Seoul Cafe Crawl: Seongsu, Yeonnam, and Ikseon-dong in One Day"
 description: "A one-day Seoul cafe crawl through three neighborhoods: warehouse cafes in Seongsu, leafy Yeonnam-dong by the Gyeongui Line Forest Park, and hanok cafes in Ikseon-dong."
 date: 2026-11-19
-image: "images/photos/ikseon-teal-hanok-01.webp"
-image_alt: "A teal hanok cafe in an Ikseon-dong lane"
+image: "images/photos/seoul-cafe-pastry-01.webp"
+image_alt: "Pastries and coffee on a wooden tray"
 regions: ["seoul"]
 themes: ["cafes", "food-restaurants"]
 stops:
@@ -74,6 +74,8 @@ Take the subway to **Hongik University Station** and walk to Yeonnam-dong, the q
 Order something iced if the weather is warm, because Yeonnam cafes do iced coffee well and the park benches are made for sitting with one. If you want a break from coffee, the bakeries here are strong, and a pastry with a park view is a legitimate afternoon plan. Most cafes in the area close between 21:00 and 22:00 based on recent listings, so the evening belongs to the next stop, not this one.
 
 > **🔥 Local tip:** The window seats with park views are fought over on weekends, and some cafes run a waitlist at weekend lunchtime. Go on a weekday morning instead, then walk straight into the park while the light is still soft. Based on recent listings/reviews, checked November 2026.
+
+{{< figure src="images/photos/seoul-cafe-window-01.webp" alt="Cafe interior with a window counter" caption="Cafe interior with a window counter. Photo: Nh kim / Pexels" >}}
 
 {{< figure src="images/photos/seoul-cafe-05.webp" alt="Inside a cafe in Hongdae with tables and a counter" caption="Inside a cafe in Hongdae with tables and a counter. Photo: seafaringwoman, CC BY 2.0" >}}
 

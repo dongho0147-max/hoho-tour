@@ -2,8 +2,8 @@
 title: "서울 카페 크롤: 하루에 성수, 연남, 익선동"
 description: "세 동네를 도는 서울 카페 크롤 하루 코스. 성수의 창고 카페, 경의선숲길 옆 푸른 연남동, 익선동의 한옥 카페를 담았어요."
 date: 2026-11-19
-image: "images/photos/ikseon-teal-hanok-01.webp"
-image_alt: "익선동 골목의 청록색 한옥 카페"
+image: "images/photos/seoul-cafe-pastry-01.webp"
+image_alt: "나무 쟁반 위의 페이스트리와 커피"
 regions: ["seoul"]
 themes: ["cafes", "food-restaurants"]
 stops:
@@ -80,6 +80,8 @@ stops:
 날이 따뜻하면 아이스 음료를 시켜 공원 벤치에 앉아 보세요. 커피에서 잠시 쉬고 싶다면 이곳 베이커리도 좋아서, 공원 풍경을 곁들인 빵 한 조각이면 충분히 오후 일정이 돼요. 카페 영업시간은 가게마다 달라서, 저녁은 여기가 아니라 다음 코스의 몫이라고 생각하는 편이 안전해요.
 
 > **🔥 현지 팁:** 공원이 보이는 창가 자리는 주말에 경쟁이 치열해요. 평일 오전에 가서 빛이 아직 부드러울 때 곧장 공원으로 걸어 들어가 보세요.
+
+{{< figure src="images/photos/seoul-cafe-window-01.webp" alt="창가 카운터가 있는 카페 내부" caption="창가 카운터가 있는 카페 내부예요. 사진: Nh kim / Pexels" >}}
 
 {{< figure src="images/photos/seoul-cafe-05.webp" alt="테이블과 카운터가 있는 홍대 카페 내부" caption="테이블과 카운터가 있는 홍대 카페 내부예요. 사진: seafaringwoman, CC BY 2.0" >}}
 

@@ -490,3 +490,5 @@ Brightened by the photo PM (mild auto-enhance): danyang-garlic-03, skywalk-aeria
 | daegu-suseongmot-lake-01.webp | 수성못.jpg | | Daegu City Official / Wikimedia Commons | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%EC%88%98%EC%84%B1%EB%AA%BB.jpg |
 | suwon-seosangdae-night-01.webp | Seosangdae - Hwaseong Fortress - Nighttime - 2008-10-23.JPG | | Jpbarrass / Wikimedia Commons | Public domain | https://commons.wikimedia.org/wiki/File:Seosangdae_-_Hwaseong_Fortress_-_Nighttime_-_2008-10-23.JPG |
 | suwon-paldalmun-01.webp | Suwon gates summer 2016 03.jpg | | Piotrus / Wikimedia Commons | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Suwon_gates_summer_2016_03.jpg |
+| seoul-cafe-pastry-01.webp | Delicious pastry and coffee breakfast (Pexels) | | Sherine / Pexels | Pexels License | https://www.pexels.com/photo/delicious-pastry-and-coffee-breakfast-in-seoul-36812470/ |
+| seoul-cafe-window-01.webp | Restaurant interior (Pexels) | | Nh kim / Pexels | Pexels License | https://www.pexels.com/photo/restaurant-interior-18658223/ |
