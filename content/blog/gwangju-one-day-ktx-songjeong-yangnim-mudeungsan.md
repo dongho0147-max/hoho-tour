@@ -2,8 +2,8 @@
 title: "Gwangju in One Day from Seoul: Songjeong Market, Yangnim Lanes, and Mudeungsan"
 description: "A one-day Gwangju trip by KTX from Yongsan: Songjeong Market and tteokgalbi alley, May 18 Democracy Square, the ACC, Yangnim lanes, and Mudeungsan."
 date: 2026-11-19
-image: "images/photos/gwangju-01.webp"
-image_alt: "Mudeungsan mountain behind Gwangju city in winter"
+image: "images/photos/gwangju-mudeungsan-01.webp"
+image_alt: "Frost-covered rock cliffs on Mudeungsan under a blue sky"
 regions: ["gwangju"]
 themes: ["itineraries", "food-restaurants", "day-trips"]
 stops:

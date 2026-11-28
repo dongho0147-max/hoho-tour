@@ -494,3 +494,4 @@ Brightened by the photo PM (mild auto-enhance): danyang-garlic-03, skywalk-aeria
 | seoul-cafe-window-01.webp | Restaurant interior (Pexels) | | Nh kim / Pexels | Pexels License | https://www.pexels.com/photo/restaurant-interior-18658223/ |
 | gangneung-gyeongpo-beach-01.webp | Gyeongpo Beach 20220502 018.jpg | | Mobius6 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gyeongpo_Beach_20220502_018.jpg |
 | gangneung-gyeongpo-swing-01.webp | Gyeongpo Beach 20220502 005.jpg | | Mobius6 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gyeongpo_Beach_20220502_005.jpg |
+| gwangju-mudeungsan-01.webp | Mt Mudeungsan - panoramio - gary4now (1).jpg (Wikimedia Commons), frost-covered rock cliffs; Gwangju hero | gary4now | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now_(1).jpg |

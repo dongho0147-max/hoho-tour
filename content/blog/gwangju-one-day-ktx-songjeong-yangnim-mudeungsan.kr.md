@@ -2,8 +2,8 @@
 title: "서울에서 광주 당일치기: 송정시장, 양림동, 무등산"
 description: "용산에서 KTX로 떠나는 광주 당일치기: 송정시장과 떡갈비 골목, 5·18민주광장, 국립아시아문화전당, 양림동, 무등산."
 date: 2026-11-19
-image: "images/photos/gwangju-01.webp"
-image_alt: "겨울 광주 도심 너머 무등산"
+image: "images/photos/gwangju-mudeungsan-01.webp"
+image_alt: "푸른 하늘 아래 서리 낀 무등산 바위 절벽"
 regions: ["gwangju"]
 themes: ["itineraries", "food-restaurants", "day-trips"]
 stops:
