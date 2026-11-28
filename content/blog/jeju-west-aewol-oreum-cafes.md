@@ -63,7 +63,7 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 Start at **Hyeopjae Beach**, on the northwest coast. It is the pale-sand beach the west is known for, with shallow turquoise water and **Biyangdo Island** sitting offshore. Come in the morning, when the light is soft and the wind is low. The supervised swimming season runs roughly late June to early September, based on recent listings. Outside that window, treat it as a shore walk, not a swim.
 
-Next door is **Hallim Park**, a garden park built on old lava fields, with palm gardens, a bonsai garden, and two lava caves you walk through underground. Give it 1.5 to 2 hours. Admission runs about 12,000 to {{< hl "15,000 KRW" >}} for an adult, based on recent listings. The park is the weather-proof part of this day: if the wind picks up on the beach, the palm garden and the caves still work.
+Next door is **Hallim Park**, a garden park built on old lava fields, with palm gardens, a bonsai garden, and two lava caves you walk through underground. Give it 1.5 to 2 hours. Admission is about {{< hl "15,000 KRW" >}} for an adult. From November to February ticket sales stop at 16:30, so do not leave it for late afternoon. The park is the weather-proof part of this day: if the wind picks up on the beach, the palm garden and the caves still work.
 
 {{< figure src="images/photos/jeju-west-07.webp" alt="Tea fields at O'Sulloc, Jeju" caption="Tea fields at O'Sulloc, Jeju. Photo: lumoplank / Wikimedia Commons, CC0" >}}
 
@@ -97,7 +97,7 @@ Prices run about 6,000 to {{< pr "9,000 KRW" >}} for a latte and 7,000 to {{< pr
 
 ## 🌅 Sunset on Saebyeol Oreum
 
-Saebyeol Oreum is a low volcanic cone, and it is the sunset stop on this route. The walk up takes about 20 to 30 minutes on a clear path, and the top gives you a wide view over the fields and the sea. It is not a hard climb, but wear proper shoes: the path is dirt and loose stone in places.
+Saebyeol Oreum is a low volcanic cone, and it is the sunset stop on this route. The walk up takes about 20 to 30 minutes on a clear path, and the top gives you a wide view over the fields and the sea. In late November the sun sets around 17:30, so start up by 16:45. It is not a hard climb, but wear proper shoes: the path is dirt and loose stone in places.
 
 {{< figure src="images/photos/jeju-west-03.webp" alt="Saebyeol Oreum, a low volcanic cone in western Jeju" caption="Saebyeol Oreum, a low volcanic cone in western Jeju. Photo: M Min, CC BY 3.0" >}}
 
