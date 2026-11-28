@@ -64,7 +64,7 @@ Go to Bulguksa first, while the light is good and the tour buses are still arriv
 
 {{< figure src="images/photos/gyeongju-06.webp" alt="Sugwangjeon hall at Seokguram Grotto" caption="Sugwangjeon hall at Seokguram Grotto. Photo: Bernard Gagnon, CC0" >}}
 
-> **🔥 Local tip:** Be there when it opens at 09:00. School groups start arriving mid-morning, and the first hour after opening has the best light and the thinnest crowds. For the way back, city buses 10 and 11 loop between downtown and Bulguksa from the Hwangridan-gil parking lot, about 28 runs a day each, so gaps can pass 30 minutes: check the next departure before you leave the temple. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Be there when it opens at 09:00. From November to January the last entry is 17:00, for both Bulguksa and Seokguram. School groups start arriving mid-morning, and the first hour after opening has the best light and the thinnest crowds. For the way back, city buses 10 and 11 loop between downtown and Bulguksa from the Hwangridan-gil parking lot, about 28 runs a day each, so gaps can pass 30 minutes: check the next departure before you leave the temple. Based on recent listings/reviews, checked November 2026.
 
 {{< sticker kind="photo-spot" >}}
 
