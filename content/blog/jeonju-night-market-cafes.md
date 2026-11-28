@@ -46,8 +46,6 @@ Start at Omokdae, the small pavilion on the hill at the edge of the [Hanok Villa
 
 From Omokdae, walk down into the village slowly. The main streets are quieter now, the hanok guesthouses glow warm from the inside, and the cafes put their tables out. This is the best hour for photos, and it is also the best hour for doing nothing in particular. Sit on a bench. Watch the village settle.
 
-{{< figure src="images/photos/jeonju-night-06.webp" alt="Hanok rooftops of Jeonju Hanok Village seen from Omokdae in daylight" caption="Hanok rooftops of Jeonju Hanok Village seen from Omokdae in daylight. Photo: Bernard Gagnon, CC0" >}}
-
 {{< collage "images/photos/jeonju-night-04.webp|Hanok Village streets in the evening light|Photo: ecodallaluna, CC BY-SA 2.0" "images/photos/jeonju-night-05.webp|A Korean street-food stall|Photo: teamshaw79, CC BY-SA 2.0" >}}
 
 ## 🌮 What is the Nambu Market night market actually like?

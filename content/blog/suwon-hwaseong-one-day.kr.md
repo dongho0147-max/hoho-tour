@@ -120,8 +120,6 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 {{< sticker kind="yum" >}}
 
-{{< figure src="images/photos/suwon-05.webp" alt="저녁 햇살 속의 수원 화성행궁" caption="저녁 햇살 속의 수원 화성행궁이에요. 사진: Gayeong2133, CC0" >}}
-
 ## 🎫 투어를 탈까요, 직접 갈까요?
 
 **직접 가세요.** 이동은 단순하고, 성곽은 걷는 데 돈이 들지 않고, 궁궐은 입장료가 {{< pr "2,000원" >}}이에요.

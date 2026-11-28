@@ -76,8 +76,6 @@ There is no single restaurant to send you to, and that is deliberate. The famous
 
 After lunch, walk it off. The main street is short, and the pleasure is in the edges: the small shops selling Chinese snacks and tea, the stairways that lead up to viewpoints over the rooftops, and the quiet lanes behind the restaurants where the neighborhood stops performing and goes back to being a neighborhood. Give Chinatown an hour, maybe two if you are a slow wanderer. It is compact, and that is part of its charm.
 
-{{< figure src="images/photos/seoul-27.webp" alt="Incheon Chinatown main street, crowded with shoppers, red shopfronts and lanterns" caption="Incheon Chinatown main street, crowded with shoppers, red shopfronts and lanterns. Photo: AhmadElq, CC BY-SA 4.0" >}}
-
 ## 🌊 What is the view from the park above the port?
 
 From Chinatown, walk up to **Jayu Park**, the **Freedom Park** on the hill above the old port. The climb is gentle but real, and it earns you the best view in Incheon: the harbor below, the cranes, the water stretching out toward the islands, and on a clear day the sense that you are standing at the edge of Korea looking outward.
@@ -99,8 +97,6 @@ A guided walk helps here if you want the port history without reading plaques al
 If you still have energy after the village, go down to the water. The old port area around **Wolmi Island** is a short bus or taxi ride from Chinatown, and it is where Incheon feels most like a seaside city: a promenade, a few seafood restaurants, the smell of salt, and the slow turning of the harbor. In summer it is lively, almost crowded. In late November and December, when the wind comes off the Yellow Sea, it is empty and cold and beautiful in a completely different way.
 
 {{< figure src="images/photos/seoul-29.webp" alt="Wolmi Sea Train, blue and orange monorail car, on the elevated track over the sea at Wolmido" caption="Wolmi Sea Train, blue and orange monorail car, on the elevated track over the sea at Wolmido. Photo: Trainholic, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/seoul-09.webp" alt="Orange Seoul taxi, front view" caption="Orange Seoul taxi, front view. Photo: U2em, CC BY-SA 3.0" >}}
 
 The Wolmi Sea Train loops the island on an elevated track, about 6 km, and it is the easiest way to see the waterfront without walking the whole promenade. Recent listings put it at about {{< pr "11,000 KRW" >}} on weekdays and {{< pr "14,000 KRW" >}} on weekends, running roughly 10:00 to 18:00 and closed on Mondays (checked November 2026).
 

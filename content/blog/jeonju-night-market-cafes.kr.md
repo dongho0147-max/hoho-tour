@@ -43,8 +43,6 @@ map_note: "남부시장 야시장과 전주천은 확인된 좌표를 확보하�
 
 오목대에서 마을로 천천히 내려오세요. 큰길은 낮보다 한산해지고, 한옥 숙소 창문에서는 따뜻한 빛이 새어 나와요. 사진을 찍기에도, 특별한 일 없이 시간을 보내기에도 좋은 때예요.
 
-{{< figure src="images/photos/jeonju-night-06.webp" alt="오목대에서 내려다본 낮의 전주 한옥마을 기와지붕" caption="오목대에서 내려다본 낮의 전주 한옥마을 기와지붕이에요. 사진: Bernard Gagnon, CC0" >}}
-
 {{< collage "images/photos/jeonju-night-04.webp|저녁 빛이 드는 한옥마을 거리|사진: ecodallaluna, CC BY-SA 2.0" "images/photos/jeonju-night-05.webp|한국 길거리 음식 노점|사진: teamshaw79, CC BY-SA 2.0" >}}
 
 {{< figure src="images/photos/jeonju2-p13-01.webp" alt="나뭇가지 너머로 내려다본 한옥 지붕들" caption="나뭇가지 너머로 내려다본 한옥 지붕들이에요. 사진: Pexels" >}}

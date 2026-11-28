@@ -112,8 +112,6 @@ If beef is not your thing, Suwon has a second classic: the fried chicken street 
 
 {{< sticker kind="yum" >}}
 
-{{< figure src="images/photos/suwon-05.webp" alt="Hwaseong Haenggung Palace in Suwon in the evening light" caption="Hwaseong Haenggung Palace in Suwon in the evening light. Photo: Gayeong2133, CC0" >}}
-
 ## 🎫 Should you take a tour, or go yourself?
 
 Go yourself. The train is simple, the fortress is free to walk, and the palace costs {{< pr "2,000 KRW" >}}. A tour only makes sense if you want to combine Suwon with somewhere else, like the **Korean Folk Village**, **Gwangmyeong Cave**, or the Starfield Library. The guided options run about 10 to 11 hours and cost roughly US{{< pr "$45" >}}-70 per person based on recent listings, and most of that time goes to the other stops and the transfers.
