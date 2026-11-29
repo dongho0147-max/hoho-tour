@@ -124,6 +124,8 @@ Give it an hour to 90 minutes. The pine grove and the lake are the calmest corne
 
 {{< collage "images/photos/daejeon-04.webp|Hanbat Arboretum garden with pine trees and a traditional gate, moon visible in the daytime sky|Photo: Ryuch, CC BY-SA 4.0" "images/photos/daejeon-05.webp|Daejeon Convention Center from above, with the DCC sign on the building|Photo: Dr.JamesKwon, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/daejeon-naver-orange-trees-01.webp" alt="Orange metasequoia trees glowing in autumn light on a hillside" caption="Orange metasequoia trees glowing in autumn light on a hillside. Photo: Naver blog hoooooodie (blog.naver.com/hoooooodie/224488921762)" >}}
+
 ## 🌉 Stop 5: DCC and the Expo Bridge at night
 
 The last stop is the Daejeon Convention Center, at 107 Expo-ro in Yuseong-gu. DCC opened on 21 April 2008 and is the city's main convention venue, with two connected buildings, DCC 1 and DCC 2. There is no ticket and no tour. You come for the area: the big halls, the open plaza, and the **Expo Bridge** glowing next door.
@@ -133,6 +135,10 @@ Before the bridge, finish the bread run properly. The Seongsimdang DCC branch si
 {{< sticker kind="photo-spot" >}}
 
 {{< figure src="images/photos/daejeon-06.webp" alt="Expo Bridge in Daejeon at night, lit arches with Hanbit Tower in the distance" caption="Expo Bridge in Daejeon at night, lit arches with Hanbit Tower in the distance. Photo: Bernard Gagnon, CC0" >}}
+
+{{< figure src="images/photos/daejeon-naver-sunset-river-01.webp" alt="A city river and bridges seen from above at sunset, with golden light over the hills" caption="A city river and bridges seen from above at sunset, with golden light over the hills. Photo: Naver blog ellol (blog.naver.com/ellol/224490736348)" >}}
+
+{{< figure src="images/photos/daejeon-naver-lit-tower-01.webp" alt="A lit tower rising from a round fountain plaza at dusk under a deep blue sky" caption="A lit tower rising from a round fountain plaza at dusk under a deep blue sky. Photo: Naver blog yunsthinks79 (blog.naver.com/yunsthinks79/224436129347)" >}}
 
 ## 🗺️ Your one-day route, hour by hour
 

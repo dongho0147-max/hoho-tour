@@ -45,7 +45,7 @@ regions:
     cities_ko: [인천]
     subthemes: [day-trips]
     image: images/hubs/incheon-mood.webp
-    card_image: images/cards/incheon-card-v4.webp
+    card_image: images/cards/incheon-card-v5.webp
     blurb: "Chinatown, the old port, and the sea, an hour from Seoul by subway."
     blurb_ko: "차이나타운, 옛 항구, 바다, 서울에서 지하철로 한 시간."
   - slug: jeju
@@ -151,7 +151,7 @@ regions:
     cities_ko: [대전]
     subthemes: [food-restaurants, day-trips, cafes]
     image: images/hubs/daejeon-mood.webp
-    card_image: images/cards/daejeon-card.webp
+    card_image: images/cards/daejeon-card-v2.webp
     blurb: "Seongsimdang bread run, Soje-dong cafes, and the Expo Bridge at night."
     blurb_ko: "성심당 빵 순례, 소제동 카페, 밤의 엑스포다리."
   - slug: chungcheong

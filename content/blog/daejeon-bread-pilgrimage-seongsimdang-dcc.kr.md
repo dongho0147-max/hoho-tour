@@ -136,6 +136,8 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 {{< collage "images/photos/daejeon-04.webp|소나무와 전통 문이 있는 한밭수목원 정원, 낮하늘에 달이 보인다|사진: Ryuch, CC BY-SA 4.0" "images/photos/daejeon-05.webp|위에서 본 대전컨벤션센터, 건물에 DCC 표지|사진: Dr.JamesKwon, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/daejeon-naver-orange-trees-01.webp" alt="가을빛에 주황색으로 빛나는 언덕 위 메타세쿼이아 나무들" caption="가을빛에 주황색으로 빛나는 언덕 위 메타세쿼이아 나무들이에요. 사진: 네이버 블로그 hoooooodie (blog.naver.com/hoooooodie/224488921762)" >}}
+
 ## 🌉 5코스: DCC와 해 질 녘 엑스포다리
 
 **마지막 코스는 유성구 엑스포로 107의 대전컨벤션센터(DCC)예요.** 제1전시장은 2008년에 준공했고, 제2전시장은 2022년에 준공했어요(DCC 공식). 입장권이나 투어는 없고, 이곳에 오는 이유는 주변 풍경이에요.
@@ -149,6 +151,10 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 {{< sticker kind="photo-spot" >}}
 
 {{< figure src="images/photos/daejeon-06.webp" alt="밤의 대전 엑스포다리, 조명 켜진 아치와 멀리 보이는 한빛탑" caption="밤의 대전 엑스포다리, 조명 켜진 아치와 멀리 보이는 한빛탑이에요. 사진: Bernard Gagnon, CC0" >}}
+
+{{< figure src="images/photos/daejeon-naver-sunset-river-01.webp" alt="석양에 물든 언덕 아래로 도시의 강과 다리가 내려다보이는 풍경" caption="석양에 물든 언덕 아래로 도시의 강과 다리가 내려다보이는 풍경이에요. 사진: 네이버 블로그 ellol (blog.naver.com/ellol/224490736348)" >}}
+
+{{< figure src="images/photos/daejeon-naver-lit-tower-01.webp" alt="짙푸른 황혼 하늘 아래 둥근 분수 광장 위로 불이 켜진 탑이 솟은 모습" caption="짙푸른 황혼 하늘 아래 둥근 분수 광장 위로 불이 켜진 탑이 솟은 모습이에요. 사진: 네이버 블로그 yunsthinks79 (blog.naver.com/yunsthinks79/224436129347)" >}}
 
 ## 🗺️ 하루 코스, 시간대별 정리
 
