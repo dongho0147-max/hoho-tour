@@ -100,6 +100,16 @@ Wear shoes you can walk in. The village is all on foot, the lanes are stone and 
 
 {{< figure src="images/photos/jeonju-omokdae-01.webp" alt="Hanok Village rooftops and the city seen from inside the Omokdae pavilion" caption="Hanok Village rooftops and the city seen from inside the Omokdae pavilion. Photo: Mobius6, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/jeonju-naver-hanok-roofs-01.webp" alt="A view over rows of dark tiled hanok rooftops with hills beyond" caption="A view over rows of dark tiled hanok rooftops with hills beyond. Photo: Naver blog cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
+
+{{< figure src="images/photos/jeonju-naver-hanok-village-hall-01.webp" alt="A hanok hall beside a stone marker reading Jeonju Hanok Village, under a blue sky" caption="A hanok hall beside a stone marker reading Jeonju Hanok Village, under a blue sky. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
+
+{{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="A brick cathedral with two domed towers under a blue sky with autumn trees" caption="A brick cathedral with two domed towers under a blue sky with autumn trees. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
+
+{{< figure src="images/photos/jeonju-naver-ginkgo-gate-01.webp" alt="A traditional tiled gate beside a golden ginkgo tree" caption="A traditional tiled gate beside a golden ginkgo tree. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
+
+{{< figure src="images/photos/jeonju-naver-hanok-lane-01.webp" alt="Low hanok buildings along a pink path in autumn light" caption="Low hanok buildings along a pink path in autumn light. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
+
 ## 🍚 What to order for lunch
 
 Bibimbap is the dish Jeonju is known for, and the city was named a UNESCO City of Gastronomy in 2012 largely on the strength of it. A proper Jeonju bibimbap comes in a brass bowl with rice, a dozen small toppings, raw beef, and a raw egg yolk, and it costs roughly {{< pr "12,000-18,000 KRW" >}} at the well-known restaurants based on recent listings. The famous places have queues at lunch, so go early or go slightly off-peak. If the queue is an hour long, walk two streets over. The village is full of good kitchens, and the rule that has never failed anyone is to eat where the older locals are eating.

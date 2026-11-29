@@ -97,7 +97,7 @@ regions:
     cities_ko: [전주]
     subthemes: [itineraries, food-restaurants, cafes, nightlife, day-trips]
     image: images/hubs/jeonju-mood.webp
-    card_image: images/cards/jeonju-card-v2.webp
+    card_image: images/cards/jeonju-card-v3.webp
     blurb: "Hanok village, bibimbap, and the night market."
     blurb_ko: "한옥마을, 비빔밥, 야시장."
   - slug: daegu

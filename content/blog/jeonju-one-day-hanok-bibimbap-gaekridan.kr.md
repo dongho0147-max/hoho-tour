@@ -112,6 +112,16 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 {{< figure src="images/photos/jeonju-omokdae-01.webp" alt="오목대 정자 안에서 본 한옥마을과 도심 전경" caption="오목대 정자 안에서 본 한옥마을과 도심 전경이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/jeonju-naver-hanok-roofs-01.webp" alt="멀리 산이 보이는 짙은 기와지붕의 한옥 지붕 물결" caption="멀리 산이 보이는 짙은 기와지붕의 한옥 지붕 물결이에요. 사진: 네이버 블로그 cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
+
+{{< figure src="images/photos/jeonju-naver-hanok-village-hall-01.webp" alt="푸른 하늘 아래 전주한옥마을 표석 옆의 한옥 건물" caption="푸른 하늘 아래 전주한옥마을 표석 옆의 한옥 건물이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
+
+{{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="가을 나무와 푸른 하늘 아래 두 개의 돔 탑이 있는 붉은 벽돌 성당" caption="가을 나무와 푸른 하늘 아래 두 개의 돔 탑이 있는 붉은 벽돌 성당이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
+
+{{< figure src="images/photos/jeonju-naver-ginkgo-gate-01.webp" alt="황금빛 은행나무 옆의 기와 대문" caption="황금빛 은행나무 옆의 기와 대문이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
+
+{{< figure src="images/photos/jeonju-naver-hanok-lane-01.webp" alt="가을 햇살 아래 분홍빛 길을 따라 이어진 낮은 한옥들" caption="가을 햇살 아래 분홍빛 길을 따라 이어진 낮은 한옥들이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
+
 ## 🍚 점심은 무엇을 먹을까요?
 
 **비빔밥은 전주를 대표하는 음식이고, 전주가 2012년 유네스코 음식 창의도시로 지정된 것도 주로 이 덕분이에요.** 전주 비빔밥은 놋그릇에 밥과 여러 가지 고명, 날 쇠고기, 달걀노른자가 담겨 나와요. 유명한 집은 점심에 줄이 서니 일찍 가거나 시간을 살짝 피해서 가세요.
