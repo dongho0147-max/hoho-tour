@@ -45,6 +45,28 @@ stops:
 
 **Eulmildae**, Pyongyang-style cold buckwheat noodles. Google rating 4.2 from 4,482 reviews, the most reviews of any Hongdae-area place on the Korea on a Plate list (checked 25 November 2026; counts keep changing). Open daily 11:00 to 22:00, 24 Sungmun-gil, Mapo-gu, 408 m from Daeheung Station (Line 6) Exit 2. Visit Seoul says the noodles use a lot of starch and may not suit everyone. Sources: [Visit Seoul](https://english.visitseoul.net/restaurants/Eulmildae/ENP004240) for hours and address, [Korea on a Plate](https://koreaplate.com/best/hongdae/) for the rating.
 
+## 🧭 Good to know before you go
+
+**From Incheon Airport.** The AREX all-stop train runs straight to Hongik University Station in about 1 hour, from 4,750 KRW, with no traffic delays. Airport limousine bus 6002 also stops at Hongik University Station. It takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW, which can work for 3 or 4 people with luggage. Source: [Visit Seoul, Airport to City](https://english.visitseoul.net/airport-to-seoul) (figures as of June 2026, T1).
+
+**How busking works.** Busking is allowed only in designated spots, 11 busking zones in total, so you find performers in the same places each time. Visit Seoul says the pedestrian street has performances 365 days a year. Next to the stage area is a Trick Art Photo Zone with a mural-style timeline of Korean fashion from the 1980s to the 2010s. Source: [Visit Seoul, Hongdae pedestrian street](https://english.visitseoul.net/attractions/A-true-FLEX-Hongdaes-Pedestrian-Friendly-Street/ENN033071).
+
+**Luggage storage.** The Mapo Tourist Information Center at 22 Hongik-ro hands out free brochures and has luggage storage. It is open every day 10:00 to 19:00 (phone +82-2-334-7878) and is a few minutes' walk from the station. Source: [Visit Seoul, Mapo Tourist Information Center](https://english.visitseoul.net/attractions/Mapo-Tourist-Information-Center/ENP027190).
+
+**Hongdae Free Market.** The Hongdae Art Market runs on Saturdays from March through November, 13:00 to 18:00, with handmade bags, accessories and small goods, plus afternoon stage performances. It is not held from December, so skip it in a winter plan. Source: [Visit Seoul (Korean)](https://korean.visitseoul.net/mapo-aroundx/%ED%99%8D%EB%8C%80%ED%94%84%EB%A6%AC%EB%A7%88%EC%BC%93/KOP000491).
+
+**Gyeongui Line Forest Park.** The 6.3 km park follows a former rail line from Gajwa Station in Yeonnam-dong, past Hyochang Park Station, to the Wonhyo 1-dong Community Service Center. It includes Gyeongui Line Book Street and Yeontral Park, the longest stretch, where locals lay down mats on the grass. Some sections keep recreated rails and crossings. To start at the book street, leave Hongik University Station by Exit 6 and walk along the old tracks back toward the station. Sources: [Visit Seoul](https://english.visitseoul.net/nature/Gyeongui-Line-Forest-Park/ENP037160), [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=223590).
+
+## ❓ Frequently asked questions
+
+**Is there busking in winter?** Visit Seoul says performances run 365 days a year in the designated zones.
+
+**Is the Hongdae Free Market open?** Only on Saturdays from March to November, 13:00 to 18:00.
+
+**Where can I leave my bag?** Mapo Tourist Information Center, 22 Hongik-ro, daily 10:00 to 19:00.
+
+**How do I get from the airport?** AREX all-stop to Hongik University Station, about 1 hour, from 4,750 KRW.
+
 ## 🛏️ Where to sleep (night 1)
 
 **L7 Hongdae by Lotte**, 340 rooms at 141 Yanghwa-ro, Mapo-gu, with a rooftop pool. It is the hotel we checked on its own site: [lottehotel.com/hongdae-l7](https://www.lottehotel.com/hongdae-l7/en/rooms). Room prices not verified. The AREX all-stop train from the airport goes straight to Hongik University Station.

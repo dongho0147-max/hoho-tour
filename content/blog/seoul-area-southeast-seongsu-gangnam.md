@@ -45,7 +45,7 @@ stops:
 
 ## 🏙️ Day 2: Lotte World Tower and a Han River picnic
 
-1. **Afternoon: Seoul Sky.** The observatory is at 500 m in Lotte World Tower, 300 Olympic-ro, Songpa-gu. Open 10:30 to 22:00 Sunday to Thursday and 10:30 to 23:00 on Friday and Saturday. Adult ticket 33,000 KRW, youth 29,000 KRW. Sources: [Seoul Sky official](https://seoulsky.lotteworld.com/price/info/ticket) and [Visit Seoul](https://english.visitseoul.net/attractions/SeoulSky/ENPowtoyc).
+1. **Afternoon: Seoul Sky.** The observatory is at 500 m in Lotte World Tower, 300 Olympic-ro, Songpa-gu. It opens at 10:30 and the official hours page shows a 22:00 deadline, with ticket sales and admission closing one hour before the end of business hours. Check the official hours calendar for your date. Adult ticket 33,000 KRW, youth 29,000 KRW. Sources: [Seoul Sky official](https://seoulsky.lotteworld.com/price/info/ticket) and [Visit Seoul](https://english.visitseoul.net/attractions/SeoulSky/ENPowtoyc).
 2. **Lunch: Bongpiyang, Bangi branch** (below), before Seoul Sky.
 3. **Evening: Han River picnic at Jamsil Hangang Park.** About 1.1 km from Lotte World Tower in a straight line. Seoul's city site calls it the perfect spot for family picnics. VisitKorea says rental shops lend tents, mats, tables and speakers, convenience stores in the park sell picnic essentials, and the usual picnic food is instant ramyeon cooked in the park and fried chicken with beer. Late November to February is cold, and we did not verify whether rental shops operate in winter. Sources: [Seoul Metropolitan Government](https://english.seoul.go.kr/hangang-parks/), [VisitKorea](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=226730).
 4. **Optional if you stay near Samseong:** Starfield Library in COEX Mall, free, open daily 10:30 to 22:00. Source: [Visit Seoul](https://english.visitseoul.net/attractions/Starfield-Library/ENP026558).
@@ -72,6 +72,30 @@ stops:
 {{< figure src="images/photos/seoul-sky-ig-glass-view-01.webp" alt="Two silhouettes at a curved glass window above a sea of clouds" caption="Two silhouettes at a curved glass window above a sea of clouds. Photo: Instagram @korea_nightview (instagram.com/korea_nightview/p/DJ_K1f5xXAM/)" >}}
 
 **Lunch pick, day 2: Bongpiyang, Bangi branch**, charcoal pork galbi with Pyongyang cold noodles. Google rating 4.1 from 2,115 reviews, the most on the Korea on a Plate Jamsil and Songpa list among places rated 4.0 or higher (as of 13 September 2026). Open daily 11:30 to 22:00, 1-4 Yangjae-daero 71-gil, Songpa-gu, 200 m from Bangi Station (Line 5) Exit 4. Sources: [Visit Seoul](https://english.visitseoul.net/restaurants/Bongpiyang-EN/ENP005079) for hours and address, [Korea on a Plate](https://koreaonaplate.com/restaurants/jamsil-bongpiyang-bangi/) for the rating. It is in Bangi-dong, not at the tower, so allow a separate ride.
+
+## 🧭 Good to know before you go
+
+**Seongsu Yeonmujang-gil.** The street (1 Yeonmujang-gil, Seongdong-gu) is a row of former shoe factories turned into cafes, galleries, boutiques and brand pop-up stores. The Daelim Warehouse, a red brick warehouse, is the cultural complex at its center, 533 m from Seongsu Station (Line 2, Exit 3). Opening hours vary by store, and Visit Seoul asks visitors to check the current pop-up schedule first, because pop-ups change often. Source: [Visit Seoul](https://english.visitseoul.net/area/Yeonmujang-gil/ENP7u7jrk).
+
+**Seoul Forest in winter.** The park covers about 481,000 square meters (273 Ttukseom-ro, Seongdong-gu). Seoul Forest Station (Suin-Bundang Line, Exit 4) is about 2 minutes on foot, and Ttukseom Station (Line 2, Exit 8) is about 10 minutes. The ecological forest with the deer enclosure and the pedestrian bridge is open 05:30 to 21:30. The Insect and Plant Garden is open 10:00 to 17:00 (last entry 16:30) and closed on Mondays, and from November to February it closes early, 10:00 to 16:00 (last entry 15:30). The Butterfly Garden runs only from May to October. Phone 02-460-2905. Source: [Seoul Parks](https://parks.seoul.go.kr/park/detailView.do?pIdx=5).
+
+**Seoul Sky tickets.** On the official ticket page, general admission is 33,000 KRW for ages 13 and up and 29,000 KRW for youth. A Seoul Sky plus Aquarium package is 62,000 KRW for adults and 56,000 KRW for youth and seniors (65+), used the same day. A Fast Pass for entry without a prior reservation is 62,000 KRW for all ages. Tickets can be reserved from the 1st of each month for a visit date in that month (the official page says this may change), and screenshots or copies of tickets are not accepted at entry. Sources: [Seoul Sky tickets](https://seoulsky.lotteworld.com/price/info/ticket), [Seoul Sky hours](https://seoulsky.lotteworld.com/guide/hours).
+
+**Starfield Library at COEX.** It sits in the center of COEX Mall (513 Yeongdong-daero, Gangnam-gu), free for everyone, open daily 10:30 to 22:00. From Line 2 use Samseong Station Exit 5 (353 m), or from Line 9 Bongeunsa Station Exit 7 (328 m). Phone +82-2-6002-3031. Source: [Visit Seoul](https://english.visitseoul.net/attractions/Starfield-Library/ENP026558).
+
+**Jamsil Hangang Park.** The official facility page lists a basketball court, a multi-purpose field, an in-line skating area, five fitness areas, a lawn bowling green, three Han River convenience stores (listed as partly operating when checked), 12 public restrooms, drinking fountains, areas where shade tents are allowed, a food delivery drop zone, and a separate bicycle rental shop. Bring picnic food, or order to the delivery zone, and buy drinks before you arrive. Source: [Seoul Han River Parks](https://hangang.seoul.go.kr/www/park/dashboard.do?mid=445&opt1=Hzone002).
+
+## ❓ Frequently asked questions
+
+**Is Seoul Forest worth it in winter?** The park is open all day, but the Insect and Plant Garden closes at 16:00 from November to February and on Mondays, and the Butterfly Garden is closed until May.
+
+**How much is Seoul Sky?** 33,000 KRW for adults (13+). The Aquarium combo is 62,000 KRW.
+
+**Do I need to book Seoul Sky ahead?** Reservations open from the 1st of the month. A 62,000 KRW Fast Pass skips the booking.
+
+**Is Starfield Library free?** Yes, daily 10:30 to 22:00.
+
+**Do Seongsu shops open on a set schedule?** No. Hours vary by store and pop-ups change, so check each store before you go.
 
 ## 🛏️ Where to sleep (night 4)
 

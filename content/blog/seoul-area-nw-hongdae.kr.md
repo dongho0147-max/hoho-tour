@@ -45,6 +45,28 @@ stops:
 
 **을밀대**, 평양냉면집이에요. 구글 평점 4.2, 리뷰 4,482개로 Korea on a Plate의 홍대권 목록에서 리뷰가 가장 많아요(2026년 11월 25일 기준이고 숫자는 계속 바뀌어요). 매일 11:00~22:00, 마포구 숭문길 24, 6호선 대흥역 2번 출구에서 408m예요. 비짓서울은 반죽에 전분이 많이 들어가 호불호가 갈린다고 안내해요. 출처: 시간·주소는 [비짓서울](https://english.visitseoul.net/restaurants/Eulmildae/ENP004240), 평점은 [Korea on a Plate](https://koreaplate.com/best/hongdae/).
 
+## 🧭 가기 전에 알아두면 좋은 점
+
+**인천공항에서 오는 법.** 공항철도(AREX) 일반열차를 타면 환승 없이 홍대입구역까지 약 1시간, 요금은 4,750원부터이고 교통 체증이 없어요. 공항리무진 6002번도 홍대입구역에 서요. 약 1시간 10분, 16,000~18,000원이고 짐이 많은 3~4명이라면 괜찮은 선택이에요. 출처: [Visit Seoul 공항에서 시내로](https://english.visitseoul.net/airport-to-seoul)(2026년 6월 기준, 1터미널).
+
+**버스킹은 이렇게 돌아가요.** 버스킹은 지정된 장소, 총 11개 버스킹 존에서만 할 수 있어서 공연은 늘 같은 자리에서 볼 수 있어요. Visit Seoul에 따르면 걷고싶은거리에서는 1년 365일 공연이 열려요. 무대 옆에는 1980년대부터 2010년대까지 한국 패션 변천사를 그린 트릭아트 포토존이 있어요. 출처: [Visit Seoul 홍대 걷고싶은거리](https://english.visitseoul.net/attractions/A-true-FLEX-Hongdaes-Pedestrian-Friendly-Street/ENN033071).
+
+**짐 보관.** 홍익로 22의 마포관광정보센터에서 무료 안내 책자를 받을 수 있고 짐도 맡길 수 있어요. 매일 10:00~19:00 운영(전화 +82-2-334-7878)이고 역에서 걸어서 몇 분 거리예요. 출처: [Visit Seoul 마포관광정보센터](https://english.visitseoul.net/attractions/Mapo-Tourist-Information-Center/ENP027190).
+
+**홍대 프리마켓.** 홍대앞 예술시장 프리마켓은 3월부터 11월까지 매주 토요일 13:00~18:00에 열려요. 작가들이 만든 가방, 액세서리, 소품을 팔고 오후에는 무대 공연도 있어요. 12월부터는 열리지 않으니 겨울 일정에는 넣지 마세요. 출처: [Visit Seoul 프리마켓](https://korean.visitseoul.net/mapo-aroundx/%ED%99%8D%EB%8C%80%ED%94%84%EB%A6%AC%EB%A7%88%EC%BC%93/KOP000491).
+
+**경의선숲길.** 6.3km 길이로 옛 철길을 따라 연남동 가좌역에서 효창공원앞역을 지나 원효1동 주민센터까지 이어져요. 경의선 책거리와 가장 긴 구간인 연트럴파크가 포함되고, 연트럴파크에서는 현지인들이 돗자리를 펴고 쉬어요. 일부 구간에는 옛 철로와 건널목을 재현해 뒀어요. 책거리부터 걸으려면 홍대입구역 6번 출구로 나와 옛 철길을 따라 역 쪽으로 되돌아가면 돼요. 출처: [Visit Seoul](https://english.visitseoul.net/nature/Gyeongui-Line-Forest-Park/ENP037160), [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=223590).
+
+## ❓ 자주 묻는 질문
+
+**겨울에도 버스킹을 하나요?** Visit Seoul은 지정 구역에서 1년 365일 공연이 열린다고 안내해요.
+
+**프리마켓은 언제 열리나요?** 3월부터 11월까지 토요일 13:00~18:00만 열려요.
+
+**짐은 어디에 맡기나요?** 마포관광정보센터(홍익로 22), 매일 10:00~19:00.
+
+**공항에서 어떻게 가나요?** 공항철도 일반열차로 홍대입구역까지 약 1시간, 4,750원부터예요.
+
 ## 🛏️ 숙소(1박)
 
 **L7 홍대 바이 롯데**, 마포구 양화로 141의 340실 호텔이고 옥상 수영장이 있어요. 호텔 공식 사이트에서 확인했어요: [lottehotel.com/hongdae-l7](https://www.lottehotel.com/hongdae-l7/ko/about/information). 객실 요금은 확인하지 못했어요. 공항철도 일반열차가 홍대입구역까지 바로 가요.
