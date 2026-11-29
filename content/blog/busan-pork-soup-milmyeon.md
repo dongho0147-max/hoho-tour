@@ -50,7 +50,7 @@ The soup arrives plain on purpose. You season it yourself at the table with salt
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/illust/busan-illust.webp" alt="Busan soup comparison: hot gukbap and cold milmyeon" caption="The soup arrives plain on purpose. Season it at the table with salted shrimp and chives, a little at a time. Illustration: AI-generated" >}}
+{{< figure src="images/photos/busan-naver-pork-soup-01.webp" alt="Milky pork soup with chives and cucumber in a black stone pot, rice and side dishes behind" caption="The soup arrives plain on purpose. Season it at the table with salted shrimp and chives, a little at a time. Photo: Naver blog busanto1115 (blog.naver.com/busanto1115/224494778459)" >}}
 
 ## 🍲 Where should you start? Songjeong Samdae in Seomyeon
 

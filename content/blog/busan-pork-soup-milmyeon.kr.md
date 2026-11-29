@@ -38,7 +38,7 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 
 어느 시간에 먹어도 맛은 같아요. 그게 이 국밥의 핵심이에요.
 
-{{< figure src="images/illust/busan-illust.webp" alt="부산 국물 음식 비교: 뜨거운 국밥과 차가운 밀면" caption="같은 부산 국물 음식이어도 국밥은 뜨겁게, 밀면은 차갑게 나와요. 일러스트: AI 생성" >}}
+{{< figure src="images/photos/busan-naver-pork-soup-01.webp" alt="검은 뚝배기에 담긴 부추와 오이를 올린 뽀얀 돼지국밥, 뒤로 밥과 반찬" caption="돼지국밥은 간을 약하게 해서 나와요. 새우젓과 부추로 테이블에서 조금씩 맞추세요. 사진: 네이버 블로그 busanto1115 (blog.naver.com/busanto1115/224494778459)" >}}
 
 이 가이드는 두 가지 음식과 네 곳의 식당을 다뤄요. 돼지국밥은 돼지 뼈 육수에 밥을 말고 삶은 돼지고기를 얹은 음식이에요. 6.25 전쟁 때 피란민들이 구하기 쉬웠던 돼지 뼈와 부산물로 끓여 먹은 데서 유래했다고 해요(부산역사문화대전). 밀면은 부산의 냉면이에요.
 
