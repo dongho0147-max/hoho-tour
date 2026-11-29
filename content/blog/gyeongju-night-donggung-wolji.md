@@ -40,13 +40,13 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 ## 🌆 Start at dusk: Donggung Palace and Wolji Pond
 
-Start at **Donggung Palace** and Wolji Pond, the old secondary palace of the Silla royal family. The pond was first built in 674, and the pavilions around it are lit after dark. The reflection on the still water is the most photographed night scene in Gyeongju, and it is best in the first hour after the lights come on, when the sky still holds some blue.
+Start at **Donggung Palace** and Wolji Pond, the old secondary palace of the Silla royal family. Gyeongju City, citing the Samguk Sagi, says the pond was built in 674 and the palace in 679. The pavilions around the pond are lit after dark. The reflection on the still water is the most photographed night scene in Gyeongju, and it is best in the first hour after the lights come on, when the sky still holds some blue.
 
-Admission runs about {{< pr "3,000 KRW" >}} for an adult, based on recent listings. Give it 40 to 50 minutes: walk the pond loop slowly, stop at the main pavilion, and then walk to the far side for the wide view back. The far side is where the reflection photo works, and it is quieter than the entrance.
+Admission is {{< pr "3,000 KRW" >}} for an adult, {{< pr "2,000 KRW" >}} for youth and military, and {{< pr "1,000 KRW" >}} for a child aged 7 to 12. It is free for age 6 and under and for 65 and over. It is open 09:00 to 22:00 all year, and the last ticket is at 21:30. Give it 40 to 50 minutes: walk the pond loop slowly, stop at the main pavilion, and then walk to the far side for the wide view back. The far side is where the reflection photo works, and it is quieter than the entrance.
 
 {{< figure src="images/photos/gyeongju-night-01.webp" alt="Donggung Palace and Wolji Pond lit up at night" caption="Donggung Palace and Wolji Pond lit up at night. Photo: lumoplank, CC0" >}}
 
-> **🔥 Local tip:** {{< mk "Enter 20 to 30 minutes before sunset" >}} so you catch the sky turning blue as the lights come on one by one. The best reflection shot is near the third restored building walking clockwise from the entrance: stand facing it straight on and the palace doubles in the water. Last entry is 21:30 and the lights go out around 22:00. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** {{< mk "Enter 20 to 30 minutes before sunset" >}} so you catch the sky turning blue as the lights come on one by one. Gyeongju City's photo advice: after the first three restored buildings inside the gate, keep going behind them and follow the viewing path around the pond. Where people are gathered is the best spot for the night view. Last entry is 21:30 and the lights stay on until 22:00. So many people come that entry can get hard close to the cutoff, so do not leave it to the last hour.
 
 {{< sticker kind="photo-spot" >}}
 
@@ -56,7 +56,7 @@ Admission runs about {{< pr "3,000 KRW" >}} for an adult, based on recent listin
 
 ## 🌉 Walk to Woljeonggyo Bridge
 
-From the pond, walk about 15 minutes to **Woljeonggyo Bridge**, the largest wooden bridge in Korea, rebuilt on its Silla-era site. At night the whole bridge is lit, and its reflection sits in the stream below. You can walk across it, and the inside walkway is lit too. The bridge is open until 22:00, based on recent listings.
+From the pond, walk about 15 minutes to **Woljeonggyo Bridge**, a wooden bridge about 61 m long. What you see is a restoration, rebuilt over about ten years and opened to the public in 2018. It is lit after sunset until 22:00, and its reflection sits in the stream below. It is free and open 09:00 to 22:00, and the gatehouse exhibition hall opens at 10:00. Cross the stepping stones in front of it only when it is dry, and watch your step.
 
 {{< figure src="images/photos/gyeongju-night-05.webp" alt="The northern gate of Woljeonggyo Bridge at golden hour" caption="The northern gate of Woljeonggyo Bridge at golden hour. Photo: Basile Morin, CC BY-SA 4.0" >}}
 
@@ -70,7 +70,7 @@ The walk between the pond and the bridge is part of the evening. It passes the e
 
 ## 🗼 Cheomseongdae under lights
 
-From the bridge, walk 10 minutes to Cheomseongdae, the old stone observatory. At night it is lit, and it stands alone on the open grass, which makes it feel bigger than it does in the daytime. The light color changes: on some nights it glows blue, and the blue nights are the ones photographers wait for.
+From the bridge, walk 10 minutes to Cheomseongdae, the old stone observatory. At night it is lit, and it stands alone on the open grass, which makes it feel bigger than it does in the daytime. It is built from the reign of Queen Seondeok (632 to 647), and it is about a 2 minute walk from the Daereungwon main gate. It is free and open all year, 09:00 to 22:00, but only until 21:00 in winter. The lights stay on until 22:00.
 
 {{< figure src="images/photos/gyeongju-night-03.webp" alt="Cheomseongdae lit in blue at night" caption="Cheomseongdae lit in blue at night. Photo: Brinacor, CC BY-SA 4.0" >}}
 
@@ -82,21 +82,27 @@ Give it 15 to 20 minutes. There is nothing to enter and no ticket to buy, so thi
 
 ## 🍜 Finish on Hwangridan-gil
 
-End the night on Hwangridan-gil, the cafe and snack street. It is livelier after dark than in the daytime, and the hanok cafes glow from inside. Pick a cafe with a window seat, order something warm, and sit. If you are still hungry, the street stalls sell 10-won bread and cheese pancakes late into the evening.
+End the night on Hwangridan-gil, the cafe and snack street. It is livelier after dark than in the daytime, and the hanok cafes glow from inside. Pick a cafe with a window seat, order something warm, and sit. If you are still hungry, look for street snacks such as 10-won bread. Stall and cafe hours vary, so check before you count on a late bite.
 
 {{< figure src="images/photos/gyeongju-night-donggung-wolji-illust-01.webp" alt="Illustrated Gyeongju night scene with pond, bridge and tower" caption="End on Hwangridan-gil. Pick a cafe with a window seat and order something warm. Illustration: AI-generated" >}}
 
-## 💰 Night views: what is free and what is not
+## 💰 Night views: hours, cost and lights
 
-| Stop | Cost | When the lights come on |
-|---|---|---|
-| Donggung Palace and Wolji Pond | About 3,000 KRW | At dusk, with the sunset |
-| Woljeonggyo Bridge | Free | At dusk, open until 22:00 |
-| Cheomseongdae | Free | At dusk |
-| Hwangridan-gil | Free to walk | Cafes open late |
-| Bomun Lake | Free | Lake lights in the evening |
+| Stop | Hours | Cost | Lights |
+|---|---|---|---|
+| Donggung Palace and Wolji Pond | 09:00 to 22:00, last ticket 21:30 | Adult 3,000 KRW, youth 2,000, child 1,000 | After sunset to 22:00 |
+| Woljeonggyo Bridge | 09:00 to 22:00 | Free | After sunset to 22:00 |
+| Cheomseongdae | 09:00 to 22:00, winter 09:00 to 21:00 | Free | After sunset to 22:00 |
+| Daereungwon Tomb Park | Main gate 09:00 to 22:00 (last entry 21:30), rear gate and Cheonmachong 09:00 to 21:30 | Park free, Cheonmachong 3,000 KRW | n/a |
+| Bomun Lakeside Road | n/a | Free | After sunset to about 23:00, varies by season |
 
-> **🔥 Local tip:** If you still have energy, end at Bomun Lake instead of the bar street: the lakeside loop runs about 8 km, roughly 2 hours at an easy pace, and it is at its best in early April when the cherry trees line the shore. Based on recent listings/reviews, checked November 2026.
+Source: [Gyeongju City, Night 10 Picks](https://gyeongju.go.kr/tour/page.do?mnu_uid=4859) and [VISITKOREA, Donggung Palace and Wolji Pond](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=94404).
+
+The site has two names. "Donggung and Wolji" is the current one, and "Anapji" is the older one. Gyeongju City says it was renamed in 2011. Do not mix it up with Donggungwon, the botanical garden near the Bomun resorts. The car park is free (Inwang-dong 504-1), the phone is 054-750-8655, and the online ticket system for heritage sites is gjpass.kr.
+
+The tomb park is free, but Cheonmachong, the only tomb you can step inside, costs 3,000 KRW for an adult. If you want the inside, go in the afternoon, not after the lights come on.
+
+> **🔥 Local tip:** Bomun Lake is a separate bus or taxi ride from the downtown stops, about 30 minutes by taxi from the KTX station, so treat it as another trip. If you want a lakeside walk, the loop is about 8 km, roughly 2 hours at an easy pace, and it is at its best in early April when the cherry trees line the shore.
 
 ## ✅ Your Gyeongju night at a glance
 
@@ -110,6 +116,22 @@ End the night on Hwangridan-gil, the cafe and snack street. It is livelier after
 | 20:15 | Hwangridan-gil cafes and snacks | As long as you like |
 
 {{< sticker kind="tired-rest" >}}
+
+## 🚄 Getting back: plan around the last train
+
+The KTX from Seoul Station to Singyeongju Station takes about 2 hours 10 minutes. Down trains run about hourly from 07:37 to 00:07, and up trains to Seoul run about hourly from 05:59 to 22:34, according to Gyeongju City. The lights go off around 22:00, so a day trip from Seoul means taking a train earlier than the 22:34 last one. Singyeongju Station is outside the downtown, so leave time to get back. Sources: [Gyeongju City, Directions](https://www.gyeongju.go.kr/open_content/eng/page.do?mnu_uid=1370) and [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=33871).
+
+## ❓ Frequently asked questions
+
+**What time do the lights come on?** After sunset. The city lists Donggung and Wolji, Cheomseongdae and Woljeonggyo as lit from sunset until 22:00.
+
+**How much is Donggung and Wolji?** 3,000 KRW for adults, and the last ticket is at 21:30.
+
+**Is Cheomseongdae open at night in winter?** The official hours end at 21:00 in winter. The lights run to 22:00.
+
+**Can I walk the whole route in one evening?** The plan above is about three hours. Bomun Lake is a separate ride, so the three downtown sights plus Hwangridan-gil make the realistic evening.
+
+**Is there a late train back to Seoul?** The last KTX from Singyeongju to Seoul leaves around 22:34, according to the city.
 
 ## ☀️ See Gyeongju by day
 
