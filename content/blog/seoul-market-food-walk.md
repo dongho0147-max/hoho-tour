@@ -57,6 +57,8 @@ The fish stall is the best example. Stand in front of it for a minute and really
 
 {{< figure src="images/photos/seoul-gwangjang-vendor-01.webp" alt="A vendor in an apron and head scarf, face covered, cutting noodle dough at a Gwangjang Market counter" caption="A vendor in an apron and head scarf, face covered, cutting noodle dough at a Gwangjang Market counter. Photo: Instagram @ydmom_ (instagram.com/p/DgThZmmElmf/)" >}}
 
+{{< figure src="images/photos/seoul-market-naver-gate-01.webp" alt="A traditional-style market gate with a tiled roof over a street entrance" caption="A traditional-style market gate with a tiled roof over a street entrance. Photo: Naver blog scalar2 (blog.naver.com/scalar2/224412997274)" >}}
+
 If raw fish is your thing, **Noryangjin Fisheries Wholesale Market** is a separate trip, and it is worth its own morning. The octopus there is the whole show.
 
 {{< figure src="images/photos/noryangjin-stalls-01.webp" alt="Seafood tanks and trays at Noryangjin Fisheries Wholesale Market" caption="Seafood tanks and trays at Noryangjin Fisheries Wholesale Market. Photo: Gaël Chardon, CC BY-SA 2.0" >}}

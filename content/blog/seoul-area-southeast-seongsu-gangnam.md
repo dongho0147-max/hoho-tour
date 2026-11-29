@@ -50,7 +50,6 @@ stops:
 3. **Evening: Han River picnic at Jamsil Hangang Park.** About 1.1 km from Lotte World Tower in a straight line. Seoul's city site calls it the perfect spot for family picnics. VisitKorea says rental shops lend tents, mats, tables and speakers, convenience stores in the park sell picnic essentials, and the usual picnic food is instant ramyeon cooked in the park and fried chicken with beer. Late November to February is cold, and we did not verify whether rental shops operate in winter. Sources: [Seoul Metropolitan Government](https://english.seoul.go.kr/hangang-parks/), [VisitKorea](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=226730).
 4. **Optional if you stay near Samseong:** Starfield Library in COEX Mall, free, open daily 10:30 to 22:00. Source: [Visit Seoul](https://english.visitseoul.net/attractions/Starfield-Library/ENP026558).
 
-{{< figure src="images/photos/seoul-hangang-picnic-autumn-01.webp" alt="Autumn trees and a sunny picnic lawn in a riverside park" caption="Autumn trees and a sunny picnic lawn in a riverside park. Photo: Naver blog leory06 (blog.naver.com/leory06/224459545246)" >}}
 
 {{< figure src="images/photos/seoul-hangang-picnic-tent-01.webp" alt="A pop-up tent, mat and low table set up on a park lawn" caption="A pop-up tent, mat and low table set up on a park lawn. Photo: Naver blog hye__nning (blog.naver.com/hye__nning/224458437699)" >}}
 

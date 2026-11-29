@@ -71,7 +71,7 @@ regions:
     cities_ko: [경주]
     subthemes: [itineraries, nightlife, day-trips]
     image: images/hubs/gyeongju-mood.webp
-    card_image: images/cards/gyeongju-card-v3.webp
+    card_image: images/cards/gyeongju-card-v4.webp
     blurb: "KTX in, tombs and temples by day, Wolji Pond lit up at night."
     blurb_ko: "KTX로 들어와 낮에는 고분과 사찰, 밤에는 불 밝힌 월지."
   - slug: gangwon

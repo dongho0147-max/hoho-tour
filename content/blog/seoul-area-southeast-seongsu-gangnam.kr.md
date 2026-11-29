@@ -50,7 +50,6 @@ stops:
 3. **저녁: 잠실한강공원 피크닉.** 롯데월드타워에서 직선거리로 약 1.1km예요. 서울시는 잠실한강공원을 가족 피크닉에 딱 맞는 곳으로 소개해요. VisitKorea에 따르면 공원에는 텐트, 돗자리, 테이블, 스피커를 빌려주는 대여점이 있고 편의점에서 피크닉 용품을 팔아요. 흔한 메뉴는 공원에서 끓이는 라면과 치킨, 맥주예요. 11월 말~2월은 추워요. 겨울에 대여점이 운영하는지는 확인하지 못했어요. 출처: [서울시](https://english.seoul.go.kr/hangang-parks/), [VisitKorea](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=226730).
 4. **삼성역 근처에 묵는다면 선택:** 코엑스몰 별마당 도서관은 무료이고 매일 10:30~22:00에 열어요. 출처: [비짓서울](https://english.visitseoul.net/attractions/Starfield-Library/ENP026558).
 
-{{< figure src="images/photos/seoul-hangang-picnic-autumn-01.webp" alt="가을 단풍 나무와 햇살 가득한 강변 공원 피크닉 잔디밭" caption="가을 단풍 나무와 햇살 가득한 강변 공원 피크닉 잔디밭이에요. 사진: 네이버 블로그 leory06 (blog.naver.com/leory06/224459545246)" >}}
 
 {{< figure src="images/photos/seoul-hangang-picnic-tent-01.webp" alt="공원 잔디밭에 펼친 팝업 텐트와 돗자리, 낮은 테이블" caption="공원 잔디밭에 펼친 팝업 텐트와 돗자리, 낮은 테이블이에요. 사진: 네이버 블로그 hye__nning (blog.naver.com/hye__nning/224458437699)" >}}
 

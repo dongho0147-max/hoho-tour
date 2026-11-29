@@ -69,6 +69,8 @@ stops:
 
 {{< figure src="images/photos/seoul-gwangjang-vendor-01.webp" alt="얼굴을 가린 채 시장 조리대에서 면 반죽을 써는 앞치마 차림의 상인" caption="얼굴을 가린 채 시장 조리대에서 면 반죽을 써는 앞치마 차림의 상인이에요. 사진: 인스타그램 @ydmom_ (instagram.com/p/DgThZmmElmf/)" >}}
 
+{{< figure src="images/photos/seoul-market-naver-gate-01.webp" alt="거리 입구 위에 기와지붕을 얹은 전통 시장 문" caption="거리 입구 위에 기와지붕을 얹은 전통 시장 문이에요. 사진: 네이버 블로그 scalar2 (blog.naver.com/scalar2/224412997274)" >}}
+
 회를 좋아한다면 **노량진수산시장**은 별도의 오전 일정으로 가 볼 만해요. 그곳에서는 낙지도 눈길을 끌어요.
 
 {{< figure src="images/photos/noryangjin-stalls-01.webp" alt="노량진수산시장 수조와 좌판에 가득한 해산물" caption="노량진수산시장 수조와 좌판에 가득한 해산물이에요. 사진: Gaël Chardon, CC BY-SA 2.0" >}}
