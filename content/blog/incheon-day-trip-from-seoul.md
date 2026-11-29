@@ -36,7 +36,7 @@ The draw is simple: noodles invented in Chinatown, an old port with real history
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/illust/incheon-illust.webp" alt="Incheon day trip route: train, Chinatown, park and sea train" caption="The whole day works by subway: noodles, a port view and the sea. Illustration: AI-generated" >}}
+{{< figure src="images/photos/incheon-naver-chinatown-gate-01.webp" alt="A red and gold Chinese-style gate over a street, with a few people walking beneath it" caption="A red and gold Chinese-style gate stands over the street. Photo: Naver blog hyung7548 (blog.naver.com/hyung7548/224495174477)" >}}
 
 ## 🚇 How do you get there? The subway does it all
 
@@ -101,6 +101,8 @@ A guided walk helps here if you want the port history without reading plaques al
 If you still have energy after the village, go down to the water. The old port area around **Wolmi Island** is a short bus or taxi ride from Chinatown, and it is where Incheon feels most like a seaside city: a promenade, a few seafood restaurants, the smell of salt, and the slow turning of the harbor. In summer it is lively, almost crowded. In late November and December, when the wind comes off the Yellow Sea, it is empty and cold and beautiful in a completely different way.
 
 {{< figure src="images/photos/seoul-29.webp" alt="Wolmi Sea Train, blue and orange monorail car, on the elevated track over the sea at Wolmido" caption="Wolmi Sea Train, blue and orange monorail car, on the elevated track over the sea at Wolmido. Photo: Trainholic, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/incheon-naver-wolmi-building-01.webp" alt="A white curved building by the sea under a deep blue sky, seen from a railed walkway" caption="A white curved building stands by the sea under a deep blue sky. Photo: Naver blog hyung7548 (blog.naver.com/hyung7548/224495174477)" >}}
 
 {{< figure src="images/photos/incheon-ig-wolmido-wheel-sunset-01.webp" alt="A ferris wheel against an orange sunset sky" caption="A ferris wheel against an orange sunset sky. Photo: Instagram @sseo_sajin (instagram.com/sseo_sajin/p/CojouXBP82I/)" >}}
 

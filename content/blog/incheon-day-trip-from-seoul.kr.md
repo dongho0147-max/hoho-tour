@@ -40,7 +40,7 @@ stops:
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/illust/incheon-illust.webp" alt="인천 당일치기 코스: 기차, 차이나타운, 공원, 해변 열차" caption="인천은 지하철 하나로 갈 수 있어요. 차이나타운, 자유공원, 월미도를 하루에 이어 보세요. 일러스트: AI 생성" >}}
+{{< figure src="images/photos/incheon-naver-chinatown-gate-01.webp" alt="붉은색과 금색의 중국식 패루 아래로 사람들이 지나가는 거리" caption="인천 차이나타운 쪽 거리에 선 중국식 패루예요. 사진: 네이버 블로그 hyung7548 (blog.naver.com/hyung7548/224495174477)" >}}
 
 ## 🚇 어떻게 가나요? 지하철 하나면 돼요
 
@@ -113,6 +113,8 @@ stops:
 거리와 이동 방법은 지도 앱에서 확인하세요. 여름에는 활기차고, 11월 말과 12월에 서해에서 바람이 불어오면 텅 비고 추워요. 전혀 다른 방식으로 아름다워요.
 
 {{< figure src="images/photos/seoul-29.webp" alt="월미도 바다 위 고가 선로를 달리는 파란색과 주황색 모노레일 월미 바다열차" caption="월미도 바다 위 고가 선로를 달리는 파란색과 주황색 모노레일 월미 바다열차예요. 사진: Trainholic, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/incheon-naver-wolmi-building-01.webp" alt="바닷가 난간 산책로에서 본 푸른 하늘 아래 흰색 곡선 건물" caption="푸른 하늘 아래 바다 옆에 선 흰색 곡선 건물이에요. 사진: 네이버 블로그 hyung7548 (blog.naver.com/hyung7548/224495174477)" >}}
 
 {{< figure src="images/photos/incheon-ig-wolmido-wheel-sunset-01.webp" alt="주황빛 노을 하늘 앞의 대관람차" caption="주황빛 노을 하늘 앞의 대관람차이에요. 사진: 인스타그램 @sseo_sajin (instagram.com/sseo_sajin/p/CojouXBP82I/)" >}}
 

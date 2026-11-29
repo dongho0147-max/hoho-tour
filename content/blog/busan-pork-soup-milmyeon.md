@@ -96,6 +96,8 @@ A large milmyeon is {{< hl "9,000 KRW" >}}. The bibim version with spicy sauce i
 
 Naeho Naengmyeon is the bowl with the story. The shop sits in a narrow alley of **Uam Market** in Uam-dong, Nam-gu, at 17 Uambeonyeong-ro 26beon-gil. It opened in 1952, run by a family from Hungnam who had made naengmyeon there since 1919, and it is widely called the birthplace of milmyeon. The Korea Tourism Organization lists its hours as 10:30 to 19:00, last order 18:30, with no closing day.
 
+{{< figure src="images/photos/busan-naver-bibim-milmyeon-01.webp" alt="Spicy mixed milmyeon on a metal plate, with a boiled egg, cucumber and shredded toppings" caption="Spicy mixed milmyeon with a boiled egg and cucumber. Photo: Naver blog ghost365 (blog.naver.com/ghost365/224490401675)" >}}
+
 Getting there takes more effort than the other stops on this list. Uam-dong is not on the tourist loop, and the alley is narrow enough that you will doubt the map once or twice. That is part of it. The room is old and small, and the noodles are the point. Mul-naengmyeon is the main bowl, and bibim-milmyeon is the spicy one. Seasoned skate is there for the brave. No official source lists current prices, so no number is printed here. Look at the menu board when you arrive. A bowl of milmyeon in Busan generally runs 7,000 to {{< pr "10,000 KRW" >}}, and this shop sits in that range.
 
 > **🔥 Local tip:** Take a bus to the Nambu Jungang KFCC stop (routes 134, 23, 26, 68, 138-1 or 168) and walk 3 minutes into the market alley. Go before 18:30 so you are not turned away at the last order.
