@@ -54,6 +54,8 @@ If you would rather not plan the transport at all, a day tour from Seoul covers 
 
 {{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="Book the Gangneung day tour from Seoul on Klook" >}}
 
+{{< figure src="images/photos/gangneung-naver-station-01.webp" alt="Gangneung Station, a white curved building with a blue sign, under a clear sky" caption="Gangneung Station, a white curved building with a blue sign, under a clear sky. Photo: Naver blog teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}
+
 ## ☕ Afternoon: Anmok Coffee Street
 
 Start at Anmok Beach Coffee Street, the row of cafes along Anmok Beach. Gangneung calls itself a coffee city, and this street is why: the cafes roast their own beans, and the street has been a coffee destination since the first cafes opened here years ago. Pick one with a sea view, order a hand drip, and sit. A hand drip runs about 6,000 to {{< pr "9,000 KRW" >}}, and a latte runs about 6,000 to {{< pr "8,000 KRW" >}}, based on recent listings.
@@ -75,6 +77,10 @@ Behind the beach sits Gyeongpo Lake, with the Gyeongpodae Pavilion on its edge. 
 {{< figure src="images/photos/gangneung-gyeongpo-beach-01.webp" alt="Pine-lined boardwalk beside Gyeongpo Beach and the sea" caption="Pine-lined boardwalk beside Gyeongpo Beach. Photo: Mobius6, CC BY-SA 4.0" >}}
 
 {{< figure src="images/photos/gangneung-gyeongpo-swing-01.webp" alt="A wooden swing on Gyeongpo Beach" caption="A wooden swing on Gyeongpo Beach. Photo: Mobius6, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/gangneung-naver-lake-path-01.webp" alt="A lakeside dirt path under autumn trees beside calm blue water" caption="A lakeside dirt path under autumn trees beside calm blue water. Photo: Naver blog teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}
+
+{{< figure src="images/photos/gangneung-naver-lake-tower-01.webp" alt="A calm lake reflecting a tall hotel tower and clouds" caption="A calm lake reflecting a tall hotel tower and clouds. Photo: Naver blog teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}
 
 {{< collage "images/photos/gangneung-02.webp|Anmok Beach|Mobius6, CC BY-SA 4.0" "images/photos/gangneung-gyeongpo-beach-01.webp|Pine-lined boardwalk beside Gyeongpo Beach|Mobius6, CC BY-SA 4.0" "images/photos/gangneung-04.webp|Jumunjin Beach|Mobius6, CC BY-SA 4.0" >}}
 

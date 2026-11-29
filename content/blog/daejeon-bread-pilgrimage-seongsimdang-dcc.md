@@ -83,6 +83,8 @@ Here is the move: buy one fried soboro now and eat it while it is still warm. Th
 
 {{< figure src="images/photos/daejeon-03.webp" alt="The train-shaped entrance of Daejeon Station on Metro Line 1 in Daejeon" caption="The train-shaped entrance of Daejeon Station on Metro Line 1 in Daejeon. Photo: *Youngjin, CC BY-SA 3.0" >}}
 
+{{< figure src="images/photos/daejeon-naver-brick-cake-01.webp" alt="A brick building with a large cake mural and red holiday signage under a blue sky" caption="A brick building with a large cake mural and red holiday signage under a blue sky. Photo: Naver blog wcaon (blog.naver.com/wcaon/224456175384)" >}}
+
 ## 🍞 Stop 2: the main store, and the queue game
 
 The main store is at 15 Daejong-ro 480beon-gil in Jung-gu, open every day 08:00 to 22:00, all year round. One stop on **Line 1** from Daejeon Station to Jungangno, then a short walk. Or walk from the station in about 15 minutes. The building is hard to miss: a big lit sign, a queue, and the smell of fried bread from half a block away.

@@ -56,6 +56,8 @@ stops:
 
 {{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="클룩에서 서울 출발 강릉 당일투어 예약하기" >}}
 
+{{< figure src="images/photos/gangneung-naver-station-01.webp" alt="맑은 하늘 아래 파란 표지판이 보이는 흰색 곡선 건물, 강릉역" caption="맑은 하늘 아래 파란 표지판이 보이는 흰색 곡선 건물, 강릉역이에요. 사진: 네이버 블로그 teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}
+
 ## ☕ 오후: 안목 커피거리
 
 **안목해변을 따라 늘어선 카페들, 안목 커피거리에서 시작하세요.** 강릉시 안내로는 유명 바리스타들이 자리 잡으면서 자연스럽게 커피거리가 생겼고, 봄과 가을에는 커피 축제도 열려요.
@@ -83,6 +85,10 @@ stops:
 {{< figure src="images/photos/gangneung-gyeongpo-beach-01.webp" alt="경포해변 옆 소나무길과 바다" caption="경포해변 소나무길이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
 
 {{< figure src="images/photos/gangneung-gyeongpo-swing-01.webp" alt="경포해변의 나무 그네" caption="경포해변의 나무 그네이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/gangneung-naver-lake-path-01.webp" alt="잔잔한 푸른 호수 옆 가을 나무 아래 흙길" caption="잔잔한 푸른 호수 옆 가을 나무 아래 흙길이에요. 사진: 네이버 블로그 teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}
+
+{{< figure src="images/photos/gangneung-naver-lake-tower-01.webp" alt="구름과 높은 호텔 타워가 비치는 잔잔한 호수" caption="구름과 높은 호텔 타워가 비치는 잔잔한 호수이에요. 사진: 네이버 블로그 teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}
 
 {{< collage "images/photos/gangneung-02.webp|안목해변|Mobius6, CC BY-SA 4.0" "images/photos/gangneung-gyeongpo-beach-01.webp|경포해변 소나무길|Mobius6, CC BY-SA 4.0" "images/photos/gangneung-04.webp|주문진해변|Mobius6, CC BY-SA 4.0" >}}
 

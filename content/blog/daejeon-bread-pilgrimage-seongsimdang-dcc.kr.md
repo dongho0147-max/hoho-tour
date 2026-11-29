@@ -87,6 +87,8 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 {{< figure src="images/photos/daejeon-03.webp" alt="대전 지하철 1호선 대전역의 기차 모양 출입구" caption="대전 지하철 1호선 대전역의 기차 모양 출입구예요. 사진: Youngjin, CC BY-SA 3.0" >}}
 
+{{< figure src="images/photos/daejeon-naver-brick-cake-01.webp" alt="푸른 하늘 아래 큼직한 케이크 벽화와 붉은 장식 간판이 있는 벽돌 건물" caption="푸른 하늘 아래 큼직한 케이크 벽화와 붉은 장식 간판이 있는 벽돌 건물이에요. 사진: 네이버 블로그 wcaon (blog.naver.com/wcaon/224456175384)" >}}
+
 ## 🍞 2코스: 본점, 줄 서기 게임
 
 **본점은 중구 대종로480번길 15에 있고 매일 08:00~22:00에 문을 열어요.** 연중무휴예요(성심당 공식). 대전역에서 **1호선**으로 중앙로역까지 가서 걸어가요.
