@@ -131,6 +131,12 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 
 {{< aff href="https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/?aid=145455" text="클룩에서 부산 일일 투어(스카이캡슐·감천) 둘러보기" >}}
 
+{{< figure src="images/photos/busan-naver-hillside-village-01.webp" alt="짙푸른 하늘 아래 언덕을 따라 알록달록한 낮은 집들이 모인 마을" caption="짙푸른 하늘 아래 언덕을 따라 알록달록한 낮은 집들이 모인 마을이에요. 사진: 네이버 블로그 marinebong0429 (blog.naver.com/marinebong0429/224462883137)" >}}
+
+{{< figure src="images/photos/busan-naver-glass-towers-01.webp" alt="잔잔한 물 위 다리 옆에 곡선형 유리 건물들이 선 해 질 녘 풍경" caption="잔잔한 물 위 다리 옆에 곡선형 유리 건물들이 선 해 질 녘 풍경이에요. 사진: 네이버 블로그 marinebong0429 (blog.naver.com/marinebong0429/224462883137)" >}}
+
+{{< figure src="images/photos/busan-naver-boardwalk-01.webp" alt="푸른 하늘과 흰 구름 아래 초록 습지 위로 이어진 나무 산책로" caption="푸른 하늘과 흰 구름 아래 초록 습지 위로 이어진 나무 산책로이에요. 사진: 네이버 블로그 marinebong0429 (blog.naver.com/marinebong0429/224462883137)" >}}
+
 ## ✅ 2일 일정 한눈에 보기
 
 | 일차 | 오전 | 오후 | 저녁 |

@@ -112,6 +112,12 @@ If you only have one day in Busan and want the sights handled for you, a guided 
 
 {{< aff href="https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/?aid=145455" text="Browse the Busan day tour with Sky Capsule and Gamcheon on Klook" >}}
 
+{{< figure src="images/photos/busan-naver-hillside-village-01.webp" alt="A hillside village of colorful low houses under a deep blue sky" caption="A hillside village of colorful low houses under a deep blue sky. Photo: Naver blog marinebong0429 (blog.naver.com/marinebong0429/224462883137)" >}}
+
+{{< figure src="images/photos/busan-naver-glass-towers-01.webp" alt="Curved glass towers beside a bridge at dusk over calm water" caption="Curved glass towers beside a bridge at dusk over calm water. Photo: Naver blog marinebong0429 (blog.naver.com/marinebong0429/224462883137)" >}}
+
+{{< figure src="images/photos/busan-naver-boardwalk-01.webp" alt="A wooden boardwalk over green wetland under blue sky and white clouds" caption="A wooden boardwalk over green wetland under blue sky and white clouds. Photo: Naver blog marinebong0429 (blog.naver.com/marinebong0429/224462883137)" >}}
+
 ## ✅ Your two days at a glance
 
 | Day | Morning | Afternoon | Evening |
