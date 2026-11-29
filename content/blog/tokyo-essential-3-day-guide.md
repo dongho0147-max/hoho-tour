@@ -106,7 +106,7 @@ Tokyo has two subway companies plus JR, and they charge separately. Tokyo Metro 
 
 For visitors there are two special IC cards. The Welcome Suica and the TOURIST PASMO, launched in 2026, both last 28 days, need no deposit, and cannot be refunded. Regular Suica and PASMO cards went back on sale in March 2025 with a refundable {{< pr "500 yen" >}} deposit, and iPhone users can skip the plastic entirely by adding Suica to Apple Pay. Any of them also pays at convenience stores and vending machines.
 
-If you plan to ride a lot in one day, look at the passes. The Tokyo Metro 24-hour ticket costs {{< hl "700 yen" >}}, covers all nine Metro lines, and pays for itself from the fourth ride. Visitors can also buy the Tokyo Subway Ticket online, which covers both Metro and Toei lines: {{< pr "1,000 yen" >}} for 24 hours, {{< pr "1,500 yen" >}} for 48 hours, and {{< pr "2,000 yen" >}} for 72 hours. The combined Metro and Toei one-day pass costs {{< pr "1,100 yen" >}} at station machines, and the Tokyo Free Ticket at {{< pr "1,720 yen" >}} adds JR lines inside the city plus the Toei buses and the Sakura tram.
+If you plan to ride a lot in one day, look at the passes. The Tokyo Metro 24-hour ticket costs {{< hl "700 yen" >}}, covers all Tokyo Metro lines, and pays for itself from the fourth ride. Visitors can also buy the Tokyo Subway Ticket online, which covers both Metro and Toei lines: {{< pr "1,000 yen" >}} for 24 hours, {{< pr "1,500 yen" >}} for 48 hours, and {{< pr "2,000 yen" >}} for 72 hours. The combined Metro and Toei one-day pass costs {{< pr "1,100 yen" >}} at station machines, and the Tokyo Free Ticket at {{< pr "1,720 yen" >}} adds JR lines inside the city plus the Toei buses and the Sakura tram.
 
 {{< aff href="https://www.klook.com/activity/1552-subway-ticket-tokyo/?aid=145455" text="See the Tokyo Subway Ticket options on Klook" >}}
 
@@ -138,7 +138,7 @@ At night, the west side takes over. Omoide Yokocho by **Shinjuku Station** is a 
 
 Start at Meiji Jingu, the forest shrine a minute from **Harajuku Station**, free and quietest before nine. Then walk back through Takeshita Street, the teenage fashion lane famous for crepes, and continue up Omotesando's tree-lined avenue toward Shibuya. The whole walk is about thirty minutes without stops, which is not how anyone actually does it.
 
-Time Shibuya for late afternoon. Watch the scramble crossing from the station, then go up SHIBUYA SKY, the open-air rooftop on top of Shibuya Scramble Square. Online tickets cost {{< pr "2,700 yen" >}} for entry before 3 PM and {{< pr "3,400 yen" >}} after, and sunset slots sell out days ahead, so book when your dates are fixed. Tickets open two weeks in advance at midnight Japan time. One new rule to know: since November 19, 2026, overseas buyers must show an original passport at entry, and the name has to match the booking.
+Time Shibuya for late afternoon. Watch the scramble crossing from the station, then go up SHIBUYA SKY, the open-air rooftop on top of Shibuya Scramble Square. GO TOKYO lists adult tickets at {{< pr "3,000 yen" >}} before 3 PM and {{< pr "3,700 yen" >}} from 3 PM (updated April 2026, subject to availability). It is open 10:00 to 22:30, last admission 21:20, and sunset slots sell out days ahead, so book when your dates are fixed. Tickets open two weeks in advance at midnight Japan time. One new rule to know: since November 19, 2026, overseas buyers must show an original passport at entry, and the name has to match the booking.
 
 {{< aff href="https://www.klook.com/activity/70672-shibuya-sky-tokyo/?aid=145455" text="Book SHIBUYA SKY tickets on Klook" >}}
 
@@ -146,7 +146,7 @@ The Klook listing shows 4.7 out of 5 from over 47,000 reviews, which matches the
 
 ## 🏙️ Day 3: Shinjuku, a free view, and the park that closes on Mondays
 
-Shinjuku is the world's busiest station and a full day on its own. Start at the Tokyo Metropolitan Government Building, where both observatories on the 45th floor are free. On a clear winter morning you can see Mount Fuji from here without paying a yen. Then cross to Shinjuku Gyoen, the city's best-paid park at {{< pr "500 yen" >}}, and the single most useful fact about it is that it closes on Mondays. It opens seven days a week during cherry blossom season and the November chrysanthemum exhibition, but the rest of the year, Monday is a dead day.
+Shinjuku is the world's busiest station and a full day on its own. Start at the Tokyo Metropolitan Government Building, where both observatories on the 45th floor are free. The South Observatory is closed on the first and third Tuesdays of each month and the North on the second and fourth Mondays, so one is always open on a normal day. On a clear winter morning you can see Mount Fuji from here without paying a yen. Then cross to Shinjuku Gyoen, the city's best-paid park at {{< pr "500 yen" >}}, and the single most useful fact about it is that it closes on Mondays. It opens seven days a week during cherry blossom season and the November chrysanthemum exhibition, but the rest of the year, Monday is a dead day.
 
 For the evening, stay on the west side. Kabukicho and Omoide Yokocho are both a short walk from the station, and the department stores around the east exit run their depachika discounts from about an hour before closing.
 
@@ -185,6 +185,22 @@ The other strong windows are late November for autumn leaves and winter for clea
 ## 🚫 Skip this if...
 
 Skip the Skytree on a cloudy day, because the whole point is the view and the window surcharge is real money. Skip teamLab if you hate timed tickets, because the whole visit runs on a slot you booked a week ago. And skip Golden Gai with a big group, because the bars seat six people and the table charge punishes a crowd.
+
+## ❓ Frequently asked questions
+
+**How does the new tax-free system work?** From 1 November 2026 Japan moved from tax-free at the register to a refund system. You pay the full tax-inclusive price in the shop, then show the goods to customs at your departure airport or seaport to get the consumption tax refunded. Within 90 days of purchase, scan your passport at a tax-free procedure terminal in the international departure lobby, before baggage check-in. A green result means no customs inspection is needed. A red result means you take the goods to the customs inspection area. At major airports (Narita, Haneda, Kansai, Chubu, Fukuoka, New Chitose, Naha) you can do the first step online through Visit Japan Web. Source: [JNTO](https://www.japan.travel/en/us/blog/everything-you-need-to-know-japans-new-tax-free-shopping-system/) (20 July 2026).
+
+**Is the Tokyo Metro 24-hour ticket worth it?** It costs 700 yen for adults and 350 yen for children, with unlimited rides on all Tokyo Metro lines for 24 hours from first use. Buy it at ticket machines in any Metro station or online. A refund of an unused ticket costs 220 yen. It does not cover JR or Toei lines. Source: [Tokyo Metro](https://www.tokyometro.jp/en/ticket/1day/index.html).
+
+**Which Tokyo Metropolitan Government Building observatory is open?** Each tower has a free observatory on the 45th floor, 202 m up. Hours are 9:30 to 22:00, with last entry 30 minutes before closing. The South Observatory is closed on the first and third Tuesdays of each month, and the North on the second and fourth Mondays. Both close for New Year holidays and inspections. Source: [GO TOKYO](https://www.gotokyo.org/en/spot/74/index.html).
+
+**When is Meiji Jingu open?** The inner shrine area opens at sunrise and closes at sunset. In November it is 6:10 am to 4:10 pm, in December 6:40 am to 4:00 pm, in January 6:40 am to 4:20 pm, and in February 6:20 am to 4:50 pm. Do not plan a late evening stop. Source: [Meiji Jingu](https://www.meijijingu.or.jp/en/opening/).
+
+**How much is Tokyo Skytree?** The official site lists observation deck tickets (Tembo Deck, floor 350, and Tembo Galleria, floor 450) from 3,000 yen for adults (15 and over) and from 1,500 yen for children (6 to 14). Children 5 and under are free. Buying at the 4th floor counter or machines adds 500 yen per ticket, and the price for your visit date is shown on the online reservation page. Source: [Tokyo Skytree](https://en.tokyo-skytree.jp/ticket/).
+
+**How much is Shibuya Sky and when does it close?** GO TOKYO lists adults at 3,000 yen before 15:00 and 3,700 yen from 15:00, open 10:00 to 22:30 with last admission at 21:20. If adult tickets are sold out online, they are not sold at the counter either. It may close in bad weather. Source: [GO TOKYO](https://www.gotokyo.org/en/spot/1749/index.html) (updated April 2026).
+
+**Where can I buy a Welcome Suica?** JR East sells it at Narita Airport Terminal 1, Terminals 2 and 3 and Haneda Terminal 3 (Tokyo Monorail) stations, at JR EAST Travel Service Centers (including Tokyo, Shibuya, Shinjuku, Ikebukuro, Ueno and Yokohama stations), at JAPAN RAIL CAFE TOKYO, and at the TAKANAWA GATEWAY Travel Service Center. In principle only one is sold to each person. Source: [JR East](https://www.jreast.co.jp/en/multi/welcomesuica/purchase.html).
 
 ## 🗺️ Your 3-day route at a glance
 

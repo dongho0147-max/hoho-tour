@@ -73,6 +73,8 @@ stops:
 
 > **🔥 현지 팁:** 승강장에 내려가기 전에 방향부터 확인하세요. 모든 승강장 표지판에는 그 방향의 종착역이 적혀 있어요. **2호선**에서 홍대입구 쪽으로 가려면 시청 방향이 아니라 홍대 방향 열차를 타야 해요.
 
+{{< figure src="images/photos/seoul-commons-line2-guro-01.webp" alt="구로디지털단지역에 들어오는 서울 지하철 2호선 열차" caption="구로디지털단지역에 들어오는 서울 지하철 2호선 열차예요. 사진: Mtattrain, CC BY-SA 4.0, 출처 위키미디어 커먼즈 (commons.wikimedia.org/wiki/File:Seoul_Metro_Line_2_train_arriving_at_Guro_Digital_Complex_(2-14_new).jpg)" >}}
+
 ## 🪑 객차 안은 어떨까요?
 
 **서울 지하철 객차 안은 생각보다 조용해요.** 사람들은 작게 말하거나 말없이 대부분 휴대폰을 봐요.

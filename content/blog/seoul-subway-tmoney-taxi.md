@@ -67,6 +67,8 @@ The transfer halls are the part that worries people, and they should not. Follow
 
 > **🔥 Local tip:** Check the direction before you step onto the platform, not after. Every platform sign shows the terminal station in that direction. If you are heading toward Hongik University on **Line 2**, you want the train going toward Hongdae, not the one going toward **City Hall**.
 
+{{< figure src="images/photos/seoul-commons-line2-guro-01.webp" alt="A Seoul Metro Line 2 train arriving at Guro Digital Complex Station" caption="A Seoul Metro Line 2 train arriving at Guro Digital Complex Station. Photo: Mtattrain, CC BY-SA 4.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Seoul_Metro_Line_2_train_arriving_at_Guro_Digital_Complex_(2-14_new).jpg)" >}}
+
 ## 🪑 What is it like inside the car?
 
 The inside of a Seoul subway car is quieter than you might expect. People talk softly or not at all, and most of them are looking at their phones. The seats at the ends of each car are priority seats, marked for elderly passengers, pregnant women, and people with disabilities, and visitors are expected to leave them empty even when the car is crowded. The regular seats are fair game, and if the car is full, standing is normal and nobody minds.
