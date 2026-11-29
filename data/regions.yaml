@@ -32,7 +32,7 @@ regions:
     cities_ko: [부산]
     subthemes: [itineraries, food-restaurants, nightlife, day-trips]
     image: images/hubs/busan-mood.webp
-    card_image: images/cards/busan-card-v3.webp
+    card_image: images/cards/busan-card-iconic-1.webp
     blurb: "Pork soup and milmyeon, Haeundae to Gwangalli, Gamcheon in a day or two."
     blurb_ko: "돼지국밥과 밀면, 해운대에서 광안리까지, 감천은 하루나 이틀."
   - slug: incheon

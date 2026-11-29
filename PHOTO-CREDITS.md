@@ -701,3 +701,4 @@ Brightened by the photo PM (mild auto-enhance): danyang-garlic-03, skywalk-aeria
 | cards/daejeon-card-iconic-1.webp | Region card, iconic place (Naver blog; none stated, used with source credit per Dongho) | | Naver blog goonu1205 | none stated | https://blog.naver.com/goonu1205/224479581070 |
 | cards/tokyo-card-iconic-1.webp | Region card, Tokyo Tower (Wikimedia Commons) | | Ymblanter | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Tokyo_Tower_seen_from_Tokyo_Tower-dori_street.jpg |
 | cards/gwangju-card-iconic-1.webp | Region card, iconic place (Naver blog; none stated, used with source credit per Dongho) | | Naver blog sogood100 | none stated | https://blog.naver.com/sogood100/224439070104 |
+| cards/busan-card-iconic-1.webp | Region card, Haeundae Beach (Wikimedia Commons) | | Brit in Seoul | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Haeundae_Beach_May_2024.jpg |
