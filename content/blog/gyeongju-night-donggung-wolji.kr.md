@@ -103,13 +103,15 @@ stops:
 
 {{< figure src="images/photos/gyeongju-night-04.webp" alt="물 건너 정자가 보이는 낮의 안압지" caption="물 건너 정자가 보이는 낮의 안압지예요. 사진: 螺钉, CC BY-SA 3.0" >}}
 
+{{< figure src="images/photos/gyeongju-commons-anapji-night-01.webp" alt="어두워지는 하늘 아래 연못가에 불이 켜진 전각들" caption="밤의 안압지 풍경이에요. 사진: Serena Kang, CC BY-SA 4.0 (Wikimedia Commons)" >}}
+
 ## 🍜 황리단길에서 마무리
 
 **카페와 간식의 거리 황리단길에서 밤을 마무리하세요.** 낮보다 밤에 더 활기차고, 한옥 카페가 안쪽에서부터 빛나요. 창가 자리가 있는 카페를 골라 따뜻한 음료를 시키고 앉아 있으세요.
 
 배가 고프다면 노점에서 십원빵과 치즈 팬케이크를 찾아보세요. 영업 시간은 가게마다 달라요.
 
-{{< figure src="images/photos/gyeongju-night-donggung-wolji-illust-01.webp" alt="연못, 다리, 탑이 있는 경주 야경 일러스트" caption="해가 진 뒤의 경주: 연못, 다리, 탑. 일러스트: AI 생성" >}}
+{{< figure src="images/photos/gyeongju-commons-donggung-bluehour-01.webp" alt="푸른 저녁 하늘 아래 연못에 비친 불 켜진 전각" caption="푸른 시간대에 연못에 비친 동궁 전각이에요. 사진: Basile Morin, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
 ## 💰 야경 명소: 무엇이 무료이고 무엇이 아닐까
 

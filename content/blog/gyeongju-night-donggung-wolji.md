@@ -80,11 +80,13 @@ Give it 15 to 20 minutes. There is nothing to enter and no ticket to buy, so thi
 
 {{< figure src="images/photos/gyeongju-night-04.webp" alt="Anapji Pond in daylight, with the pavilion across the water" caption="Anapji Pond in daylight, with the pavilion across the water. Photo: 螺钉, CC BY-SA 3.0" >}}
 
+{{< figure src="images/photos/gyeongju-commons-anapji-night-01.webp" alt="Lit pavilions along a pond under a darkening sky" caption="Anapji Pond at night. Photo: Serena Kang, CC BY-SA 4.0 (Wikimedia Commons)" >}}
+
 ## 🍜 Finish on Hwangridan-gil
 
 End the night on Hwangridan-gil, the cafe and snack street. It is livelier after dark than in the daytime, and the hanok cafes glow from inside. Pick a cafe with a window seat, order something warm, and sit. If you are still hungry, look for street snacks such as 10-won bread. Stall and cafe hours vary, so check before you count on a late bite.
 
-{{< figure src="images/photos/gyeongju-night-donggung-wolji-illust-01.webp" alt="Illustrated Gyeongju night scene with pond, bridge and tower" caption="End on Hwangridan-gil. Pick a cafe with a window seat and order something warm. Illustration: AI-generated" >}}
+{{< figure src="images/photos/gyeongju-commons-donggung-bluehour-01.webp" alt="A lit palace pavilion reflected in a still pond under a deep blue evening sky" caption="Donggung Palace reflected in Wolji Pond at blue hour. Photo: Basile Morin, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
 ## 💰 Night views: hours, cost and lights
 
