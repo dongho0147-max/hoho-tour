@@ -59,6 +59,8 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 {{< figure src="images/photos/jeju-west-02.webp" alt="The coast at Aewol in western Jeju" caption="The coast at Aewol in western Jeju. Photo: Jeong seolah, CC0" >}}
 
+{{< figure src="images/photos/jeju-naver-west-stone-path-01.webp" alt="A flagstone path along a black volcanic rock shore beside turquoise sea and dry grass" caption="A flagstone path along a black volcanic rock shore beside turquoise sea and dry grass. Photo: Naver blog zhang700 (blog.naver.com/zhang700/224480807904)" >}}
+
 ## 🌊 Start at Hyeopjae Beach and Hallim Park
 
 Start at **Hyeopjae Beach**, on the northwest coast. It is the pale-sand beach the west is known for, with shallow turquoise water and **Biyangdo Island** sitting offshore. Come in the morning, when the light is soft and the wind is low. The supervised swimming season runs roughly late June to early September, based on recent listings. Outside that window, treat it as a shore walk, not a swim.
@@ -101,6 +103,8 @@ Saebyeol Oreum is a low volcanic cone, and it is the sunset stop on this route. 
 
 {{< figure src="images/photos/jeju-west-03.webp" alt="Saebyeol Oreum, a low volcanic cone in western Jeju" caption="Saebyeol Oreum, a low volcanic cone in western Jeju. Photo: M Min, CC BY 3.0" >}}
 
+{{< figure src="images/photos/jeju-naver-west-green-cone-01.webp" alt="A road leading toward a grassy volcanic hill under a blue sky with big clouds" caption="A road leading toward a grassy volcanic hill under a blue sky with big clouds. Photo: Naver blog jnlee89z (blog.naver.com/jnlee89z/224421748275)" >}}
+
 Time it so you reach the top about 30 minutes before sunset. Bring a layer: the wind on the cone is stronger than it feels at the car park, and it cools fast after the sun drops. If the sky is cloudy, skip the climb and go straight to Aewol instead. A grey sunset from a hill is not better than a good coffee by the sea.
 
 {{< sticker kind="photo-spot" >}}
@@ -110,6 +114,10 @@ Time it so you reach the top about 30 minutes before sunset. Bring a layer: the 
 End the day on the Handam Coastal Trail at Aewol, a flat lava-rock walk along the water lined with cafes. Walk for 30 to 40 minutes, pick a cafe, and sit. This is the part of the day to stop planning. The trail is the destination, and the sunset, the seat, and the light are never guaranteed, so enjoy whichever version you get.
 
 {{< figure src="images/photos/jeju-west-06.webp" alt="The clear water at Gwakji Beach in western Jeju" caption="The clear water at Gwakji Beach in western Jeju. Photo: Jeong seolah, CC0" >}}
+
+{{< figure src="images/photos/jeju-naver-west-coast-cottage-01.webp" alt="A coastal path above turquoise water with a white house and green vines on the rocks" caption="A coastal path above turquoise water with a white house and green vines on the rocks. Photo: Naver blog return-to-farming (blog.naver.com/return-to-farming/2244921417)" >}}
+
+{{< figure src="images/photos/jeju-naver-west-coast-aerial-01.webp" alt="A coastline seen from above with a palm-lined road, white buildings and bright green lawn" caption="A coastline seen from above with a palm-lined road, white buildings and bright green lawn. Photo: Naver blog return-to-farming (blog.naver.com/return-to-farming/2244921417)" >}}
 
 {{< collage "images/photos/jeju-west-01.webp|Hyeopjae Beach, the pale-sand beach that starts the day|Jeong seolah, CC0" "images/photos/jeju-west-07.webp|A warm matcha latte on a cafe table, the drink this coast runs on|Cendy00, CC BY 4.0" >}}
 
