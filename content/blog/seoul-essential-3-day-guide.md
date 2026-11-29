@@ -94,9 +94,9 @@ You land at Incheon Airport, about an hour from central Seoul. Pick one of these
 
 | Option | Time | Cost (one way) | Best for |
 |---|---|---|---|
-| AREX Express train | About 45 min | 13,000 KRW at the station, about 11,500 KRW on Klook | Seoul Station hotels, big luggage |
-| AREX all-stop train | About 60 min | Around 4,000-5,000 KRW | Hongdae stays, tight budgets |
-| Airport limousine bus | 60-90 min | About 16,000-17,000 KRW | Hotels near a bus stop |
+| AREX Express train | About 43 min to Seoul Station (Terminal 1) | 13,000 KRW (AREX official) | Seoul Station hotels, big luggage |
+| AREX all-stop train | About 1 hour to Hongik University Station | From 4,750 KRW | Hongdae stays, tight budgets |
+| Airport limousine bus 6002 (stops at Hongik University Station) | About 1 hour 10 min | 16,000 to 18,000 KRW | Hotels near a bus stop |
 | Taxi | 60-90 min | 60,000-80,000 KRW | 3-4 people with luggage |
 
 If you want the express ticket sorted before you land, book it ahead and activate it in the app after immigration.
@@ -125,9 +125,9 @@ Start early. The palaces are best before the tour buses arrive.
 
 Seoul's main royal palace was built in 1395. Come for the 10:00 or 14:00 Royal Guard Changing Ceremony at **Gwanghwamun Gate**. It lasts about 20 minutes and is free to watch from the square.
 
-Admission runs about {{< pr "3,000 KRW" >}} for adults. Wear a hanbok and {{< mk "entry is free" >}}. Rentals from shops near the palace run roughly {{< pr "15,000-30,000 KRW" >}} for a few hours, and your photos will look far better for it. Give the palace 2 hours. Do not rush the throne hall and the back gardens.
+Admission is {{< pr "3,000 KRW" >}} for adults aged 19 to 64. Wear a hanbok and {{< mk "entry is free" >}}. Your photos will look far better for it. Give the palace 2 hours. Do not rush the throne hall and the back gardens.
 
-The honest downside: the courtyard gets packed by 11, and the ceremony draws a crowd three deep. Come at 10 and you get the good light and the space. The palace is closed on Tuesdays, and in winter (November to February) it is open 09:00 to 17:00 with last entry at 16:00. If your trip includes a Tuesday, swap Day 1 and Day 2. Subway: **Gyeongbokgung Station**, **Line 3**, Exit 5.
+The honest downside: the courtyard gets packed by 11, and the ceremony draws a crowd three deep. Come at 10 and you get the good light and the space. The palace is closed every Tuesday, and in winter (November to February) it is open 09:00 to 17:00 with last entry at 16:00. If your trip includes a Tuesday, swap Day 1 and Day 2. Subway: **Gyeongbokgung Station**, **Line 3**, Exit 5.
 
 {{< aff href="https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="Book a hanbok rental near Gyeongbokgung on Klook" >}}
 
@@ -135,13 +135,13 @@ The honest downside: the courtyard gets packed by 11, and the ceremony draws a c
 
 ### 🍱 Eat lunch the market way at Tongin Market
 
-A 10-minute walk from the palace. This old market runs a lunchbox system. Buy coins at the entrance, then fill a tray with small dishes from the stalls. Expect about {{< pr "10,000-15,000 KRW" >}} per person. It is where office workers eat, which is usually a good sign.
+A 10-minute walk from the palace. This old market runs a lunchbox system. Buy coins at the entrance, then fill a tray with small dishes from the stalls. It is where office workers eat, which is usually a good sign.
 
 It closes early in the afternoon, and the coin counter gets a line at noon. Go straight from the palace and you will miss the worst of it.
 
 ### Walk Bukchon, then slow down in Insadong
 
-Bukchon is the hillside neighborhood of traditional wooden houses between the two palaces. Walk the famous photo alley, but keep your voice down. People live here, and the village now limits tourist hours in the residential lanes. About 1 hour is enough, and that is plenty. The roofs are the view. The quiet is part of it.
+Bukchon is the hillside neighborhood of traditional wooden houses between the two palaces. Walk the famous photo alley, but keep your voice down. People live here, and the Red Zone behind Jeongdok Library is closed to tourists from 17:00 to 10:00 the next day (100,000 KRW fine since March 2025), so keep Bukchon for the day. About 1 hour is enough, and that is plenty. The roofs are the view. The quiet is part of it.
 
 {{< collage "images/photos/bukchon-sunny-01.webp|Bukchon hanok alley under a blue sky|Basile Morin, CC BY-SA 4.0" "images/photos/seoul-26.webp|Buk drum at Gyeongbokgung|IssamBarhoumi, CC BY-SA 4.0" >}}
 
@@ -175,13 +175,13 @@ Buy instant noodles and a boiled egg at the park convenience store and eat them 
 
 ### Start hungry at Gwangjang Market
 
-One of Seoul's oldest markets, famous for food. Bindaetteok (mung bean pancakes), mayak gimbap (mini seaweed rolls), and knife-cut noodles. Go hungry, bring cash, and point at what looks good. Budget {{< pr "10,000-15,000 KRW" >}} for a full breakfast.
+One of Seoul's oldest markets, famous for food. Bindaetteok (mung bean pancakes), mayak gimbap (mini seaweed rolls), and knife-cut noodles. Go hungry, bring cash, and point at what looks good.
 
 Subway: Jongno 5-ga Station, **Line 1**, **Exit 8**.
 
 {{< figure src="images/photos/gwangjang-entrance-01.webp" alt="The Gwangjang Market entrance and sign under a blue sky" caption="The Gwangjang Market entrance and sign under a blue sky. Photo: Bgag, CC0" >}}
 
-> **🔥 Local tip:** The market opens around 09:00 and the calm window is 10:00 to 11:00 on weekdays. Bindaetteok runs about {{< pr "5,000 KRW" >}} a piece and mayak gimbap about {{< pr "3,000 KRW" >}} a roll pack, based on recent visitor guides, checked November 2026. If a stool opens up, sit down first and order second: the stalls turn over fast and the line moves with you. Want the whole market as its own morning? The [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts right here.
+> **🔥 Local tip:** The market opens around 09:00 and the calm window is 10:00 to 11:00 on weekdays. If a stool opens up, sit down first and order second: the stalls turn over fast and the line moves with you. Want the whole market as its own morning? The [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts right here.
 
 ### Walk over to Dongdaemun Design Plaza
 
@@ -191,11 +191,11 @@ Dongdaemun Design Plaza is the curved silver building, about 0.9 km from Gwangja
 
 ### 🌶️ Graze your way through Myeongdong
 
-Myeongdong is a shopping district first and a food street second, but the street food is the point for most first-timers. Grilled lobster tails, egg bread, tteokbokki, and Korean fried chicken cups. Prices run {{< pr "3,000-10,000 KRW" >}} per item. Share, so you can try more.
+Myeongdong is a shopping district first and a food street second, but the street food is the point for most first-timers. Grilled lobster tails, egg bread, tteokbokki, and Korean fried chicken cups. Share, so you can try more.
 
 {{< figure src="images/photos/seoul-39.webp" alt="Tteokbokki rice cakes in glossy red sauce with fish cake" caption="Tteokbokki rice cakes in glossy red sauce with fish cake. Photo: Choe Kwangmo, CC0" >}}
 
-> **🔥 Local tip:** Myeongdong stalls fire up around 17:00 and run to about 23:00, and most of them prefer cash, so bring small bills and coins. A skewer of tteokbokki is about {{< pr "2,000 KRW" >}} at the stalls, based on recent visitor guides, checked November 2026. Eat standing, move on, repeat.
+> **🔥 Local tip:** Stall hours vary, and many prefer cash, so bring small bills and coins. Eat standing, move on, repeat.
 
 After eating, shop. Skincare and cosmetics are the main draw, and most shops offer tax refunds for tourists. Ask at the counter and bring your passport.
 
@@ -203,7 +203,7 @@ After eating, shop. Skincare and cosmetics are the main draw, and most shops off
 
 ### 🌇 Watch sunset from N Seoul Tower
 
-Take the cable car up from Myeongdong (the line is part of the walk: do your shopping and snacking first, then ride up). The cable car runs 10:00 to 23:00 daily, and weather can stop it. The observatory costs about {{< pr "29,000 KRW" >}} for adults at the counter, or around {{< pr "24,100 KRW" >}} booked ahead on Klook (checked November 2026). The outdoor terrace and the city view are free. Come at sunset and stay for the lights, then ride back down for dinner in Myeongdong.
+Take the cable car up from Myeongdong (the line is part of the walk: do your shopping and snacking first, then ride up). The cable car runs 10:00 to 23:00 daily, and weather can stop it. The observatory is {{< pr "29,000 KRW" >}} for adults and {{< pr "23,000 KRW" >}} for children on the official site. Hours are 10:30 to 22:30 on weekdays and 10:00 to 23:00 on weekends, and floors 1 to 4 are free. The outdoor terrace and the city view are free. Come at sunset and stay for the lights, then ride back down for dinner in Myeongdong.
 
 One warning: the cable car line at sunset can eat 40 minutes. The plaza view is almost as good as the paid observatory, and it costs nothing.
 
@@ -217,6 +217,22 @@ The old-school version of that dinner, beef soup at dawn and barbecue at night, 
 
 {{< sticker kind="yum" >}}
 {{< sticker kind="tired-rest" >}}
+
+## ❓ Frequently asked questions
+
+**What are Gyeongbokgung's hours and what does it cost?** Admission is 3,000 KRW for adults (19 to 64). It is free for ages 65 and over, for anyone wearing hanbok, and on the last Wednesday of each month. Hours: January to February 09:00 to 17:00 (last entry 16:00), March to May 09:00 to 18:00 (17:00), June to August 09:00 to 18:30 (17:30), September to October 09:00 to 18:00 (17:00), November to December 09:00 to 17:00 (16:00). It is closed every Tuesday. If that Tuesday is a public holiday, it opens and the next non-holiday day is the closed day. The Palaces combined ticket is 10,000 KRW and valid for 3 months. Source: [Korea Heritage Service](https://heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2Fwatch_info%2FpalacesRoyalGuide.jsp).
+
+**When is the changing of the guard?** Visit Seoul recommends the royal guard ceremony at Gwanghwamun Gate at 10:00 or 14:00. Source: [Visit Seoul](https://english.visitseoul.net/editorspicks/2026-Timeless/ENNh67f8a).
+
+**Can I walk around Bukchon in the evening?** Not in the Red Zone. Tourists, except people with accommodation there or shoppers in the area, cannot enter from 17:00 to 10:00 the next day, and a 100,000 KRW fine has applied since March 2025. Plan Bukchon for the day. Sources: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=215658), [Visit Seoul](https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261).
+
+**What is the cheapest way from Incheon Airport?** The AREX all-stop train to Hongik University Station takes about 1 hour and costs from 4,750 KRW. Limousine bus 6002 takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW. Source: [Visit Seoul, Airport to City](https://english.visitseoul.net/airport-to-seoul) (as of June 2026).
+
+**How much is the N Seoul Tower observatory?** 29,000 KRW for adults and 23,000 KRW for children, weekdays 10:30 to 22:30 and weekends 10:00 to 23:00. Floors 1 to 4 are free, and the tower is open every day. Source: [N Seoul Tower](https://www.seoultower.co.kr/tour/theme03).
+
+**Is there something to see at Cheonggyecheon at night?** Cheonggye Soul Ocean, a media art show on the stream near the lower section of Gwanggyo Bridge, runs nightly 18:00 to 22:00 until 31 December 2026. Source: [Visit Seoul](https://english.visitseoul.net/exhibition/CheonggyeSoulOcean/ENP20kefn).
+
+**Can I buy single pieces at Dongdaemun?** Visit Seoul warns that some Dongdaemun fashion buildings work as wholesale markets, where vendors may ask for bulk purchases. Several large malls stay open until midnight or later. Source: [Visit Seoul, Seoul After Dark](https://english.visitseoul.net/editorspicks/2026-seoulnight/ENN3bjkpz).
 
 ## 🗺️ Your 3 days at a glance
 

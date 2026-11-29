@@ -275,14 +275,12 @@ landmarks:
 
 **광장시장**은 서울의 오래된 시장 중 하나로, **먹거리로 유명해요.** 빈대떡, 마약김밥, 칼국수를 맛보세요. 배는 비우고 현금은 챙겨 가서 맛있어 보이는 걸 고르면 돼요.
 
-- 아침 한 끼 예산은 {{< pr "10,000~15,000원" >}} 정도예요.
 - 🚇 **1호선** **종로5가역 8번 출구**로 나오세요.
 
 {{< figure src="images/photos/gwangjang-entrance-01.webp" alt="푸른 하늘 아래 광장시장 입구와 간판" caption="푸른 하늘 아래 광장시장 입구와 간판이에요. 사진: Bgag, CC0" >}}
 
 > **🔥 현지 팁**
 > - 먹자골목은 매일 **09:00~23:00**에 열어요(노점마다 시간이 달라요). 일반 상가는 **09:00~18:00**에 열고 일요일에 쉬어요.
-> - 빈대떡은 한 장에 약 {{< pr "5,000원" >}}, 마약김밥은 한 줄에 약 {{< pr "3,000원" >}}이 참고가예요. 가게마다 달라서 메뉴판의 가격을 먼저 보세요.
 > - 자리가 나면 먼저 앉고 주문하세요.
 > - 시장에서만 오전을 보내고 싶다면 [오래된 시장을 천천히 맛보는 산책](/kr/blog/seoul-market-food-walk/)이 바로 여기서 시작해요.
 > - 영업시간은 비짓서울 기준, 2026년 11월 확인.
@@ -350,6 +348,22 @@ landmarks:
 {{< sticker kind="tired-rest" >}}
 
 {{< figure src="images/illust/3day-illust.webp" alt="3일 일정을 카드로 그린 삽화" caption="경복궁은 화요일에 쉬어요. 여행 날짜에 화요일이 끼면 1일 차와 2일 차를 바꾸세요. 삽화: AI 생성 이미지" >}}
+
+## ❓ 자주 묻는 질문
+
+**경복궁 관람시간과 요금은 어떻게 되나요?** 입장료는 어른(만 19~64세) 3,000원이고, 만 65세 이상, 한복 착용자, 매월 마지막 수요일은 무료예요. 관람시간은 1~2월 09:00~17:00(입장 마감 16:00), 3~5월 09:00~18:00(17:00), 6~8월 09:00~18:30(17:30), 9~10월 09:00~18:00(17:00), 11~12월 09:00~17:00(16:00)이에요. 매주 화요일은 휴궁이고, 화요일이 공휴일이면 개방하고 그다음 첫 비공휴일이 휴궁일이에요. 궁궐 통합관람권은 10,000원이고 3개월간 쓸 수 있어요. 출처: [국가유산포털](https://heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2Fwatch_info%2FpalacesRoyalGuide.jsp).
+
+**수문장 교대의식은 몇 시인가요?** Visit Seoul은 광화문에서 10:00 또는 14:00에 열리는 교대의식을 추천해요. 출처: [Visit Seoul](https://english.visitseoul.net/editorspicks/2026-Timeless/ENNh67f8a).
+
+**저녁에 북촌을 걸을 수 있나요?** 레드존은 안 돼요. 숙박객이나 지역 상점 이용객을 제외한 관광객은 17:00~다음 날 10:00에 출입할 수 없고, 2025년 3월부터 과태료 10만 원이 부과돼요. 북촌은 낮에 계획하세요. 출처: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=215658), [Visit Seoul](https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261).
+
+**인천공항에서 가장 저렴한 방법은?** 공항철도 일반열차로 홍대입구역까지 약 1시간, 4,750원부터예요. 리무진 6002번(홍대입구역 정차)은 약 1시간 10분, 16,000~18,000원이에요. 출처: [Visit Seoul](https://english.visitseoul.net/airport-to-seoul)(2026년 6월 기준).
+
+**N서울타워 전망대 요금은?** 공식 사이트 기준 성인 29,000원, 어린이 23,000원이고 평일 10:30~22:30, 주말 10:00~23:00예요. 1~4층은 무료이고 연중무휴예요. 출처: [N서울타워](https://www.seoultower.co.kr/tour/theme03).
+
+**청계천에 밤에 볼 게 있나요?** 광교 하부 일대에서 수면에 미디어아트를 투사하는 "청계 소울 오션"이 2026년 12월 31일까지 매일 18:00~22:00 열려요. 출처: [Visit Seoul](https://english.visitseoul.net/exhibition/CheonggyeSoulOcean/ENP20kefn).
+
+**동대문에서 한 개만 살 수 있나요?** Visit Seoul은 일부 패션 건물이 도매 시장이라 대량 구매를 요구할 수 있다고 안내해요. 큰 쇼핑몰은 자정 넘어서까지 열기도 해요. 출처: [Visit Seoul](https://english.visitseoul.net/editorspicks/2026-seoulnight/ENN3bjkpz).
 
 ## 🗺️ 3일 일정 요약
 
