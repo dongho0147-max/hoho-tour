@@ -27,6 +27,17 @@ stops:
     lat: 37.5203585
     lng: 127.0943233
     note: "Day 2 evening: Han River picnic"
+faq:
+  - q: "Is Seoul Forest worth it in winter?"
+    a: "The park is open all day, but the Insect and Plant Garden closes at 16:00 from November to February and on Mondays, and the Butterfly Garden is closed until May."
+  - q: "How much is Seoul Sky?"
+    a: "33,000 KRW for adults (13+). The Aquarium combo is 62,000 KRW."
+  - q: "Do I need to book Seoul Sky ahead?"
+    a: "Reservations open from the 1st of the month. A 62,000 KRW Fast Pass skips the booking."
+  - q: "Is Starfield Library free?"
+    a: "Yes, daily 10:30 to 22:00."
+  - q: "Do Seongsu shops open on a set schedule?"
+    a: "No. Hours vary by store and pop-ups change, so check each store before you go."
 ---
 
 **How long: 2 days, 1 night here (night 4), then your flight home or a spare night.** The southeast closes the 5-day plan, after the [northwest](/blog/seoul-area-nw-hongdae/) and [central Jongno](/blog/seoul-area-central-jongno/). Seongsu and Jamsil are both on Line 2.
@@ -84,18 +95,6 @@ stops:
 **Starfield Library at COEX.** It sits in the center of COEX Mall (513 Yeongdong-daero, Gangnam-gu), free for everyone, open daily 10:30 to 22:00. From Line 2 use Samseong Station Exit 5 (353 m), or from Line 9 Bongeunsa Station Exit 7 (328 m). Phone +82-2-6002-3031. Source: [Visit Seoul](https://english.visitseoul.net/attractions/Starfield-Library/ENP026558).
 
 **Jamsil Hangang Park.** The official facility page lists a basketball court, a multi-purpose field, an in-line skating area, five fitness areas, a lawn bowling green, three Han River convenience stores (listed as partly operating when checked), 12 public restrooms, drinking fountains, areas where shade tents are allowed, a food delivery drop zone, and a separate bicycle rental shop. Bring picnic food, or order to the delivery zone, and buy drinks before you arrive. Source: [Seoul Han River Parks](https://hangang.seoul.go.kr/www/park/dashboard.do?mid=445&opt1=Hzone002).
-
-## ❓ Frequently asked questions
-
-**Is Seoul Forest worth it in winter?** The park is open all day, but the Insect and Plant Garden closes at 16:00 from November to February and on Mondays, and the Butterfly Garden is closed until May.
-
-**How much is Seoul Sky?** 33,000 KRW for adults (13+). The Aquarium combo is 62,000 KRW.
-
-**Do I need to book Seoul Sky ahead?** Reservations open from the 1st of the month. A 62,000 KRW Fast Pass skips the booking.
-
-**Is Starfield Library free?** Yes, daily 10:30 to 22:00.
-
-**Do Seongsu shops open on a set schedule?** No. Hours vary by store and pop-ups change, so check each store before you go.
 
 ## 🛏️ Where to sleep (night 4)
 

@@ -93,6 +93,21 @@ landmarks:
     lng: 126.9879997
     note: "삼일대로 362, 명동 한복판이에요. 첫 서울 여행의 거점 후보예요."
     source: "https://www.agoda.com/ko-kr/lotte-city-hotel-myeongdong/hotel/seoul-kr.html"
+faq:
+  - q: "경복궁 관람시간과 요금은 어떻게 되나요?"
+    a: "입장료는 어른(만 19~64세) 3,000원이고, 만 65세 이상, 한복 착용자, 매월 마지막 수요일은 무료예요. 관람시간은 1~2월 09:00~17:00(입장 마감 16:00), 3~5월 09:00~18:00(17:00), 6~8월 09:00~18:30(17:30), 9~10월 09:00~18:00(17:00), 11~12월 09:00~17:00(16:00)이에요. 매주 화요일은 휴궁이고, 화요일이 공휴일이면 개방하고 그다음 첫 비공휴일이 휴궁일이에요. 궁궐 통합관람권은 10,000원이고 3개월간 쓸 수 있어요. 출처: [국가유산포털](https://heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2Fwatch_info%2FpalacesRoyalGuide.jsp)."
+  - q: "수문장 교대의식은 몇 시인가요?"
+    a: "Visit Seoul은 광화문에서 10:00 또는 14:00에 열리는 교대의식을 추천해요. 출처: [Visit Seoul](https://english.visitseoul.net/editorspicks/2026-Timeless/ENNh67f8a)."
+  - q: "저녁에 북촌을 걸을 수 있나요?"
+    a: "레드존은 안 돼요. 숙박객이나 지역 상점 이용객을 제외한 관광객은 17:00~다음 날 10:00에 출입할 수 없고, 2025년 3월부터 과태료 10만 원이 부과돼요. 북촌은 낮에 계획하세요. 출처: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=215658), [Visit Seoul](https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261)."
+  - q: "인천공항에서 가장 저렴한 방법은?"
+    a: "공항철도 일반열차로 홍대입구역까지 약 1시간, 4,750원부터예요. 리무진 6002번(홍대입구역 정차)은 약 1시간 10분, 16,000~18,000원이에요. 출처: [Visit Seoul](https://english.visitseoul.net/airport-to-seoul)(2026년 6월 기준)."
+  - q: "N서울타워 전망대 요금은?"
+    a: "공식 사이트 기준 성인 29,000원, 어린이 23,000원이고 평일 10:30~22:30, 주말 10:00~23:00예요. 1~4층은 무료이고 연중무휴예요. 출처: [N서울타워](https://www.seoultower.co.kr/tour/theme03)."
+  - q: "청계천에 밤에 볼 게 있나요?"
+    a: "광교 하부 일대에서 수면에 미디어아트를 투사하는 \"청계 소울 오션\"이 2026년 12월 31일까지 매일 18:00~22:00 열려요. 출처: [Visit Seoul](https://english.visitseoul.net/exhibition/CheonggyeSoulOcean/ENP20kefn)."
+  - q: "동대문에서 한 개만 살 수 있나요?"
+    a: "Visit Seoul은 일부 패션 건물이 도매 시장이라 대량 구매를 요구할 수 있다고 안내해요. 큰 쇼핑몰은 자정 넘어서까지 열기도 해요. 출처: [Visit Seoul](https://english.visitseoul.net/editorspicks/2026-seoulnight/ENN3bjkpz)."
 ---
 서울이 처음이라면 **3일이 딱 좋아요.** 하루는 너무 짧고, 닷새면 부산이나 제주까지 곁들일 여유가 생겨요.
 
@@ -354,22 +369,6 @@ landmarks:
 경복궁은 화요일에 쉬어요. 여행 날짜에 화요일이 끼면 1일 차와 2일 차를 바꾸세요.
 
 {{< figure src="images/photos/seoul-naver-lake-tower-01.webp" alt="단풍 든 나무가 둘러싼 호수 위로 솟은 유리 고층 건물" caption="노을 속 단풍 든 호수와 고층 건물이에요. 사진: 네이버 블로그 picnu (blog.naver.com/picnu/223621377400)" >}}
-
-## ❓ 자주 묻는 질문
-
-**경복궁 관람시간과 요금은 어떻게 되나요?** 입장료는 어른(만 19~64세) 3,000원이고, 만 65세 이상, 한복 착용자, 매월 마지막 수요일은 무료예요. 관람시간은 1~2월 09:00~17:00(입장 마감 16:00), 3~5월 09:00~18:00(17:00), 6~8월 09:00~18:30(17:30), 9~10월 09:00~18:00(17:00), 11~12월 09:00~17:00(16:00)이에요. 매주 화요일은 휴궁이고, 화요일이 공휴일이면 개방하고 그다음 첫 비공휴일이 휴궁일이에요. 궁궐 통합관람권은 10,000원이고 3개월간 쓸 수 있어요. 출처: [국가유산포털](https://heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2Fwatch_info%2FpalacesRoyalGuide.jsp).
-
-**수문장 교대의식은 몇 시인가요?** Visit Seoul은 광화문에서 10:00 또는 14:00에 열리는 교대의식을 추천해요. 출처: [Visit Seoul](https://english.visitseoul.net/editorspicks/2026-Timeless/ENNh67f8a).
-
-**저녁에 북촌을 걸을 수 있나요?** 레드존은 안 돼요. 숙박객이나 지역 상점 이용객을 제외한 관광객은 17:00~다음 날 10:00에 출입할 수 없고, 2025년 3월부터 과태료 10만 원이 부과돼요. 북촌은 낮에 계획하세요. 출처: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=215658), [Visit Seoul](https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261).
-
-**인천공항에서 가장 저렴한 방법은?** 공항철도 일반열차로 홍대입구역까지 약 1시간, 4,750원부터예요. 리무진 6002번(홍대입구역 정차)은 약 1시간 10분, 16,000~18,000원이에요. 출처: [Visit Seoul](https://english.visitseoul.net/airport-to-seoul)(2026년 6월 기준).
-
-**N서울타워 전망대 요금은?** 공식 사이트 기준 성인 29,000원, 어린이 23,000원이고 평일 10:30~22:30, 주말 10:00~23:00예요. 1~4층은 무료이고 연중무휴예요. 출처: [N서울타워](https://www.seoultower.co.kr/tour/theme03).
-
-**청계천에 밤에 볼 게 있나요?** 광교 하부 일대에서 수면에 미디어아트를 투사하는 "청계 소울 오션"이 2026년 12월 31일까지 매일 18:00~22:00 열려요. 출처: [Visit Seoul](https://english.visitseoul.net/exhibition/CheonggyeSoulOcean/ENP20kefn).
-
-**동대문에서 한 개만 살 수 있나요?** Visit Seoul은 일부 패션 건물이 도매 시장이라 대량 구매를 요구할 수 있다고 안내해요. 큰 쇼핑몰은 자정 넘어서까지 열기도 해요. 출처: [Visit Seoul](https://english.visitseoul.net/editorspicks/2026-seoulnight/ENN3bjkpz).
 
 ## 🗺️ 3일 일정 요약
 

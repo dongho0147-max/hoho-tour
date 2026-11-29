@@ -46,6 +46,17 @@ stops:
     lng: 129.1587338
     note: "해운대 해변 가까이. 이 코스의 거점으로 추천해요."
     source: "https://www.shillahotels.com/ko/shillastay/haeundae/introduction/about.do"
+faq:
+  - q: "스카이캡슐 요금은?"
+    a: "1대당 편도 요금으로 2인승 40,000원, 3인승 45,000원, 4인승 50,000원이에요. 평균 속도는 시속 4km, 편도 약 30분 걸려요. 출발지로 돌아가려면 반대편 출발 편도 티켓을 사거나 해변열차를 타면 돼요. 스카이캡슐(편도)+해변열차(모든 역) 패키지는 2인 65,000원, 3인 78,000원, 4인 94,000원이에요. 출처: [해운대블루라인파크 요금](https://www.bluelinepark.com/skyCapsuleFare.do)."
+  - q: "감천문화마을 운영시간은?"
+    a: "감내2로 203의 관광안내센터에서 관광 안내와 짐 보관을 해 줘요. 3~10월 09:00~18:00, 11~2월 09:00~17:00 운영이고 전화는 051-204-1444예요. 주거지역 관광객 방문은 09:00~18:00로 제한돼요. 출처: [비짓부산](https://www.visitbusan.net/index.do?lang_cd=en&menuCd=DOM_000000304012001000&uio_seq=6), [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1592902)."
+  - q: "자갈치시장은 몇 시에 여나요?"
+    a: "05:00~22:00이고 매월 첫째·셋째 화요일은 쉬어요. 주소는 중구 자갈치해안로 52예요. 출처: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=69318)."
+  - q: "서울에서 기차로 얼마나 걸리나요?"
+    a: "VISITKOREA는 서울역에서 부산역까지 KTX로 약 3시간, 고속버스로 약 4시간이라고 안내해요(2025년 4월 기사이므로 시간표를 확인하세요). 출처: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=222586)."
+  - q: "광안리에서 밤에 볼 공연이 있나요?"
+    a: "부산관광공사 안내로 2026년 11월 토요일에 광안리 M 드론 라이트쇼가 열렸어요. 비, 강풍, 태풍 등으로 취소·연기될 수 있어요. 출처: [비짓부산](http://visitbusan.net/schedule/view.do?boardId=BBS_0000010&dataSid=6450&menuCd=DOM_000000304010000000)."
 ---
 
 부산은 해안선을 기준으로 나누면 이틀이면 충분해요. 체크리스트를 채우려 하기보다, 첫째 날은 해운대와 동쪽 해변을 돌고 광안리에서 불 켜진 다리를 보며 마무리하세요. 둘째 날은 구도심이에요.
@@ -162,18 +173,6 @@ stops:
 {{< aff href="https://www.agoda.com/shilla-stay-haeundae/hotel/busan-kr.html" text="아고다에서 신라스테이 해운대 확인하기" rel="sponsored noopener" >}}
 
 사찰과 해안을 버스 계획 없이 함께 돌고 싶다면 **해동용궁**사가 들어간 종일 가이드 투어가 또 다른 선택이에요. **해동용궁**사는 **04:30~20:30**에 열고 {{< mk "입장은 무료예요" >}}.
-
-## ❓ 자주 묻는 질문
-
-**스카이캡슐 요금은?** 1대당 편도 요금으로 2인승 40,000원, 3인승 45,000원, 4인승 50,000원이에요. 평균 속도는 시속 4km, 편도 약 30분 걸려요. 출발지로 돌아가려면 반대편 출발 편도 티켓을 사거나 해변열차를 타면 돼요. 스카이캡슐(편도)+해변열차(모든 역) 패키지는 2인 65,000원, 3인 78,000원, 4인 94,000원이에요. 출처: [해운대블루라인파크 요금](https://www.bluelinepark.com/skyCapsuleFare.do).
-
-**감천문화마을 운영시간은?** 감내2로 203의 관광안내센터에서 관광 안내와 짐 보관을 해 줘요. 3~10월 09:00~18:00, 11~2월 09:00~17:00 운영이고 전화는 051-204-1444예요. 주거지역 관광객 방문은 09:00~18:00로 제한돼요. 출처: [비짓부산](https://www.visitbusan.net/index.do?lang_cd=en&menuCd=DOM_000000304012001000&uio_seq=6), [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1592902).
-
-**자갈치시장은 몇 시에 여나요?** 05:00~22:00이고 매월 첫째·셋째 화요일은 쉬어요. 주소는 중구 자갈치해안로 52예요. 출처: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=69318).
-
-**서울에서 기차로 얼마나 걸리나요?** VISITKOREA는 서울역에서 부산역까지 KTX로 약 3시간, 고속버스로 약 4시간이라고 안내해요(2025년 4월 기사이므로 시간표를 확인하세요). 출처: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=222586).
-
-**광안리에서 밤에 볼 공연이 있나요?** 부산관광공사 안내로 2026년 11월 토요일에 광안리 M 드론 라이트쇼가 열렸어요. 비, 강풍, 태풍 등으로 취소·연기될 수 있어요. 출처: [비짓부산](http://visitbusan.net/schedule/view.do?boardId=BBS_0000010&dataSid=6450&menuCd=DOM_000000304010000000).
 
 ## ✅ 2일 일정 한눈에 보기
 

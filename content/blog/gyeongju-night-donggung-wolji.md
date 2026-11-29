@@ -28,6 +28,17 @@ stops:
     lat: 35.84476
     lng: 129.27738
     note: "Lakeside walk for a quieter end to the night."
+faq:
+  - q: "What time do the lights come on?"
+    a: "After sunset. The city lists Donggung and Wolji, Cheomseongdae and Woljeonggyo as lit from sunset until 22:00."
+  - q: "How much is Donggung and Wolji?"
+    a: "3,000 KRW for adults, and the last ticket is at 21:30."
+  - q: "Is Cheomseongdae open at night in winter?"
+    a: "The official hours end at 21:00 in winter. The lights run to 22:00."
+  - q: "Can I walk the whole route in one evening?"
+    a: "The plan above is about three hours. Bomun Lake is a separate ride, so the three downtown sights plus Hwangridan-gil make the realistic evening."
+  - q: "Is there a late train back to Seoul?"
+    a: "The last KTX from Singyeongju to Seoul leaves around 22:34, according to the city."
 ---
 
 Gyeongju is a different city after dark. The tombs turn into dark hills on the grass, the palace lights come on over the pond, and the wooden bridge glows over the stream. If you only have one evening here, this walk is the one to take. It needs no ticket planning, no car, and about three hours.
@@ -122,18 +133,6 @@ The tomb park is free, but Cheonmachong, the only tomb you can step inside, cost
 ## 🚄 Getting back: plan around the last train
 
 The KTX from Seoul Station to Singyeongju Station takes about 2 hours 10 minutes. Down trains run about hourly from 07:37 to 00:07, and up trains to Seoul run about hourly from 05:59 to 22:34, according to Gyeongju City. The lights go off around 22:00, so a day trip from Seoul means taking a train earlier than the 22:34 last one. Singyeongju Station is outside the downtown, so leave time to get back. Sources: [Gyeongju City, Directions](https://www.gyeongju.go.kr/open_content/eng/page.do?mnu_uid=1370) and [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=33871).
-
-## ❓ Frequently asked questions
-
-**What time do the lights come on?** After sunset. The city lists Donggung and Wolji, Cheomseongdae and Woljeonggyo as lit from sunset until 22:00.
-
-**How much is Donggung and Wolji?** 3,000 KRW for adults, and the last ticket is at 21:30.
-
-**Is Cheomseongdae open at night in winter?** The official hours end at 21:00 in winter. The lights run to 22:00.
-
-**Can I walk the whole route in one evening?** The plan above is about three hours. Bomun Lake is a separate ride, so the three downtown sights plus Hwangridan-gil make the realistic evening.
-
-**Is there a late train back to Seoul?** The last KTX from Singyeongju to Seoul leaves around 22:34, according to the city.
 
 ## ☀️ See Gyeongju by day
 

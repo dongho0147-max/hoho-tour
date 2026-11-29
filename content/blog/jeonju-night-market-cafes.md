@@ -30,6 +30,19 @@ stops:
     lng: 127.1541542
     note: "Sunset viewpoint"
 map_note: "Nambu Market is not on the map: no verified coordinates were found for it, so it was left out rather than guessed."
+faq:
+  - q: "When is the Nambu Night Market open?"
+    a: "Fridays and Saturdays from 17:00. VISITKOREA says until midnight and the Jeonju City magazine says 23:00. Many stalls sell out and close after 23:00."
+  - q: "Is there a night market on weekdays?"
+    a: "The official listings only name Fridays and Saturdays."
+  - q: "Can I visit Gyeonggijeon in the evening?"
+    a: "Not in winter. It closes at 18:00 from November to February."
+  - q: "Can I go inside Jeondong Cathedral at night?"
+    a: "It is listed as open 09:00 to 17:00, so see the outside after dark."
+  - q: "How far is Jeonju from Seoul?"
+    a: "About 1 hour 40 minutes by KTX from Yongsan."
+  - q: "Is anything open early in the morning?"
+    a: "The dawn market along the stream, daily 04:00 to 09:00."
 ---
 
 Jeonju by day is a history walk. Jeonju by night is a food crawl. The day-trippers leave, the market stalls fire up their grills, and the village turns into the kind of place where you eat something every twenty minutes without planning to. If you only see Jeonju in daylight, you have seen half of it.
@@ -123,20 +136,6 @@ VISITKOREA lists a dawn market every day from 04:00 to 09:00 along the Jeonju St
 ## 🚄 Getting there from Seoul
 
 KTX from Yongsan Station to Jeonju Station takes about 1 hour 40 minutes. The express bus from Seoul Central City Terminal to Jeonju Express Bus Terminal takes about 2 hours 40 minutes. Times can change, so check KORAIL for the current timetable, and check the last train back to Seoul before you commit to a late evening. Source: [VISITKOREA, Jeonju, a Slow City](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229053).
-
-## ❓ Frequently asked questions
-
-**When is the Nambu Night Market open?** Fridays and Saturdays from 17:00. VISITKOREA says until midnight and the Jeonju City magazine says 23:00. Many stalls sell out and close after 23:00.
-
-**Is there a night market on weekdays?** The official listings only name Fridays and Saturdays.
-
-**Can I visit Gyeonggijeon in the evening?** Not in winter. It closes at 18:00 from November to February.
-
-**Can I go inside Jeondong Cathedral at night?** It is listed as open 09:00 to 17:00, so see the outside after dark.
-
-**How far is Jeonju from Seoul?** About 1 hour 40 minutes by KTX from Yongsan.
-
-**Is anything open early in the morning?** The dawn market along the stream, daily 04:00 to 09:00.
 
 ## 🍽️ Keep eating around Jeonju
 

@@ -69,6 +69,13 @@ stops:
     lng: 128.36255
     note: "단양읍 상진1로 일대의 대형 리조트 호텔이에요. 2일 차 저녁 이후 숙소 후보예요."
     source: "https://www.sonohotelsresorts.com/belle_dy"
+faq:
+  - q: "2박은 너무 긴가요?"
+    a: "아니에요. 1박이면 동굴과 스카이워크를 한 오후에 몰아 봐야 해요."
+  - q: "당일치기도 되나요?"
+    a: "가능은 해요. 한두 곳만 볼 수 있고, 겨울에는 빛터널이 오후에야 열어요."
+  - q: "언제 가는 게 좋아요?"
+    a: "4~5월과 10~11월이 가장 무난해요. 겨울은 조용하지만 해가 짧아요."
 ---
 
 [단양](https://www.klook.com/en-US/activity/157939-dynamic-danyang-tour-from-seoul/?aid=145455) 2박 3일은 가는 순서만 맞추면 알차고, 틀리면 하루가 통째로 날아가요. 스카이워크는 화요일에 쉬고, 빛터널은 오후 2시에야 열고, 서울행 막차는 요일에 따라 아예 없어요.
@@ -282,14 +289,6 @@ stops:
 {{< aff href="https://www.klook.com/ko/activity/72759-mancheonha-skywalk-dodamsambong-peaks-cruise/?aid=145455" text="만천하스카이워크, 소백산, 도담삼봉 유람선" rel="sponsored noopener" >}}
 
 {{< aff href="https://www.klook.com/ko/activity/158780-danyang-private-taxi-tour/?aid=145455" text="단양 프라이빗 택시 투어" rel="sponsored noopener" >}}
-
-## ❓ 자주 묻는 질문
-
-**2박은 너무 긴가요?** 아니에요. 1박이면 동굴과 스카이워크를 한 오후에 몰아 봐야 해요.
-
-**당일치기도 되나요?** 가능은 해요. 한두 곳만 볼 수 있고, 겨울에는 빛터널이 오후에야 열어요.
-
-**언제 가는 게 좋아요?** 4~5월과 10~11월이 가장 무난해요. 겨울은 조용하지만 해가 짧아요.
 
 _사실 확인 출처(2026년 11월 28일 확인): **고수동굴**(gosucave.co.kr), 만천하스카이워크(danyang.go.kr/tour/1926, dytc.or.kr/mancheonha), 수양개빛터널(ledtunnel.co.kr), 도담삼봉 유람선(danyangcruise.co.kr), 단양강 잔도(danyang.go.kr/geopark/1790), 단양관광호텔 에델바이스(danyang.go.kr), 단양군 교통정보(danyang.go.kr/tour/1919), 소노벨 단양 공지(sonohotelsresorts.com/belle_dy/notice), 보발재(충북나드리 tour.chungbuk.go.kr, Korea Beyond Seoul koreabeyondseoul.com, 하루하루 여행 블로그 haruharu-11.tistory.com)._
 

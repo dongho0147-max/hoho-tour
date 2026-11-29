@@ -69,6 +69,13 @@ stops:
     lng: 128.36255
     note: "A large resort hotel in Danyang-eup (Sangjin-ro area). A base for nights 1 and 2."
     source: "https://www.sonohotelsresorts.com/belle_dy"
+faq:
+  - q: "Are two nights too long?"
+    a: "No. With one night you have to cram the cave and the skywalk into a single afternoon."
+  - q: "Can you do it as a day trip?"
+    a: "Yes, but you will see only one or two sights, and in winter the light tunnel does not open until the afternoon."
+  - q: "When is the best time to go?"
+    a: "April to May and October to November are the easiest. Winter is quiet, but the days are short."
 ---
 
 A 2-night [Danyang](https://www.klook.com/en-US/activity/157939-dynamic-danyang-tour-from-seoul/?aid=145455) trip works if you get the order right, and the wrong order costs you a whole day. The skywalk is closed on Tuesdays, the light tunnel does not open until 2 pm, and some days the last bus to Seoul does not run at all.
@@ -274,14 +281,6 @@ If you do not have a car, these save you the transfers. Bobaljae is a free open 
 {{< aff href="https://www.klook.com/en-US/activity/72759-mancheonha-skywalk-dodamsambong-peaks-cruise/?aid=145455" text="Mancheonha Skywalk, Sobaeksan, Dodamsambong and cruise" rel="sponsored noopener" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/158780-danyang-private-taxi-tour/?aid=145455" text="Danyang private taxi tour" rel="sponsored noopener" >}}
-
-## ❓ Frequently asked questions
-
-**Are two nights too long?** No. With one night you have to cram the cave and the skywalk into a single afternoon.
-
-**Can you do it as a day trip?** Yes, but you will see only one or two sights, and in winter the light tunnel does not open until the afternoon.
-
-**When is the best time to go?** April to May and October to November are the easiest. Winter is quiet, but the days are short.
 
 _Fact sources (checked November 28, 2026): **Gosu Cave** (gosucave.co.kr), Mancheonha Skywalk (danyang.go.kr/tour/1926, dytc.or.kr/mancheonha), Suyanggae Light Tunnel (ledtunnel.co.kr), Dodamsambong cruise (danyangcruise.co.kr), Danyang River Jando (danyang.go.kr/geopark/1790), Danyang Tourist Hotel Edelweiss (danyang.go.kr), Danyang County transport info (danyang.go.kr/tour/1919), Sono Belle Danyang notice (sonohotelsresorts.com/belle_dy/notice), Bobaljae Pass (Chungbuk Nadeuri tour.chungbuk.go.kr, Korea Beyond Seoul koreabeyondseoul.com, Haruharu travel blog haruharu-11.tistory.com)._
 

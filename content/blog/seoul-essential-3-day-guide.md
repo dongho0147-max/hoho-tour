@@ -74,6 +74,21 @@ landmarks:
     kind: "station"
     symbol: "🚆"
 
+faq:
+  - q: "What are Gyeongbokgung's hours and what does it cost?"
+    a: "Admission is 3,000 KRW for adults (19 to 64). It is free for ages 65 and over, for anyone wearing hanbok, and on the last Wednesday of each month. Hours: January to February 09:00 to 17:00 (last entry 16:00), March to May 09:00 to 18:00 (17:00), June to August 09:00 to 18:30 (17:30), September to October 09:00 to 18:00 (17:00), November to December 09:00 to 17:00 (16:00). It is closed every Tuesday. If that Tuesday is a public holiday, it opens and the next non-holiday day is the closed day. The Palaces combined ticket is 10,000 KRW and valid for 3 months. Source: [Korea Heritage Service](https://heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2Fwatch_info%2FpalacesRoyalGuide.jsp)."
+  - q: "When is the changing of the guard?"
+    a: "Visit Seoul recommends the royal guard ceremony at Gwanghwamun Gate at 10:00 or 14:00. Source: [Visit Seoul](https://english.visitseoul.net/editorspicks/2026-Timeless/ENNh67f8a)."
+  - q: "Can I walk around Bukchon in the evening?"
+    a: "Not in the Red Zone. Tourists, except people with accommodation there or shoppers in the area, cannot enter from 17:00 to 10:00 the next day, and a 100,000 KRW fine has applied since March 2025. Plan Bukchon for the day. Sources: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=215658), [Visit Seoul](https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261)."
+  - q: "What is the cheapest way from Incheon Airport?"
+    a: "The AREX all-stop train to Hongik University Station takes about 1 hour and costs from 4,750 KRW. Limousine bus 6002 takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW. Source: [Visit Seoul, Airport to City](https://english.visitseoul.net/airport-to-seoul) (as of June 2026)."
+  - q: "How much is the N Seoul Tower observatory?"
+    a: "29,000 KRW for adults and 23,000 KRW for children, weekdays 10:30 to 22:30 and weekends 10:00 to 23:00. Floors 1 to 4 are free, and the tower is open every day. Source: [N Seoul Tower](https://www.seoultower.co.kr/tour/theme03)."
+  - q: "Is there something to see at Cheonggyecheon at night?"
+    a: "Cheonggye Soul Ocean, a media art show on the stream near the lower section of Gwanggyo Bridge, runs nightly 18:00 to 22:00 until 31 December 2026. Source: [Visit Seoul](https://english.visitseoul.net/exhibition/CheonggyeSoulOcean/ENP20kefn)."
+  - q: "Can I buy single pieces at Dongdaemun?"
+    a: "Visit Seoul warns that some Dongdaemun fashion buildings work as wholesale markets, where vendors may ask for bulk purchases. Several large malls stay open until midnight or later. Source: [Visit Seoul, Seoul After Dark](https://english.visitseoul.net/editorspicks/2026-seoulnight/ENN3bjkpz)."
 ---
 
 Three days is the sweet spot for a first trip to Seoul. One day is a blur. Five days lets you add Busan or Jeju. Three days covers the palace and the old streets, with time left over for the food alleys and the river, and you still get an evening to yourself. That is the promise of this guide, and the plan below is built to keep it.
@@ -221,22 +236,6 @@ The old-school version of that dinner, beef soup at dawn and barbecue at night, 
 
 {{< sticker kind="yum" >}}
 {{< sticker kind="tired-rest" >}}
-
-## ❓ Frequently asked questions
-
-**What are Gyeongbokgung's hours and what does it cost?** Admission is 3,000 KRW for adults (19 to 64). It is free for ages 65 and over, for anyone wearing hanbok, and on the last Wednesday of each month. Hours: January to February 09:00 to 17:00 (last entry 16:00), March to May 09:00 to 18:00 (17:00), June to August 09:00 to 18:30 (17:30), September to October 09:00 to 18:00 (17:00), November to December 09:00 to 17:00 (16:00). It is closed every Tuesday. If that Tuesday is a public holiday, it opens and the next non-holiday day is the closed day. The Palaces combined ticket is 10,000 KRW and valid for 3 months. Source: [Korea Heritage Service](https://heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2Fwatch_info%2FpalacesRoyalGuide.jsp).
-
-**When is the changing of the guard?** Visit Seoul recommends the royal guard ceremony at Gwanghwamun Gate at 10:00 or 14:00. Source: [Visit Seoul](https://english.visitseoul.net/editorspicks/2026-Timeless/ENNh67f8a).
-
-**Can I walk around Bukchon in the evening?** Not in the Red Zone. Tourists, except people with accommodation there or shoppers in the area, cannot enter from 17:00 to 10:00 the next day, and a 100,000 KRW fine has applied since March 2025. Plan Bukchon for the day. Sources: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=215658), [Visit Seoul](https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261).
-
-**What is the cheapest way from Incheon Airport?** The AREX all-stop train to Hongik University Station takes about 1 hour and costs from 4,750 KRW. Limousine bus 6002 takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW. Source: [Visit Seoul, Airport to City](https://english.visitseoul.net/airport-to-seoul) (as of June 2026).
-
-**How much is the N Seoul Tower observatory?** 29,000 KRW for adults and 23,000 KRW for children, weekdays 10:30 to 22:30 and weekends 10:00 to 23:00. Floors 1 to 4 are free, and the tower is open every day. Source: [N Seoul Tower](https://www.seoultower.co.kr/tour/theme03).
-
-**Is there something to see at Cheonggyecheon at night?** Cheonggye Soul Ocean, a media art show on the stream near the lower section of Gwanggyo Bridge, runs nightly 18:00 to 22:00 until 31 December 2026. Source: [Visit Seoul](https://english.visitseoul.net/exhibition/CheonggyeSoulOcean/ENP20kefn).
-
-**Can I buy single pieces at Dongdaemun?** Visit Seoul warns that some Dongdaemun fashion buildings work as wholesale markets, where vendors may ask for bulk purchases. Several large malls stay open until midnight or later. Source: [Visit Seoul, Seoul After Dark](https://english.visitseoul.net/editorspicks/2026-seoulnight/ENN3bjkpz).
 
 ## 🗺️ Your 3 days at a glance
 

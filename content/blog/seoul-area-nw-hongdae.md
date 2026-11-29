@@ -22,6 +22,15 @@ stops:
     lat: 37.5522075
     lng: 126.9353166
     note: "After lunch: park path"
+faq:
+  - q: "Is there busking in winter?"
+    a: "Visit Seoul says performances run 365 days a year in the designated zones."
+  - q: "Is the Hongdae Free Market open?"
+    a: "Only on Saturdays from March to November, 13:00 to 18:00."
+  - q: "Where can I leave my bag?"
+    a: "Mapo Tourist Information Center, 22 Hongik-ro, daily 10:00 to 19:00."
+  - q: "How do I get from the airport?"
+    a: "AREX all-stop to Hongik University Station, about 1 hour, from 4,750 KRW."
 ---
 
 **How long: 1 day, 1 night.** Seoul is too big for one trip plan, so we split it into three areas. This is the first. You land by AREX at Hongik University Station, so the northwest is the easiest place to start. The full plan is 5 days: this area for 1 day and night, then [central Jongno](/blog/seoul-area-central-jongno/) for 2 days, then the [southeast](/blog/seoul-area-southeast-seongsu-gangnam/) for 2 days.
@@ -56,16 +65,6 @@ stops:
 **Hongdae Free Market.** The Hongdae Art Market runs on Saturdays from March through November, 13:00 to 18:00, with handmade bags, accessories and small goods, plus afternoon stage performances. It is not held from December, so skip it in a winter plan. Source: [Visit Seoul (Korean)](https://korean.visitseoul.net/mapo-aroundx/%ED%99%8D%EB%8C%80%ED%94%84%EB%A6%AC%EB%A7%88%EC%BC%93/KOP000491).
 
 **Gyeongui Line Forest Park.** The 6.3 km park follows a former rail line from Gajwa Station in Yeonnam-dong, past Hyochang Park Station, to the Wonhyo 1-dong Community Service Center. It includes Gyeongui Line Book Street and Yeontral Park, the longest stretch, where locals lay down mats on the grass. Some sections keep recreated rails and crossings. To start at the book street, leave Hongik University Station by Exit 6 and walk along the old tracks back toward the station. Sources: [Visit Seoul](https://english.visitseoul.net/nature/Gyeongui-Line-Forest-Park/ENP037160), [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=223590).
-
-## ❓ Frequently asked questions
-
-**Is there busking in winter?** Visit Seoul says performances run 365 days a year in the designated zones.
-
-**Is the Hongdae Free Market open?** Only on Saturdays from March to November, 13:00 to 18:00.
-
-**Where can I leave my bag?** Mapo Tourist Information Center, 22 Hongik-ro, daily 10:00 to 19:00.
-
-**How do I get from the airport?** AREX all-stop to Hongik University Station, about 1 hour, from 4,750 KRW.
 
 ## 🛏️ Where to sleep (night 1)
 
