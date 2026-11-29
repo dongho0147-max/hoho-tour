@@ -40,7 +40,7 @@ This guide is written from research, not from a single visit. Routes, times, and
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/photos/han-03.webp" alt="Seongsan Bridge lit up over the Han River at night" caption="Seongsan Bridge lit up over the Han River at night. Photo: travel oriented, CC BY-SA 2.0" >}}
+{{< figure src="images/photos/seoul-hangang-ig-night-purple-01.webp" alt="A purple-lit bridge and a city skyline across the river at night" caption="A purple-lit bridge and a city skyline across the river at night. Photo: Instagram @b5hee (instagram.com/b5hee/p/DeohaxPjzFa/)" >}}
 
 ## 🚢 Which cruise should you book?
 
@@ -54,13 +54,15 @@ For a night plan, book the Moonlight Music Cruise. It is the one that goes to Ba
 
 > **🔥 Local tip:** {{< mk "Arrive at the pier 20 minutes early." >}} An online voucher is not a boarding pass: you swap it for a physical ticket at the E-Land ticket office with your passport or physical ID, and a phone photo of your ID does not count. Take **Line 5** to **Yeouinaru Station**, not Yeouido Station, and use Exit 3. Booking online in advance also locks in a lower fare than the pier walk-up price and holds your seat on busy weekend evenings. Based on recent listings/reviews, checked November 2026.
 
-{{< figure src="images/photos/han-yeouido-01.webp" alt="Yeouido skyline and Bamseom island on the Han River in daylight" caption="Yeouido skyline and Bamseom island on the Han River in daylight. Photo: heecheol890102, Pixabay, CC0" >}}
+{{< figure src="images/photos/seoul-hangang-ig-skyline-dusk-01.webp" alt="A cluster of lit high-rise towers across the river at dusk, with green trees on the bank" caption="A cluster of lit high-rise towers across the river at dusk, with green trees on the bank. Photo: Instagram @bigg_jun (instagram.com/bigg_jun/p/DKy91a7yzS0/)" >}}
+
+{{< figure src="images/photos/seoul-cruise-ig-skyline-night-01.webp" alt="A night skyline with red-lit towers seen from a river cruise deck" caption="A night skyline with red-lit towers seen from a river cruise deck. Photo: Instagram @araho_cruise (instagram.com/araho_cruise/p/Cxg7tNjvIEs/)" >}}
 
 ## 🌈 Will you see the rainbow fountain?
 
 Here is the honest answer, and it matters. The Banpo Bridge Moonlight Rainbow Fountain runs from April to October only, based on the cruise listing. In November, the fountain is off. The Moonlight Cruise still sails to Banpo Bridge in November, and the bridge and the skyline are still lit, but the rainbow water show is a warm-season thing. If the fountain is the reason you are going, go between April and October. If you are going in late November, go for the cruise, the lights, and the river air, and do not expect the fountain.
 
-{{< figure src="images/photos/han-02.webp" alt="The Banpo Bridge rainbow fountain in the daytime" caption="The Banpo Bridge rainbow fountain in the daytime. Photo: travel oriented, CC BY-SA 2.0" >}}
+{{< figure src="images/photos/seoul-hangang-ig-fountain-night-01.webp" alt="A long arc of lit water streaming from a bridge over the river at night, with a few people sitting on the bank" caption="A long arc of lit water streaming from a bridge over the river at night, with a few people sitting on the bank. Photo: Instagram @zhwan.c (instagram.com/zhwan.c/p/DZE-RQlGS83/)" >}}
 
 ## 🌊 What does the cruise feel like?
 
@@ -95,7 +97,9 @@ The best places for it are **Banpo Hangang Park** and **Ttukseom Hangang Park**,
 
 Rent a bike. The riverside path runs for kilometers in both directions, and the public bikes are cheap and easy to find near the parks. A slow ride from Yeouido toward Banpo at dusk is one of the best free things in the city. Walk **Nodeul Island** if you want a quieter stop: the island sits in the middle of the river with a theatre and a garden, and it is much calmer than the main parks after dark.
 
-{{< figure src="images/photos/seoul-42.webp" alt="Ttukseom Hangang Park at dusk, the Han River and the lit-up skyline" caption="Ttukseom Hangang Park at dusk, the Han River and the lit-up skyline. Photo: Liziyuan0216, CC BY-SA 4.0" >}}
+{{< figure src="images/photos/seoul-hangang-ig-sunset-bridges-01.webp" alt="A pink and orange sunset sky over road bridges and the river" caption="A pink and orange sunset sky over road bridges and the river. Photo: Instagram @0_jin14 (instagram.com/0_jin14/p/DZpXw2BGM7R/)" >}}
+
+{{< figure src="images/photos/seoul-cruise-ig-boat-dusk-01.webp" alt="A white river cruise boat moored at dusk" caption="A white river cruise boat moored at dusk. Photo: Instagram @araho_cruise (instagram.com/araho_cruise/p/CvE6hnrhNgX/)" >}}
 
 > **🔥 Local tip:** For Ttukseom Hangang Park, use **Jayang Station** on **Line 7**, Exits 2 and 3, which connect straight into the park. Ttukseom Station on Line 2 is a different station, so check the line as well as the name before you ride. Based on recent listings/reviews, checked November 2026.
 

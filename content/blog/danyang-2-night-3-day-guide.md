@@ -158,6 +158,10 @@ Jando is the cliffside wooden walkway along the river, about 1.2 km and free. Th
 
 {{< collage "images/photos/danyang-jando-autumn-01.jpg|Danyang River Jando beside autumn leaves and blue water|Danyang County, via Telltrip" "images/photos/danyang-jando-night-01.jpg|Lights on around Danyang River Jando at night|Danyang County Culture & Tourism Instagram" >}}
 
+{{< figure src="images/photos/danyang-naver-rock-pavilion-01.webp" alt="A rock outcrop with a small pavilion above a calm lake, with its reflection in the water and mountains behind" caption="A rock outcrop with a small pavilion above a calm lake, with its reflection in the water and mountains behind. Photo: Naver blog bk-1981 (blog.naver.com/bk-1981/224489622554)" >}}
+
+{{< figure src="images/photos/danyang-naver-rocks-lake-01.webp" alt="Rock formations rising from a calm lake with mountains and a bridge in the distance" caption="Rock formations rising from a calm lake with mountains and a bridge in the distance. Photo: Naver blog gpalsxm (blog.naver.com/gpalsxm/224485310603)" >}}
+
 ## ⛰️ Day 2: How do you fit the cave, the skywalk, and the lights into one day, in order?
 
 **The order is everything.** Cave, skywalk, light tunnel: the tunnel opens when you arrive, and you beat the skywalk ticket cutoff.

@@ -47,7 +47,7 @@ stops:
 
 자꾸 손이 가서 이름 붙은 마약김밥을 곁들이고, 제대로 배가 고프다면 칼국수까지 드세요. 그러면 훌륭한 아침 한 상이 돼요.
 
-{{< figure src="images/photos/seoul-33.webp" alt="돼지고기가 들어간 빈대떡 한 장이 담긴 흰 접시" caption="돼지고기가 들어간 빈대떡 한 장이 담긴 흰 접시예요. 사진: chomjong, CC BY 2.0" >}}
+{{< figure src="images/photos/seoul-gwangjang-spread-01.webp" alt="밥, 찌개, 반찬이 담긴 금속 쟁반을 위에서 본 모습" caption="밥, 찌개, 반찬이 담긴 금속 쟁반을 위에서 본 모습이에요. 사진: 인스타그램 @muk._.jadu (instagram.com/p/DNSadVOMfhe/)" >}}
 
 현금을 챙기세요. 카드 결제가 되는 가게가 늘고 있지만, 오래된 시장에서는 아직 현금만 받는 곳도 있어요.
 
@@ -67,7 +67,7 @@ stops:
 
 누군가의 평생 일이 담긴 자리예요. 점심을 사는 것 이상으로, 잠시 다른 사람의 삶 가까이에 서 보는 경험이에요.
 
-{{< figure src="images/photos/seoul-41.webp" alt="광장시장에서 철판에 빈대떡을 부치는 상인들" caption="광장시장에서 철판에 빈대떡을 부치는 상인들이에요. 사진: Pfc. Bo Park, US Army, Public domain" >}}
+{{< figure src="images/photos/seoul-gwangjang-vendor-01.webp" alt="얼굴을 가린 채 시장 조리대에서 면 반죽을 써는 앞치마 차림의 상인" caption="얼굴을 가린 채 시장 조리대에서 면 반죽을 써는 앞치마 차림의 상인이에요. 사진: 인스타그램 @ydmom_ (instagram.com/p/DgThZmmElmf/)" >}}
 
 회를 좋아한다면 **노량진수산시장**은 별도의 오전 일정으로 가 볼 만해요. 그곳에서는 낙지도 눈길을 끌어요.
 
@@ -95,7 +95,7 @@ stops:
 
 {{< sticker kind="yum" >}}
 
-{{< figure src="images/photos/seoul-21.webp" alt="가까이서 본 김밥" caption="가까이서 본 김밥이에요. 사진: CC BY-SA 4.0, 촬영자 미상" >}}
+{{< figure src="images/photos/seoul-gwangjang-tteokbokki-01.webp" alt="시장 노점에서 김이 나는 팬에 담긴 빨간 떡볶이를 젓는 모습" caption="시장 노점에서 김이 나는 팬에 담긴 빨간 떡볶이를 젓는 모습이에요. 사진: 인스타그램 @masisdda (instagram.com/p/Cm3swV_ych8/)" >}}
 
 ## 🚶 시장 다음에는 어디로 갈까요?
 

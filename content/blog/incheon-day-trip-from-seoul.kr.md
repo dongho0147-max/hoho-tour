@@ -84,6 +84,10 @@ stops:
 
 {{< figure src="images/photos/incheon-p13-01.webp" alt="붉은 등이 걸린 중국식 패루가 있는 거리" caption="붉은 등이 걸린 중국식 패루가 있는 거리예요. 사진: Pexels" >}}
 
+{{< figure src="images/photos/incheon-ig-chinatown-street-01.webp" alt="옅은 하늘 아래 붉은 중국식 문과 가게가 늘어선 거리" caption="옅은 하늘 아래 붉은 중국식 문과 가게가 늘어선 거리이에요. 사진: 인스타그램 @tophj53 (instagram.com/tophj53/p/DdMBS-oH3he/)" >}}
+
+{{< figure src="images/photos/incheon-ig-lit-street-01.webp" alt="해 질 녘 따뜻한 전구가 걸린 거리" caption="해 질 녘 따뜻한 전구가 걸린 거리이에요. 사진: 인스타그램 @lpics_31 (instagram.com/lpics_31/p/CmJQ3umPGMA/)" >}}
+
 ## 🌊 항구 위 공원의 전망은 어떨까요?
 
 **차이나타운에서 옛 항구 위 언덕에 있는 자유공원으로 걸어 올라가세요.** 오르막이지만 그만큼 인천 최고의 전망을 보여 줘요. 아래로 항구와 크레인, 바다가 보여요.
@@ -109,6 +113,12 @@ stops:
 거리와 이동 방법은 지도 앱에서 확인하세요. 여름에는 활기차고, 11월 말과 12월에 서해에서 바람이 불어오면 텅 비고 추워요. 전혀 다른 방식으로 아름다워요.
 
 {{< figure src="images/photos/seoul-29.webp" alt="월미도 바다 위 고가 선로를 달리는 파란색과 주황색 모노레일 월미 바다열차" caption="월미도 바다 위 고가 선로를 달리는 파란색과 주황색 모노레일 월미 바다열차예요. 사진: Trainholic, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/incheon-ig-wolmido-wheel-sunset-01.webp" alt="주황빛 노을 하늘 앞의 대관람차" caption="주황빛 노을 하늘 앞의 대관람차이에요. 사진: 인스타그램 @sseo_sajin (instagram.com/sseo_sajin/p/CojouXBP82I/)" >}}
+
+{{< figure src="images/photos/incheon-ig-wolmido-wheel-train-01.webp" alt="바다 옆 분홍 대관람차와 고가 선로의 작은 열차" caption="바다 옆 분홍 대관람차와 고가 선로의 작은 열차이에요. 사진: 인스타그램 @abtravel0108 (instagram.com/abtravel0108/p/DdFtjl9B7QZ/)" >}}
+
+{{< figure src="images/photos/incheon-ig-wolmido-wheel-leaves-01.webp" alt="초록 잎 사이로 보이는 대관람차" caption="초록 잎 사이로 보이는 대관람차이에요. 사진: 인스타그램 @arap_show (instagram.com/arap_show/p/DKtmWaFv-lh/)" >}}
 
 월미 바다열차는 월미도를 도는 6.1km 구간을 약 42분에 달리는 모노레일이에요(인천시 관광 안내). 월미바다열차 공식 안내로 비수기인 11월부터 3월까지는 **10:00~18:00**에 운행해요. 18시까지 운영하는 날 월미바다역 기준 막차는 **17:10~17:15**에 출발해요.
 

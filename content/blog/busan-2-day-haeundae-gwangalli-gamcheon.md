@@ -61,11 +61,17 @@ If you want the capsule, the temple, and Gamcheon done for you in one day, the g
 
 {{< aff href="https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/?aid=145455" text="Book the Busan day tour with Sky Capsule and Gamcheon on Klook" >}}
 
+{{< figure src="images/photos/busan-naver-beach-towers-01.webp" alt="A sandy beach with footprints and city towers behind the bay" caption="A sandy beach with footprints and city towers behind the bay. Photo: Naver blog rkdms0946 (blog.naver.com/rkdms0946/224484355971)" >}}
+
 ## 🌉 Day 1 evening: Gwangalli Beach and the bridge
 
 Take the subway or a short taxi to **Gwangalli Beach** for the evening. The beach curves around the bay, and the **Gwangan Bridge** lights up over the water after dark. Walk the beachfront, pick a cafe with a second-floor window, and stay for the light show. The bridge puts on a light display on weekend evenings, and the beachfront is at its best then.
 
 {{< figure src="images/photos/busan-07.webp" alt="Gwangalli Beach and Gwangan Bridge in daylight" caption="Gwangalli Beach and Gwangan Bridge in daylight. Photo: Masterhatch, CC BY" >}}
+
+{{< figure src="images/photos/busan-naver-bridge-aerial-01.webp" alt="A long suspension bridge over deep blue water with a city skyline" caption="A long suspension bridge over deep blue water with a city skyline. Photo: Naver blog loveyou688 (blog.naver.com/loveyou688/224456855876)" >}}
+
+{{< figure src="images/photos/busan-naver-beach-dusk-01.webp" alt="A sandy beach at dusk with a lit bridge in the distance" caption="A sandy beach at dusk with a lit bridge in the distance. Photo: Naver blog kkking121 (blog.naver.com/kkking121/224487832394)" >}}
 
 > **🔥 Local tip:** If day 1 is a Saturday, stay for {{< mk "the free M Drone Light Show" >}}: about 1,100 drones draw pictures over the water for 12 minutes, twice a night, at 19:00 and 21:00 from October to February (20:00 and 22:00 from March to September). No ticket needed. Rain or strong wind can cancel it, so check the official notice on the day. Based on recent listings/reviews, checked November 2026.
 
@@ -83,11 +89,19 @@ Wear proper shoes. The alleys are steep, the steps are uneven, and the loop up t
 
 {{< figure src="images/photos/busan-gamcheon-street-01.webp" alt="Shops, a postcard sign and colorful buildings along a Gamcheon Culture Village street" caption="Shops, a postcard sign and colorful buildings along a Gamcheon Culture Village street. Photo: xiquinhosilva, Wikimedia Commons, CC BY 4.0" >}}
 
+{{< figure src="images/photos/busan-naver-gamcheon-view-01.webp" alt="Colorful hillside houses under a blue sky" caption="Colorful hillside houses under a blue sky. Photo: Naver blog dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
+
+{{< figure src="images/photos/busan-naver-blue-house-01.webp" alt="A bright blue house beside a stone staircase" caption="A bright blue house beside a stone staircase. Photo: Naver blog dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
+
+{{< figure src="images/photos/busan-naver-gamcheon-sign-01.webp" alt="A heart-shaped letter sign in front of a colorful hillside town" caption="A heart-shaped letter sign in front of a colorful hillside town. Photo: Naver blog dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
+
 ## 🍜 Day 2 lunch: Jagalchi Market and milmyeon
 
 From Gamcheon, take the bus or subway to **Jagalchi Market**, the big seafood market by the harbor. The ground floor sells live seafood, and the upper floors have small restaurants that cook what you buy downstairs. If raw fish is not your thing, the market building has cooked options too, and the restaurants around the edge serve grilled fish sets for about 15,000 to {{< pr "25,000 KRW" >}} per person.
 
 {{< figure src="images/photos/busan-04.webp" alt="Jagalchi Market in Busan" caption="Jagalchi Market in Busan. Photo: Bernard Gagnon, CC0" >}}
+
+{{< figure src="images/photos/busan-naver-fish-market-01.webp" alt="Fresh squid, fish and shellfish on ice in a market hall" caption="Fresh squid, fish and shellfish on ice in a market hall. Photo: Naver blog rkdms0946 (blog.naver.com/rkdms0946/224484355971)" >}}
 
 For something lighter, try milmyeon, the Busan wheat noodle in clear broth. It is the local answer to cold noodles, and a bowl runs about 8,000 to {{< pr "11,000 KRW" >}}, based on recent listings. Eat it at a market stall or a small shop near Jagalchi, with the egg, cucumber, and red paste on top.
 

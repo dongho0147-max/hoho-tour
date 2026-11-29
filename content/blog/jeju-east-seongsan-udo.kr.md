@@ -42,6 +42,8 @@ stops:
 
 {{< figure src="images/photos/jeju-east-06.webp" alt="성산일출봉의 응회구" caption="성산일출봉의 응회구예요. 사진: Republic of Korea from Seoul, Republic of Korea, CC BY-SA 2.0" >}}
 
+{{< figure src="images/photos/jeju-naver-seongsan-coast-01.webp" alt="성산일출봉과 바다, 풀밭 위의 작은 흰 등대예요" caption="성산일출봉과 바다, 풀밭 위의 작은 흰 등대예요. 사진: 네이버 블로그 miya__225 (blog.naver.com/miya__225/224483365707)" >}}
+
 ## 🌋 성산일출봉에서, 일찍 시작하세요
 
 **성산일출봉은 제주 동쪽 끝에 있는 높이 180m의 응회구예요.** 늦은 오전이면 계단이 붐비기 때문에 첫 번째로 가요.
@@ -97,6 +99,8 @@ stops:
 {{< sticker kind="photo-spot" >}}
 
 {{< figure src="images/photos/jeju-east-03.webp" alt="성산 동쪽의 절벽 해안 섭지코지" caption="성산 동쪽의 절벽 해안 섭지코지예요. 사진: Engin Cukuroglu, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/jeju-naver-seongsan-cone-01.webp" alt="흐린 하늘 아래 성산일출봉과 앞쪽 잔디밭이에요" caption="흐린 하늘 아래 성산일출봉과 앞쪽 잔디밭이에요. 사진: 네이버 블로그 mmmbap (blog.naver.com/mmmbap/224488600642)" >}}
 
 마지막은 성산일출봉이 보이는 **광치기해변**이에요. 성산일출봉에서 섭지코지로 가는 길목에 있고, 제주올레 1코스의 마지막이자 2코스가 시작되는 곳이에요. 용암이 굳어 만들어진 지형이라 썰물 때는 바닷물에 가려 있던 모습이 드러나요.
 

@@ -70,6 +70,8 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 {{< figure src="images/photos/suwon-paldalmun-01.webp" alt="수원화성의 남문 팔달문" caption="수원화성의 남문 팔달문이에요. 사진: Piotrus, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/suwon-ig-ginkgo-01.webp" alt="Yellow ginkgo tree beside the Hwaseong Fortress wall" caption="화성 성벽 옆 노란 은행나무이에요. 사진: 인스타그램 @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/DfbNB9oGXpt)" >}}
+
 **전체 길이는 약 5.7km예요.** 한 구간만 걷는다면 북문인 장안문에서 동쪽 성벽의 방화수류정까지를 추천해요.
 
 {{< collage "images/photos/suwon-banghwasuryujeong-01.webp|동북쪽 성벽 모서리의 방화수류정, 걷다가 쉬어 가기 좋아요|Photo: Fckmarcsaar, CC BY-SA 4.0" "images/photos/suwon-changnyongmun-01.webp|노을빛이 드는 창룡문과 성곽 길|Photo: Wundermacht, CC BY-SA 4.0" >}}
@@ -83,6 +85,8 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 {{< figure src="images/photos/suwon-paldalmun-night-01.webp" alt="밤에 불이 켜진 수원화성 팔달문과 성곽" caption="밤에 불이 켜진 수원화성 팔달문과 성곽이에요. 사진: oreum, CC BY-SA 3.0" >}}
 
 {{< figure src="images/photos/suwon-seosangdae-night-01.webp" alt="밤에 불이 켜진 수원화성 서장대" caption="밤에 불이 켜진 수원화성 서장대예요. 사진: Jpbarrass, Public domain" >}}
+
+{{< figure src="images/photos/suwon-ig-snow-pavilion-01.webp" alt="Snow-covered roofs and pavilion at Hwaseong Fortress" caption="눈 덮인 화성의 지붕과 정자이에요. 사진: 인스타그램 @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/Df_28JLE7t7)" >}}
 
 ## 🏯 화성행궁 안에는 무엇이 있나요?
 
@@ -99,6 +103,8 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 > **🔥 현지 팁:** 궁궐은 문화가 있는 날에 무료이고, 성곽 걷기는 매일 무료예요. 예산이 중요하다면 마지막 주 수요일을 고르세요. 다만 야간개장에는 문화가 있는 날 무료가 적용되지 않아요.
 
 {{< figure src="images/photos/suwon-haenggung-gate-01.webp" alt="수원 화성행궁의 석문, 한옥 지붕 아래 열린 문" caption="수원 화성행궁의 석문, 한옥 지붕 아래 열린 문이에요. 사진: G41rn8, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/suwon-ig-autumn-roofs-01.webp" alt="Autumn hill and tiled roofs at Hwaseong Fortress, Suwon" caption="수원 화성의 가을 산과 기와지붕이에요. 사진: 인스타그램 @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/DfovS2hGbyX)" >}}
 
 ## 🚋 화성어차를 탈까요?
 

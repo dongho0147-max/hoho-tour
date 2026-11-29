@@ -160,6 +160,10 @@ stops:
 
 {{< collage "images/photos/danyang-jando-autumn-01.jpg|단풍과 푸른 강물 옆으로 이어지는 단양강 잔도|사진: 단양군, 여행을 말하다" "images/photos/danyang-jando-night-01.jpg|밤에 불이 켜진 단양강 잔도 주변|사진: 단양군 문화관광 인스타그램" >}}
 
+{{< figure src="images/photos/danyang-naver-rock-pavilion-01.webp" alt="잔잔한 호수 위 작은 정자가 올라앉은 바위와 물에 비친 모습, 뒤로 산" caption="잔잔한 호수 위 작은 정자가 올라앉은 바위와 물에 비친 모습, 뒤로 산이에요. 사진: 네이버 블로그 bk-1981 (blog.naver.com/bk-1981/224489622554)" >}}
+
+{{< figure src="images/photos/danyang-naver-rocks-lake-01.webp" alt="잔잔한 호수에 솟은 바위들과 멀리 보이는 산과 다리" caption="잔잔한 호수에 솟은 바위들과 멀리 보이는 산과 다리이에요. 사진: 네이버 블로그 gpalsxm (blog.naver.com/gpalsxm/224485310603)" >}}
+
 ## ⛰️ 2일 차: 동굴, 스카이워크, 빛터널을 순서대로 다 볼 수 있을까요?
 
 **순서가 전부예요.** 동굴 → 스카이워크 → 빛터널로 가면 빛터널이 열 시간에 맞고, 스카이워크 발권 마감도 지나지 않아요.

@@ -37,7 +37,7 @@ This guide is written from research, not from a single visit. Routes, times, and
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/photos/seoul-cafe-03.webp" alt="Storefronts on a street in Seongsu-dong" caption="Storefronts on a street in Seongsu-dong. Photo: CartoonChess, CC BY-SA 4.0" >}}
+{{< figure src="images/photos/seoul-seongsu-ig-xmas-front-01.webp" alt="A dark-wood cafe front with a lit Christmas tree in the window" caption="A dark-wood cafe front with a lit Christmas tree in the window. Photo: Instagram @editor_dongwon (instagram.com/editor_dongwon/p/DR4ZHpukiSq/)" >}}
 
 ## ☕ Where do you start, and why Seongsu first?
 
@@ -47,7 +47,7 @@ The area around **Seongsu Station** and Seoul Forest is the walk. The streets ar
 
 > **🔥 Local tip:** Cafe Onion, the converted-factory bakery that put Seongsu on the map, is calmest on weekday mornings before 09:00, when the bread is fresh and there is no wait. On weekend afternoons the line can run 30 minutes to an hour, and the rooftop fills first. At the ordering kiosk, pick dine-in (매장) if you want to sit inside: takeout (포장) means a to-go cup and no indoor table, even if seats are free. Based on recent listings/reviews, checked November 2026.
 
-{{< figure src="images/photos/seoul-cafe-06.webp" alt="Street art on a wall in Seongsu-dong" caption="Street art on a wall in Seongsu-dong. Photo: CartoonChess, CC BY-SA 4.0" >}}
+{{< figure src="images/photos/seoul-seongsu-ig-arcade-01.webp" alt="A covered cafe arcade with a red carpet, hanging decorations and a colorful skylight" caption="A covered cafe arcade with a red carpet, hanging decorations and a colorful skylight. Photo: Instagram @editor_dongwon (instagram.com/editor_dongwon/p/DR4ZHpukiSq/)" >}}
 
 ## 🗺️ What is the difference between the three neighborhoods?
 
@@ -71,6 +71,8 @@ Take the subway to **Hongik University Station** and walk to Yeonnam-dong, the q
 
 {{< figure src="images/photos/seoul-cafe-04.webp" alt="Gyeongui Line Forest Park in Yeonnam-dong with trees and a path" caption="Gyeongui Line Forest Park in Yeonnam-dong with trees and a path. Photo: Korea Tourism Organization, Lee Bumsu, KOGL Type 1" >}}
 
+{{< figure src="images/photos/seoul-yeonnam-ig-xmas-tree-01.webp" alt="A red Christmas tree beside a sandy-colored building with a round wreath" caption="A red Christmas tree beside a sandy-colored building with a round wreath. Photo: Instagram @_love.collector_ (instagram.com/_love.collector_/p/DfPDyFQo3DX/)" >}}
+
 Order something iced if the weather is warm, because Yeonnam cafes do iced coffee well and the park benches are made for sitting with one. If you want a break from coffee, the bakeries here are strong, and a pastry with a park view is a legitimate afternoon plan. Most cafes in the area close between 21:00 and 22:00 based on recent listings, so the evening belongs to the next stop, not this one.
 
 > **🔥 Local tip:** The window seats with park views are fought over on weekends, and some cafes run a waitlist at weekend lunchtime. Go on a weekday morning instead, then walk straight into the park while the light is still soft. Based on recent listings/reviews, checked November 2026.
@@ -83,6 +85,10 @@ Order something iced if the weather is warm, because Yeonnam cafes do iced coffe
 
 Ikseon-dong is a maze of hanok lanes near Jongno 3-ga Station, and it is the best of the three after dark. The lanes are narrow, the roofs are tiled, and the cafes and restaurants sit inside renovated hanok houses with courtyards. In the daytime it is charming. In the evening, with the lights on and the lanes full, it is the most atmospheric cafe area in Seoul.
 
+{{< figure src="images/photos/seoul-ikseon-ig-lane-01.webp" alt="A hanok lane at dusk with lit lantern-style shop fronts and a few walkers far down the path" caption="A hanok lane at dusk with lit lantern-style shop fronts and a few walkers far down the path. Photo: Instagram @seoul.jp (instagram.com/p/BmSyVseHrfH/)" >}}
+
+{{< figure src="images/photos/seoul-ikseon-ig-mint-stairs-01.webp" alt="A white courtyard with a mint-green spiral staircase, small tables and a potted tree" caption="A white courtyard with a mint-green spiral staircase, small tables and a potted tree. Photo: Instagram @cosmos.nakwon (instagram.com/p/DQ-xOjKEwyt/)" >}}
+
 The trade-off is size. The rooms are small, the popular places have queues, and the lanes get crowded on weekend evenings. Go on a weekday if you can. If you go on a Saturday, arrive before 18:00 or accept the wait. Order a dessert set if the cafe has one, because Ikseon-dong cafes tend to do desserts better than the big warehouse cafes do. A dessert and a drink usually runs {{< pr "12,000-18,000 KRW" >}} per person based on recent listings.
 
 > **🔥 Local tip:** Weekday mornings between 10:00 and 11:30 are the calmest window in Ikseon-dong, with the shortest queues at the popular bakeries. On weekends, waits of 30 to 60 minutes at the headline spots are normal, and the lanes get shoulder-to-shoulder from 13:00 to 17:00. Two house rules help: almost every cafe enforces one drink per person, even if you order a dessert to share, and the popular spots run a CatchTable waitlist where visitors without a Korean phone number can register by email or ask the door staff for a paper ticket. Based on recent listings/reviews, checked November 2026.
@@ -93,7 +99,7 @@ The trade-off is size. The rooms are small, the popular places have queues, and 
 
 You do not need a fixed order, but it helps to have a plan. In Seongsu, order a flat white or a hand-drip coffee and a pastry, and judge the cafe on the coffee alone. In Yeonnam, order an iced americano and sit outside, and judge the cafe on the park view. In Ikseon-dong, order a dessert set and a tea or a latte, and judge the cafe on the room itself. Three stops, three different tests, and you will know which neighborhood is yours by the end of the day.
 
-{{< figure src="images/photos/seoul-cafe-07.webp" alt="A glass of latte with latte art and a pastry on a plate at a cafe table" caption="A glass of latte with latte art and a pastry on a plate at a cafe table. Photo: Jonatan Svensson Glad, CC BY-SA 4.0" >}}
+{{< figure src="images/photos/seoul-seongsu-ig-snowman-tart-01.webp" alt="Snowman-shaped cream pastries on a cafe table with candles" caption="Snowman-shaped cream pastries on a cafe table with candles. Photo: Instagram @cheonsang_seongsu (instagram.com/cheonsang_seongsu/p/DgAYLINEkcj/)" >}}
 
 {{< sticker kind="yum" >}}
 

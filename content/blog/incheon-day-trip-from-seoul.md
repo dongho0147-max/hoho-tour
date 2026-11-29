@@ -68,6 +68,10 @@ A bowl usually runs about 7,000 to {{< pr "12,000 KRW" >}}, and the difference b
 
 {{< figure src="images/photos/incheon-01.webp" alt="Jajangmyeon, black bean noodles in a bowl" caption="Jajangmyeon, black bean noodles in a bowl. Photo: Stegano, CC BY-SA 3.0" >}}
 
+{{< figure src="images/photos/incheon-ig-chinatown-street-01.webp" alt="A street with red Chinese-style gates and shopfronts under a pale sky" caption="A street with red Chinese-style gates and shopfronts under a pale sky. Photo: Instagram @tophj53 (instagram.com/tophj53/p/DdMBS-oH3he/)" >}}
+
+{{< figure src="images/photos/incheon-ig-lit-street-01.webp" alt="A street strung with warm lights at dusk" caption="A street strung with warm lights at dusk. Photo: Instagram @lpics_31 (instagram.com/lpics_31/p/CmJQ3umPGMA/)" >}}
+
 There is no single restaurant to send you to, and that is deliberate. The famous old restaurants are worth trying, and the queues outside them on weekends are real, but the side streets are full of good kitchens. The rule that has never failed, based on recent reviews, is to eat where the older locals are eating. Point at the pictures on the wall if there is no English menu. Smile. It works every time.
 
 > **🔥 Local tip:** Eat before 11:00 or after the lunch rush: the famous jajangmyeon shops queue from late morning on weekends. Before lunch, stop at the Jjajangmyeon Museum in the old Gonghwachun building: {{< pr "1,000 KRW" >}}, Tuesday to Sunday 09:00 to 18:00, last entry 17:30. Based on recent listings/reviews, checked November 2026.
@@ -97,6 +101,12 @@ A guided walk helps here if you want the port history without reading plaques al
 If you still have energy after the village, go down to the water. The old port area around **Wolmi Island** is a short bus or taxi ride from Chinatown, and it is where Incheon feels most like a seaside city: a promenade, a few seafood restaurants, the smell of salt, and the slow turning of the harbor. In summer it is lively, almost crowded. In late November and December, when the wind comes off the Yellow Sea, it is empty and cold and beautiful in a completely different way.
 
 {{< figure src="images/photos/seoul-29.webp" alt="Wolmi Sea Train, blue and orange monorail car, on the elevated track over the sea at Wolmido" caption="Wolmi Sea Train, blue and orange monorail car, on the elevated track over the sea at Wolmido. Photo: Trainholic, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/incheon-ig-wolmido-wheel-sunset-01.webp" alt="A ferris wheel against an orange sunset sky" caption="A ferris wheel against an orange sunset sky. Photo: Instagram @sseo_sajin (instagram.com/sseo_sajin/p/CojouXBP82I/)" >}}
+
+{{< figure src="images/photos/incheon-ig-wolmido-wheel-train-01.webp" alt="A pink ferris wheel and a small train on a raised track by the sea" caption="A pink ferris wheel and a small train on a raised track by the sea. Photo: Instagram @abtravel0108 (instagram.com/abtravel0108/p/DdFtjl9B7QZ/)" >}}
+
+{{< figure src="images/photos/incheon-ig-wolmido-wheel-leaves-01.webp" alt="A ferris wheel framed by green leaves" caption="A ferris wheel framed by green leaves. Photo: Instagram @arap_show (instagram.com/arap_show/p/DKtmWaFv-lh/)" >}}
 
 The Wolmi Sea Train loops the island on an elevated track, about 6 km, and it is the easiest way to see the waterfront without walking the whole promenade. Recent listings put it at about {{< pr "11,000 KRW" >}} on weekdays and {{< pr "14,000 KRW" >}} on weekends, running roughly 10:00 to 18:00 and closed on Mondays (checked November 2026).
 

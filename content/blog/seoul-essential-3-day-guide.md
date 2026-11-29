@@ -1,6 +1,6 @@
 ---
 title: "Seoul Essential 3-Day Guide for First-Time Visitors"
-description: "A realistic Seoul 3-day itinerary for first-time visitors: Gyeongbokgung and Bukchon on day 1, Hongdae and the Han River on day 2, Myeongdong food on day 3, plus airport, subway, and money tips from a Seoul local."
+description: "A realistic Seoul 3-day itinerary for first-time visitors: Gyeongbokgung and Bukchon on day 1, Hongdae and Yeouido on the Han River on day 2, Gwangjang, Dongdaemun, Myeongdong and N Seoul Tower on day 3, plus airport, subway, and money tips from a Seoul local."
 date: 2026-11-12
 image: "images/photos/seoul-gyeonghoeru-01.webp"
 image_alt: "Gyeonghoeru Pavilion on its pond at Gyeongbokgung under a blue sky"
@@ -29,16 +29,13 @@ stops:
     lat: 37.5503552
     lng: 126.9254349
     note: "Day 2 morning: cafes and shops"
-  - name: "Banpo Hangang Park"
-    name_ko: "반포 한강공원"
-    lat: 37.508873
-    lng: 126.9939435
+  - name: "Yeouido Hangang Park"
+    short: "Yeouido"
+    short_ko: "여의도"
+    name_ko: "여의도한강공원"
+    lat: 37.5256731
+    lng: 126.9360586
     note: "Day 2 afternoon: river bikes"
-  - name: "N Seoul Tower"
-    name_ko: "N서울타워"
-    lat: 37.5349513
-    lng: 126.9870892
-    note: "Day 2 sunset"
   - name: "Gwangjang Market"
     short: "Gwangjang"
     short_ko: "광장시장"
@@ -46,18 +43,23 @@ stops:
     lat: 37.5697826
     lng: 127.0006548
     note: "Day 3 breakfast"
-  - name: "Myeongdong"
-    name_ko: "명동"
-    lat: 37.5608977
-    lng: 126.9863762
-    note: "Day 3 food street"
   - name: "Dongdaemun Design Plaza"
     short: "DDP"
     short_ko: "DDP"
     name_ko: "동대문디자인플라자"
     lat: 37.5670686
     lng: 127.009899
-    note: "Day 3 evening: night market"
+    note: "Day 3 late morning: the curved plaza"
+  - name: "Myeongdong"
+    name_ko: "명동"
+    lat: 37.5608977
+    lng: 126.9863762
+    note: "Day 3 afternoon: food street"
+  - name: "N Seoul Tower"
+    name_ko: "N서울타워"
+    lat: 37.5349513
+    lng: 126.9870892
+    note: "Day 3 sunset"
 landmarks:
   - name: "Seoul Station"
     name_ko: "서울역"
@@ -83,6 +85,8 @@ How was this guide checked? Prices and hours come from recent listings and offic
 {{< figure src="images/photos/seoul-02.webp" alt="Geunjeongjeon throne hall at Gyeongbokgung" caption="Geunjeongjeon throne hall at Gyeongbokgung. Photo: Basile Morin, CC BY-SA 4.0" >}}
 
 {{< figure src="images/illust/3day-illust.webp" alt="Three-day Seoul itinerary at a glance, illustrated as day cards" caption="Three days covers the palace, the old streets, the food alleys and the river. Illustration: AI-generated" >}}
+
+> **Want one area at a time?** Seoul is big. We also wrote [northwest (Hongdae)](/blog/seoul-area-nw-hongdae/), [central (Jongno)](/blog/seoul-area-central-jongno/) and [southeast (Seongsu and Gangnam)](/blog/seoul-area-southeast-seongsu-gangnam/) guides, each with where to stay and eat.
 
 ## ✈️ Before you go: how do you get into the city?
 
@@ -123,7 +127,7 @@ Seoul's main royal palace was built in 1395. Come for the 10:00 or 14:00 Royal G
 
 Admission runs about {{< pr "3,000 KRW" >}} for adults. Wear a hanbok and {{< mk "entry is free" >}}. Rentals from shops near the palace run roughly {{< pr "15,000-30,000 KRW" >}} for a few hours, and your photos will look far better for it. Give the palace 2 hours. Do not rush the throne hall and the back gardens.
 
-The honest downside: the courtyard gets packed by 11, and the ceremony draws a crowd three deep. Come at 10 and you get the good light and the space. Subway: **Gyeongbokgung Station**, **Line 3**, Exit 5.
+The honest downside: the courtyard gets packed by 11, and the ceremony draws a crowd three deep. Come at 10 and you get the good light and the space. The palace is closed on Tuesdays, and in winter (November to February) it is open 09:00 to 17:00 with last entry at 16:00. If your trip includes a Tuesday, swap Day 1 and Day 2. Subway: **Gyeongbokgung Station**, **Line 3**, Exit 5.
 
 {{< aff href="https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="Book a hanbok rental near Gyeongbokgung on Klook" >}}
 
@@ -147,7 +151,7 @@ Insadong sits just south of Bukchon. It is the traditional craft and tea street,
 
 ### End the day at Cheonggyecheon Stream
 
-Walk the restored stream that runs through downtown. It is a 20-minute evening stroll, lit up at night, and free. It is the calmest place in central Seoul after a long day.
+Walk the restored stream that runs through downtown, starting at its west end, Cheonggye Plaza. It is a 20-minute evening stroll, lit up at night, and free. It is the calmest place in central Seoul after a long day.
 
 ## 🎨 Day 2: What does Seoul feel like outside the palace walls?
 
@@ -161,19 +165,11 @@ If Hongdae cafes are your thing, the [Seoul cafe crawl](/blog/seoul-cafes-seongs
 
 ### 🚲 Take the afternoon to the Han River
 
-Take the subway to **Yeouido Hangang Park** or **Banpo Hangang Park**. Rent a bike for about {{< hl "3,000 KRW" >}} per hour, or just walk the riverside path. In the evening, Banpo Bridge runs its rainbow fountain show. It runs from mid-March to October only, and the 2026 season ended on October 31, so skip it in winter.
+Take the subway to **Yeouido Hangang Park**. It is the nearest big river park to Hongdae, about 2.9 km in a straight line (Banpo is about 7.6 km and across the river, so we skip it on this plan). Rent a bike for about {{< hl "3,000 KRW" >}} per hour, or just walk the riverside path. Banpo Bridge runs a rainbow fountain show from mid-March to October only. The 2026 season ended on October 31, so skip it in winter.
 
 Buy instant noodles and a boiled egg at the park convenience store and eat them on the riverbank. It is a small ritual for Seoulites, and it costs less than {{< pr "5,000 KRW" >}}. The full night version, cruise and all, lives in the [Han River night guide](/blog/seoul-night-han-river-cruise-ramyeon/).
 
 {{< figure src="images/photos/seoul-04.webp" alt="Han River at night with rental bicycles and a lit bridge" caption="Han River at night with rental bicycles and a lit bridge. Photo: TurnOnTheNight, CC BY-SA 4.0" >}}
-
-### 🌇 Watch sunset from N Seoul Tower
-
-Take the cable car up from Myeongdong, or the bus from Itaewon. The observatory costs about {{< pr "29,000 KRW" >}} for adults at the counter, or around {{< pr "24,100 KRW" >}} booked ahead on Klook (checked November 2026). The outdoor terrace and the city view are free. Come at sunset and stay for the lights.
-
-One warning: the cable car line at sunset can eat 40 minutes. The bus from Itaewon is slower but you stay warm, and the plaza view is almost as good as the paid observatory. It costs nothing.
-
-{{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
 
 ## 🍜 Day 3: How much can you eat in one day?
 
@@ -187,6 +183,12 @@ Subway: Jongno 5-ga Station, **Line 1**, **Exit 8**.
 
 > **🔥 Local tip:** The market opens around 09:00 and the calm window is 10:00 to 11:00 on weekdays. Bindaetteok runs about {{< pr "5,000 KRW" >}} a piece and mayak gimbap about {{< pr "3,000 KRW" >}} a roll pack, based on recent visitor guides, checked November 2026. If a stool opens up, sit down first and order second: the stalls turn over fast and the line moves with you. Want the whole market as its own morning? The [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts right here.
 
+### Walk over to Dongdaemun Design Plaza
+
+Dongdaemun Design Plaza is the curved silver building, about 0.9 km from Gwangjang Market in a straight line. Walk there after breakfast and take your time on the outside curves. The shopping malls around it stay open late, so you can come back after dark.
+
+{{< figure src="images/photos/seoul-ddp-01.webp" alt="The curved facade of Dongdaemun Design Plaza in daylight" caption="The curved facade of Dongdaemun Design Plaza in daylight. Photo: Dwxn, CC BY-SA 4.0" >}}
+
 ### 🌶️ Graze your way through Myeongdong
 
 Myeongdong is a shopping district first and a food street second, but the street food is the point for most first-timers. Grilled lobster tails, egg bread, tteokbokki, and Korean fried chicken cups. Prices run {{< pr "3,000-10,000 KRW" >}} per item. Share, so you can try more.
@@ -199,23 +201,29 @@ After eating, shop. Skincare and cosmetics are the main draw, and most shops off
 
 {{< figure src="images/photos/seoul-06.webp" alt="Myeongdong street at night with neon signs, taxis, and a bus" caption="Myeongdong street at night with neon signs, taxis, and a bus. Photo: Tristan Surtel, CC BY-SA 4.0" >}}
 
-### Finish with Dongdaemun or a farewell dinner
+### 🌇 Watch sunset from N Seoul Tower
 
-Dongdaemun Design Plaza is the curved silver building worth seeing at night. The shopping malls around it stay open late. For a farewell dinner, Korean BBQ runs {{< pr "15,000-30,000 KRW" >}} per person. A fried chicken and beer night costs less and is just as local. If you want one last real experience, eat at a place with no English menu. Point, smile, and let the staff guide you.
+Take the cable car up from Myeongdong (the line is part of the walk: do your shopping and snacking first, then ride up). The cable car runs 10:00 to 23:00 daily, and weather can stop it. The observatory costs about {{< pr "29,000 KRW" >}} for adults at the counter, or around {{< pr "24,100 KRW" >}} booked ahead on Klook (checked November 2026). The outdoor terrace and the city view are free. Come at sunset and stay for the lights, then ride back down for dinner in Myeongdong.
+
+One warning: the cable car line at sunset can eat 40 minutes. The plaza view is almost as good as the paid observatory, and it costs nothing.
+
+{{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
+
+### End with a farewell dinner
+
+Back down from the tower, you are a short walk from Myeongdong's food street. For a farewell dinner, Korean BBQ runs {{< pr "15,000-30,000 KRW" >}} per person. A fried chicken and beer night costs less and is just as local. If you want one last real experience, eat at a place with no English menu. Point, smile, and let the staff guide you.
 
 The old-school version of that dinner, beef soup at dawn and barbecue at night, is mapped out in [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/).
 
 {{< sticker kind="yum" >}}
 {{< sticker kind="tired-rest" >}}
 
-{{< figure src="images/photos/seoul-ddp-01.webp" alt="The curved facade of Dongdaemun Design Plaza in daylight" caption="The curved facade of Dongdaemun Design Plaza in daylight. Photo: Dwxn, CC BY-SA 4.0" >}}
-
 ## 🗺️ Your 3 days at a glance
 
 | Day | Morning | Afternoon | Evening |
 |---|---|---|---|
 | Day 1 | Gyeongbokgung, 10:00 ceremony | Tongin Market lunch, Bukchon, Insadong | Cheonggyecheon Stream |
-| Day 2 | Hongdae cafes and shops | Han River bikes or walk | N Seoul Tower at sunset |
-| Day 3 | Gwangjang Market breakfast | Myeongdong food street and shopping | Dongdaemun or BBQ dinner |
+| Day 2 | Hongdae cafes and shops | Yeouido Han River bikes or walk | Riverside at dusk |
+| Day 3 | Gwangjang Market breakfast, Dongdaemun Design Plaza | Myeongdong food street and shopping | N Seoul Tower at sunset, then dinner |
 
 {{< aff href="https://www.klook.com/en-US/destination/c13-seoul/?aid=145455" text="Explore Seoul tours and tickets on Klook" >}}

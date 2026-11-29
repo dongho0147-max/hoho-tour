@@ -888,3 +888,312 @@ seoul-cafe-window-01: {width: 1200, height: 1600}
 gangneung-gyeongpo-beach-01: {width: 1280, height: 853}
 gangneung-gyeongpo-swing-01: {width: 1280, height: 853}
 gwangju-mudeungsan-01: {width: 1280, height: 960}
+seoul-hongdae-street-01:
+  width: 1280
+  height: 853
+seoul-yeontral-park-01:
+  width: 1280
+  height: 956
+seoul-gwanghwamun-01:
+  width: 1280
+  height: 720
+seoul-hyangwonjeong-01:
+  width: 1280
+  height: 761
+seoul-namsan-tower-01:
+  width: 1280
+  height: 1920
+seoul-gwangjang-pancakes-01:
+  width: 1280
+  height: 850
+seoul-lotte-tower-01:
+  width: 1280
+  height: 702
+seoul-lotte-skyline-night-01:
+  width: 1280
+  height: 2009
+seoul-seongsu-brick-cafe-01:
+  width: 900
+  height: 1026
+seoul-hangang-picnic-autumn-01:
+  width: 900
+  height: 900
+seoul-hangang-picnic-tent-01:
+  width: 900
+  height: 1200
+seoul-yeonnam-blue-cafe-01:
+  width: 966
+  height: 1439
+seoul-gwangjang-hotteok-01:
+  width: 966
+  height: 725
+seoul-gwangjang-banchan-01:
+  width: 900
+  height: 1125
+seoul-hanbok-back-view-01:
+  width: 1080
+  height: 1440
+seoul-namsan-pavilion-01:
+  width: 900
+  height: 674
+seoul-namsan-autumn-01:
+  width: 940
+  height: 627
+seoul-lotte-lake-blue-01:
+  width: 900
+  height: 675
+seoul-lotte-red-trees-01:
+  width: 966
+  height: 725
+seoul-lotte-sunset-01:
+  width: 966
+  height: 725
+seoul-hanbok-pond-backs-01:
+  width: 1080
+  height: 1349
+seoul-hanbok-gate-back-01:
+  width: 1280
+  height: 1600
+seoul-gwangjang-vendor-01:
+  width: 720
+  height: 960
+seoul-gwangjang-roof-01:
+  width: 1080
+  height: 810
+seoul-gwangjang-fabric-01:
+  width: 1080
+  height: 1440
+seoul-gwangjang-tteokbokki-01:
+  width: 720
+  height: 720
+seoul-gwangjang-spread-01:
+  width: 1080
+  height: 1078
+seoul-namsan-ig-autumn-01:
+  width: 1080
+  height: 1350
+seoul-namsan-ig-alley-01:
+  width: 1071
+  height: 1339
+seoul-namsan-ig-night-01:
+  width: 1080
+  height: 1350
+seoul-bukchon-snow-01:
+  width: 1080
+  height: 1440
+seoul-bukchon-golden-01:
+  width: 1080
+  height: 1280
+seoul-bukchon-rooftops-01:
+  width: 1080
+  height: 1280
+seoul-insadong-trees-01:
+  width: 1080
+  height: 1439
+seoul-insadong-brick-house-01:
+  width: 1080
+  height: 1439
+seoul-seongsu-ig-xmas-front-01:
+  width: 1284
+  height: 1600
+seoul-seongsu-ig-arcade-01:
+  width: 1284
+  height: 1600
+seoul-seongsu-ig-snowman-tart-01:
+  width: 1212
+  height: 1600
+seoul-forest-ig-autumn-01:
+  width: 1122
+  height: 1402
+seoul-hangang-ig-night-green-01:
+  width: 1200
+  height: 1600
+seoul-hangang-ig-night-purple-01:
+  width: 1200
+  height: 1600
+seoul-yeonnam-ig-xmas-tree-01:
+  width: 1280
+  height: 1600
+seoul-yeonnam-ig-coffee-01:
+  width: 1179
+  height: 1570
+seoul-lotte-ig-carousel-01:
+  width: 1280
+  height: 1600
+seoul-lotte-ig-xmas-market-01:
+  width: 1280
+  height: 1600
+seoul-lotte-ig-night-01:
+  width: 1280
+  height: 1600
+seoul-hangang-ig-fountain-night-01:
+  width: 1200
+  height: 1600
+seoul-hangang-ig-skyline-dusk-01:
+  width: 1279
+  height: 1600
+seoul-hangang-ig-sunset-bridges-01:
+  width: 1200
+  height: 1600
+seoul-ikseon-ig-lane-01:
+  width: 1080
+  height: 1080
+seoul-ikseon-ig-mint-stairs-01:
+  width: 1080
+  height: 1440
+seoul-palace-ig-ginkgo-01:
+  width: 640
+  height: 1136
+seoul-palace-ig-pond-01:
+  width: 640
+  height: 1136
+seoul-palace-ig-geunjeongjeon-dusk-01:
+  width: 1440
+  height: 1101
+seoul-winter-ig-festival-aerial-01:
+  width: 1080
+  height: 1350
+seoul-winter-ig-snow-pavilion-01:
+  width: 1080
+  height: 1350
+seoul-winter-ig-snow-avenue-01:
+  width: 720
+  height: 900
+danyang-naver-rock-pavilion-01:
+  width: 966
+  height: 725
+danyang-naver-rocks-lake-01:
+  width: 966
+  height: 725
+seoul-gwanghwamun-ig-gate-01:
+  width: 1280
+  height: 1600
+suwon-ig-autumn-roofs-01:
+  width: 1200
+  height: 1500
+suwon-ig-ginkgo-01:
+  width: 1200
+  height: 1499
+suwon-ig-snow-pavilion-01:
+  width: 1200
+  height: 1500
+seoul-bukchon-naver-lane-01:
+  width: 966
+  height: 660
+seoul-bukchon-naver-courtyard-01:
+  width: 966
+  height: 1449
+seoul-insadong-naver-teahouse-01:
+  width: 966
+  height: 1288
+seoul-insadong-naver-alley-01:
+  width: 900
+  height: 1200
+busan-naver-gamcheon-view-01:
+  width: 966
+  height: 725
+busan-naver-blue-house-01:
+  width: 966
+  height: 966
+busan-naver-gamcheon-sign-01:
+  width: 966
+  height: 967
+busan-naver-bridge-aerial-01:
+  width: 966
+  height: 543
+busan-naver-beach-dusk-01:
+  width: 966
+  height: 725
+busan-naver-beach-towers-01:
+  width: 966
+  height: 644
+busan-naver-fish-market-01:
+  width: 966
+  height: 644
+jeju-naver-seongsan-coast-01:
+  width: 928
+  height: 622
+jeju-naver-seongsan-cone-01:
+  width: 900
+  height: 900
+jeju-naver-oreum-path-01:
+  width: 885
+  height: 589
+jeju-naver-clear-beach-01:
+  width: 900
+  height: 900
+jeju-naver-turbine-coast-01:
+  width: 900
+  height: 606
+jeju-naver-lava-coast-01:
+  width: 900
+  height: 1200
+incheon-ig-wolmido-wheel-sunset-01:
+  width: 1080
+  height: 1350
+incheon-ig-wolmido-wheel-train-01:
+  width: 1080
+  height: 1350
+incheon-ig-wolmido-wheel-leaves-01:
+  width: 1080
+  height: 1440
+incheon-ig-chinatown-street-01:
+  width: 1080
+  height: 1441
+incheon-ig-lit-street-01:
+  width: 1080
+  height: 1080
+seoul-sky-ig-lotte-sunset-01:
+  width: 1080
+  height: 1350
+seoul-sky-ig-river-sunset-01:
+  width: 1080
+  height: 1440
+seoul-sky-ig-glass-view-01:
+  width: 1080
+  height: 1350
+seoul-jamsil-ig-sunset-01:
+  width: 1080
+  height: 1440
+seoul-cruise-ig-skyline-night-01:
+  width: 1400
+  height: 1050
+seoul-cruise-ig-boat-dusk-01:
+  width: 1073
+  height: 713
+seoul-ddp-naver-dusk-01:
+  width: 900
+  height: 675
+seoul-ddp-naver-xmas-projection-01:
+  width: 713
+  height: 518
+seoul-myeongdong-naver-red-bow-01:
+  width: 900
+  height: 506
+seoul-myeongdong-naver-polar-bear-01:
+  width: 900
+  height: 506
+seoul-myeongdong-naver-light-arch-01:
+  width: 900
+  height: 1200
+sokcho-naver-market-gate-01:
+  width: 900
+  height: 676
+sokcho-naver-snow-crab-01:
+  width: 966
+  height: 1448
+sokcho-naver-beach-swing-01:
+  width: 900
+  height: 676
+seoul-palace-naver-pavilion-bridge-01:
+  width: 900
+  height: 675
+seoul-palace-naver-red-maples-01:
+  width: 966
+  height: 725
+seoul-palace-naver-red-maple-hall-01:
+  width: 966
+  height: 725
+seoul-palace-naver-ginkgo-tall-01:
+  width: 966
+  height: 1449

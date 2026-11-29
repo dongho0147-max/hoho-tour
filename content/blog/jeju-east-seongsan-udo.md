@@ -42,6 +42,8 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 {{< figure src="images/photos/jeju-east-06.webp" alt="The tuff cone of Seongsan Ilchulbong" caption="The tuff cone of Seongsan Ilchulbong. Photo: Republic of Korea from Seoul, Republic of Korea, CC BY-SA 2.0" >}}
 
+{{< figure src="images/photos/jeju-naver-seongsan-coast-01.webp" alt="Seongsan Ilchulbong beside the sea with a small white lighthouse on the grass" caption="Seongsan Ilchulbong beside the sea with a small white lighthouse on the grass. Photo: Naver blog miya__225 (blog.naver.com/miya__225/224483365707)" >}}
+
 ## 🌋 Start at Seongsan Ilchulbong, early
 
 Seongsan Ilchulbong is a 180 m tuff cone on the eastern tip of Jeju, and it is the first stop because the stairs get crowded by late morning. The climb is about 30 to 40 minutes of stairs to a viewing deck above the crater, which is roughly 600 m wide and covered in silver grass. From the top you see [Udo](https://www.klook.com/en-US/activity/141274-jeju-udo-island-seongsan-ilchulbong-seopjikoji-day-tour/?aid=145455) Island, Seongsan village, and the sea in one sweep.
@@ -85,6 +87,8 @@ Come back on the ferry by mid-afternoon and walk or take a short taxi ride to Se
 {{< sticker kind="photo-spot" >}}
 
 {{< figure src="images/photos/jeju-east-03.webp" alt="Seopjikoji, the cliff coast east of Seongsan" caption="Seopjikoji, the cliff coast east of Seongsan. Photo: Engin Cukuroglu, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/jeju-naver-seongsan-cone-01.webp" alt="Seongsan Ilchulbong under a cloudy sky with a green lawn in front" caption="Seongsan Ilchulbong under a cloudy sky with a green lawn in front. Photo: Naver blog mmmbap (blog.naver.com/mmmbap/224488600642)" >}}
 
 Then end at **Gwangchigi Beach**, the black-sand beach that faces Seongsan Ilchulbong across the water. It is the classic photo of the east coast: dark sand in front, the cone behind. It is not a swimming beach for most of the year, so treat it as a viewpoint and a walk, not a place to lay out a towel.
 

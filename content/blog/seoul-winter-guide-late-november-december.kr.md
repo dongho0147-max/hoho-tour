@@ -54,7 +54,9 @@ stops:
 
 추위를 중심으로 짜고, 눈이 오면 선물로 여기세요. 눈이 오면 가장 먼저 궁궐에 가 보세요. 눈이 살짝 덮인 기와지붕과 돌담은 이 도시에서 가장 아름다운 풍경 중 하나예요.
 
-{{< collage "images/photos/seoul-40.webp|눈 온 뒤의 경복궁 향원정|사진: Korea.net / 한국문화홍보원 (Jeon Han), CC BY-SA 2.0" "images/photos/seoul-22.webp|낮의 창덕궁 인정전|맑은 날의 인정전이에요. 눈이 오면 궁궐 지붕이 겨울 최고의 풍경이에요. 사진: Koshyk, CC BY" >}}
+{{< figure src="images/photos/seoul-winter-ig-snow-pavilion-01.webp" alt="눈 덮인 연못가 정자와 눈이 쌓인 앞쪽 나뭇가지" caption="눈 덮인 연못가 정자와 눈이 쌓인 앞쪽 나뭇가지이에요. 사진: 인스타그램 @no_hpic (instagram.com/no_hpic/p/DC6f1eAT_8o/)" >}}
+
+{{< figure src="images/photos/seoul-winter-ig-snow-avenue-01.webp" alt="눈이 내리는 가로수길과 지나가는 차들" caption="눈이 내리는 가로수길과 지나가는 차들이에요. 사진: 인스타그램 @luna_pic20 (instagram.com/luna_pic20/p/DfjjOA9ExU7/)" >}}
 
 > **🔥 현지 팁:** {{< mk "서울윈터페스타는 2026년 12월 11일부터 2027년 1월 31일까지 열려요." >}} 청계천의 서울빛초롱축제는 같은 기간 매일 **18:00~23:00**, 광화문마켓은 12월 11일부터 1월 10일까지 열리고 일~목 **17:30~22:00**, 금·토 17:30~22:30이에요(서울관광재단). 행사는 시작 전에 공식 안내에서 한 번 더 확인하세요.
 
@@ -97,11 +99,25 @@ stops:
 
 일몰을 보러 가서 어둠이 내린 첫 한 시간까지 머문 뒤 저녁을 먹으러 내려가세요. 전망대 요금은 공식 안내로 성인(만 13세 이상) **{{< pr "29,000원" >}}**이에요. 야외 테라스와 광장은 따로 돈이 들지 않아요.
 
-{{< figure src="images/photos/seoul-16.webp" alt="낮에 아래 거리에서 본 N서울타워" caption="낮에 아래 거리에서 본 N서울타워예요. 사진: Devianagloria, CC BY-SA 4.0" >}}
+{{< figure src="images/photos/seoul-bukchon-snow-01.webp" alt="해 질 녘 눈 덮인 한옥 지붕 너머로 N서울타워와 도시 불빛이 보이는 언덕길" caption="해 질 녘 눈 덮인 한옥 지붕 너머로 N서울타워와 도시 불빛이 보이는 언덕길이에요. 사진: 인스타그램 @bewoom_ (instagram.com/p/DgIHimbGpnJ/)" >}}
 
 도심에도 겨울 즐거움이 있어요. 동대문디자인플라자(DDP)는 밤에 우주선처럼 보이고, 12월 17일부터 31일까지 서울라이트 DDP 겨울이라는 이름으로 외벽 미디어파사드와 크리스마스 연출이 열려요(서울시 펀서울). 저녁을 먹은 뒤 조명이 켜졌을 때 가서 30분쯤 바라보세요.
 
-{{< figure src="images/photos/seoul-23.webp" alt="흑백으로 본 밤의 동대문디자인플라자" caption="흑백으로 본 밤의 동대문디자인플라자예요. 사진: anokarina, CC BY-SA" >}}
+{{< figure src="images/photos/seoul-ddp-naver-dusk-01.webp" alt="저녁 파란 조명이 비치는 동대문디자인플라자의 곡선 외관" caption="저녁 파란 조명이 비치는 동대문디자인플라자의 곡선 외관이에요. 사진: 네이버 블로그 tmxk0729 (blog.naver.com/tmxk0729/224496660302)" >}}
+
+{{< figure src="images/photos/seoul-ddp-naver-xmas-projection-01.webp" alt="밤의 동대문디자인플라자 외벽에 비친 산타, 순록, 눈송이 크리스마스 영상" caption="밤의 동대문디자인플라자 외벽에 비친 산타, 순록, 눈송이 크리스마스 영상이에요. 사진: 네이버 블로그 siyoonpapa522 (blog.naver.com/siyoonpapa522/224496634189)" >}}
+
+{{< figure src="images/photos/seoul-lotte-ig-carousel-01.webp" alt="불 켜진 회전목마 뒤로 유리 고층 건물이 솟은 모습" caption="불 켜진 회전목마 뒤로 유리 고층 건물이 솟은 모습이에요. 사진: 인스타그램 @seira_78 (instagram.com/seira_78/p/DgHfKwqAS3I/)" >}}
+
+{{< figure src="images/photos/seoul-lotte-ig-xmas-market-01.webp" alt="크리스마스 마켓 입구와 큰 트리, 뒷모습의 사람들" caption="크리스마스 마켓 입구와 큰 트리, 뒷모습의 사람들이에요. 사진: 인스타그램 @seira_78 (instagram.com/seira_78/p/DgHfKwqAS3I/)" >}}
+
+{{< figure src="images/photos/seoul-winter-ig-festival-aerial-01.webp" alt="위에서 내려다본 밤의 축제 조명 광장, 뒤로 불 켜진 궁궐 문과 장식 트리" caption="위에서 내려다본 밤의 축제 조명 광장, 뒤로 불 켜진 궁궐 문과 장식 트리이에요. 사진: 인스타그램 @seoul_official (instagram.com/seoul_official/p/DgKOvyhk1dw/)" >}}
+
+{{< figure src="images/photos/seoul-myeongdong-naver-red-bow-01.webp" alt="밤에 큰 빨간 리본 조명을 두른 신세계백화점 명동" caption="밤에 큰 빨간 리본 조명을 두른 신세계백화점 명동이에요. 사진: 네이버 블로그 sua_0426 (blog.naver.com/sua_0426/224496636594)" >}}
+
+{{< figure src="images/photos/seoul-myeongdong-naver-polar-bear-01.webp" alt="밤의 신세계백화점 명동 건물 3D 북극곰 미디어 파사드" caption="밤의 신세계백화점 명동 건물 3D 북극곰 미디어 파사드이에요. 사진: 네이버 블로그 sua_0426 (blog.naver.com/sua_0426/224496636594)" >}}
+
+{{< figure src="images/photos/seoul-myeongdong-naver-light-arch-01.webp" alt="밤의 신세계백화점 명동 입구 크리스마스 조명 아치" caption="밤의 신세계백화점 명동 입구 크리스마스 조명 아치이에요. 사진: 네이버 블로그 sua_0426 (blog.naver.com/sua_0426/224496636594)" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="클룩에서 N서울타워 전망대 티켓 예약하기" >}}
 

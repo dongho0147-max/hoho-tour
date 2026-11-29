@@ -78,11 +78,17 @@ stops:
 
 {{< aff href="https://www.klook.com/ko/activity/74132-busan-oneday-tour-busan/?aid=145455" text="클룩에서 스카이캡슐·감천 일일 투어 예약하기" rel="sponsored noopener" >}}
 
+{{< figure src="images/photos/busan-naver-beach-towers-01.webp" alt="A sandy beach with footprints and city towers behind the bay" caption="발자국이 찍힌 모래사장과 만 너머 도시 건물이에요. 사진: 네이버 블로그 rkdms0946 (blog.naver.com/rkdms0946/224484355971)" >}}
+
 ## 🌉 첫째 날 저녁: 광안리 해변과 광안대교
 
 **지하철이나 짧은 택시로 광안리 해변에 가서 저녁을 보내세요.** 해변이 만을 따라 둥글게 이어지고, 해가 지면 **광안대교**가 물 위에서 불을 밝혀요. 해변을 걷다가 2층 창가 자리가 있는 카페를 골라 야경을 보며 쉬어 가세요.
 
 {{< figure src="images/photos/busan-07.webp" alt="낮의 광안리 해변과 광안대교" caption="낮의 광안리 해변과 광안대교예요. 사진: Masterhatch, CC BY" >}}
+
+{{< figure src="images/photos/busan-naver-bridge-aerial-01.webp" alt="A long suspension bridge over deep blue water with a city skyline" caption="짙푸른 바다 위 긴 현수교와 도시 스카이라인이에요. 사진: 네이버 블로그 loveyou688 (blog.naver.com/loveyou688/224456855876)" >}}
+
+{{< figure src="images/photos/busan-naver-beach-dusk-01.webp" alt="A sandy beach at dusk with a lit bridge in the distance" caption="해 질 녘 모래사장과 멀리 불 켜진 다리예요. 사진: 네이버 블로그 kkking121 (blog.naver.com/kkking121/224487832394)" >}}
 
 > **🔥 현지 팁:** 첫째 날이 토요일이라면 무료 광안리 M 드론 라이트 쇼까지 보고 가세요. 매주 토요일 저녁, 한 회에 12분 정도예요. 10월부터 2월까지는 19:00와 21:00에 열려요. 티켓은 필요 없어요. 날씨에 따라 취소될 수 있으니 당일 공식 공지를 확인하세요.
 
@@ -106,6 +112,12 @@ stops:
 
 {{< figure src="images/photos/busan-gamcheon-street-01.webp" alt="감천문화마을 거리의 가게와 엽서 간판, 알록달록한 건물들" caption="감천문화마을 거리의 가게와 엽서 간판, 알록달록한 건물들이에요. 사진: xiquinhosilva, Wikimedia Commons, CC BY 4.0" >}}
 
+{{< figure src="images/photos/busan-naver-gamcheon-view-01.webp" alt="Colorful hillside houses under a blue sky" caption="알록달록한 언덕 마을과 파란 하늘이에요. 사진: 네이버 블로그 dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
+
+{{< figure src="images/photos/busan-naver-blue-house-01.webp" alt="A bright blue house beside a stone staircase" caption="돌계단 옆 파란 집이에요. 사진: 네이버 블로그 dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
+
+{{< figure src="images/photos/busan-naver-gamcheon-sign-01.webp" alt="A heart-shaped letter sign in front of a colorful hillside town" caption="알록달록한 언덕 마을 앞의 하트 글자 조형물이에요. 사진: 네이버 블로그 dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
+
 ## 🍜 둘째 날 점심: 자갈치시장과 밀면
 
 **감천에서 버스나 지하철로 자갈치시장에 가세요.** 항구 옆의 큰 **수산시장**이에요. 1층에서는 활어를 팔고, 위층의 작은 식당들이 아래에서 산 재료를 요리해 줘요.
@@ -113,6 +125,8 @@ stops:
 **운영 시간은 05:00~22:00이고, 첫째·셋째 화요일은 쉬어요.** 회가 부담스럽다면 익힌 메뉴를 내는 식당도 있어요.
 
 {{< figure src="images/photos/busan-04.webp" alt="부산 자갈치시장" caption="부산 자갈치시장이에요. 사진: Bernard Gagnon, CC0" >}}
+
+{{< figure src="images/photos/busan-naver-fish-market-01.webp" alt="Fresh squid, fish and shellfish on ice in a market hall" caption="시장 안 얼음 위의 오징어, 생선, 조개예요. 사진: 네이버 블로그 rkdms0946 (blog.naver.com/rkdms0946/224484355971)" >}}
 
 좀 더 가볍게 먹고 싶다면 밀면을 드셔 보세요. 맑은 육수에 밀가루 면을 말아 내는 부산식 국수로, 부산식 냉면이라 할 만해요. 부산역 앞 초량밀면 같은 밀면집에서 달걀, 오이, 빨간 양념을 얹어 드세요.
 

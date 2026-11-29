@@ -78,6 +78,8 @@ Day 2 is the big one, and the bus makes it work if you start early. Take express
 
 {{< figure src="images/photos/jeju-04.webp" alt="Hamdeok Beach in Jocheon with clear water and white sand" caption="Hamdeok Beach in Jocheon with clear water and white sand. Photo: Hong Da Hyeon, CC0" >}}
 
+{{< figure src="images/photos/jeju-naver-clear-beach-01.webp" alt="A pale sandy beach with clear shallow water under a blue sky" caption="A pale sandy beach with clear shallow water under a blue sky. Photo: Naver blog jmoqo5 (blog.naver.com/jmoqo5/224409171180)" >}}
+
 From Hamdeok, stay on the eastbound trunk bus toward Seongsan. The ride takes another hour or so, and the bus stops at **Seongeup Folk Village** on the way. Get off there for an hour. The village is a small cluster of thatched stone houses, and it is {{< mk "free to walk" >}} through. It is also the best place on this route to see what a Jeju farmhouse actually looked like.
 
 End the day at Seongsan Ilchulbong, the tuff cone on the eastern tip. The stair climb to the top takes 30 to 40 minutes, and the crater view is worth it. From November to February it is open 06:00 to 18:00 and ticket sales stop at 17:00, and the site closes on the first Monday of each month, so check the day before. The last bus back to Jeju City leaves Seongsan in the early evening, so plan to be on it. If that timing feels tight, a private car with a driver covers the same east loop without the bus timetable.
@@ -97,6 +99,12 @@ Day 3 is a choice, and you should pick one. Option A is Hallasan, the mountain i
 Option B is an Olle Trail section, and it is the better pick if your legs are tired from day 2. The Olle trails are marked coastal walking routes, and the blue and orange ribbons are the markers you follow. Pick a flat section near Jeju City or Hamdeok, walk for 2 to 3 hours, and stop at a cafe when you feel like it. It is a walk, not a hike, and that is the appeal.
 
 {{< figure src="images/photos/jeju3-olle-coast-01.webp" alt="A coastal walking path of the Jeju Olle Trail beside the sea" caption="A coastal walking path of the Jeju Olle Trail beside the sea. Photo: Jeju Olle Foundation, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/jeju-naver-oreum-path-01.webp" alt="A paved path between pink fences leading toward green oreum hills" caption="A paved path between pink fences leading toward green oreum hills. Photo: Naver blog miya__225 (blog.naver.com/miya__225/224483365707)" >}}
+
+{{< figure src="images/photos/jeju-naver-turbine-coast-01.webp" alt="A turquoise lagoon, black lava rocks and a wind turbine on the Jeju coast" caption="A turquoise lagoon, black lava rocks and a wind turbine on the Jeju coast. Photo: Naver blog jmoqo5 (blog.naver.com/jmoqo5/224409171180)" >}}
+
+{{< figure src="images/photos/jeju-naver-lava-coast-01.webp" alt="Black lava rocks with green plants above a bright sea and a distant harbor" caption="Black lava rocks with green plants above a bright sea and a distant harbor. Photo: Naver blog pozitzno (blog.naver.com/pozitzno/224386918152)" >}}
 
 ## 🛏️ Where should you stay?
 

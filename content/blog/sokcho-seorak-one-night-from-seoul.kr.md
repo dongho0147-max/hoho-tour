@@ -126,11 +126,15 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-07.webp" alt="반찬과 함께 놓인 회 한 접시" caption="반찬과 함께 놓인 회 한 접시예요. 사진: littlepepper, CC0" >}}
 
+{{< figure src="images/photos/sokcho-naver-snow-crab-01.webp" alt="쟁반에 담긴 선명한 주황빛 찐 대게 다리" caption="쟁반에 담긴 선명한 주황빛 찐 대게 다리이에요. 사진: 네이버 블로그 pazluz (blog.naver.com/pazluz/224370141650)" >}}
+
 > **🔥 현지 팁:** 닭강정은 앉아서 먹는 음식이라기보다 들고 가는 음식이에요. 오후에 사서 호텔에서 드세요. 인기 가게는 주말에 줄이 길 수 있어요.
 
 {{< sticker kind="yum" >}}
 
 {{< figure src="images/photos/sokcho-05.webp" alt="배와 항구 건물이 있는 속초 대포항" caption="배와 항구 건물이 있는 속초 대포항이에요. 사진: Bernard Gagnon, CC0" >}}
+
+{{< figure src="images/photos/sokcho-naver-market-gate-01.webp" alt="수산시장과 종합시장을 가리키는 표지판이 달린 시장 입구 아치" caption="수산시장과 종합시장을 가리키는 표지판이 달린 시장 입구 아치이에요. 사진: 네이버 블로그 pazluz (blog.naver.com/pazluz/224370141650)" >}}
 
 ## 🏖️ 아바이마을과 해변은 언제 가면 좋을까?
 
@@ -143,6 +147,8 @@ landmarks:
 기상에 따라 바뀔 수 있어요. 편도 요금은 대인 **{{< pr "500원" >}}**, 초등학생 **{{< pr "300원" >}}**이에요(속시시설관리공단 안내).
 
 {{< figure src="images/photos/sokcho-04.webp" alt="모래사장과 바다가 펼쳐진 속초해수욕장" caption="모래사장과 바다가 펼쳐진 속초해수욕장이에요. 사진: Dr. Thomas Liptak, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/sokcho-naver-beach-swing-01.webp" alt="흐린 하늘 아래 모래사장 위 나무 그네 의자" caption="흐린 하늘 아래 모래사장 위 나무 그네 의자이에요. 사진: 네이버 블로그 daonyy22 (blog.naver.com/daonyy22/224437887087)" >}}
 
 ## 🚫 이런 경우라면 일정을 바꾸세요
 

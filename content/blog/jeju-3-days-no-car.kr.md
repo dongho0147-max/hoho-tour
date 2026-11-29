@@ -82,6 +82,8 @@ stops:
 
 {{< figure src="images/photos/jeju-04.webp" alt="맑은 물과 하얀 모래가 있는 조천의 함덕해수욕장" caption="맑은 물과 하얀 모래가 있는 조천의 함덕해수욕장이에요. 사진: Hong Da Hyeon, CC0" >}}
 
+{{< figure src="images/photos/jeju-naver-clear-beach-01.webp" alt="푸른 하늘 아래 옅은 모래와 맑고 얕은 바다예요" caption="푸른 하늘 아래 옅은 모래와 맑고 얕은 바다예요. 사진: 네이버 블로그 jmoqo5 (blog.naver.com/jmoqo5/224409171180)" >}}
+
 시간이 있다면 **성읍민속마을**에 들러 보세요. 초가지붕 돌집이 모여 있는 마을로, 상시 개방이고 {{< mk "입장은 무료예요" >}}. 지금도 사람이 사는 마을이라 조용히 걸어 주세요.
 
 해안 도로에서 안쪽으로 들어가 있어서, 버스 노선과 환승은 가기 전에 제주버스정보시스템에서 확인해야 해요. 일정이 빠듯하면 건너뛰어도 괜찮아요.
@@ -117,6 +119,12 @@ stops:
 {{< figure src="images/photos/jeju3-p13-02.webp" alt="난간 너머로 제주 시내와 바다를 내려다보는 두 사람의 뒷모습" caption="난간 너머로 제주 시내와 바다를 내려다보는 두 사람의 뒷모습이에요. 사진: Pexels" >}}
 
 {{< figure src="images/photos/jeju3-olle-coast-01.webp" alt="바다를 따라 이어진 제주 올레길 해안 산책로" caption="바다를 따라 이어진 제주 올레길 해안 산책로예요. 사진: 제주올레, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/jeju-naver-oreum-path-01.webp" alt="분홍 울타리 사이 포장길이 초록 오름으로 이어져요" caption="분홍 울타리 사이 포장길이 초록 오름으로 이어져요. 사진: 네이버 블로그 miya__225 (blog.naver.com/miya__225/224483365707)" >}}
+
+{{< figure src="images/photos/jeju-naver-turbine-coast-01.webp" alt="제주 해안의 청록빛 바다, 검은 현무암, 풍력발전기예요" caption="제주 해안의 청록빛 바다, 검은 현무암, 풍력발전기예요. 사진: 네이버 블로그 jmoqo5 (blog.naver.com/jmoqo5/224409171180)" >}}
+
+{{< figure src="images/photos/jeju-naver-lava-coast-01.webp" alt="초록 식물이 덮인 검은 현무암과 멀리 항구가 보이는 밝은 바다예요" caption="초록 식물이 덮인 검은 현무암과 멀리 항구가 보이는 밝은 바다예요. 사진: 네이버 블로그 pozitzno (blog.naver.com/pozitzno/224386918152)" >}}
 
 ## 🛏️ 어디에 묵을까요?
 

@@ -46,7 +46,9 @@ The other thing the numbers leave out is how dry the cold is. Seoul winter air i
 
 Snow is the question everyone asks, and the honest answer is that it snows, but not much, and not reliably. Seoul gets a handful of snowfalls each winter, usually light ones that melt within a day or two, and a big snowfall is an event the whole city talks about. Do not plan your trip around snow. Plan it around the cold, and treat snow as a gift if it comes. When it does come, the palaces are the first place you should go, because the tiled roofs and the stone walls under a dusting of snow are the most beautiful thing in this city, and the crowds are nowhere to be seen.
 
-{{< collage "images/photos/seoul-40.webp|Hyangwonjeong Pavilion at Gyeongbokgung after a snowfall|Photo: Korea.net / Korean Culture and Information Service (Jeon Han), CC BY-SA 2.0" "images/photos/seoul-22.webp|Changdeokgung Injeongjeon Hall on a clear day|Injeongjeon Hall on a clear day. When snow comes, the palace roofs are the best sight in the city. Photo: Koshyk, CC BY" >}}
+{{< figure src="images/photos/seoul-winter-ig-snow-pavilion-01.webp" alt="A snow-covered pavilion on a pond with snow-laden branches in the foreground" caption="A snow-covered pavilion on a pond with snow-laden branches in the foreground. Photo: Instagram @no_hpic (instagram.com/no_hpic/p/DC6f1eAT_8o/)" >}}
+
+{{< figure src="images/photos/seoul-winter-ig-snow-avenue-01.webp" alt="A snowy tree-lined avenue with cars and falling snow" caption="A snowy tree-lined avenue with cars and falling snow. Photo: Instagram @luna_pic20 (instagram.com/luna_pic20/p/DfjjOA9ExU7/)" >}}
 
 > **🔥 Local tip:** The Seoul Winter Festival runs from 11 December 2026 to 31 January 2027, with the Seoul Lantern Festival along Cheonggyecheon from 18:00 to 23:00 and the **Gwanghwamun Market** from 11 December to 10 January, 17:30 to 22:00, until 22:30 on Friday and Saturday. Weekday evenings are calmer than Fridays, weekends, Christmas Eve, and New Year's Eve. Based on recent listings/reviews, checked November 2026.
 
@@ -83,11 +85,25 @@ If you want the observatory ticket sorted ahead, it is easy to book before you g
 
 {{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
 
-{{< figure src="images/photos/seoul-16.webp" alt="N Seoul Tower seen from a street below in daytime" caption="N Seoul Tower seen from a street below in daytime. Photo: Devianagloria, CC BY-SA 4.0" >}}
+{{< figure src="images/photos/seoul-bukchon-snow-01.webp" alt="Snow-covered hanok rooftops on a hillside street at dusk, with N Seoul Tower and city lights beyond" caption="Snow-covered hanok rooftops on a hillside street at dusk, with N Seoul Tower and city lights beyond. Photo: Instagram @bewoom_ (instagram.com/p/DgIHimbGpnJ/)" >}}
 
 Downtown has its own winter pleasures. Dongdaemun Design Plaza, the curved silver building in the east of the city, looks like a spaceship at night, and the plaza around it hosts a Christmas market and light displays in December. It is {{< mk "free to walk" >}} around, it is open late, and it is the kind of place that is better in the dark than in the day. Go after dinner, when the lights are on and the air is sharp, and give yourself half an hour of just looking.
 
-{{< figure src="images/photos/seoul-23.webp" alt="Dongdaemun Design Plaza at night, black and white" caption="Dongdaemun Design Plaza at night, black and white. Photo: anokarina, CC BY-SA" >}}
+{{< figure src="images/photos/seoul-ddp-naver-dusk-01.webp" alt="Dongdaemun Design Plaza curving above a walkway at dusk with blue accent lighting" caption="Dongdaemun Design Plaza curving above a walkway at dusk with blue accent lighting. Photo: Naver blog tmxk0729 (blog.naver.com/tmxk0729/224496660302)" >}}
+
+{{< figure src="images/photos/seoul-ddp-naver-xmas-projection-01.webp" alt="A Christmas projection with Santa, a reindeer and snowflakes on the Dongdaemun Design Plaza wall at night" caption="A Christmas projection with Santa, a reindeer and snowflakes on the Dongdaemun Design Plaza wall at night. Photo: Naver blog siyoonpapa522 (blog.naver.com/siyoonpapa522/224496634189)" >}}
+
+{{< figure src="images/photos/seoul-lotte-ig-carousel-01.webp" alt="A lit carousel with a glass skyscraper rising behind it" caption="A lit carousel with a glass skyscraper rising behind it. Photo: Instagram @seira_78 (instagram.com/seira_78/p/DgHfKwqAS3I/)" >}}
+
+{{< figure src="images/photos/seoul-lotte-ig-xmas-market-01.webp" alt="A Christmas market gate and a big decorated tree, with people seen from behind" caption="A Christmas market gate and a big decorated tree, with people seen from behind. Photo: Instagram @seira_78 (instagram.com/seira_78/p/DgHfKwqAS3I/)" >}}
+
+{{< figure src="images/photos/seoul-winter-ig-festival-aerial-01.webp" alt="A festival-lit city square at night seen from above, with a lit palace gate behind and a decorated tree below" caption="A festival-lit city square at night seen from above, with a lit palace gate behind and a decorated tree below. Photo: Instagram @seoul_official (instagram.com/seoul_official/p/DgKOvyhk1dw/)" >}}
+
+{{< figure src="images/photos/seoul-myeongdong-naver-red-bow-01.webp" alt="The Shinsegae Myeongdong building lit with a giant red bow at night" caption="The Shinsegae Myeongdong building lit with a giant red bow at night. Photo: Naver blog sua_0426 (blog.naver.com/sua_0426/224496636594)" >}}
+
+{{< figure src="images/photos/seoul-myeongdong-naver-polar-bear-01.webp" alt="A 3D polar bear media facade on the Shinsegae Myeongdong building at night" caption="A 3D polar bear media facade on the Shinsegae Myeongdong building at night. Photo: Naver blog sua_0426 (blog.naver.com/sua_0426/224496636594)" >}}
+
+{{< figure src="images/photos/seoul-myeongdong-naver-light-arch-01.webp" alt="A holiday light arch at the Shinsegae Myeongdong entrance at night" caption="A holiday light arch at the Shinsegae Myeongdong entrance at night. Photo: Naver blog sua_0426 (blog.naver.com/sua_0426/224496636594)" >}}
 
 ## 🔥 Where is the warmth? Use it as a strategy
 

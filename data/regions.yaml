@@ -32,7 +32,7 @@ regions:
     cities_ko: [부산]
     subthemes: [itineraries, food-restaurants, nightlife, day-trips]
     image: images/hubs/busan-mood.webp
-    card_image: images/cards/busan-card-haeundae.webp
+    card_image: images/cards/busan-card-v3.webp
     blurb: "Pork soup and milmyeon, Haeundae to Gwangalli, Gamcheon in a day or two."
     blurb_ko: "돼지국밥과 밀면, 해운대에서 광안리까지, 감천은 하루나 이틀."
   - slug: incheon
@@ -45,7 +45,7 @@ regions:
     cities_ko: [인천]
     subthemes: [day-trips]
     image: images/hubs/incheon-mood.webp
-    card_image: images/cards/incheon-card.webp
+    card_image: images/cards/incheon-card-v4.webp
     blurb: "Chinatown, the old port, and the sea, an hour from Seoul by subway."
     blurb_ko: "차이나타운, 옛 항구, 바다, 서울에서 지하철로 한 시간."
   - slug: jeju
@@ -71,7 +71,7 @@ regions:
     cities_ko: [경주]
     subthemes: [itineraries, nightlife, day-trips]
     image: images/hubs/gyeongju-mood.webp
-    card_image: images/cards/gyeongju-card.webp
+    card_image: images/cards/gyeongju-card-v3.webp
     blurb: "KTX in, tombs and temples by day, Wolji Pond lit up at night."
     blurb_ko: "KTX로 들어와 낮에는 고분과 사찰, 밤에는 불 밝힌 월지."
   - slug: gangwon
@@ -97,7 +97,7 @@ regions:
     cities_ko: [전주]
     subthemes: [itineraries, food-restaurants, cafes, nightlife, day-trips]
     image: images/hubs/jeonju-mood.webp
-    card_image: images/cards/jeonju-card.webp
+    card_image: images/cards/jeonju-card-v2.webp
     blurb: "Hanok village, bibimbap, and the night market."
     blurb_ko: "한옥마을, 비빔밥, 야시장."
   - slug: daegu
@@ -110,7 +110,7 @@ regions:
     cities_ko: [대구]
     subthemes: [itineraries, food-restaurants, day-trips]
     image: images/hubs/daegu-mood.webp
-    card_image: images/cards/daegu-card.webp
+    card_image: images/cards/daegu-card-v3.webp
     blurb: "KTX in, modern alleys and Seomun Market in a day."
     blurb_ko: "KTX로 들어와 하루에 근대골목과 서문시장."
   - slug: gwangju
@@ -124,7 +124,7 @@ regions:
     cities_ko: [광주]
     subthemes: [itineraries, food-restaurants, day-trips]
     image: images/hubs/gwangju-mood.webp
-    card_image: images/cards/gwangju-card.webp
+    card_image: images/cards/gwangju-card-v3.webp
     blurb: "KTX in, Songjeong Station, Yangnim's old houses, and Mudeungsan in a day."
     blurb_ko: "KTX로 들어와 하루에 송정역, 양림동 옛집, 무등산."
   - slug: gyeonggi-suwon
@@ -137,7 +137,7 @@ regions:
     cities_ko: [수원]
     subthemes: [itineraries, day-trips]
     image: images/hubs/gyeonggi-suwon-mood.webp
-    card_image: images/cards/suwon-card.webp
+    card_image: images/cards/suwon-card-v4.webp
     blurb: "Hwaseong Fortress, a day trip from Seoul."
     blurb_ko: "화성, 서울에서 당일 여행."
   - slug: daejeon
@@ -146,7 +146,7 @@ regions:
     status: active
     center: { lat: 36.3314, lng: 127.4334 }
     path_id: daejeon
-    extra_path_ids: [chungcheongbuk, chungcheongnam, sejong]
+    extra_path_ids: [chungcheongnam, sejong]
     cities: [Daejeon]
     cities_ko: [대전]
     subthemes: [food-restaurants, day-trips, cafes]
@@ -154,6 +154,19 @@ regions:
     card_image: images/cards/daejeon-card.webp
     blurb: "Seongsimdang bread run, Soje-dong cafes, and the Expo Bridge at night."
     blurb_ko: "성심당 빵 순례, 소제동 카페, 밤의 엑스포다리."
+  - slug: chungcheong
+    name: Danyang
+    name_ko: 단양
+    status: active
+    center: { lat: 36.9845, lng: 128.3655 }
+    path_id: chungcheongbuk
+    cities: [Danyang]
+    cities_ko: [단양]
+    subthemes: [itineraries, food-restaurants, day-trips]
+    image: images/hubs/danyang-mood.webp
+    card_image: images/cards/danyang-card-v3.webp
+    blurb: "Dodamsambong, river cliffs, a skywalk, Gosu Cave, and the market. Two nights, three days."
+    blurb_ko: "도담삼봉, 남한강 절벽, 만천하스카이워크, 고수동굴, 시장까지. 2박 3일."
 # Japan (roadmap stage 2, first entry: Tokyo). Regions outside Korea carry a
 # per-region country override; templates fall back to the global country above
 # when it is absent, so all Korea entries behave exactly as before. No path_id:

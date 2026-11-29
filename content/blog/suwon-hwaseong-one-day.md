@@ -72,6 +72,8 @@ Start at Paldalmun, the south gate, and walk the wall clockwise. The walls and g
 
 {{< figure src="images/photos/suwon-paldalmun-01.webp" alt="Paldalmun, the south gate of Hwaseong Fortress" caption="Paldalmun, the south gate of Hwaseong Fortress. Photo: Piotrus, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/suwon-ig-ginkgo-01.webp" alt="Yellow ginkgo tree beside the Hwaseong Fortress wall" caption="A yellow ginkgo beside the Hwaseong wall. Photo: Instagram @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/DfbNB9oGXpt)" >}}
+
 {{< collage "images/photos/suwon-banghwasuryujeong-01.webp|Banghwasuryujeong sits at the northeast wall corner, a good rest stop on the wall walk|Photo: Fckmarcsaar, CC BY-SA 4.0" "images/photos/suwon-changnyongmun-01.webp|Changnyongmun gate and the fortress wall path in warm evening light|Photo: Wundermacht, CC BY-SA 4.0" >}}
 
 Free guided tours with a cultural heritage guide leave from the guide offices at the palace, Paldalmun, Seojangdae, Janganmun, **Jangan Park**, Hwahongmun, and Yeonmudae at 10:00, 11:00, 13:30, 14:30, and 15:30. English, Japanese, and Chinese tours are offered to foreign visitors. Walk-in requests need at least four people and can be turned down on busy days, so join the group at the office rather than hoping to flag one down on the wall.
@@ -84,6 +86,8 @@ Free guided tours with a cultural heritage guide leave from the guide offices at
 
 {{< figure src="images/photos/suwon-seosangdae-night-01.webp" alt="Seosangdae pavilion of Hwaseong Fortress lit at night" caption="Seosangdae pavilion of Hwaseong Fortress lit at night. Photo: Jpbarrass, Public domain" >}}
 
+{{< figure src="images/photos/suwon-ig-snow-pavilion-01.webp" alt="Snow-covered roofs and pavilion at Hwaseong Fortress" caption="Snow-covered roofs and a pavilion at Hwaseong Fortress. Photo: Instagram @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/Df_28JLE7t7)" >}}
+
 ## 🏯 What is inside Hwaseong Haenggung?
 
 Hwaseong Haenggung is the temporary palace inside the fortress, built for King Jeongjo when he visited his father's tomb. It opens 09:00 to 18:00 year-round, with last entry at 17:00. Entry is {{< hl "2,000 KRW" >}} for adults, {{< pr "1,500 KRW" >}} for teens, and {{< pr "1,000 KRW" >}} for children, based on recent listings. {{< mk "Entry is free" >}} in hanbok, for ages 65 and over with ID, and for children 6 and under, and for everyone on the last Wednesday of the month during daytime hours.
@@ -95,6 +99,8 @@ One thing to know about timing: the palace night opening ran on Friday, Saturday
 > **🔥 Local tip:** The palace is free on the last Wednesday of the month in the daytime, under the Culture Day program, and the wall walk itself is free every day. If the budget matters, that Wednesday is the day to pick. Based on recent visitor guides, checked November 2026.
 
 {{< figure src="images/photos/suwon-haenggung-gate-01.webp" alt="The stone gate of Hwaseong Haenggung palace in Suwon" caption="The stone gate of Hwaseong Haenggung palace in Suwon. Photo: G41rn8, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/suwon-ig-autumn-roofs-01.webp" alt="Autumn hill and tiled roofs at Hwaseong Fortress, Suwon" caption="Autumn hill and tiled roofs at Hwaseong Fortress. Photo: Instagram @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/DfovS2hGbyX)" >}}
 
 ## 🚋 Should you ride the trolley?
 
