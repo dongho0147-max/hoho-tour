@@ -156,6 +156,8 @@ Mudeungsan is the mountain that stands over every Gwangju skyline, a national pa
 
 {{< figure src="images/photos/gwangju-commons-paragliders-01.webp" alt="Paragliders over a green ridge, seen from Mudeungsan" caption="Paragliders over a green ridge, seen from Mudeungsan. Photo: VaneTrz20, CC BY-SA 4.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:View_from_Mudeungsan.jpg)" >}}
 
+{{< figure src="images/photos/gwangju-commons-ridge-enh-01.webp" alt="Grassy Mudeungsan ridge with a valley and lake beyond" caption="Grassy Mudeungsan ridge with a valley and lake beyond. Photo: gary4now, CC BY 3.0, digitally enhanced, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now_(2).jpg)" >}}
+
 Cheonwangbong, the 1,187-meter summit, sits inside a military zone and is not a casual add-on, so plan it as a separate half day, not as an evening after the square.
 
 If you would rather not deal with buses at all, or you want to fold in Damyang's bamboo forest or another southwest stop, the private taxi tour from Gwangju covers Damyang, Gochang, Suncheon, and Yeosu in a day.

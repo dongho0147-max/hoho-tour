@@ -124,7 +124,7 @@ regions:
     cities_ko: [광주]
     subthemes: [itineraries, food-restaurants, day-trips]
     image: images/hubs/gwangju-mood.webp
-    card_image: images/cards/gwangju-card-v3.webp
+    card_image: images/cards/gwangju-card-v4.webp
     blurb: "KTX in, Songjeong Station, Yangnim's old houses, and Mudeungsan in a day."
     blurb_ko: "KTX로 들어와 하루에 송정역, 양림동 옛집, 무등산."
   - slug: gyeonggi-suwon
