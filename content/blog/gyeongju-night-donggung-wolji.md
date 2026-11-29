@@ -64,6 +64,8 @@ The walk between the pond and the bridge is part of the evening. It passes the e
 
 {{< figure src="images/photos/gyeongju-night-06.webp" alt="Grass tombs of Daereungwon under a blue sky" caption="Grass tombs of Daereungwon under a blue sky. Photo: Basile Morin, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/gyeongju-naver-tomb-mound-01.webp" alt="A grassy tomb mound with a wooden fence under bright clouds" caption="A grassy tomb mound with a wooden fence under bright clouds. Photo: Naver blog dusduss_ (blog.naver.com/dusduss_/224491232629)" >}}
+
 ## 🗼 Cheomseongdae under lights
 
 From the bridge, walk 10 minutes to Cheomseongdae, the old stone observatory. At night it is lit, and it stands alone on the open grass, which makes it feel bigger than it does in the daytime. The light color changes: on some nights it glows blue, and the blue nights are the ones photographers wait for.

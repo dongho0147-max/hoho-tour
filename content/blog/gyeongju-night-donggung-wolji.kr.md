@@ -85,6 +85,8 @@ stops:
 
 {{< figure src="images/photos/gyeongju-night-06.webp" alt="푸른 하늘 아래 대릉원의 잔디 고분들" caption="푸른 하늘 아래 대릉원의 잔디 고분들이에요. 사진: Basile Morin, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/gyeongju-naver-tomb-mound-01.webp" alt="밝은 구름 아래 나무 울타리가 있는 풀 덮인 고분" caption="밝은 구름 아래 나무 울타리가 있는 풀 덮인 고분이에요. 사진: 네이버 블로그 dusduss_ (blog.naver.com/dusduss_/224491232629)" >}}
+
 ## 🗼 조명 아래의 첨성대
 
 **다음은 오래된 돌 관측소 첨성대예요.** 동양에서 가장 오래된 천문대로 알려져 있어요. 밤에는 조명이 켜지고 탁 트인 잔디 위에 홀로 서 있어서 낮보다 더 커 보여요.

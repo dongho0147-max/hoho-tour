@@ -60,6 +60,8 @@ Go to Bulguksa first, while the light is good and the tour buses are still arriv
 
 {{< figure src="images/photos/gyeongju-01.webp" alt="The pond and stone bridge at Bulguksa Temple" caption="The pond and stone bridge at Bulguksa Temple. Photo: Basile Morin, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/gyeongju-naver-autumn-stairs-01.webp" alt="Stone stairs up to a traditional hall, framed by an orange autumn tree" caption="Stone stairs up to a traditional hall, framed by an orange autumn tree. Photo: Naver blog tkfkdgo83180 (blog.naver.com/tkfkdgo83180/224482482749)" >}}
+
 {{< mk "Admission is free" >}} - the temple stopped charging on May 4, 2023, under the revised Cultural Heritage Protection Act (checked November 2026). Parking runs {{< pr "2,000 KRW" >}} for a car and {{< pr "4,000 KRW" >}} for a bus. If you have time and legs, the walk up to Seokguram Grotto takes about 1.5 hours each way on a forest path, and a bus runs part of the way. The grotto holds a stone Buddha carved in the 8th century, and it is the quieter half of the UNESCO listing.
 
 {{< figure src="images/photos/gyeongju-06.webp" alt="Sugwangjeon hall at Seokguram Grotto" caption="Sugwangjeon hall at Seokguram Grotto. Photo: Bernard Gagnon, CC0" >}}
@@ -73,6 +75,8 @@ Go to Bulguksa first, while the light is good and the tour buses are still arriv
 Come back into town for the afternoon, and walk the Daereungwon Tomb Complex. It is a park of huge grass-covered mounds, and each one is a royal tomb from the Silla dynasty. The park is free to enter, and Cheonmachong, the one tomb you can walk inside, shows the gold crown and goods found in it. Give the park about an hour, and walk slowly: the mounds are best seen from the paths between them, not from the gate.
 
 {{< figure src="images/photos/gyeongju-04.webp" alt="Cheomseongdae, the old stone observatory" caption="Cheomseongdae, the old stone observatory. Photo: Zsinj, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/gyeongju-naver-pagoda-dusk-01.webp" alt="A stone pagoda at dusk beside a low hall under a soft blue sky" caption="A stone pagoda at dusk beside a low hall under a soft blue sky. Photo: Naver blog dusduss_ (blog.naver.com/dusduss_/224491232629)" >}}
 
 Right next to the tombs stands Cheomseongdae, the oldest surviving observatory in East Asia. It is a stone tower from the 7th century, and it is smaller than most visitors expect, which is part of its charm. You look at it from the grass, take your photo, and move on. Ten minutes is enough, and that is fine.
 
