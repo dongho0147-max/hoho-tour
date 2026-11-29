@@ -47,6 +47,10 @@ map_note: "남부시장 야시장과 전주천은 확인된 좌표를 확보하�
 
 {{< figure src="images/photos/jeonju2-p13-01.webp" alt="나뭇가지 너머로 내려다본 한옥 지붕들" caption="나뭇가지 너머로 내려다본 한옥 지붕들이에요. 사진: Pexels" >}}
 
+{{< figure src="images/photos/jeonju-naver-rooftops-01.webp" alt="가을 나무와 안개 낀 산자락 아래로 이어진 한옥 지붕들" caption="가을 나무와 안개 낀 산자락 아래로 이어진 한옥 지붕들이에요. 사진: 네이버 블로그 hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
+
+{{< figure src="images/photos/jeonju-naver-overview-01.webp" alt="맑은 하늘 아래 한옥 지붕이 줄지어 펼쳐진 전경" caption="맑은 하늘 아래 한옥 지붕이 줄지어 펼쳐진 전경이에요. 사진: 네이버 블로그 cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
+
 ## 🌮 남부시장 야시장은 어떤 곳일까?
 
 **한옥마을 가까이의 남부시장에서는 매주 금·토요일 저녁에 야시장이 열려요.** 전주시 안내에 따르면 사계절 내내 열리고, 운영 시간은 **17:00~23:00**이에요. 명절이나 행사가 있는 주에는 일정이 바뀔 수 있으니 방문 전에 확인하세요.
@@ -120,6 +124,10 @@ map_note: "남부시장 야시장과 전주천은 확인된 좌표를 확보하�
 ## ⏰ 밤이 시작되기 전에 닫는 낮 코스
 
 경기전(태조로 44, +82-63-281-2788)의 겨울(11~2월) 관람시간은 09:00~18:00으로 안내돼요. 입장료는 어른 3,000원, 청소년·군인 2,000원, 어린이 1,000원이고, 매월 마지막 수요일은 무료, 매월 넷째 토요일(한복 데이)은 50% 할인이에요. 전동성당은 09:00~17:00 개방이라 밤에는 외관만 볼 수 있어요. 이 둘은 해가 지기 전에 보고 밤은 오목대에서 시작하세요. 오목대(기린대로 55)는 연중무휴로 안내돼요. 출처: [VISITKOREA 경기전](https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=508&vcontsId=193196), [전주시 경기전 요금](https://tour.jeonju.go.kr/eng/board/view.jeonju?boardId=BBS_0000016&dataSid=10024&menuCd=DOM_000000201005001000&paging=ok&startPage=1), [전주시 전동성당](https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&categoryCode1=A10&dataSid=9752&menuCd=DOM_000000101006001000&paging=ok&startPage=1), [VISITKOREA 오목대](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=88320).
+
+{{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="푸른 하늘 아래 종탑과 둥근 지붕의 탑이 있는 벽돌 성당" caption="푸른 하늘 아래 종탑과 둥근 지붕의 탑이 있는 벽돌 성당이에요. 사진: 네이버 블로그 hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
+
+{{< figure src="images/photos/jeonju-naver-gate-01.webp" alt="노랗게 물든 은행나무 옆의 기와지붕 목조 문" caption="노랗게 물든 은행나무 옆의 기와지붕 목조 문이에요. 사진: 네이버 블로그 cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
 
 ## 🌅 일찍 일어났다면 새벽시장
 

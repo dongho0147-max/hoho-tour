@@ -48,6 +48,10 @@ From Omokdae, walk down into the village slowly. The main streets are quieter no
 
 {{< collage "images/photos/jeonju-night-04.webp|Hanok Village streets in the evening light|Photo: ecodallaluna, CC BY-SA 2.0" "images/photos/jeonju-night-05.webp|A Korean street-food stall|Photo: teamshaw79, CC BY-SA 2.0" >}}
 
+{{< figure src="images/photos/jeonju-naver-rooftops-01.webp" alt="Hanok rooftops with autumn trees and hills in morning mist" caption="Hanok rooftops with autumn trees and hills in morning mist. Photo: Naver blog hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
+
+{{< figure src="images/photos/jeonju-naver-overview-01.webp" alt="A wide view over rows of hanok rooftops under a clear sky" caption="A wide view over rows of hanok rooftops under a clear sky. Photo: Naver blog cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
+
 ## 🌮 What is the Nambu Market night market actually like?
 
 **Nambu Market** is the old market at the edge of the village, and on Friday and Saturday evenings it turns into a night market with food stalls, live music, and crowds of locals. The night market runs on Friday and Saturday evenings. It starts at 17:00 and ends at 23:00 or midnight, depending on the source (VISITKOREA says midnight, the Jeonju City magazine says 23:00), and stalls that run out of food close early. Check the current schedule before you plan around it.
@@ -107,6 +111,10 @@ At 17:00 on Fridays and Saturdays, a 100 m stretch of Pungnammun 2-gil, from Pun
 ## ⏰ See these in the daytime
 
 **Gyeonggijeon Shrine** (44 Taejo-ro, +82-63-281-2788) has winter hours of 09:00 to 18:00 (November to February), so it is closed by dusk in winter. Entry is 3,000 KRW for adults, 2,000 KRW for youth and military, and 1,000 KRW for children. It is free on the last Wednesday of each month and 50% off on the 4th Saturday (Hanbok Day). **Jeondong Cathedral** is open 09:00 to 17:00, so after dark you see the outside only. Do both before sunset, then start the night at Omokdae. Omokdae (55 Girin-daero) is listed as open all year. Sources: [VISITKOREA, Gyeonggijeon](https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=508&vcontsId=193196), [Jeonju City, Gyeonggijeon fees](https://tour.jeonju.go.kr/eng/board/view.jeonju?boardId=BBS_0000016&dataSid=10024&menuCd=DOM_000000201005001000&paging=ok&startPage=1), [Jeonju City, Jeondong Cathedral](https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&categoryCode1=A10&dataSid=9752&menuCd=DOM_000000101006001000&paging=ok&startPage=1), [VISITKOREA, Omokdae](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=88320).
+
+{{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="A brick cathedral with a central bell tower and two domed side towers under a blue sky" caption="A brick cathedral with a central bell tower and two domed side towers under a blue sky. Photo: Naver blog hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
+
+{{< figure src="images/photos/jeonju-naver-gate-01.webp" alt="A tiled-roof wooden gate beside a yellow ginkgo tree" caption="A tiled-roof wooden gate beside a yellow ginkgo tree. Photo: Naver blog cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
 
 ## 🌅 If you wake up early
 

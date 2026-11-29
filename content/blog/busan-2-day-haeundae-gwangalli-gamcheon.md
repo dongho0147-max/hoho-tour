@@ -47,7 +47,7 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 Start at **Haeundae Beach**, the wide sand beach with the promenade and the seafront towers. Walk the full length of the beach in the morning, when it is quiet, and keep going to **Dongbaekseom Island**, the small pine-covered island at the western end. The island loop takes about 40 minutes, and the Nurimaru APEC House sits on it, free to look at from outside.
 
-Then ride the **Haeundae Blueline Park**. The [Sky Capsule](https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455) is the slow one: private capsules for up to four people roll along an elevated rail 7 to 10 m above the shoreline between Mipo and Cheongsapo, 2 km in about 30 minutes. Tickets are one way and priced per capsule, not per person: about {{< pr "50,000 KRW" >}} for 2 people, 55,000 for 3, and 60,000 for 4, based on recent listings. The Beach Train runs the same coastal line at ground level, about 8,000 to {{< pr "10,000 KRW" >}} per person for a single ride.
+Then ride the **Haeundae Blueline Park**. The [Sky Capsule](https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455) is the slow one: private capsules for up to four people roll along an elevated rail 7 to 10 m above the shoreline between Mipo and Cheongsapo, 2 km in about 30 minutes. Tickets are one way and priced per capsule, not per person: {{< pr "40,000 KRW" >}} for a 2-seat capsule, 45,000 for 3 seats, and 50,000 for 4 seats, per the official fare page (checked November 2026). The Beach Train runs the same coastal line at ground level, about 8,000 to {{< pr "10,000 KRW" >}} per person for a single ride. A one-way Sky Capsule plus Beach Train package (all stations) is 65,000 KRW for 2 people, 78,000 for 3, and 94,000 for 4.
 
 Book the capsule at least a week ahead. Sunset slots sell out 2 to 4 weeks ahead, and the capsule runs 08:30 to about 18:00 in winter. A Klook voucher covers the capsule or the train, but read the fine print: you still redeem the voucher on the **Blueline Park** site to pick a time slot, and Klook does not offer refunds on it.
 
@@ -77,7 +77,7 @@ Take the subway or a short taxi to **Gwangalli Beach** for the evening. The beac
 
 {{< figure src="images/photos/busan-naver-seaside-cafe-01.webp" alt="An iced drink on a seaside cafe terrace with palm trees and straw umbrellas" caption="An iced drink on a seaside cafe terrace with palm trees and straw umbrellas. Photo: Naver blog ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
-> **🔥 Local tip:** If day 1 is a Saturday, stay for {{< mk "the free M Drone Light Show" >}}: about 1,100 drones draw pictures over the water for 12 minutes, twice a night, at 19:00 and 21:00 from October to February (20:00 and 22:00 from March to September). No ticket needed. Rain or strong wind can cancel it, so check the official notice on the day. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** If day 1 is a Saturday, check whether {{< mk "the free Gwangalli M Drone Light Show" >}} is running. Visit Busan listed it on the Saturdays of November 2026 (14, 21 and 28 Nov), and rain, strong wind or a typhoon can cancel or delay it, announced one day ahead or on the day. Check the December schedule at gwangallimdrone.co.kr/en/home.
 
 {{< sticker kind="photo-spot" >}}
 
@@ -85,7 +85,7 @@ Dinner here is easy: raw fish restaurants line the beach road, and the cafes sta
 
 ## 🏘️ Day 2: Gamcheon Culture Village in the morning
 
-Start day 2 at **Gamcheon Culture Village**, the hillside neighborhood of colorful houses, murals, and steep alleys. Entry is free, and the village is open 09:00 to 17:00 from November to February. Go in the morning, before the tour groups arrive, and give it 2 hours. The village was a refugee settlement during the Korean War, and the art came later, so walk it with that in mind: people live here, and the lanes are their streets, not a theme park.
+Start day 2 at **Gamcheon Culture Village**, the hillside neighborhood of colorful houses, murals, and steep alleys. Entry is free. Busan has made the village a Special Management Zone, and tourist visits to the residential area are limited to 09:00 to 18:00, so do not plan an evening visit. Go in the morning, before the tour groups arrive, and give it 2 hours. The village was a refugee settlement during the Korean War, and the art came later, so walk it with that in mind: people live here, and the lanes are their streets, not a theme park.
 
 Wear proper shoes. The alleys are steep, the steps are uneven, and the loop up to the viewpoints and back down is a real walk. Bring water in summer. The Little Prince statue and the main viewpoint draw the longest lines, so see them first and then wander the quieter lanes behind them.
 
@@ -101,13 +101,13 @@ Wear proper shoes. The alleys are steep, the steps are uneven, and the loop up t
 
 ## 🍜 Day 2 lunch: Jagalchi Market and milmyeon
 
-From Gamcheon, take the bus or subway to **Jagalchi Market**, the big seafood market by the harbor. The ground floor sells live seafood, and the upper floors have small restaurants that cook what you buy downstairs. If raw fish is not your thing, the market building has cooked options too, and the restaurants around the edge serve grilled fish sets for about 15,000 to {{< pr "25,000 KRW" >}} per person.
+From Gamcheon, take the bus or subway to **Jagalchi Market**, the big seafood market by the harbor. It is open 05:00 to 22:00 but closed on the 1st and 3rd Tuesday of each month, so check the date before you plan lunch there. The ground floor sells live seafood, and the upper floors have small restaurants that cook what you buy downstairs. If raw fish is not your thing, the market building has cooked options too, and the restaurants around the edge serve grilled fish sets for about 15,000 to {{< pr "25,000 KRW" >}} per person.
 
 {{< figure src="images/photos/busan-04.webp" alt="Jagalchi Market in Busan" caption="Jagalchi Market in Busan. Photo: Bernard Gagnon, CC0" >}}
 
 {{< figure src="images/photos/busan-naver-fish-market-01.webp" alt="Fresh squid, fish and shellfish on ice in a market hall" caption="Fresh squid, fish and shellfish on ice in a market hall. Photo: Naver blog rkdms0946 (blog.naver.com/rkdms0946/224484355971)" >}}
 
-For something lighter, try milmyeon, the Busan wheat noodle in clear broth. It is the local answer to cold noodles, and a bowl runs about 8,000 to {{< pr "11,000 KRW" >}}, based on recent listings. Eat it at a market stall or a small shop near Jagalchi, with the egg, cucumber, and red paste on top.
+For something lighter, try milmyeon, the Busan wheat noodle in clear broth. It is the local answer to cold noodles, and eat it at a market stall or a small shop near Jagalchi, with the egg, cucumber, and red paste on top.
 
 {{< figure src="images/photos/busan-06.webp" alt="Busan milmyeon in a metal bowl" caption="Busan milmyeon in a metal bowl. Photo: Mobius6, CC BY-SA 4.0" >}}
 
@@ -117,29 +117,40 @@ For something lighter, try milmyeon, the Busan wheat noodle in clear broth. It i
 
 Here is the short list, with what to expect at each stop.
 
-| Dish | Where | Price range |
+| Dish | Where | Note |
 |---|---|---|
-| Milmyeon | Market stalls near Jagalchi | About 8,000 to 11,000 KRW |
-| Dwaeji-gukbap (pork soup) | Shops near Busan Station and Seomyeon | About 9,000 to 12,000 KRW |
-| Raw fish set | Gwangalli beach road | About 50,000 to 80,000 KRW for two |
-| Grilled fish set | Jagalchi Market upper floors | About 15,000 to 25,000 KRW |
-| Street snacks | BIFF Square | About 3,000 to 8,000 KRW each |
+| Milmyeon | Market stalls near Jagalchi | Wheat noodles in clear broth |
+| Dwaeji-gukbap (pork soup) | Shops near Busan Station and Seomyeon | Prices vary by shop |
+| Raw fish | Jagalchi Market | Pick live fish on the ground floor and eat upstairs. Open 05:00 to 22:00 |
+| Street snacks | BIFF Square | Seed hotteok is the classic |
 
 ## 🚶 Day 2 afternoon: BIFF Square and the old town
 
 Finish at BIFF Square, the street-food square a short walk from Jagalchi. It is where the film festival started, and the handprints of actors are set into the pavement. Eat your way along it: hotteok, fish cakes, and the fried snacks the stalls sell by weight. It is the right last stop because it is small, cheap, and you can leave whenever you are full.
 
-> **🔥 Local tip:** Stay in Haeundae for night 1 and move to Nampo or Seomyeon for night 2, or just stay in Haeundae for both nights and take the subway south on day 2. The subway from Haeundae to Jagalchi takes about 40 minutes with one change. A taxi for the same trip runs about 15,000 to {{< pr "20,000 KRW" >}} in normal traffic.
+> **🔥 Local tip:** Stay in Haeundae for night 1 and move to Nampo or Seomyeon for night 2, or just stay in Haeundae for both nights and take the subway south on day 2. On the subway, go from Haeundae to Seomyeon on Line 2 and change to Line 1.
 
 ## 🛏️ Where to stay
 
-Haeundae is the best base for this route. The beach, the Blueline Park, and the subway are all in one place, and the cafes stay open late. Mid-range hotels a short walk from the beach run about 100,000 to {{< pr "180,000 KRW" >}} a night, based on recent listings. Budget rooms near **Haeundae Station** run about 50,000 to {{< pr "80,000 KRW" >}}.
+Haeundae is the best base for this route. The beach, the Blueline Park, and the subway are all in one place, and the cafes stay open late. Budget rooms near **Haeundae Station** run about 50,000 to {{< pr "80,000 KRW" >}}.
 
 {{< aff href="https://www.agoda.com/shilla-stay-haeundae/hotel/busan-kr.html" text="Check Shilla Stay Haeundae on Agoda" >}}
 
 If you want the temple and the coast covered without planning the buses, the full-day guided tour with **Haedong Yonggungsa Temple** is the other booking worth making. It runs the eastern coast, the temple, and Gamcheon in one day.
 
 {{< aff href="https://www.klook.com/en-US/activity/13011-skywalk-haedong-yonggungsa-temple-tour-busan/?aid=145455" text="Book the Busan full-day tour with Haedong Yonggungsa Temple on Klook" >}}
+
+## ❓ Frequently asked questions
+
+**How much is the Sky Capsule?** The price is per capsule, one way: 40,000 KRW for 2 seats, 45,000 KRW for 3 and 50,000 KRW for 4. The average speed is 4 km/h and one trip takes about 30 minutes. To get back, buy a one-way ticket from the other end or take the Beach Train. A one-way Sky Capsule plus Beach Train package costs 65,000 KRW (2 people), 78,000 KRW (3) or 94,000 KRW (4). Source: [Haeundae Blueline Park fares (Korean)](https://www.bluelinepark.com/skyCapsuleFare.do).
+
+**What are Gamcheon Culture Village's hours?** The tourist information center at 203 Gamnae 2-ro, Saha-gu, has guides and baggage storage. It is open 09:00 to 18:00 from March to October and 09:00 to 17:00 from November to February (phone 051-204-1444). Tourist visits to the residential area are limited to 09:00 to 18:00. Sources: [Visit Busan](https://www.visitbusan.net/index.do?lang_cd=en&menuCd=DOM_000000304012001000&uio_seq=6), [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1592902).
+
+**When is Jagalchi Market open?** 05:00 to 22:00, closed on the 1st and 3rd Tuesdays of each month. Address: 52 Jagalchihaean-ro, Jung-gu. Source: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=69318).
+
+**How long is the train from Seoul?** About 3 hours by KTX from Seoul Station to Busan Station and about 4 hours by express bus, per VISITKOREA (an April 2025 article, so check the timetable). Source: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=222586).
+
+**Is there a show at Gwangalli Beach at night?** Visit Busan lists the Gwangalli M Drone Light Show on Saturdays in November 2026. Rain, strong wind or a typhoon can cancel or delay it. Source: [Visit Busan](http://visitbusan.net/schedule/view.do?boardId=BBS_0000010&dataSid=6450&menuCd=DOM_000000304010000000).
 
 ## ✅ Your 2 days at a glance
 
