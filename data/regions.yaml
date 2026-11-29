@@ -18,7 +18,7 @@ regions:
     cities_ko: [서울]
     subthemes: [itineraries, food-restaurants, day-trips, transit-tips, seasonal, cafes, nightlife]
     image: images/hubs/seoul-mood.webp
-    card_image: images/cards/seoul-card-namsan.webp
+    card_image: images/cards/seoul-card-lotte-1.webp
     blurb: "Three days, the subway, markets, old restaurants, winter lights, cafes, and the Han at night."
     blurb_ko: "3일 일정, 지하철, 시장, 오래된 식당, 겨울 불빛, 카페, 밤의 한강."
   - slug: busan
