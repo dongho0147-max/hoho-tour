@@ -84,7 +84,7 @@ regions:
     cities_ko: [강릉, 속초]
     subthemes: [itineraries, cafes, day-trips]
     image: images/hubs/gangwon-mood.webp
-    card_image: images/cards/gangwon-card-v2.webp
+    card_image: images/cards/gangwon-card.webp
     blurb: "Coffee street and Gyeongpo in Gangneung, Seoraksan and the sea in Sokcho."
     blurb_ko: "강릉의 커피거리와 경포, 속초의 설악산과 바다."
   - slug: jeonju
