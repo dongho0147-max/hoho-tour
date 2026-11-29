@@ -117,7 +117,7 @@
    Kaushan Script for the wordmark only, both languages: the `text=` parameter
    makes Google Fonts serve just the glyphs of "HOHO Tour" (a few KB),
    display=swap shows the system script/cursive fallback until it arrives.
-   Fraunces (serif) for EN headings only; /kr does not request it.
+   Manrope (headings) + Inter (body/UI) for EN only (Dongho picked option C); /kr does not request it.
    (The old home hero banner preloads are gone: the home page now opens with
    the feature photo pair, whose first image has fetchpriority="high".) */}}
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -125,7 +125,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap&text=HOHOTour">
-{{ if not $isKR }}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap">{{ end }}
+{{ if not $isKR }}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">{{ end }}
 {{/* Fingerprinted stylesheet: the URL carries the content hash, so a deploy
    can never serve a stale style (see static/_headers). */}}
 {{ with resources.Get "css/style.css" }}{{ with . | minify | fingerprint }}
