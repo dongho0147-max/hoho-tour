@@ -148,6 +148,10 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 
 **1단계는 2028년 12월 개통이 목표예요.** **2호선** 환승을 안내하는 글은 오래된 글이에요.
 
+{{< figure src="images/photos/gwangju-naver-stream-weir-01.webp" alt="도시 하천의 작은 계단식 보와 가을 나무, 멀리 보이는 건물" caption="도시 하천의 작은 계단식 보와 가을 나무, 멀리 보이는 건물이에요. 사진: 네이버 블로그 pojooho (blog.naver.com/pojooho/222732425155)" >}}
+
+{{< figure src="images/photos/gwangju-naver-dome-hall-01.webp" alt="맑은 푸른 하늘 아래 넓은 광장 앞에 있는 유리벽 돔 건물" caption="맑은 푸른 하늘 아래 넓은 광장 앞에 있는 유리벽 돔 건물이에요. 사진: 네이버 블로그 lillyy72 (blog.naver.com/lillyy72/223517142077)" >}}
+
 ## 🕊️ 도심: 5·18민주광장과 옛 전남도청
 
 **문화전당역에서 내리면 현대 한국사가 바뀐 자리에 서게 돼요.** 5·18민주광장은 1980년 5·18 항쟁을 기리는 야외 기념 공간이에요.

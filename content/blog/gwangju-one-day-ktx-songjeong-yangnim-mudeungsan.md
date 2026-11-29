@@ -122,6 +122,10 @@ Gwangju has exactly one subway line, which makes it impossible to get lost. **Li
 
 Two practical notes. The last **Line 1** train toward downtown leaves Gwangju-Songjeong at 23:31 on weekdays; weekend and holiday first and last trains are unconfirmed, so if you arrive on a late KTX, check the board before you linger over dinner. And **Line 2** does not exist yet: its first phase is targeted for December 2028 after repeated delays, so any guide that routes you onto a Line 2 transfer is out of date.
 
+{{< figure src="images/photos/gwangju-naver-stream-weir-01.webp" alt="A small stepped weir on a calm urban stream with autumn trees and city buildings beyond" caption="A small stepped weir on a calm urban stream with autumn trees and city buildings beyond. Photo: Naver blog pojooho (blog.naver.com/pojooho/222732425155)" >}}
+
+{{< figure src="images/photos/gwangju-naver-dome-hall-01.webp" alt="A low domed building with glass walls and a wide plaza under a clear blue sky" caption="A low domed building with glass walls and a wide plaza under a clear blue sky. Photo: Naver blog lillyy72 (blog.naver.com/lillyy72/223517142077)" >}}
+
 ## 🕊️ Downtown: May 18 Democracy Square and the old provincial office
 
 Get off at Munhwa-jeondang Station and you are standing where modern Korean history turned. The May 18 Democracy Square is open around the clock and free, and it is the open-air memorial to the May 18, 1980 uprising, with the fountain, the flagpoles, and the names of the dead set into the paving.
