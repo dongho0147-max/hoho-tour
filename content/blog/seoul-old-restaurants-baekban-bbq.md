@@ -119,6 +119,8 @@ If you want the palace and the food in one guided morning, a half-day tour pairs
 
 {{< sticker kind="tired-rest" >}}
 
+{{< figure src="images/photos/seoul-commons-gwangjang-gate-01.webp" alt="The entrance gate of Gwangjang Market under a blue sky" caption="The entrance gate of Gwangjang Market. Photo: Bgag, CC0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_01.jpg)" >}}
+
 Want the market version of this food day? The [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts at **Gwangjang Market** with bindaetteok, mayak gimbap, and the fish stalls.
 
 {{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="Join a small-group Korean BBQ night food tour" >}}

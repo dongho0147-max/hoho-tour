@@ -116,6 +116,8 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 
 {{< sticker kind="tired-rest" >}}
 
+{{< figure src="images/photos/seoul-commons-gwangjang-gate-01.webp" alt="파란 하늘 아래 광장시장 입구" caption="광장시장 입구예요. 사진: Bgag, CC0, 출처 위키미디어 커먼즈 (commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_01.jpg)" >}}
+
 이 먹거리 하루의 시장 버전이 궁금하세요? [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 **광장시장**에서 빈대떡, 마약김밥, 생선 가게로 시작해요.
 
 {{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="소규모 한식 BBQ 나이트 푸드투어 예약하기" >}}

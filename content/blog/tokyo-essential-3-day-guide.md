@@ -86,7 +86,7 @@ landmarks:
 
 This guide is written from research, not from a single visit. Routes, times, and prices below come from official pages and recent listings, checked November 2026. Treat prices as reference points, not promises, and double-check the big tickets before you fly.
 
-Two things changed in 2026 that older guides still get wrong. The tax-free system moved to airport refunds on November 1, 2026, so you no longer get the discount at the register. And JR East raised fares in March 2026 for the first time since privatization, so any guide quoting a 150-yen base fare is out of date.
+Two things changed in 2026 that older guides still get wrong. The tax-free system moved to airport refunds on November 1, 2026, so you no longer get the discount at the register. And JR East revised its fares in March 2026, so older fare tables may be out of date.
 
 {{< sticker kind="lets-go" >}}
 
@@ -94,29 +94,29 @@ Two things changed in 2026 that older guides still get wrong. The tax-free syste
 
 ## ✈️ Which airport, and how do you get into the city?
 
-If you are flying from Korea, you will most likely land at Haneda, since the Gimpo-Haneda route is short and frequent. Haneda sits inside the city, and the ride in is cheap. The Tokyo Monorail runs from Terminal 3 to Hamamatsucho in 13 minutes for {{< hl "520 yen" >}}, where you transfer to the Yamanote line. The Keikyu line runs to Shinagawa in about the same time for {{< pr "330 yen" >}}, and some trains continue straight onto the Asakusa subway line.
+If you are flying from Korea, you will most likely land at Haneda, since the Gimpo-Haneda route is short and frequent. Haneda sits inside the city, and the ride in is cheap. The Tokyo Monorail runs from Haneda Terminal 3 to Hamamatsucho, where you transfer to the Yamanote line, and the Keikyu line runs to Shinagawa, with some trains continuing onto the Asakusa subway line. Check current fares and times on the official operator sites.
 
-Narita is farther out, about 60 kilometers east, and the ride costs more. The fastest options are the N'EX to **Tokyo Station** at {{< pr "3,140 yen" >}} in about 53 minutes, and the Keisei Skyliner to Ueno at {{< pr "2,580 yen" >}} ({{< pr "1,280 yen" >}} fare + {{< pr "1,300 yen" >}} liner ticket) in about 41 minutes. From March 13, 2027, the liner ticket increases by {{< pr "200 yen" >}}, making the Skyliner total {{< pr "2,780 yen" >}}. The budget option is the Keisei main line at {{< pr "1,050 yen" >}}, and the TYO-NRT shuttle bus runs to Tokyo Station for {{< pr "1,500 yen" >}} with no reservation needed.
+Narita is farther out, about 60 kilometers east, and the ride costs more. The main options are the JR N'EX to **Tokyo Station**, the Keisei Skyliner to Ueno, the slower Keisei main line, and a shuttle bus to Tokyo Station. Fares change, so check the current price and timetable on the JR East and Keisei sites before you go.
 
-> **🔥 Local tip:** If you fly into Narita on the N'EX and back out within 14 days, ask for the N'EX Tokyo Round Trip Ticket at the airport station. It costs {{< pr "5,200 yen" >}} for foreigners, which is close to half the regular round-trip fare.
+> **🔥 Local tip:** JR East sells a discounted N'EX round-trip ticket for foreign visitors. Check the current price and conditions on the JR East N'EX page before you buy.
 
 ## 🚇 How does the subway work, and which pass is worth it?
 
-Tokyo has two subway companies plus JR, and they charge separately. Tokyo Metro runs nine lines, the Toei subway runs four, and JR runs the Yamanote loop above ground. Base fares are small: {{< pr "178 yen" >}} by IC card on both subway companies, and {{< pr "155 yen" >}} on JR since the March 2026 fare revision. An IC card sorts out the transfer math automatically, so get one before your first ride.
+Tokyo has two subway companies plus JR, and they charge separately. Tokyo Metro runs nine lines, the Toei subway runs four, and JR runs the Yamanote loop above ground. Base fares are small, and an IC card sorts out the transfer math automatically, so get one before your first ride.
 
-For visitors there are two special IC cards. The Welcome Suica and the TOURIST PASMO, launched in 2026, both last 28 days, need no deposit, and cannot be refunded. Regular Suica and PASMO cards went back on sale in March 2025 with a refundable {{< pr "500 yen" >}} deposit, and iPhone users can skip the plastic entirely by adding Suica to Apple Pay. Any of them also pays at convenience stores and vending machines.
+JR East sells the Welcome Suica at Narita and Haneda airport stations and at JR EAST Travel Service Centers, in principle one per person. Regular Suica and PASMO cards are also on sale, and iPhone users can skip the plastic by adding Suica to Apple Pay. Any of them also pays at convenience stores and vending machines.
 
-If you plan to ride a lot in one day, look at the passes. The Tokyo Metro 24-hour ticket costs {{< hl "700 yen" >}}, covers all Tokyo Metro lines, and pays for itself from the fourth ride. Visitors can also buy the Tokyo Subway Ticket online, which covers both Metro and Toei lines: {{< pr "1,000 yen" >}} for 24 hours, {{< pr "1,500 yen" >}} for 48 hours, and {{< pr "2,000 yen" >}} for 72 hours. The combined Metro and Toei one-day pass costs {{< pr "1,100 yen" >}} at station machines, and the Tokyo Free Ticket at {{< pr "1,720 yen" >}} adds JR lines inside the city plus the Toei buses and the Sakura tram.
+If you plan to ride a lot in one day, look at the passes. The Tokyo Metro 24-hour ticket costs {{< hl "700 yen" >}}, covers all Tokyo Metro lines, and pays for itself from the fourth ride. Visitors can also look at the Tokyo Subway Ticket, which covers Metro and Toei lines, and the Tokyo Free Ticket, which adds JR lines inside the city. Check the current prices on the official pages, because they change.
 
 {{< aff href="https://www.klook.com/activity/1552-subway-ticket-tokyo/?aid=145455" text="See the Tokyo Subway Ticket options on Klook" >}}
 
-> **🔥 Local tip:** An IC card plus the {{< pr "700 yen" >}} Metro day pass covers almost every itinerary in this guide. Only buy the {{< pr "1,720 yen" >}} Tokyo Free Ticket on a day you know you will mix JR and the subway several times.
+> **🔥 Local tip:** An IC card plus the {{< pr "700 yen" >}} Metro day pass covers almost every itinerary in this guide. Only buy a wider pass such as the Tokyo Free Ticket on a day you know you will mix JR and the subway several times.
 
 ## 🗼 Day 1: Senso-ji, Ueno, and the Skytree
 
 Start in Asakusa, the oldest-feeling corner of the city. Senso-ji is free, and the walk from the Kaminarimon gate up the Nakamise shopping street to the main hall is the classic first morning in Tokyo. Go before ten if you can. By midday the street is shoulder to shoulder, and the snack stalls have lines.
 
-From Asakusa it is one stop or a short river-bus ride to Tokyo Skytree. The tower switched to date-based dynamic pricing for visits from April 1, 2026, so the adult ticket for both observation decks starts at {{< pr "3,000 yen" >}} and moves with demand. Buying at the window adds {{< pr "500 yen" >}} per ticket, so book online on the official calendar before you go. On a clear day the view reaches Mount Fuji, and the clearest air is usually in winter and early morning.
+From Asakusa it is one stop or a short river-bus ride to Tokyo Skytree. The official site lists adult observation deck tickets from {{< pr "3,000 yen" >}}, and the price for your visit date is shown on the online reservation page. Buying at the window adds {{< pr "500 yen" >}} per ticket, so book online on the official calendar before you go. On a clear day the view reaches Mount Fuji, and the clearest air is usually in winter and early morning.
 
 If you have energy left, Ueno is two subway stops away. Ameya-Yokocho, the market street under the train tracks, sells everything from dried squid to sneakers, and it is one of the few places in Tokyo where haggling sometimes works.
 
@@ -156,7 +156,7 @@ For the evening, stay on the west side. Kabukicho and Omoide Yokocho are both a 
 
 ## 🎨 If you have a fourth day
 
-Two add-ons earn their time. teamLab Planets in Toyosu is the immersive digital art museum where you wade barefoot through knee-deep water. Adult tickets start from around {{< pr "3,800 yen" >}} and vary by date. Tickets are sold online only for a fixed date and time slot, there are no sales at the door, and weekend slots go early, so book it the week before, not the day before.
+Two add-ons earn their time. teamLab Planets in Toyosu is the immersive digital art museum where you wade barefoot through knee-deep water. Check the current price on the official teamLab Planets site. Tickets are sold online only for a fixed date and time slot, there are no sales at the door, and weekend slots go early, so book it the week before, not the day before.
 
 {{< aff href="https://www.klook.com/activity/25300-teamlab-planets-toyosu-tokyo-ticket/?aid=145455" text="Book teamLab Planets tickets on Klook" >}}
 
