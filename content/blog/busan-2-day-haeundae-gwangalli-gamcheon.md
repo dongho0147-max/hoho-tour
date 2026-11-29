@@ -63,6 +63,8 @@ If you want the capsule, the temple, and Gamcheon done for you in one day, the g
 
 {{< figure src="images/photos/busan-naver-beach-towers-01.webp" alt="A sandy beach with footprints and city towers behind the bay" caption="A sandy beach with footprints and city towers behind the bay. Photo: Naver blog rkdms0946 (blog.naver.com/rkdms0946/224484355971)" >}}
 
+{{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="A round white dessert on a bamboo tray held up against a harbor and city skyline" caption="A round white dessert on a bamboo tray held up against a harbor and city skyline. Photo: Naver blog ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
+
 ## 🌉 Day 1 evening: Gwangalli Beach and the bridge
 
 Take the subway or a short taxi to **Gwangalli Beach** for the evening. The beach curves around the bay, and the **Gwangan Bridge** lights up over the water after dark. Walk the beachfront, pick a cafe with a second-floor window, and stay for the light show. The bridge puts on a light display on weekend evenings, and the beachfront is at its best then.
@@ -72,6 +74,8 @@ Take the subway or a short taxi to **Gwangalli Beach** for the evening. The beac
 {{< figure src="images/photos/busan-naver-bridge-aerial-01.webp" alt="A long suspension bridge over deep blue water with a city skyline" caption="A long suspension bridge over deep blue water with a city skyline. Photo: Naver blog loveyou688 (blog.naver.com/loveyou688/224456855876)" >}}
 
 {{< figure src="images/photos/busan-naver-beach-dusk-01.webp" alt="A sandy beach at dusk with a lit bridge in the distance" caption="A sandy beach at dusk with a lit bridge in the distance. Photo: Naver blog kkking121 (blog.naver.com/kkking121/224487832394)" >}}
+
+{{< figure src="images/photos/busan-naver-seaside-cafe-01.webp" alt="An iced drink on a seaside cafe terrace with palm trees and straw umbrellas" caption="An iced drink on a seaside cafe terrace with palm trees and straw umbrellas. Photo: Naver blog ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
 > **🔥 Local tip:** If day 1 is a Saturday, stay for {{< mk "the free M Drone Light Show" >}}: about 1,100 drones draw pictures over the water for 12 minutes, twice a night, at 19:00 and 21:00 from October to February (20:00 and 22:00 from March to September). No ticket needed. Rain or strong wind can cancel it, so check the official notice on the day. Based on recent listings/reviews, checked November 2026.
 

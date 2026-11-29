@@ -80,6 +80,8 @@ stops:
 
 {{< figure src="images/photos/busan-naver-beach-towers-01.webp" alt="A sandy beach with footprints and city towers behind the bay" caption="발자국이 찍힌 모래사장과 만 너머 도시 건물이에요. 사진: 네이버 블로그 rkdms0946 (blog.naver.com/rkdms0946/224484355971)" >}}
 
+{{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="항구와 도시 스카이라인을 배경으로 대나무 쟁반에 올린 둥근 흰색 디저트" caption="항구와 도시 스카이라인을 배경으로 대나무 쟁반에 올린 둥근 흰색 디저트이에요. 사진: 네이버 블로그 ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
+
 ## 🌉 첫째 날 저녁: 광안리 해변과 광안대교
 
 **지하철이나 짧은 택시로 광안리 해변에 가서 저녁을 보내세요.** 해변이 만을 따라 둥글게 이어지고, 해가 지면 **광안대교**가 물 위에서 불을 밝혀요. 해변을 걷다가 2층 창가 자리가 있는 카페를 골라 야경을 보며 쉬어 가세요.
@@ -89,6 +91,8 @@ stops:
 {{< figure src="images/photos/busan-naver-bridge-aerial-01.webp" alt="A long suspension bridge over deep blue water with a city skyline" caption="짙푸른 바다 위 긴 현수교와 도시 스카이라인이에요. 사진: 네이버 블로그 loveyou688 (blog.naver.com/loveyou688/224456855876)" >}}
 
 {{< figure src="images/photos/busan-naver-beach-dusk-01.webp" alt="A sandy beach at dusk with a lit bridge in the distance" caption="해 질 녘 모래사장과 멀리 불 켜진 다리예요. 사진: 네이버 블로그 kkking121 (blog.naver.com/kkking121/224487832394)" >}}
+
+{{< figure src="images/photos/busan-naver-seaside-cafe-01.webp" alt="야자수와 짚 파라솔이 있는 해변 카페 테라스 위의 아이스 음료" caption="야자수와 짚 파라솔이 있는 해변 카페 테라스 위의 아이스 음료이에요. 사진: 네이버 블로그 ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
 > **🔥 현지 팁:** 첫째 날이 토요일이라면 무료 광안리 M 드론 라이트 쇼까지 보고 가세요. 매주 토요일 저녁, 한 회에 12분 정도예요. 10월부터 2월까지는 19:00와 21:00에 열려요. 티켓은 필요 없어요. 날씨에 따라 취소될 수 있으니 당일 공식 공지를 확인하세요.
 
