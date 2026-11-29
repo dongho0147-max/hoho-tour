@@ -110,7 +110,7 @@ regions:
     cities_ko: [대구]
     subthemes: [itineraries, food-restaurants, day-trips]
     image: images/hubs/daegu-mood.webp
-    card_image: images/cards/daegu-card-v3.webp
+    card_image: images/cards/daegu-card-v4.webp
     blurb: "KTX in, modern alleys and Seomun Market in a day."
     blurb_ko: "KTX로 들어와 하루에 근대골목과 서문시장."
   - slug: gwangju
