@@ -39,7 +39,7 @@ stops:
 
 **이 글은 공식 안내 페이지를 바탕으로 2026년 11월에 정리했어요.** 버스 노선과 요금, 운영 시간은 바뀔 수 있으니 출발 전날 제주버스정보시스템과 각 시설 안내를 다시 확인하세요. 렌터카 데스크와 씨름하느니 버스를 타겠다는 첫 방문 여행자를 위해 짠 코스예요.
 
-{{< figure src="images/photos/jeju-3-days-no-car-illust-02.webp" alt="제주 버스, 교통카드, 휴대폰 지도를 그린 일러스트 안내" caption="제주 버스는 교통카드로 타고, 택시는 카카오 T를 쓰면 편해요. 일러스트: AI 생성" >}}
+{{< figure src="images/photos/jeju-naver-turquoise-surf-01.webp" alt="푸른 하늘 아래 야자나무와 에메랄드빛 파도가 있는 바위 해안" caption="야자나무와 에메랄드빛 파도가 있는 바위 해안이에요. 사진: 네이버 블로그 49joon (blog.naver.com/49joon/224476906955)" >}}
 
 {{< sticker kind="lets-go" >}}
 

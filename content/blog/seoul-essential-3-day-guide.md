@@ -84,7 +84,7 @@ How was this guide checked? Prices and hours come from recent listings and offic
 
 {{< figure src="images/photos/seoul-02.webp" alt="Geunjeongjeon throne hall at Gyeongbokgung" caption="Geunjeongjeon throne hall at Gyeongbokgung. Photo: Basile Morin, CC BY-SA 4.0" >}}
 
-{{< figure src="images/illust/3day-illust.webp" alt="Three-day Seoul itinerary at a glance, illustrated as day cards" caption="Three days covers the palace, the old streets, the food alleys and the river. Illustration: AI-generated" >}}
+{{< figure src="images/photos/seoul-naver-lake-tower-01.webp" alt="A glass skyscraper rising above a lake ringed by autumn trees" caption="A glass skyscraper above a lake ringed by autumn trees at sunset. Photo: Naver blog picnu (blog.naver.com/picnu/223621377400)" >}}
 
 > **Want one area at a time?** Seoul is big. We also wrote [northwest (Hongdae)](/blog/seoul-area-nw-hongdae/), [central (Jongno)](/blog/seoul-area-central-jongno/) and [southeast (Seongsu and Gangnam)](/blog/seoul-area-southeast-seongsu-gangnam/) guides, each with where to stay and eat.
 

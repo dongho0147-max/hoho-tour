@@ -351,7 +351,9 @@ landmarks:
 
 {{< sticker kind="tired-rest" >}}
 
-{{< figure src="images/illust/3day-illust.webp" alt="3일 일정을 카드로 그린 삽화" caption="경복궁은 화요일에 쉬어요. 여행 날짜에 화요일이 끼면 1일 차와 2일 차를 바꾸세요. 삽화: AI 생성 이미지" >}}
+경복궁은 화요일에 쉬어요. 여행 날짜에 화요일이 끼면 1일 차와 2일 차를 바꾸세요.
+
+{{< figure src="images/photos/seoul-naver-lake-tower-01.webp" alt="단풍 든 나무가 둘러싼 호수 위로 솟은 유리 고층 건물" caption="노을 속 단풍 든 호수와 고층 건물이에요. 사진: 네이버 블로그 picnu (blog.naver.com/picnu/223621377400)" >}}
 
 ## ❓ 자주 묻는 질문
 

@@ -39,7 +39,7 @@ You can do Jeju in three days without renting a car, and you can enjoy it. The t
 
 This guide was put together from recent listings, reviews, and official transport pages, checked November 2026. Bus numbers and fares change, so treat the numbers below as ranges and check the day before you travel. This route is built for a first-time visitor who would rather ride the bus than argue with a rental desk.
 
-{{< figure src="images/photos/jeju-3-days-no-car-illust-02.webp" alt="Illustrated guide to Jeju buses, a transit card and a phone map" caption="East-coast buses thin out after 19:00, so check the last bus home before you leave. Illustration: AI-generated" >}}
+{{< figure src="images/photos/jeju-naver-turquoise-surf-01.webp" alt="A rocky headland with turquoise surf and palm trees under a blue sky" caption="A rocky coast with turquoise surf and palm trees. Photo: Naver blog 49joon (blog.naver.com/49joon/224476906955)" >}}
 
 {{< sticker kind="lets-go" >}}
 
