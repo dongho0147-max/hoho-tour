@@ -36,7 +36,7 @@ This guide is everything a first-time winter visitor needs: what the cold actual
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/illust/winter-illust.webp" alt="Seoul winter packing: long coat, scarf, gloves and hot soup" caption="Layer up and plan a short day. Temperatures and prices here are ranges. Illustration: AI-generated" >}}
+{{< figure src="images/photos/seoul-commons-snow-hall-roof-01.webp" alt="Snow covering the roof of a palace hall, with a pine tree in front" caption="Snow covers the roof of a palace hall. Photo: Korea.net / Jeon Han, CC BY-SA 2.0 (Wikimedia Commons)" >}}
 
 ## 🥶 What does the cold actually feel like?
 
@@ -49,6 +49,8 @@ Snow is the question everyone asks, and the honest answer is that it snows, but 
 {{< figure src="images/photos/seoul-winter-ig-snow-pavilion-01.webp" alt="A snow-covered pavilion on a pond with snow-laden branches in the foreground" caption="A snow-covered pavilion on a pond with snow-laden branches in the foreground. Photo: Instagram @no_hpic (instagram.com/no_hpic/p/DC6f1eAT_8o/)" >}}
 
 {{< figure src="images/photos/seoul-winter-ig-snow-avenue-01.webp" alt="A snowy tree-lined avenue with cars and falling snow" caption="A snowy tree-lined avenue with cars and falling snow. Photo: Instagram @luna_pic20 (instagram.com/luna_pic20/p/DfjjOA9ExU7/)" >}}
+
+{{< figure src="images/photos/seoul-commons-snow-hall-02.webp" alt="A snow-covered palace hall seen across a snowy courtyard" caption="A palace hall across a snowy courtyard. Photo: Korea.net / Jeon Han, CC BY-SA 2.0 (Wikimedia Commons)" >}}
 
 > **🔥 Local tip:** The Seoul Winter Festival runs from 11 December 2026 to 31 January 2027, with the Seoul Lantern Festival along Cheonggyecheon from 18:00 to 23:00 and the **Gwanghwamun Market** from 11 December to 10 January, 17:30 to 22:00, until 22:30 on Friday and Saturday. Weekday evenings are calmer than Fridays, weekends, Christmas Eve, and New Year's Eve.
 

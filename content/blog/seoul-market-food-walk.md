@@ -27,7 +27,7 @@ The walk in this guide starts at **Gwangjang Market**, winds through the old str
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/illust/market-illust.webp" alt="A market stall with bindaetteok, gimbap and noodles" caption="Bring cash. Carry 20,000 to 30,000 KRW in small bills for a market morning. Illustration: AI-generated" >}}
+{{< figure src="images/photos/seoul-commons-tongin-market-01.webp" alt="A covered market aisle with stalls, signs and shoppers seen from behind" caption="An aisle in Tongin Market. Photo: Korea.net via Flickr (Wikimedia Commons), CC BY-SA 2.0" >}}
 
 ## 🕘 When should you go, and what should you bring?
 

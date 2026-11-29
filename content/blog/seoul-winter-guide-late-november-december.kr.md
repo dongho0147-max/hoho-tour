@@ -38,7 +38,7 @@ stops:
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/illust/winter-illust.webp" alt="서울 겨울 짐 싸기: 롱코트, 목도리, 장갑, 뜨끈한 국물" caption="서울 겨울은 겹쳐 입고 뜨거운 음식을 먹고 이른 해질녘에 맞춰 일정을 잡으세요. 일러스트: AI 생성" >}}
+{{< figure src="images/photos/seoul-commons-snow-hall-roof-01.webp" alt="눈이 덮인 궁궐 전각 지붕과 앞의 소나무" caption="눈 덮인 궁궐 전각 지붕과 소나무예요. 사진: Korea.net / Jeon Han, CC BY-SA 2.0 (Wikimedia Commons)" >}}
 
 ## 🥶 추위는 실제로 어떤 느낌일까요?
 
@@ -57,6 +57,8 @@ stops:
 {{< figure src="images/photos/seoul-winter-ig-snow-pavilion-01.webp" alt="눈 덮인 연못가 정자와 눈이 쌓인 앞쪽 나뭇가지" caption="눈 덮인 연못가 정자와 눈이 쌓인 앞쪽 나뭇가지이에요. 사진: 인스타그램 @no_hpic (instagram.com/no_hpic/p/DC6f1eAT_8o/)" >}}
 
 {{< figure src="images/photos/seoul-winter-ig-snow-avenue-01.webp" alt="눈이 내리는 가로수길과 지나가는 차들" caption="눈이 내리는 가로수길과 지나가는 차들이에요. 사진: 인스타그램 @luna_pic20 (instagram.com/luna_pic20/p/DfjjOA9ExU7/)" >}}
+
+{{< figure src="images/photos/seoul-commons-snow-hall-02.webp" alt="눈 덮인 마당 너머로 보이는 눈 덮인 궁궐 전각" caption="눈 덮인 마당 너머의 궁궐 전각이에요. 사진: Korea.net / Jeon Han, CC BY-SA 2.0 (Wikimedia Commons)" >}}
 
 > **🔥 현지 팁:** {{< mk "서울윈터페스타는 2026년 12월 11일부터 2027년 1월 31일까지 열려요." >}} 청계천의 서울빛초롱축제는 같은 기간 매일 **18:00~23:00**, 광화문마켓은 12월 11일부터 1월 10일까지 열리고 일~목 **17:30~22:00**, 금·토 17:30~22:30이에요(서울관광재단). 행사는 시작 전에 공식 안내에서 한 번 더 확인하세요.
 

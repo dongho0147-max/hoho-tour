@@ -31,7 +31,7 @@ stops:
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/illust/market-illust.webp" alt="빈대떡과 김밥, 국수가 있는 시장 노점" caption="시장에서는 현금을 챙기세요. 현금만 받는 가게가 아직 있어요. 삽화: AI 생성 이미지" >}}
+{{< figure src="images/photos/seoul-commons-tongin-market-01.webp" alt="가게와 간판, 손님이 늘어선 통인시장 통로" caption="통인시장의 통로예요. 사진: Korea.net (Flickr, Wikimedia Commons), CC BY-SA 2.0" >}}
 
 ## 🕘 언제 가고, 무엇을 챙기면 좋을까요?
 
