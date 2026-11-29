@@ -41,7 +41,7 @@ stops:
 
 {{< figure src="images/photos/seoul-subway-platform-02.webp" alt="6호선 디지털미디어시티역 승강장, 출구 안내판과 스크린도어" caption="6호선 디지털미디어시티역 승강장, 출구 안내판과 스크린도어예요. 사진: G43, Wikimedia Commons, CC BY 3.0" >}}
 
-{{< figure src="images/illust/subway-illust.webp" alt="한눈에 보는 서울 교통: 공항철도, 티머니, 지하철, 택시" caption="이동은 티머니 카드부터 사세요. 지하철과 택시를 함께 쓰면 편해요. 일러스트: AI 생성" >}}
+{{< figure src="images/photos/seoul-commons-tmoney-bus-reader-01.webp" alt="T-money 마크가 있는 버스 카드 단말기" caption="버스 단말기에 T-money 카드 마크가 있어요. 사진: hyolee2, CC BY-SA 3.0 (Wikimedia Commons)" >}}
 
 ## 💳 제일 먼저 뭘 사야 할까요? 티머니 카드
 
@@ -82,6 +82,8 @@ stops:
 객차 양 끝에는 노약자 등을 위한 교통약자 지정석이 있고, 분홍색으로 표시된 임산부 배려석은 중앙 좌석 양 끝에 있어요(서울시 안내). 객차가 붐벼도 여행자는 비워 두는 것이 예의예요. 일반 좌석은 앉아도 되고, 칸이 꽉 찼을 때 서서 가는 건 흔한 일이에요.
 
 {{< figure src="images/photos/seoul-44.webp" alt="서울 지하철 2호선 열차 안, 낙성대역을 표시하는 LCD 화면" caption="서울 지하철 2호선 열차 안, 낙성대역을 표시하는 LCD 화면이에요. 사진: Aspere, CC0" >}}
+
+{{< figure src="images/photos/seoul-commons-arex-interior-01.webp" alt="파란 좌석이 줄지어 놓인 공항철도 객차 내부" caption="공항철도 객차 안쪽이에요. 사진: Bonnielou2013, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
 열차 안에서는 한국어와 영어로 역 이름이 방송돼요. 내릴 역을 놓쳐도 침착하세요. 다음 역에서 내려 반대편 승강장으로 건너가 되돌아가면 돼요.
 

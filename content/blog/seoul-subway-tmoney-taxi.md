@@ -37,7 +37,7 @@ Nobody on the train will stop you or glare at you for looking lost. The system i
 
 {{< figure src="images/photos/seoul-subway-platform-02.webp" alt="Digital Media City Station platform on Line 6 with exit signs and platform doors" caption="Digital Media City Station platform on Line 6 with exit signs and platform doors. Photo: G43, Wikimedia Commons, CC BY 3.0" >}}
 
-{{< figure src="images/illust/subway-illust.webp" alt="Seoul transit at a glance: AREX, T-money, subway and taxi" caption="Fares and times here are ranges, so check current fares before you ride. Illustration: AI-generated" >}}
+{{< figure src="images/photos/seoul-commons-tmoney-bus-reader-01.webp" alt="A card reader on a bus with the T-money card mark and a screen" caption="A T-money card reader on a bus, with the card mark on the front. Photo: hyolee2, CC BY-SA 3.0 (Wikimedia Commons)" >}}
 
 ## 💳 What should you buy first? The T-money card
 
@@ -74,6 +74,8 @@ The transfer halls are the part that worries people, and they should not. Follow
 The inside of a Seoul subway car is quieter than you might expect. People talk softly or not at all, and most of them are looking at their phones. The seats at the ends of each car are priority seats, marked for elderly passengers, pregnant women, and people with disabilities, and visitors are expected to leave them empty even when the car is crowded. The regular seats are fair game, and if the car is full, standing is normal and nobody minds.
 
 {{< figure src="images/photos/seoul-44.webp" alt="Inside a Seoul Metro Line 2 train, the LCD screen showing Nakseongdae Station" caption="Inside a Seoul Metro Line 2 train, the LCD screen showing Nakseongdae Station. Photo: Aspere, CC0" >}}
+
+{{< figure src="images/photos/seoul-commons-arex-interior-01.webp" alt="Inside an airport express train car, with rows of blue seats along a central aisle" caption="Inside an Incheon Airport Railroad Express car. Photo: Bonnielou2013, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
 The doors chime, a voice announces the station in Korean and English, and the station name is written on the platform wall in large letters as you pull in. If you miss your stop, stay calm. Get off at the next one, cross to the other platform, and ride back. The trains come every few minutes during the day, and a missed stop costs you five minutes at most.
 
