@@ -42,7 +42,7 @@ A few things to know before you start. Many of these places close for a break in
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/illust/old-illust.webp" alt="Old Seoul restaurants: seolleongtang, gomtang, samgyetang and barbecue" caption="Soup houses close mid-afternoon and when the pot runs out. Go early and check hours that morning. Illustration: AI-generated" >}}
+{{< figure src="images/photos/seoul-commons-euljiro-night-01.webp" alt="Night view of a busy city intersection with towers and light trails" caption="Night view of the Euljiro 1-ga intersection and the Sogong-dong Lotte town. Photo: Seoul Institute, CC BY 4.0 (Wikimedia Commons)" >}}
 
 ## 🍜 Why start at Imun Seolnongtang, the oldest bowl in Korea?
 

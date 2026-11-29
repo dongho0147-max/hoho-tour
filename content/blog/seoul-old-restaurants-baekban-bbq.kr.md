@@ -29,7 +29,7 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 
 아래 식당들은 수십 년째 문을 열어 왔어요. 그중 몇 곳은 그 동네에 지하철이 닿기보다 먼저 생겼어요.
 
-{{< figure src="images/illust/old-illust.webp" alt="서울 노포: 설렁탕, 곰탕, 삼계탕, 바비큐" caption="노포는 가게마다 시간이 달라요. 가기 전에 영업시간을 확인하세요. 일러스트: AI 생성" >}}
+{{< figure src="images/photos/seoul-commons-euljiro-night-01.webp" alt="밤의 을지로입구 교차로와 소공동 롯데타운 전경" caption="을지로입구 교차로와 소공동 롯데타운의 밤 풍경이에요. 사진: 서울연구원, CC BY 4.0 (Wikimedia Commons)" >}}
 
 이 가이드는 네 곳을 골라요. 대부분의 카페보다 먼저 여는 국물집 두 곳, 궁궐 옆 삼계탕집 한 곳, 저녁용 [바비큐](https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455)집 한 곳이에요. 서두르지 않고 이틀이면 네 곳 모두에서 먹을 수 있어요.
 
