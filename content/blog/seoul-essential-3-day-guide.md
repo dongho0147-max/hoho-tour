@@ -133,11 +133,15 @@ The honest downside: the courtyard gets packed by 11, and the ceremony draws a c
 
 {{< figure src="images/photos/seoul-gwanghwamun-01.webp" alt="Gwanghwamun Square and Gwanghwamun Gate with Bukhansan behind" caption="Gwanghwamun Square and Gwanghwamun Gate with Bukhansan behind. Photo: Richard Mortel, CC BY 2.0" >}}
 
+{{< figure src="images/photos/seoul-naver-gyeongbokgung-hall-01.webp" alt="A large two-roofed palace hall on a wide stone courtyard with mountains behind" caption="A large two-roofed palace hall on a wide stone courtyard with mountains behind. Photo: Naver blog realplan_travel (blog.naver.com/realplan_travel/224334032571)" >}}
+
 ### 🍱 Eat lunch the market way at Tongin Market
 
 A 10-minute walk from the palace. This old market runs a lunchbox system. Buy coins at the entrance, then fill a tray with small dishes from the stalls. It is where office workers eat, which is usually a good sign.
 
 It closes early in the afternoon, and the coin counter gets a line at noon. Go straight from the palace and you will miss the worst of it.
+
+{{< figure src="images/photos/seoul-naver-autumn-courtyard-01.webp" alt="Hanok buildings and a stone courtyard among autumn trees, with city towers behind" caption="Hanok buildings and a stone courtyard among autumn trees, with city towers behind. Photo: Naver blog picnu (blog.naver.com/picnu/223621377400)" >}}
 
 ### Walk Bukchon, then slow down in Insadong
 

@@ -193,6 +193,8 @@ landmarks:
 
 {{< figure src="images/photos/seoul-gwanghwamun-01.webp" alt="광화문광장과 광화문, 뒤로 북한산이 보인다" caption="광화문광장과 광화문, 뒤로 북한산이 보인다예요. 사진: Richard Mortel, CC BY 2.0" >}}
 
+{{< figure src="images/photos/seoul-naver-gyeongbokgung-hall-01.webp" alt="넓은 돌바닥 마당 뒤로 산이 보이는 2층 지붕의 궁궐 전각" caption="넓은 돌바닥 마당 뒤로 산이 보이는 2층 지붕의 궁궐 전각이에요. 사진: 네이버 블로그 realplan_travel (blog.naver.com/realplan_travel/224334032571)" >}}
+
 ### 🍱 점심은 통인시장 도시락으로
 
 경복궁 서쪽 서촌에 있는 오래된 시장이에요. **도시락을 직접 꾸려 먹을 수 있어요.**
@@ -204,6 +206,8 @@ landmarks:
 - 매월 셋째 주 일요일은 시장 전체가 쉬어요.
 - 도시락 카페의 정기 휴무일은 공식 안내마다 표기가 달라서 가기 전에 한 번 확인하세요.
 - 점심 시간대에는 줄이 생길 수 있어요.
+
+{{< figure src="images/photos/seoul-naver-autumn-courtyard-01.webp" alt="가을 나무 사이로 한옥 건물과 돌마당, 뒤로 도시의 건물이 보이는 풍경" caption="가을 나무 사이로 한옥 건물과 돌마당, 뒤로 도시의 건물이 보이는 풍경이에요. 사진: 네이버 블로그 picnu (blog.naver.com/picnu/223621377400)" >}}
 
 ### 북촌을 걷고, 인사동에서 쉬어 가기
 

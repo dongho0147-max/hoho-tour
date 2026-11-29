@@ -10,7 +10,7 @@ stops:
   - name: "Jeju International Airport"
     lat: 33.50707
     lng: 126.49164
-    note: "Fly in; airport buses 100, 200 and 300 leave from outside Arrivals."
+    note: "Fly in; check the bus stop for your route at the airport."
   - name: "Dongmun Traditional Market"
     short: "Dongmun Market"
     lat: 33.51224
@@ -45,9 +45,9 @@ This guide was put together from recent listings, reviews, and official transpor
 
 ## 🚌 How do you get around Jeju without a car?
 
-Jeju has three useful bus systems, and you only need to learn two of them. City buses (blue) run around Jeju City and the airport. Trunk buses (red, numbers in the 100s and 200s) run between towns, and they are the ones that take you east to Hamdeok and Seongsan. The third group is the green village buses, which are slow and local, and you can ignore them for this trip.
+Jeju has three useful bus systems, and you only need to learn two of them. Visit Jeju sorts buses by color and number. Red express buses (100s) link the airport with key stops and sightseeing spots. Blue buses (200, 300, 500) run city and intercity routes. Green buses (400, 600, 700) are village buses with longer waits, and yellow buses (810, 820) cover sightseeing areas. Express 101 is the simplest way to the east coast, but routes change, so check the one you board before you leave.
 
-Buy a T-money card at a convenience store at the airport and top it up with about {{< pr "30,000 KRW" >}}. A city bus ride costs around 1,150 to {{< pr "1,300 KRW" >}} with the card, and a trunk ride to the east runs about 2,000 to {{< pr "4,000 KRW" >}} depending on distance. You tap when you board and tap again when you get off, and the fare is calculated for you.
+Buy a T-money card at a convenience store at the airport and top it up with about {{< pr "30,000 KRW" >}}. With the card, a city or local bus is {{< pr "1,150 KRW" >}}, and an express bus starts at {{< pr "2,000 KRW" >}} and goes up to 3,000 KRW by distance (fares as listed in October 2026, so they can change). You tap when you board and tap again when you get off, and the fare is calculated for you.
 
 > **🔥 Local tip:** Download Naver Map before you land and set it to English. It shows live bus times in Jeju, which Google Maps does not do well. Check the last bus home before you leave for the day, because east-coast buses thin out after 19:00.
 
@@ -58,9 +58,9 @@ If a full bus day sounds like too much planning, a small-group [day tour](https:
 
 ## 🌅 Day 1: Jeju City on foot and by bus
 
-Land, drop your bags, and stay near the old downtown or the airport area. Both work, but old downtown puts you closer to the market and the evening food streets, while the airport area is quieter. From the airport, bus 100 or 200 reaches downtown in about 20 to 30 minutes, depending on traffic.
+Land, drop your bags, and stay near the old downtown or the airport area. Both work, but old downtown puts you closer to the market and the evening food streets, while the airport area is quieter. Check the route and bus number on the day, because routes change.
 
-Spend the afternoon walking. Start at **Dongmun Traditional Market**, which is the loud, crowded heart of the city. Go hungry and graze: fried chicken skewers, tangerine juice, and the small fried snacks the stalls sell by weight. Prices run about 3,000 to {{< pr "8,000 KRW" >}} per snack, and a full grazing lunch lands around 12,000 to {{< pr "18,000 KRW" >}} per person.
+Spend the afternoon walking. Start at **Dongmun Traditional Market**, which is the loud, crowded heart of the city. Go hungry and graze: fried chicken skewers, tangerine juice, and the small fried snacks the stalls sell by weight.
 
 > **🔥 Local tip:** The day market runs about 07:00 to 21:00 (it varies by shop) and the night market 18:00 to 24:00 from November to April, closing early when stalls sell out, and the 19:00 to 21:00 night-market rush is the busiest stretch. Go before 19:00 if you want the stalls quieter. Based on recent listings/reviews, checked November 2026.
 
@@ -82,11 +82,11 @@ Day 2 is the big one, and the bus makes it work if you start early. Take express
 
 From Hamdeok, stay on the eastbound trunk bus toward Seongsan. The ride takes another hour or so, and the bus stops at **Seongeup Folk Village** on the way. Get off there for an hour. The village is a small cluster of thatched stone houses, and it is {{< mk "free to walk" >}} through. It is also the best place on this route to see what a Jeju farmhouse actually looked like.
 
-End the day at Seongsan Ilchulbong, the tuff cone on the eastern tip. The stair climb to the top takes 30 to 40 minutes, and the crater view is worth it. From November to February it is open 06:00 to 18:00 and ticket sales stop at 17:00, and the site closes on the first Monday of each month, so check the day before. The last bus back to Jeju City leaves Seongsan in the early evening, so plan to be on it. If that timing feels tight, a private car with a driver covers the same east loop without the bus timetable.
+End the day at Seongsan Ilchulbong, the tuff cone on the eastern tip. The stair climb to the top is steep but short, about 20 to 30 minutes, and the crater view is worth it. From November to February it is open 06:00 to 18:00 and the last ticket is one hour before closing. It closes on the first Monday of each month, so check the day before. The last bus back to Jeju City leaves Seongsan in the early evening, so plan to be on it. If that timing feels tight, a private car with a driver covers the same east loop without the bus timetable.
 
 {{< figure src="images/photos/jeju-07.webp" alt="Seongsan Ilchulbong rising over Seongsan village and the sea" caption="Seongsan Ilchulbong rising over Seongsan village and the sea. Photo: Justin De La Ornell, CC BY 2.0" >}}
 
-> **🔥 Local tip:** Seongsan closes on the first Monday of every month, and if that Monday is a public holiday it closes the next day instead, so check before you set day 2 in stone. Express buses 111 and 101 also run between the airport or central Jeju City and Seongsan, which can be faster than the trunk bus. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Seongsan closes on the first Monday of every month, and if that Monday is a public holiday it closes the next day instead, so check before you set day 2 in stone.
 
 {{< sticker kind="photo-spot" >}}
 
@@ -116,7 +116,7 @@ Option B is an Olle Trail section, and it is the better pick if your legs are ti
 
 Stay in Jeju City for all three nights. Moving hotels eats half a day on an island where the bus is your transport, and Jeju City has the best bus connections in every direction. Pick a place within a 10-minute walk of a trunk bus stop, and check that before you book, not after.
 
-Budget guesthouses near the old downtown run about 30,000 to {{< pr "60,000 KRW" >}} a night. Mid-range hotels near the airport and downtown run about 80,000 to {{< pr "150,000 KRW" >}}. Prices move a lot with weekends and holidays, so the range matters more than any single number.
+Prices move a lot with weekends and holidays, so check your dates before you book.
 
 {{< aff href="https://www.agoda.com/en-in/city/jeju-kr.html" text="Compare Jeju City hotels on Agoda" >}}
 
@@ -131,7 +131,15 @@ Here is how the transport options compare for this exact route. The bus column a
 | Taxi for the east day | About 150,000 to 200,000 KRW | You still plan the route yourself |
 | Private car, 1 day | About 200,000 to 350,000 KRW | Nothing, except money |
 
-Food runs about 30,000 to {{< pr "50,000 KRW" >}} a day if you eat at markets and casual restaurants, and double that if you eat black pork barbecue twice a day. Hallasan is free to enter, Seongsan costs about {{< pr "5,000 KRW" >}} for an adult, and the village and beaches are free.
+Hallasan is free to enter, Seongsan costs {{< pr "5,000 KRW" >}} for an adult, and the village and beaches are free.
+
+## ❓ Frequently asked questions
+
+**What are Seongsan Ilchulbong's hours and fee?** Adults 5,000 KRW, teenagers and children 2,500 KRW. March to April and September to October 05:00 to 19:00, May to August 04:30 to 20:00, November to February 06:00 to 18:00. The last ticket is 1 hour before closing. It is closed on the first Monday of every month (the next day if that Monday is a holiday). Parking is free. The climb is steep but short, about 20 to 30 minutes on a clear stepped path. In winter the sun rises around 7:30, so start early for sunrise. Sources: [VISITKOREA](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110731), [Visit Jeju](https://www.visitjeju.net/en/themtour/view?contentsid=CNTS_000000000022500).
+
+**Do I need a reservation to hike Hallasan?** Not for every trail. The official reservation system says the Eorimok, Yeongsil, Donnaeko, Seokguram and Eoseungsaeng courses need no reservation. Reservations are needed only for some sections of the Seongpanak and Gwaneumsa courses (Jindallaebat to Baengnokdam, and Samgakbong to Baengnokdam), and they open at 09:00 on the first business day of the previous month. That notice is dated May 2025, so check the current rules before you go. Sources: [Hallasan reservation system](https://visithalla.jeju.go.kr/main/main.do?language=en_US), [notice](https://visithalla.jeju.go.kr/board/boardView.do?bbsId=notice_en&seq=1285).
+
+**How do Jeju buses work?** Red express buses (100s) link the airport with key stops and sights. Visit Jeju lists a base fare of 2,000 KRW, up to 3,000 KRW by distance, in an article older than the 2026 fares, so treat it as a ballpark. Blue buses (200, 300, 500) are city and intercity, green buses (400, 600, 700) are village buses with longer waits, and yellow buses (810, 820) cover sightseeing areas. Visit Jeju recommends a rechargeable transportation card from an airport convenience store. A free real-time bus app from the Jeju provincial government works in Korean, English, Chinese and Japanese, and KakaoMap has a real-time bus layer. Sources: [Visit Jeju, bus system](https://www.visitjeju.net/en/themtour/view?contentsid=CNTS_200000000010600), [Visit Jeju, public transportation](https://www.visitjeju.net/en/themtour/view?contentsid=CNTS_200000000012534).
 
 ## 🗓️ Your 3 days at a glance
 
