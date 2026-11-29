@@ -52,7 +52,7 @@ Here is what the five types actually are. The Tour Cruise is the 40-minute dayti
 
 For a night plan, book the Moonlight Music Cruise. It is the one that goes to Banpo Bridge, it has live music, and it is the right length at 70 minutes. Book the daytime Tour Cruise if you want the cheapest ticket and a first look at the river in daylight.
 
-> **🔥 Local tip:** {{< mk "Arrive at the pier 20 minutes early." >}} An online voucher is not a boarding pass: you swap it for a physical ticket at the E-Land ticket office with your passport or physical ID, and a phone photo of your ID does not count. Take **Line 5** to **Yeouinaru Station**, not Yeouido Station, and use Exit 3. Booking online in advance also locks in a lower fare than the pier walk-up price and holds your seat on busy weekend evenings. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** {{< mk "Arrive at the pier 20 minutes early." >}} An online voucher is not a boarding pass: you swap it for a physical ticket at the E-Land ticket office with your passport or physical ID, and a phone photo of your ID does not count. Take **Line 5** to **Yeouinaru Station**, not Yeouido Station, and use Exit 3. Booking online in advance also locks in a lower fare than the pier walk-up price and holds your seat on busy weekend evenings.
 
 {{< figure src="images/photos/seoul-hangang-ig-skyline-dusk-01.webp" alt="A cluster of lit high-rise towers across the river at dusk, with green trees on the bank" caption="A cluster of lit high-rise towers across the river at dusk, with green trees on the bank. Photo: Instagram @bigg_jun (instagram.com/bigg_jun/p/DKy91a7yzS0/)" >}}
 
@@ -83,11 +83,11 @@ One thing to know before you book: the Klook listing for this cruise is not avai
 
 ## 🍜 What is Han River ramyeon, and where do you eat it?
 
-Han River ramyeon is cup ramyeon eaten on the riverbank, and it is a Seoul ritual. You buy a cup at a convenience store in the park, add hot water from the machine, and eat it sitting on the grass or the steps by the water. A cup runs about {{< pr "2,000-4,000 KRW" >}} based on recent listings, and the hot water is free at the store. It tastes better by the river than it has any right to, and that is the whole point.
+Han River ramyeon is cup ramyeon eaten on the riverbank, and it is a Seoul ritual. You buy a cup at a convenience store in the park, add hot water from the machine, and eat it sitting on the grass or the steps by the water. It tastes better by the river than it has any right to, and that is the whole point.
 
 The best places for it are **Banpo Hangang Park** and **Ttukseom Hangang Park**, both of which have convenience stores, wide lawns, and good views. Yeouido Hangang Park works too, right after the cruise, since the pier is there. Go for the plain cup, not the fanciest one, and bring a jacket. The river wind after dark is cold even on a mild evening, and you will want to sit for a while.
 
-> **🔥 Local tip:** The real version uses a packet of ramyeon, not a cup. Buy a packet and a foil container at the park convenience store, set the container on the induction cooker, scan the barcode on the container, and press start: the machine adds the water and times it, usually about 4 minutes. Crack an egg in when about 1 minute 30 seconds is left. Shin Ramyun is the classic pick, Jin Ramen mild is the easier one if you do not like heat. A packet set runs about {{< pr "4,000-4,500 KRW" >}}. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** The real version uses a packet of ramyeon, not a cup. Buy a packet and a foil container at the park convenience store, set the container on the induction cooker, scan the barcode on the container, and press start: the machine adds the water and times it, usually about 4 minutes. Crack an egg in when about 1 minute 30 seconds is left. Shin Ramyun is the classic pick, Jin Ramen mild is the easier one if you do not like heat. A packet set runs about {{< pr "4,000-4,500 KRW" >}}.
 
 {{< figure src="images/photos/han-04.webp" alt="A cup of instant ramyeon" caption="A cup of instant ramyeon. Photo: The Pancake of Heaven!, CC BY-SA 4.0" >}}
 
@@ -101,7 +101,7 @@ Rent a bike. The riverside path runs for kilometers in both directions, and the 
 
 {{< figure src="images/photos/seoul-cruise-ig-boat-dusk-01.webp" alt="A white river cruise boat moored at dusk" caption="A white river cruise boat moored at dusk. Photo: Instagram @araho_cruise (instagram.com/araho_cruise/p/CvE6hnrhNgX/)" >}}
 
-> **🔥 Local tip:** For Ttukseom Hangang Park, use **Jayang Station** on **Line 7**, Exits 2 and 3, which connect straight into the park. Ttukseom Station on Line 2 is a different station, so check the line as well as the name before you ride. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** For Ttukseom Hangang Park, use **Jayang Station** on **Line 7**, Exits 2 and 3, which connect straight into the park. Ttukseom Station on Line 2 is a different station, so check the line as well as the name before you ride.
 
 If you want a proper dinner instead of ramyeon, the restaurants around Yeouido and Banpo are a short taxi ride away, but honestly, the ramyeon is the memory. Save the proper dinner for another night.
 

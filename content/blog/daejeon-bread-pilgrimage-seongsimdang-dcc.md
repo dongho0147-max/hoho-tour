@@ -67,11 +67,11 @@ Routes, times, and prices below come from recent listings and reviews, checked N
 
 ## 🚄 How do you get there?
 
-Take the KTX from **Seoul Station** to Daejeon Station. The fastest trains do it in about 50 minutes, and a standard-class ticket runs around {{< pr "21,600 KRW" >}} based on recent listings. Trains run more than 100 times a day in each direction, so you can pick a morning departure and stop stressing about the timetable. Book in the Korail app a few days ahead if you travel on a weekend.
+Take the KTX from **Seoul Station** to Daejeon Station. Trains run more than 100 times a day in each direction, so you can pick a morning departure and stop stressing about the timetable. Book in the Korail app a few days ahead if you travel on a weekend.
 
 The slower ITX trains take 70 to 90 minutes and cost less, but they eat your morning. For a bread day, the KTX is the right call. Aim to arrive in Daejeon by 08:00. That puts you at the bakery doors right when they open, and the whole day runs on that one decision.
 
-Inside Daejeon, Metro **Line 1** does almost everything. Daejeon Station to Jungangno is one stop, about {{< pr "1,550 KRW" >}} on a transport card, and that is your stop for the main store. For the DCC area, ride **Line 1** to Government Complex Daejeon Station, then bus 606, 618, or 911 to Hanbat Arboretum. A taxi from Daejeon Station to DCC takes about 20 minutes and costs roughly {{< pr "10,000 KRW" >}} based on recent listings. Kakao T works in Daejeon.
+Inside Daejeon, Metro **Line 1** does almost everything. Daejeon Station to Jungangno is one stop, about {{< pr "1,550 KRW" >}} on a transport card, and that is your stop for the main store. For the DCC area, ride **Line 1** to Government Complex Daejeon Station, then bus 606, 618, or 911 to Hanbat Arboretum. Kakao T works in Daejeon.
 
 {{< aff href="https://www.klook.com/en-GB/activity/161041-daejeon-private-taxi-tour/?aid=145455" text="See the Daejeon private taxi tour on Klook, with Hanbat Arboretum and Expo Park on the route" >}}
 
@@ -98,9 +98,9 @@ Now the queue game. Arrive at 07:40 to 08:10, right at opening, and you walk in 
 
 ## 🛒 What to order, and what it costs
 
-Start with the classics. Twigim soboro runs about {{< pr "1,700 KRW" >}}, and the sweet potato version costs the same, based on recent listings. Buchu-ppang runs about {{< pr "2,000 KRW" >}}. The chocolate fried soboro is around {{< pr "2,000 KRW" >}}, and the matcha version is about {{< pr "3,000 KRW" >}}. Prices move with ingredient costs, so treat these as a rough guide.
+Start with the classics. Buchu-ppang runs about {{< pr "2,000 KRW" >}}. The chocolate fried soboro is around {{< pr "2,000 KRW" >}}, and the matcha version is about {{< pr "3,000 KRW" >}}. Prices move with ingredient costs, so treat these as a rough guide.
 
-Buy five to ten pieces if you plan to share. A dozen comes to roughly {{< pr "21,000 KRW" >}} by simple arithmetic. For gifts, the Twiso Family box holds two each of the twigim soboro, sweet potato, and chocolate versions for about {{< pr "10,800 KRW" >}} including a {{< pr "1,000 KRW" >}} box charge, based on recent listings. The Cake Boutique next door has its own queue, so do not join the bread line expecting cake.
+Buy five to ten pieces if you plan to share. A dozen comes to roughly {{< pr "21,000 KRW" >}} by simple arithmetic. The Cake Boutique next door has its own queue, so do not join the bread line expecting cake.
 
 Two practical notes. First, the main store has no dedicated parking lot. Nearby paid parking works, and the Woori-deul Park lot is the one local blogs point to, with a receipt discount, based on recent reviews. Second, if your haul is huge, there is a bread storage locker about a minute on foot from the store, called Euneungirang Seongsimirang, where you can stash boxes while you walk around.
 
@@ -112,7 +112,7 @@ You have queued, you have shopped, and your bag smells like a bakery. Time for c
 
 Pick any cafe with a free table and sit down. This is the stop where the day stops feeling like a mission. Eat one soboro here if you saved one, drink something cold, and let the sugar settle. Cafe hours vary by shop, so check the door before you settle on one. Nobody queues in Soje-dong, which is exactly the point after stop 2.
 
-If you want a real lunch instead of a second breakfast, the Daejeon Tourism Organization points to Jinrojip at 45-5 Jungyo-ro, near the station area. It serves tofu duruchigi from about {{< pr "13,000 KRW" >}} and boiled pork from about {{< pr "18,000 KRW" >}}, based on recent listings. Hours are Wednesday to Monday 11:30 to 22:00, closed Tuesdays.
+If you want a real lunch instead of a second breakfast, the Daejeon Tourism Organization points to Jinrojip at 45-5 Jungyo-ro, near the station area. Hours are Wednesday to Monday 11:30 to 22:00, closed Tuesdays.
 
 ## 🌳 Stop 4: Hanbat Arboretum, the free walk
 
@@ -120,7 +120,7 @@ Ride **Line 1** west to **Government Complex Daejeon Station**, then bus 606, 61
 
 Hours depend on the season, checked November 2026. From November to March the gardens open 07:00 to 19:00, last entry 18:00. From April to October they open 05:00 to 21:00, last entry 20:00. The tropical glasshouse opens 09:00 to 18:00 all year, last entry 17:30. The east garden and the glasshouse close on Mondays, the west garden closes on Tuesdays, and one side is always open.
 
-Give it an hour to 90 minutes. The pine grove and the lake are the calmest corners, and the glasshouse is the warmest stop on a cold day. Parking is free for the first three hours, then {{< pr "600 KRW" >}} per 15 minutes, based on recent listings. Food, tripods, and pets are not allowed inside, so finish your bread before the gate.
+Give it an hour to 90 minutes. The pine grove and the lake are the calmest corners, and the glasshouse is the warmest stop on a cold day. Food, tripods, and pets are not allowed inside, so finish your bread before the gate.
 
 {{< collage "images/photos/daejeon-04.webp|Hanbat Arboretum garden with pine trees and a traditional gate, moon visible in the daytime sky|Photo: Ryuch, CC BY-SA 4.0" "images/photos/daejeon-05.webp|Daejeon Convention Center from above, with the DCC sign on the building|Photo: Dr.JamesKwon, CC BY-SA 4.0" >}}
 

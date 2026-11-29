@@ -64,7 +64,7 @@ The cheaper option is subway **Line 1** toward Sinchang. Suwon is 14 stops south
 
 **From Suwon Station**, take city bus 11 or 13 from **Exit 4** to the Hwaseong Haenggung stop, then walk about five minutes to the palace. Buses 2-2, 36, 39, 400, and 999 from the Maesan Market stop go to Paldalmun instead. Either way, the bus ride is short and the fortress is easy to find once you are there.
 
-> **🔥 Local tip:** Coming from Gangnam, skip Seoul Station entirely: express bus 3000 from **Gangnam Station** goes straight to Paldalmun, and from Jamsil, bus 1007 drops you at Hwaseong Haenggung. Based on recent visitor guides, checked November 2026.
+> **🔥 Local tip:** Coming from Gangnam, skip Seoul Station entirely: express bus 3000 from **Gangnam Station** goes straight to Paldalmun, and from Jamsil, bus 1007 drops you at Hwaseong Haenggung.
 
 ## 🧱 Where do you start the wall walk?
 
@@ -90,13 +90,13 @@ Free guided tours with a cultural heritage guide leave from the guide offices at
 
 ## 🏯 What is inside Hwaseong Haenggung?
 
-Hwaseong Haenggung is the temporary palace inside the fortress, built for King Jeongjo when he visited his father's tomb. It opens 09:00 to 18:00 year-round, with last entry at 17:00. Entry is {{< hl "2,000 KRW" >}} for adults, {{< pr "1,500 KRW" >}} for teens, and {{< pr "1,000 KRW" >}} for children, based on recent listings. {{< mk "Entry is free" >}} in hanbok, for ages 65 and over with ID, and for children 6 and under, and for everyone on the last Wednesday of the month during daytime hours.
+Hwaseong Haenggung is the temporary palace inside the fortress, built for King Jeongjo when he visited his father's tomb. It opens 09:00 to 18:00 year-round, with last entry at 17:00. {{< mk "Entry is free" >}} in hanbok, for ages 65 and over with ID, and for children 6 and under, and for everyone on the last Wednesday of the month during daytime hours.
 
 The palace is smaller than the palaces in Seoul, and that is its charm. You can see the whole complex in an hour: the main hall, the courtyards, the king's quarters, and the Hwaryeongjeon shrine next door. The martial arts show and the archery experience run on most days, but both stop in rain or snow, and the martial arts show takes Mondays off.
 
 One thing to know about timing: the palace night opening ran on Friday, Saturday, Sunday, and holidays from May 1 to November 1, 2026, from 18:00 to 21:30. That season has ended by late November, so do not plan a night visit to the palace in late November. The walls, on the other hand, stay open after dark all year, and the gates lit up at night are worth the walk on their own.
 
-> **🔥 Local tip:** The palace is free on the last Wednesday of the month in the daytime, under the Culture Day program, and the wall walk itself is free every day. If the budget matters, that Wednesday is the day to pick. Based on recent visitor guides, checked November 2026.
+> **🔥 Local tip:** The palace is free on the last Wednesday of the month in the daytime, under the Culture Day program, and the wall walk itself is free every day. If the budget matters, that Wednesday is the day to pick.
 
 {{< figure src="images/photos/suwon-haenggung-gate-01.webp" alt="The stone gate of Hwaseong Haenggung palace in Suwon" caption="The stone gate of Hwaseong Haenggung palace in Suwon. Photo: G41rn8, CC BY-SA 4.0" >}}
 
@@ -104,27 +104,27 @@ One thing to know about timing: the palace night opening ran on Friday, Saturday
 
 ## 🚋 Should you ride the trolley?
 
-The Hwaseong Eocha trolley is the small train that loops the fortress, and it is worth it if you are short on time or your feet are tired. It runs Tuesday to Sunday, with 20 departures between 09:40 and 17:00, and it does not run on Mondays or in rain or snow. Tickets cost {{< pr "6,000 KRW" >}} for adults, {{< pr "3,500 KRW" >}} for teens, and {{< pr "2,000 KRW" >}} for children, based on recent listings. You can book all 36 seats on each run online up to the end of the following month, and unsold seats go on sale at the Yeonmudae ticket office on the day. An online booking alone will not get you on board: swap it for a paper ticket at the Yeonmudae office before your departure time.
+The Hwaseong Eocha trolley is the small train that loops the fortress, and it is worth it if you are short on time or your feet are tired. It runs Tuesday to Sunday, with 20 departures between 09:40 and 17:00, and it does not run on Mondays or in rain or snow. You can book all 36 seats on each run online up to the end of the following month, and unsold seats go on sale at the Yeonmudae ticket office on the day. An online booking alone will not get you on board: swap it for a paper ticket at the Yeonmudae office before your departure time.
 
 The trolley is a ride, not a substitute for walking. It shows you the fortress from the road, while the wall shows it to you from above. If you have the time, walk. If you have the trolley ticket, ride it first for the overview, then walk the best section.
 
-> **🔥 Local tip:** The trolley has just 36 seats per run, and weekends sell out online. Book the day before on the Suwon City culture and tourism site, and get to the Yeonmudae office early to swap the booking for a paper ticket. Based on recent visitor guides, checked November 2026.
+> **🔥 Local tip:** The trolley has just 36 seats per run, and weekends sell out online. Book the day before on the Suwon City culture and tourism site, and get to the Yeonmudae office early to swap the booking for a paper ticket.
 
 ## 🍖 What to order for dinner
 
-Suwon galbi. The city is famous for its marinated beef short ribs, grilled at the table, and the restaurants near Paldalmun and the station have been serving them for decades. A galbi dinner runs roughly {{< pr "20,000-40,000 KRW" >}} per person based on recent listings, depending on the cut and the restaurant. Order the galbi, a pot of rice, and a stew to share, and let the staff grill the meat if they offer to.
+Suwon galbi. The city is famous for its marinated beef short ribs, grilled at the table, and the restaurants near Paldalmun and the station have been serving them for decades. Order the galbi, a pot of rice, and a stew to share, and let the staff grill the meat if they offer to.
 
 {{< figure src="images/photos/suwon-06.webp" alt="Marinated beef short ribs grilling on a charcoal grill at a Korean barbecue table" caption="Marinated beef short ribs grilling on a charcoal grill at a Korean barbecue table. Photo: Jo Hanshin, CC0" >}}
 
 If beef is not your thing, Suwon has a second classic: the fried chicken street near Paldalmun, where whole chickens are fried and served with a cold beer. It is cheaper than galbi, it is faster, and it is the right dinner if you have a train to catch.
 
-> **🔥 Local tip:** The chicken street's claim to fame is Suwon wang-galbi-tongdak: a whole fried chicken brushed with sweet galbi sauce, made famous by a movie. The Suwon Cultural Foundation lists it alongside galbi as the city's two signature foods, and the stalls sit in the Namdaemun market area by Paldalmun. Order one chicken to share if you are two or more, and pair it with the market's sundae town if you are still hungry. Based on recent visitor guides, checked November 2026.
+> **🔥 Local tip:** The chicken street's claim to fame is Suwon wang-galbi-tongdak: a whole fried chicken brushed with sweet galbi sauce, made famous by a movie. The Suwon Cultural Foundation lists it alongside galbi as the city's two signature foods, and the stalls sit in the Namdaemun market area by Paldalmun. Order one chicken to share if you are two or more, and pair it with the market's sundae town if you are still hungry.
 
 {{< sticker kind="yum" >}}
 
 ## 🎫 Should you take a tour, or go yourself?
 
-Go yourself. The train is simple, the fortress is free to walk, and the palace costs {{< pr "2,000 KRW" >}}. A tour only makes sense if you want to combine Suwon with somewhere else, like the **Korean Folk Village**, **Gwangmyeong Cave**, or the Starfield Library. The guided options run about 10 to 11 hours and cost roughly US{{< pr "$45" >}}-70 per person based on recent listings, and most of that time goes to the other stops and the transfers.
+Go yourself. The train is simple, the fortress is free to walk, and the palace costs {{< pr "2,000 KRW" >}}. A tour only makes sense if you want to combine Suwon with somewhere else, like the **Korean Folk Village**, **Gwangmyeong Cave**, or the Starfield Library.
 
 One tour worth knowing about is the night-view version, which covers [Hwaseong Fortress](https://www.klook.com/en-US/activity/29707-suwon-hwaseong-fortress-folk-village-tour/?aid=145455), the Starfield Library, and the palace in the evening, running 10:50 to 22:20. Recent listings show it rated 5.0 out of 5, and note availability from November 23, 2026, so check the calendar if you are going right after this guide is published.
 

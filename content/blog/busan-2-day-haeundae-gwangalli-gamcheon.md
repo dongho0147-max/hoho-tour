@@ -51,7 +51,7 @@ Then ride the **Haeundae Blueline Park**. The [Sky Capsule](https://www.klook.co
 
 Book the capsule at least a week ahead. Sunset slots sell out 2 to 4 weeks ahead, and the capsule runs 08:30 to about 18:00 in winter. A Klook voucher covers the capsule or the train, but read the fine print: you still redeem the voucher on the **Blueline Park** site to pick a time slot, and Klook does not offer refunds on it.
 
-> **🔥 Local tip:** The official site releases each date every Tuesday at 07:00 Korea time, 4 weeks ahead, and sunset and weekend slots go in minutes. If Mipo to Cheongsapo is sold out, try the reverse direction, Cheongsapo to Mipo: it is less in demand, and the sunset light over Haeundae is just as good from that side. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** The official site releases each date every Tuesday at 07:00 Korea time, 4 weeks ahead, and sunset and weekend slots go in minutes. If Mipo to Cheongsapo is sold out, try the reverse direction, Cheongsapo to Mipo: it is less in demand, and the sunset light over Haeundae is just as good from that side.
 
 {{< sticker kind="pro-tip" >}}
 
@@ -81,7 +81,7 @@ Take the subway or a short taxi to **Gwangalli Beach** for the evening. The beac
 
 {{< sticker kind="photo-spot" >}}
 
-Dinner here is easy: raw fish restaurants line the beach road, and the cafes stay open late. A raw fish set for two runs about 50,000 to {{< pr "80,000 KRW" >}}, based on recent listings. If that is more than you want to spend, the cafes and the fried chicken places on the beach road do the same view for less.
+Dinner here is easy: raw fish restaurants line the beach road, and the cafes stay open late. If that is more than you want to spend, the cafes and the fried chicken places on the beach road do the same view for less.
 
 ## 🏘️ Day 2: Gamcheon Culture Village in the morning
 
@@ -89,7 +89,7 @@ Start day 2 at **Gamcheon Culture Village**, the hillside neighborhood of colorf
 
 Wear proper shoes. The alleys are steep, the steps are uneven, and the loop up to the viewpoints and back down is a real walk. Bring water in summer. The Little Prince statue and the main viewpoint draw the longest lines, so see them first and then wander the quieter lanes behind them.
 
-> **🔥 Local tip:** Arrive between 09:00 and 10:00 on a weekday, before the tour buses cluster from around 10:00 to 14:00. Pick up the stamp map at the information center and follow its route downhill: it spreads out the foot traffic and ends at the cafe street. At peak hours the Little Prince photo queue runs 20 to 30 minutes. Some small stalls do not take cards, so carry small bills. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Arrive between 09:00 and 10:00 on a weekday, before the tour buses cluster from around 10:00 to 14:00. Pick up the stamp map at the information center and follow its route downhill: it spreads out the foot traffic and ends at the cafe street. At peak hours the Little Prince photo queue runs 20 to 30 minutes. Some small stalls do not take cards, so carry small bills.
 
 {{< figure src="images/photos/busan-gamcheon-street-01.webp" alt="Shops, a postcard sign and colorful buildings along a Gamcheon Culture Village street" caption="Shops, a postcard sign and colorful buildings along a Gamcheon Culture Village street. Photo: xiquinhosilva, Wikimedia Commons, CC BY 4.0" >}}
 

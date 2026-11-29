@@ -52,7 +52,7 @@ The broth is ox leg bones and knuckle simmered for 16 to 17 hours in cast-iron p
 
 It opens at 08:00. Monday to Saturday it runs to 21:00, Sunday to 20:00, with a break from 15:00 to 16:30 every day. One item only shows up from 10:30 onward, the mana, or beef spleen, at {{< pr "16,000 KRW" >}}. Go for breakfast, when the room is quiet and the broth is at its freshest, and do not plan anything for the 15:00 break. The one real downside is that the place is so well known now that lunch can fill up with tour groups. Early morning is still the locals' hour.
 
-> **🔥 Local tip:** The room turns over fast, so most visits report no wait, but the weekday lunch peak around 11:30 to 13:30 can draw a short line. Arrive before 11:30 or after 13:30 to walk straight in. And if you came for the mana, remember it is only served from 10:30 onward, so an 08:00 breakfast will not include it. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** The room turns over fast, so most visits report no wait, but the weekday lunch peak around 11:30 to 13:30 can draw a short line. Arrive before 11:30 or after 13:30 to walk straight in. And if you came for the mana, remember it is only served from 10:30 onward, so an 08:00 breakfast will not include it.
 
 ## 🥣 What makes Hadongkwan different? One soup, three sizes, gone by afternoon
 
@@ -64,7 +64,7 @@ The hours are the famous part. Monday to Saturday, 07:00 to 16:00, closed Sunday
 
 > **🔥 Local tip:** Eat Imun and Hadongkwan on separate mornings and compare them. The two soups look alike on paper and taste nothing alike in the bowl, and comparing them is the cheapest food education in the city.
 
-> **🔥 Local tip:** Hadongkwan is the time-sensitive one: {{< mk "the day ends when the soup runs out" >}}, and on a busy day that can be before 14:00, so do not plan it as a late lunch. Pay at the entrance counter when you arrive, not at the table after eating, and taste the broth before adding salt. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Hadongkwan is the time-sensitive one: {{< mk "the day ends when the soup runs out" >}}, and on a busy day that can be before 14:00, so do not plan it as a late lunch. Pay at the entrance counter when you arrive, not at the table after eating, and taste the broth before adding salt.
 
 {{< sticker kind="pro-tip" >}}
 
@@ -82,7 +82,7 @@ The standard samgyetang is {{< pr "20,000 KRW" >}}, a whole young chicken stuffe
 
 The wait is the catch. At weekends the line runs 20 to 30 minutes, and on bok-nal, the hottest days of summer when everyone eats samgyetang, it can pass an hour. There is an annex across the alley, and on a weekday lunch it sometimes has a shorter line. About half the room is visitors on a weekend, and it feels like it. Go on a weekday, or go at 10:00 when the doors open, and the hanok is quiet enough to enjoy.
 
-> **🔥 Local tip:** The shortest waits are right after the 10:00 opening or in the mid-afternoon between lunch and dinner. The line is long but moves fast because the room is big and the soup comes out quickly. Tosokchon takes no reservations for regular samgyetang, but it runs a remote waitlist on the CatchTable app, so register first and walk around the palace until you are called. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** The shortest waits are right after the 10:00 opening or in the mid-afternoon between lunch and dinner. The line is long but moves fast because the room is big and the soup comes out quickly. Tosokchon takes no reservations for regular samgyetang, but it runs a remote waitlist on the CatchTable app, so register first and walk around the palace until you are called.
 
 {{< sticker kind="yum" >}}
 

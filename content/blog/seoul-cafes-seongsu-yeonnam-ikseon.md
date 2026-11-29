@@ -41,11 +41,11 @@ This guide is written from research, not from a single visit. Routes, times, and
 
 ## ☕ Where do you start, and why Seongsu first?
 
-Start in Seongsu, on **Line 2**. Seongsu used to be a factory district, and the cafes moved into the old warehouses and print shops, so the rooms are big, the ceilings are high, and the coffee is serious. This is the neighborhood for a long morning sit: order a coffee, order a pastry, and stay for an hour. A coffee runs about {{< pr "5,000-7,000 KRW" >}} and a pastry about {{< pr "6,000-10,000 KRW" >}} based on recent listings.
+Start in Seongsu, on **Line 2**. Seongsu used to be a factory district, and the cafes moved into the old warehouses and print shops, so the rooms are big, the ceilings are high, and the coffee is serious. This is the neighborhood for a long morning sit: order a coffee, order a pastry, and stay for an hour.
 
 The area around **Seongsu Station** and Seoul Forest is the walk. The streets are flat, the shopfronts are worth looking at, and the crowd is younger and calmer than Hongdae. If you like street art and small design shops, the side streets behind the main road have plenty of both. Go before noon if you can, because the popular cafes develop queues by the early afternoon, and the queue is the least fun part of a cafe day.
 
-> **🔥 Local tip:** Cafe Onion, the converted-factory bakery that put Seongsu on the map, is calmest on weekday mornings before 09:00, when the bread is fresh and there is no wait. On weekend afternoons the line can run 30 minutes to an hour, and the rooftop fills first. At the ordering kiosk, pick dine-in (매장) if you want to sit inside: takeout (포장) means a to-go cup and no indoor table, even if seats are free. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Cafe Onion, the converted-factory bakery that put Seongsu on the map, is calmest on weekday mornings before 09:00, when the bread is fresh and there is no wait. On weekend afternoons the line can run 30 minutes to an hour, and the rooftop fills first. At the ordering kiosk, pick dine-in (매장) if you want to sit inside: takeout (포장) means a to-go cup and no indoor table, even if seats are free.
 
 {{< figure src="images/photos/seoul-seongsu-ig-arcade-01.webp" alt="A covered cafe arcade with a red carpet, hanging decorations and a colorful skylight" caption="A covered cafe arcade with a red carpet, hanging decorations and a colorful skylight. Photo: Instagram @editor_dongwon (instagram.com/editor_dongwon/p/DR4ZHpukiSq/)" >}}
 
@@ -73,9 +73,9 @@ Take the subway to **Hongik University Station** and walk to Yeonnam-dong, the q
 
 {{< figure src="images/photos/seoul-yeonnam-ig-xmas-tree-01.webp" alt="A red Christmas tree beside a sandy-colored building with a round wreath" caption="A red Christmas tree beside a sandy-colored building with a round wreath. Photo: Instagram @_love.collector_ (instagram.com/_love.collector_/p/DfPDyFQo3DX/)" >}}
 
-Order something iced if the weather is warm, because Yeonnam cafes do iced coffee well and the park benches are made for sitting with one. If you want a break from coffee, the bakeries here are strong, and a pastry with a park view is a legitimate afternoon plan. Most cafes in the area close between 21:00 and 22:00 based on recent listings, so the evening belongs to the next stop, not this one.
+Order something iced if the weather is warm, because Yeonnam cafes do iced coffee well and the park benches are made for sitting with one. If you want a break from coffee, the bakeries here are strong, and a pastry with a park view is a legitimate afternoon plan.
 
-> **🔥 Local tip:** The window seats with park views are fought over on weekends, and some cafes run a waitlist at weekend lunchtime. Go on a weekday morning instead, then walk straight into the park while the light is still soft. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** The window seats with park views are fought over on weekends, and some cafes run a waitlist at weekend lunchtime. Go on a weekday morning instead, then walk straight into the park while the light is still soft.
 
 {{< figure src="images/photos/seoul-cafe-window-01.webp" alt="Cafe interior with a window counter" caption="Cafe interior with a window counter. Photo: Nh kim / Pexels" >}}
 
@@ -89,9 +89,9 @@ Ikseon-dong is a maze of hanok lanes near Jongno 3-ga Station, and it is the bes
 
 {{< figure src="images/photos/seoul-ikseon-ig-mint-stairs-01.webp" alt="A white courtyard with a mint-green spiral staircase, small tables and a potted tree" caption="A white courtyard with a mint-green spiral staircase, small tables and a potted tree. Photo: Instagram @cosmos.nakwon (instagram.com/p/DQ-xOjKEwyt/)" >}}
 
-The trade-off is size. The rooms are small, the popular places have queues, and the lanes get crowded on weekend evenings. Go on a weekday if you can. If you go on a Saturday, arrive before 18:00 or accept the wait. Order a dessert set if the cafe has one, because Ikseon-dong cafes tend to do desserts better than the big warehouse cafes do. A dessert and a drink usually runs {{< pr "12,000-18,000 KRW" >}} per person based on recent listings.
+The trade-off is size. The rooms are small, the popular places have queues, and the lanes get crowded on weekend evenings. Go on a weekday if you can. If you go on a Saturday, arrive before 18:00 or accept the wait. Order a dessert set if the cafe has one, because Ikseon-dong cafes tend to do desserts better than the big warehouse cafes do.
 
-> **🔥 Local tip:** Weekday mornings between 10:00 and 11:30 are the calmest window in Ikseon-dong, with the shortest queues at the popular bakeries. On weekends, waits of 30 to 60 minutes at the headline spots are normal, and the lanes get shoulder-to-shoulder from 13:00 to 17:00. Two house rules help: almost every cafe enforces one drink per person, even if you order a dessert to share, and the popular spots run a CatchTable waitlist where visitors without a Korean phone number can register by email or ask the door staff for a paper ticket. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Weekday mornings between 10:00 and 11:30 are the calmest window in Ikseon-dong, with the shortest queues at the popular bakeries. On weekends, waits of 30 to 60 minutes at the headline spots are normal, and the lanes get shoulder-to-shoulder from 13:00 to 17:00. Two house rules help: almost every cafe enforces one drink per person, even if you order a dessert to share, and the popular spots run a CatchTable waitlist where visitors without a Korean phone number can register by email or ask the door staff for a paper ticket.
 
 {{< sticker kind="photo-spot" >}}
 

@@ -44,11 +44,11 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 ## 🚄 How do you get to Gangneung?
 
-Take the KTX from **Seoul Station** or **Cheongnyangni Station** to Gangneung Station. The trip takes about 2 hours, and a standard one-way fare runs about 26,000 to {{< pr "35,000 KRW" >}}, based on recent listings. Book a few days ahead, because Friday evening and Sunday afternoon trains sell out.
+Take the KTX from **Seoul Station** or **Cheongnyangni Station** to Gangneung Station. Book a few days ahead, because Friday evening and Sunday afternoon trains sell out.
 
 **From Gangneung Station**, take a bus or a taxi to **Anmok Beach**, about 15 to 20 minutes. A taxi runs about 10,000 to {{< hl "15,000 KRW" >}}. The bus is cheaper but slower, so take the taxi if you are short on time.
 
-> **🔥 Local tip:** Sit on the right side of the train from Seoul for the mountain views in the second half of the trip. It is a small thing, and it makes the 2 hours feel shorter. From Gangneung Station **Exit 1**, bus 202 runs to Anmok Beach in about 20 minutes, about {{< pr "1,500 KRW" >}} by card, every 15 to 20 minutes. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Sit on the right side of the train from Seoul for the mountain views in the second half of the trip. It is a small thing, and it makes the 2 hours feel shorter. From Gangneung Station **Exit 1**, bus 202 runs to Anmok Beach in about 20 minutes, about {{< pr "1,500 KRW" >}} by card, every 15 to 20 minutes.
 
 If you would rather not plan the transport at all, a day tour from Seoul covers the Gangneung highlights and brings you back the same evening. It is a good option if you cannot stay the night.
 
@@ -58,9 +58,9 @@ If you would rather not plan the transport at all, a day tour from Seoul covers 
 
 ## ☕ Afternoon: Anmok Coffee Street
 
-Start at Anmok Beach Coffee Street, the row of cafes along Anmok Beach. Gangneung calls itself a coffee city, and this street is why: the cafes roast their own beans, and the street has been a coffee destination since the first cafes opened here years ago. Pick one with a sea view, order a hand drip, and sit. A hand drip runs about 6,000 to {{< pr "9,000 KRW" >}}, and a latte runs about 6,000 to {{< pr "8,000 KRW" >}}, based on recent listings.
+Start at Anmok Beach Coffee Street, the row of cafes along Anmok Beach. Gangneung calls itself a coffee city, and this street is why: the cafes roast their own beans, and the street has been a coffee destination since the first cafes opened here years ago. Pick one with a sea view, order a hand drip, and sit.
 
-> **🔥 Local tip:** The window seats on the sea side fill fast on weekends, so go to your first cafe straight off the train instead of browsing the whole street first. The cafes open early, and the morning light on the water is the quietest hour on the street. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** The window seats on the sea side fill fast on weekends, so go to your first cafe straight off the train instead of browsing the whole street first. The cafes open early, and the morning light on the water is the quietest hour on the street.
 
 Do not try to do five cafes in one afternoon. Pick two at most: one for the coffee, one for the view. The street is short, and the point is the slow afternoon, not the count. Walk the beach between them. Anmok Beach is a wide sand beach, and the walk from one end of the coffee street to the other takes about 20 minutes.
 
@@ -97,7 +97,7 @@ For dinner, walk to **Gangneung Jungang Market** for dakgangjeong, the sweet and
 
 {{< figure src="images/photos/gangneung-07.webp" alt="The entrance of Gangneung Jungang Market at dusk" caption="The entrance of Gangneung Jungang Market at dusk. Photo: Mobius6, CC BY-SA 4.0" >}}
 
-> **🔥 Local tip:** The dakgangjeong stalls sell mild, spicy, and half-and-half boxes, and the half-and-half is the safe pick for a first try. **Jungang Market** is closed on Sundays and the stalls close around 18:00, so buy your box before dinner and eat it back at your hotel or on the beach. Chodang-dong, near Gyeongpo, is the place for the soft tofu set: the tofu is made with seawater and comes with rice and side dishes, about 8,000 to {{< pr "12,000 KRW" >}}. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** The dakgangjeong stalls sell mild, spicy, and half-and-half boxes, and the half-and-half is the safe pick for a first try. **Jungang Market** is closed on Sundays and the stalls close around 18:00, so buy your box before dinner and eat it back at your hotel or on the beach. Chodang-dong, near Gyeongpo, is the place for the soft tofu set: the tofu is made with seawater and comes with rice and side dishes, about 8,000 to {{< pr "12,000 KRW" >}}.
 
 {{< sticker kind="yum" >}}
 
@@ -105,7 +105,7 @@ For dinner, walk to **Gangneung Jungang Market** for dakgangjeong, the sweet and
 
 Start the second day at **Jumunjin Beach**, about 20 minutes north by bus or taxi. The beach is known for two things: the BTS bus stop, the simple bus shelter from the album photos that fans visit, and the breakwater, a long concrete pier that is good for a walk. The bus stop draws a line on weekends, so go early if you want a photo without a queue.
 
-> **🔥 Local tip:** The BTS bus stop stands on **Hyangho Beach**, just south of Jumunjin, and it is a photo spot, not a working bus stop: no real buses stop there. Buses 300 and 302 run from **Gangneung Station** toward Jumunjin in about 45 to 50 minutes, so build in that time for the morning. The stop has a small tripod stand, which solo visitors use for the photo. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** The BTS bus stop stands on **Hyangho Beach**, just south of Jumunjin, and it is a photo spot, not a working bus stop: no real buses stop there. Buses 300 and 302 run from **Gangneung Station** toward Jumunjin in about 45 to 50 minutes, so build in that time for the morning. The stop has a small tripod stand, which solo visitors use for the photo.
 
 {{< figure src="images/photos/gangneung-04.webp" alt="Jumunjin Beach, north of Gangneung" caption="Jumunjin Beach, north of Gangneung. Photo: Mobius6, CC BY-SA 4.0" >}}
 
@@ -113,7 +113,7 @@ If you have time before your train, stop at **Jeongdongjin Station** on the way 
 
 {{< figure src="images/photos/gangneung-06.webp" alt="Jeongdongjin Station, the seaside station near Jumunjin" caption="Jeongdongjin Station, the seaside station near Jumunjin. Photo: Unknown, CC0" >}}
 
-End the morning at Ojukheon, the historic house in town where the scholar Yulgok was born. The house and its museum take about an hour, and the black bamboo grove behind it is the part to walk slowly. Admission runs about {{< pr "3,000 KRW" >}} for an adult, based on recent listings.
+End the morning at Ojukheon, the historic house in town where the scholar Yulgok was born. The house and its museum take about an hour, and the black bamboo grove behind it is the part to walk slowly.
 
 {{< figure src="images/photos/ojukheon-gate-01.webp" alt="The red gate and stone steps at Ojukheon under a blue sky" caption="The red gate and stone steps at Ojukheon under a blue sky. Photo: Mobius6, CC BY-SA 4.0" >}}
 
@@ -131,7 +131,7 @@ One night is the sweet spot. Two nights is better if you want the sunrise and a 
 
 ## 🏨 Where to stay
 
-Stay near Gyeongpo Beach or Anmok Beach, not near the station. The station area is quiet at night, and the beach area has the cafes and the restaurants. Hotels near Gyeongpo run about 100,000 to {{< pr "200,000 KRW" >}} a night, and guesthouses near Anmok run about 50,000 to {{< pr "90,000 KRW" >}}, based on recent listings.
+Stay near Gyeongpo Beach or Anmok Beach, not near the station. The station area is quiet at night, and the beach area has the cafes and the restaurants.
 
 {{< aff href="https://www.agoda.com/city/gangneung-si-kr.html" text="Compare Gangneung hotels on Agoda" >}}
 

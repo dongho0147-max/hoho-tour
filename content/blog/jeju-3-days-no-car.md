@@ -62,7 +62,7 @@ Land, drop your bags, and stay near the old downtown or the airport area. Both w
 
 Spend the afternoon walking. Start at **Dongmun Traditional Market**, which is the loud, crowded heart of the city. Go hungry and graze: fried chicken skewers, tangerine juice, and the small fried snacks the stalls sell by weight.
 
-> **🔥 Local tip:** The day market runs about 07:00 to 21:00 (it varies by shop) and the night market 18:00 to 24:00 from November to April, closing early when stalls sell out, and the 19:00 to 21:00 night-market rush is the busiest stretch. Go before 19:00 if you want the stalls quieter. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** The day market runs about 07:00 to 21:00 (it varies by shop) and the night market 18:00 to 24:00 from November to April, closing early when stalls sell out, and the 19:00 to 21:00 night-market rush is the busiest stretch. Go before 19:00 if you want the stalls quieter.
 
 {{< sticker kind="yum" >}}
 
@@ -70,7 +70,7 @@ Spend the afternoon walking. Start at **Dongmun Traditional Market**, which is t
 
 After the market, walk to Yongduam Rock on the coast, about 30 minutes on foot or one short bus ride away. It is a small dragon-shaped rock in the sea, and the point is the walk there along the water, not the rock itself. Come back through the black-pork streets near the old city for dinner. Black pork barbecue runs about 15,000 to {{< pr "25,000 KRW" >}} per person, and most places have picture menus.
 
-> **🔥 Local tip:** The Nohyeong black-pork street near the airport has plenty of walk-in spots, but the popular ones fill up for the 19:00 to 21:00 dinner rush. Book ahead through Naver or Catchtable if you have your heart set on one place. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** The Nohyeong black-pork street near the airport has plenty of walk-in spots, but the popular ones fill up for the 19:00 to 21:00 dinner rush. Book ahead through Naver or Catchtable if you have your heart set on one place.
 
 ## 🏖️ Day 2: the east coast by bus
 

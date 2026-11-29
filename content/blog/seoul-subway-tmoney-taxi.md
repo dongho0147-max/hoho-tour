@@ -49,7 +49,7 @@ A single subway ride usually runs about {{< pr "1,550 KRW" >}} on the card, with
 
 If you lose the card, it is gone, and so is whatever balance was on it. Treat it like cash, because that is what it is. Keep it in the same slot every day, for example in your phone case.
 
-> **🔥 Local tip:** Top-ups at a convenience store counter are Korean won cash only, so change money before you load up. The card itself costs 3,000 to {{< pr "5,000 KRW" >}} and that price is never refunded, only the balance is. Near the end of the trip, stop reloading and spend the balance down: convenience stores refund up to 20,000 or {{< pr "30,000 KRW" >}} depending on the chain, minus a {{< pr "500 KRW" >}} fee, and larger balances go to Tmoney Town near **Seoul Station**, **Exit 10**. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Top-ups at a convenience store counter are Korean won cash only, so change money before you load up. The card itself costs 3,000 to {{< pr "5,000 KRW" >}} and that price is never refunded, only the balance is. Near the end of the trip, stop reloading and spend the balance down: convenience stores refund up to 20,000 or {{< pr "30,000 KRW" >}} depending on the chain, minus a {{< pr "500 KRW" >}} fee, and larger balances go to Tmoney Town near **Seoul Station**, **Exit 10**.
 
 {{< sticker kind="pro-tip" >}}
 

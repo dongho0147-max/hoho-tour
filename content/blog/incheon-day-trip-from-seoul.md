@@ -52,7 +52,7 @@ The ride itself is part of the pleasure. The train leaves the downtown tunnels, 
 | Your own pace, your own restaurant picks | Fixed stops, less planning |
 | Best if you like wandering | Best if you want the luge, rail bike, and ferry bundled |
 
-> **🔥 Local tip:** Do not plan this trip for a Monday. The Wolmi Sea Train, the **Jjajangmyeon Museum**, and the Jemulpo Club all close on Mondays, so go Tuesday to Sunday. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Do not plan this trip for a Monday. The Wolmi Sea Train, the **Jjajangmyeon Museum**, and the Jemulpo Club all close on Mondays, so go Tuesday to Sunday.
 
 If you want someone else to handle the logistics, day-trip options from Seoul are easy to browse ahead of time. A full-day tour bundles Chinatown and Wolmido with the luge, the rail bike, and a seagull-feeding ferry.
 
@@ -74,7 +74,7 @@ A bowl usually runs about 7,000 to {{< pr "12,000 KRW" >}}, and the difference b
 
 There is no single restaurant to send you to, and that is deliberate. The famous old restaurants are worth trying, and the queues outside them on weekends are real, but the side streets are full of good kitchens. The rule that has never failed, based on recent reviews, is to eat where the older locals are eating. Point at the pictures on the wall if there is no English menu. Smile. It works every time.
 
-> **🔥 Local tip:** Eat before 11:00 or after the lunch rush: the famous jajangmyeon shops queue from late morning on weekends. Before lunch, stop at the Jjajangmyeon Museum in the old Gonghwachun building: {{< pr "1,000 KRW" >}}, Tuesday to Sunday 09:00 to 18:00, last entry 17:30. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Eat before 11:00 or after the lunch rush: the famous jajangmyeon shops queue from late morning on weekends. Before lunch, stop at the Jjajangmyeon Museum in the old Gonghwachun building: {{< pr "1,000 KRW" >}}, Tuesday to Sunday 09:00 to 18:00, last entry 17:30.
 
 {{< sticker kind="yum" >}}
 
@@ -110,11 +110,11 @@ If you still have energy after the village, go down to the water. The old port a
 
 {{< figure src="images/photos/incheon-naver-ferris-below-01.webp" alt="Looking up at a red ferris wheel and a swing ride against blue sky and clouds" caption="Looking up at a red ferris wheel and a swing ride against blue sky and clouds. Photo: Naver blog onvely8417 (blog.naver.com/onvely8417/223972727622)" >}}
 
-The Wolmi Sea Train loops the island on an elevated track, about 6 km, and it is the easiest way to see the waterfront without walking the whole promenade. Recent listings put it at about {{< pr "11,000 KRW" >}} on weekdays and {{< pr "14,000 KRW" >}} on weekends, running roughly 10:00 to 18:00 and closed on Mondays (checked November 2026).
+The Wolmi Sea Train loops the island on an elevated track, about 6 km, and it is the easiest way to see the waterfront without walking the whole promenade.
 
 > **🔥 Local tip:** Dress for the sea wind. A winter coat, a scarf, gloves. The wind off the water cuts through a light jacket in minutes, and there is nowhere to hide on a promenade.
 
-> **🔥 Local tip:** In November the last full Sea Train loop leaves around 17:10 to 17:15, and weekend tickets sell out early, so book ahead and arrive before 17:00. The last train back to Seoul leaves Incheon Station around 23:42 on weekdays. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** In November the last full Sea Train loop leaves around 17:10 to 17:15, and weekend tickets sell out early, so book ahead and arrive before 17:00. The last train back to Seoul leaves Incheon Station around 23:42 on weekdays.
 
 That winter emptiness is the real reason to do this trip in the cold months. Seoul in winter is warm indoors and sharp outdoors, and Incheon doubles the effect: the sea air, the quiet streets, the steam from a noodle shop window. If your trip falls in late November or December, the [Seoul winter guide](/blog/seoul-winter-guide-late-november-december/) has the full version of how to dress for this weather, because the difference between a miserable day and a great one is usually one extra layer and a pair of proper gloves.
 

@@ -50,7 +50,7 @@ Snow is the question everyone asks, and the honest answer is that it snows, but 
 
 {{< figure src="images/photos/seoul-winter-ig-snow-avenue-01.webp" alt="A snowy tree-lined avenue with cars and falling snow" caption="A snowy tree-lined avenue with cars and falling snow. Photo: Instagram @luna_pic20 (instagram.com/luna_pic20/p/DfjjOA9ExU7/)" >}}
 
-> **🔥 Local tip:** The Seoul Winter Festival runs from 11 December 2026 to 31 January 2027, with the Seoul Lantern Festival along Cheonggyecheon from 18:00 to 23:00 and the **Gwanghwamun Market** from 11 December to 10 January, 17:30 to 22:00, until 22:30 on Friday and Saturday. Weekday evenings are calmer than Fridays, weekends, Christmas Eve, and New Year's Eve. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** The Seoul Winter Festival runs from 11 December 2026 to 31 January 2027, with the Seoul Lantern Festival along Cheonggyecheon from 18:00 to 23:00 and the **Gwanghwamun Market** from 11 December to 10 January, 17:30 to 22:00, until 22:30 on Friday and Saturday. Weekday evenings are calmer than Fridays, weekends, Christmas Eve, and New Year's Eve.
 
 ## 🧥 How should you dress? Layers, and one long coat
 
@@ -67,7 +67,7 @@ If you are coming from somewhere warm, buy the coat here. Seoul's winter clothin
 
 The small things matter more than you would think. Hand warmers, the little packets that heat up when you open them, are sold at every convenience store for a few thousand won, and they are the best money you will spend all winter. Slip one into each coat pocket and one into your gloves. Buy a pack of them on your first day and keep them in your bag. Lip balm, moisturizer, and a water bottle round out the kit. None of this is glamorous. All of it is the difference between a great day and a day you spend counting the minutes until you can go inside.
 
-> **🔥 Local tip:** Buy the long padded coat in Seoul instead of packing one from home. It costs roughly {{< pr "50,000-150,000 KRW" >}} in a regular shop, and it is the single purchase that changes a winter trip the most. The Seoul Plaza ice rink opens from 18 December 2026, about {{< pr "1,000 KRW" >}} an hour including skates and a helmet, so bring a {{< pr "1,000 KRW" >}} note if you plan to skate. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Buy the long padded coat in Seoul instead of packing one from home. It costs roughly {{< pr "50,000-150,000 KRW" >}} in a regular shop, and it is the single purchase that changes a winter trip the most. The Seoul Plaza ice rink opens from 18 December 2026, about {{< pr "1,000 KRW" >}} an hour including skates and a helmet, so bring a {{< pr "1,000 KRW" >}} note if you plan to skate.
 
 {{< sticker kind="pro-tip" >}}
 
@@ -117,7 +117,7 @@ If you are still choosing where to stay, this is the season when location matter
 
 And when you are moving around the city, the subway is your heated corridor between neighborhoods, so it is worth knowing how it works before the cold hits. The guide to [the subway, the T-money card, and taxis](/blog/seoul-subway-tmoney-taxi/) covers the card, the transfers, and the last train, which matters more in winter, when a missed last train means a cold taxi ride instead of a warm walk home.
 
-> **🔥 Local tip:** The four palaces and Jongmyo are free to enter on Wednesdays in December: Changdeokgung, Changgyeonggung, Deoksugung, and Jongmyo. Plan your palace morning for a Wednesday and the ticket is the price of a coffee you do not have to buy. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** The four palaces and Jongmyo are free to enter on Wednesdays in December: Changdeokgung, Changgyeonggung, Deoksugung, and Jongmyo. Plan your palace morning for a Wednesday and the ticket is the price of a coffee you do not have to buy.
 
 ## 🍜 What should you eat when it is cold?
 

@@ -58,7 +58,7 @@ Songjeong Samdae Gukbap has stood in Seomyeon's dwaeji-gukbap alley since 1946, 
 
 The broth is what sets it apart. Most gukbap shops boil pork bones. This one boils beef leg bones alongside the pork, which gives the soup a milkier color and a richer taste than the shops nearby. A bowl of dwaeji gukbap is {{< pr "9,500 KRW" >}}. The sundae and offal versions are the same price. The boiled-pork set, with a plate of sliced pork on the side, is {{< pr "12,000 KRW" >}}. The portions are generous, and the dining room is clean and comfortable in a way the alley's older shops are not.
 
-> **🔥 Local tip:** Taste the soup plain first. The most common first-timer mistake is eating it as served and calling it bland: the salt comes from the salted shrimp and the heat from the chili paste on the side, added a little at a time. An English menu is available, and staff will walk you through the seasoning. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Taste the soup plain first. The most common first-timer mistake is eating it as served and calling it bland: the salt comes from the salted shrimp and the heat from the chili paste on the side, added a little at a time. An English menu is available, and staff will walk you through the seasoning.
 
 > **🔥 Local tip:** Skip the sticky-rice sundae. Based on recent reviews, it starts at {{< pr "11,000 KRW" >}} and is packed so densely with rice that it eats like a second bowl. Order the plain dwaeji gukbap, or the suyuk set if you are properly hungry.
 
@@ -74,7 +74,7 @@ Haeundae's old soup house is a different animal. Haeundae Wonjo Halmae Gukbap se
 
 The soup is clear and mildly spicy, cooked with bean sprouts and radish, and it tastes lighter than the milky pork broth in Seomyeon. Beef gukbap is {{< pr "9,500 KRW" >}}, and the seonji version with ox-blood curd is {{< pr "9,500 KRW" >}} too. The ttarro version, with the rice served on the side instead of in the soup, is {{< pr "10,000 KRW" >}}. It is a good breakfast after a morning walk on the beach, and it is the bowl to order if pork soup sounds too heavy before noon.
 
-> **🔥 Local tip:** If the line is long, Haeundae Gaya Milmyeon nearby is the backup bowl: cold wheat noodles from 09:00, about {{< pr "10,000 KRW" >}} a person. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** If the line is long, Haeundae Gaya Milmyeon nearby is the backup bowl: cold wheat noodles from 09:00, about {{< pr "10,000 KRW" >}} a person.
 
 The hours are the one thing that could not be pinned down cleanly. Busan's multilingual menu service lists 08:00 to 21:00 daily, while other listings show near-round-the-clock hours with a Wednesday closure. Treat the hours as unconfirmed and check the map listing before you go. Some visitors have also reported that the shop only took cash, so bring paper money just in case. The food is worth the small fuss. The admin is not.
 
@@ -86,7 +86,7 @@ Halmae Gaya Milmyeon is the easiest first stop. It has been open since 1974 on G
 
 A large milmyeon is {{< hl "9,000 KRW" >}}. The bibim version with spicy sauce is {{< pr "8,000 KRW" >}}. The handmade jumbo mandu, four pieces, are {{< pr "5,000 KRW" >}}, and they are worth ordering. The bibim is the one to try if you like heat, and the plain mul-milmyeon is the one to try first if this is your first bowl. Either way, eat it fast. The noodles go soft as the ice melts, and the shop knows it, which is why nobody lingers.
 
-> **🔥 Local tip:** Find it by the address, not the name: some tourism pages list it as Gaya Milmyeon. Order the handmade king mandu with your noodles: four pieces is the popular combo, and it is the side regulars point to first. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Find it by the address, not the name: some tourism pages list it as Gaya Milmyeon. Order the handmade king mandu with your noodles: four pieces is the popular combo, and it is the side regulars point to first.
 
 {{< sticker kind="pro-tip" >}}
 
@@ -98,7 +98,7 @@ Naeho Naengmyeon is the bowl with the story. The shop sits in a narrow alley of 
 
 Getting there takes more effort than the other stops on this list. Uam-dong is not on the tourist loop, and the alley is narrow enough that you will doubt the map once or twice. That is part of it. The room is old and small, and the noodles are the point. Mul-naengmyeon is the main bowl, and bibim-milmyeon is the spicy one. Seasoned skate is there for the brave. No official source lists current prices, so no number is printed here. Look at the menu board when you arrive. A bowl of milmyeon in Busan generally runs 7,000 to {{< pr "10,000 KRW" >}}, and this shop sits in that range.
 
-> **🔥 Local tip:** Take a bus to the Nambu Jungang KFCC stop (routes 134, 23, 26, 68, 138-1 or 168) and walk 3 minutes into the market alley. Go before 18:30 so you are not turned away at the last order. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Take a bus to the Nambu Jungang KFCC stop (routes 134, 23, 26, 68, 138-1 or 168) and walk 3 minutes into the market alley. Go before 18:30 so you are not turned away at the last order.
 
 The honest trade-off is the trip itself. If you are spending the day around Nampo-dong, start at Halmae Gaya instead. Save Naeho for a day when you have time to wander, and go before 18:30 so you are not turned away at the door. The history is real, but a bowl of cold noodles is not worth a ruined afternoon of rushing across town.
 

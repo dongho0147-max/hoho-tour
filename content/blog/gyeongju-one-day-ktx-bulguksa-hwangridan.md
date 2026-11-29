@@ -44,7 +44,7 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 ## 🚄 How do you get to Gyeongju?
 
-By KTX from **Seoul Station**, the trip to Gyeongju Station takes about 2 hours. **From Busan Station**, it takes about 30 minutes. Book your train a few days ahead, because weekend morning trains sell out. A standard one-way fare from Seoul runs about 38,000 to {{< pr "44,600 KRW" >}}, and from Busan about 10,000 to {{< pr "15,000 KRW" >}}, based on recent listings.
+By KTX from **Seoul Station**, the trip to Gyeongju Station takes about 2 hours. **From Busan Station**, it takes about 30 minutes. Book your train a few days ahead, because weekend morning trains sell out.
 
 Gyeongju Station sits outside town, about 25 minutes by bus from the center. Buses 700 and 701 run from the station into town and on to Bulguksa. Buy a T-money card before you leave Seoul or Busan, and it works on Gyeongju buses too.
 
@@ -66,7 +66,7 @@ Go to Bulguksa first, while the light is good and the tour buses are still arriv
 
 {{< figure src="images/photos/gyeongju-06.webp" alt="Sugwangjeon hall at Seokguram Grotto" caption="Sugwangjeon hall at Seokguram Grotto. Photo: Bernard Gagnon, CC0" >}}
 
-> **🔥 Local tip:** Be there when it opens at 09:00. From November to January the last entry is 17:00, for both Bulguksa and Seokguram. School groups start arriving mid-morning, and the first hour after opening has the best light and the thinnest crowds. For the way back, city buses 10 and 11 loop between downtown and Bulguksa from the Hwangridan-gil parking lot, about 28 runs a day each, so gaps can pass 30 minutes: check the next departure before you leave the temple. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Be there when it opens at 09:00. From November to January the last entry is 17:00, for both Bulguksa and Seokguram. School groups start arriving mid-morning, and the first hour after opening has the best light and the thinnest crowds. For the way back, city buses 10 and 11 loop between downtown and Bulguksa from the Hwangridan-gil parking lot, about 28 runs a day each, so gaps can pass 30 minutes: check the next departure before you leave the temple.
 
 {{< sticker kind="photo-spot" >}}
 
@@ -86,11 +86,11 @@ End the day on Hwangridan-gil, the cafe and snack street that runs past the tomb
 
 {{< figure src="images/photos/gyeongju-03.webp" alt="10-won bread, a street snack on Hwangridan-gil" caption="10-won bread, a street snack on Hwangridan-gil. Photo: Seefooddiet, CC BY-SA 4.0" >}}
 
-> **🔥 Local tip:** Buy Hwangnam-ppang warm from the original shops on the street: a bag of 10 runs about {{< pr "6,000 KRW" >}}, and the thin-skinned red-bean cakes are best the same day. Then walk on to **Gyochon Traditional Village**: the hanok lanes have no gate and no fixed hours, and **Woljeonggyo Bridge** at its edge stays open and lit until 22:00. Based on recent listings/reviews, checked November 2026.
+> **🔥 Local tip:** Buy Hwangnam-ppang warm from the original shops on the street: a bag of 10 runs about {{< pr "6,000 KRW" >}}, and the thin-skinned red-bean cakes are best the same day. Then walk on to **Gyochon Traditional Village**: the hanok lanes have no gate and no fixed hours, and **Woljeonggyo Bridge** at its edge stays open and lit until 22:00.
 
 {{< sticker kind="yum" >}}
 
-For dinner, the street has Gyeongju specialties: ssambap (rice with leaf wraps) and the local hanwoo beef restaurants. A ssambap set runs about 12,000 to {{< pr "18,000 KRW" >}} per person, based on recent listings. Eat early if you need the evening train, because the popular places fill up after 18:00.
+For dinner, the street has Gyeongju specialties: ssambap (rice with leaf wraps) and the local hanwoo beef restaurants. Eat early if you need the evening train, because the popular places fill up after 18:00.
 
 ## ⚖️ Should you take the tour or go solo?
 

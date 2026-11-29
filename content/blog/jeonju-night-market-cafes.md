@@ -64,7 +64,7 @@ The food is the point. Stalls sell grilled skewers, fried snacks, rice cakes, an
 
 ## 🍶 What to order after the market
 
-Makgeolli. Jeonju is one of the best cities in Korea for it, and the local style comes with a table full of side dishes. Order a kettle of makgeolli and the food keeps coming: pancakes, stews, vegetables, and small plates you did not ask for and will finish anyway. A kettle for two with side dishes usually runs {{< pr "20,000-40,000 KRW" >}} based on recent listings, depending on the place. The bars near the village and on Gaekridan-gil stay open late, and the older the room looks, the better the food tends to be.
+Makgeolli. Jeonju is one of the best cities in Korea for it, and the local style comes with a table full of side dishes. Order a kettle of makgeolli and the food keeps coming: pancakes, stews, vegetables, and small plates you did not ask for and will finish anyway. The bars near the village and on Gaekridan-gil stay open late, and the older the room looks, the better the food tends to be.
 
 > **🔥 Local tip:** Order one kettle and look at the table before you order a second. The side dishes keep coming, so a second kettle often goes to waste. Pick the place with a line of locals outside rather than the one with the biggest sign.
 
