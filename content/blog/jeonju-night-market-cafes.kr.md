@@ -113,6 +113,36 @@ map_note: "남부시장 야시장과 전주천은 확인된 좌표를 확보하�
 
 {{< sticker kind="tired-rest" >}}
 
+## 🥢 남부시장 야시장은 이렇게 열려요
+
+금요일과 토요일 17시가 되면 풍남문 사거리에서 골동품거리 쪽으로 이어지는 풍남문2길 약 100m 구간이 차 없는 거리가 되어 야시장이 열려요. 도로 한가운데에 테이블이 놓여 있어 점포에서 산 음식을 앉아서 먹을 수 있어요. VISITKOREA는 특별 행사가 없어도 금·토요일에는 자정까지 문을 연다고 하면서도, 재료가 떨어진 점포는 23시 이후 일찍 닫으니 먹고 싶은 게 있다면 일찍 가라고 안내해요. 남부시장 주소는 완산구 풍남문1길 19-3, 상인회 전화는 +82-63-284-1344예요. 출처: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593611), [전주시 소식지](https://daum.jeonju.go.kr/main/menu?do=view&gc=GROUP&s_wyear=2026&webzine_code=yq5vjPUmY8v6a601a77&wgroup_code=qWvK1I-dLGo6a6008f3).
+
+## ⏰ 밤이 시작되기 전에 닫는 낮 코스
+
+경기전(태조로 44, +82-63-281-2788)의 겨울(11~2월) 관람시간은 09:00~18:00으로 안내돼요. 입장료는 어른 3,000원, 청소년·군인 2,000원, 어린이 1,000원이고, 매월 마지막 수요일은 무료, 매월 넷째 토요일(한복 데이)은 50% 할인이에요. 전동성당은 09:00~17:00 개방이라 밤에는 외관만 볼 수 있어요. 이 둘은 해가 지기 전에 보고 밤은 오목대에서 시작하세요. 오목대(기린대로 55)는 연중무휴로 안내돼요. 출처: [VISITKOREA 경기전](https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=508&vcontsId=193196), [전주시 경기전 요금](https://tour.jeonju.go.kr/eng/board/view.jeonju?boardId=BBS_0000016&dataSid=10024&menuCd=DOM_000000201005001000&paging=ok&startPage=1), [전주시 전동성당](https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&categoryCode1=A10&dataSid=9752&menuCd=DOM_000000101006001000&paging=ok&startPage=1), [VISITKOREA 오목대](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=88320).
+
+## 🌅 일찍 일어났다면 새벽시장
+
+VISITKOREA에는 전주천을 따라 싸전다리부터 매곡교까지 매일 04:00~09:00에 열리는 새벽시장이 나와요. 남부시장 청년몰이나 특별한 날의 옥상 영화 상영 같은 행사는 바뀌니 일정을 확인하세요. 출처: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593611).
+
+## 🚄 서울에서 가는 법
+
+용산역에서 전주역까지 KTX로 약 1시간 40분, 서울 센트럴시티터미널에서 전주고속버스터미널까지 고속버스로 약 2시간 40분 걸려요. 소요 시간은 바뀔 수 있으니 코레일에서 최신 시간표를 확인하고, 늦은 저녁까지 머물 계획이라면 서울행 막차 시간을 먼저 확인하세요. 출처: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229053).
+
+## ❓ 자주 묻는 질문
+
+**남부시장 야시장은 언제 열리나요?** 금·토요일 17시부터예요. VISITKOREA는 자정까지, 전주시 소식지는 23시까지로 안내하고, 많은 점포가 23시 이후 일찍 닫아요.
+
+**평일에도 야시장이 열리나요?** 공식 자료에는 금요일과 토요일만 나와요.
+
+**저녁에 경기전에 들어갈 수 있나요?** 겨울(11~2월)에는 18:00에 닫아서 안 돼요.
+
+**밤에 전동성당 안에 들어갈 수 있나요?** 개방시간이 09:00~17:00라 밤에는 외관만 볼 수 있어요.
+
+**서울에서 전주까지 얼마나 걸리나요?** 용산에서 KTX로 약 1시간 40분이에요.
+
+**이른 아침에 열리는 곳이 있나요?** 전주천변 새벽시장이 매일 04:00~09:00에 열려요.
+
 ## 🍽️ 전주에서 계속 먹어보기
 
 - [서울에서 전주 당일치기: 한옥마을, 비빔밥, 객리단길](/kr/blog/jeonju-one-day-hanok-bibimbap-gaekridan/) - 이 저녁과 짝을 이루는 낮 일정이에요.
