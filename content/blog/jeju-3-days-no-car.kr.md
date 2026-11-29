@@ -126,6 +126,12 @@ stops:
 
 {{< figure src="images/photos/jeju-naver-lava-coast-01.webp" alt="초록 식물이 덮인 검은 현무암과 멀리 항구가 보이는 밝은 바다예요" caption="초록 식물이 덮인 검은 현무암과 멀리 항구가 보이는 밝은 바다예요. 사진: 네이버 블로그 pozitzno (blog.naver.com/pozitzno/224386918152)" >}}
 
+{{< figure src="images/photos/jeju-naver-beach-swim-01.webp" alt="검은 현무암과 청록빛 바다, 얕은 물에서 노는 사람들이 보이는 해변" caption="검은 현무암과 청록빛 바다, 얕은 물에서 노는 사람들이 보이는 해변이에요. 사진: 네이버 블로그 ksm4261 (blog.naver.com/ksm4261/224195303997)" >}}
+
+{{< figure src="images/photos/jeju-naver-sunset-coast-01.webp" alt="주황빛과 회색빛 하늘 아래 해 질 녘의 바위 해안" caption="주황빛과 회색빛 하늘 아래 해 질 녘의 바위 해안이에요. 사진: 네이버 블로그 ksm4261 (blog.naver.com/ksm4261/224195303997)" >}}
+
+{{< figure src="images/photos/jeju-naver-green-hill-01.webp" alt="밝은 구름 아래 한적한 길 너머로 솟은 초록 화산 언덕" caption="밝은 구름 아래 한적한 길 너머로 솟은 초록 화산 언덕이에요. 사진: 네이버 블로그 ksm4261 (blog.naver.com/ksm4261/224195303997)" >}}
+
 ## 🛏️ 어디에 묵을까요?
 
 **세 밤 모두 제주시에 묵으세요.** 숙소를 옮기면 버스가 교통수단인 섬에서 반나절이 날아가요. 제주시는 모든 방향으로 버스 연결이 가장 좋아요.

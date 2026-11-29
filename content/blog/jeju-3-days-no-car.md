@@ -106,6 +106,12 @@ Option B is an Olle Trail section, and it is the better pick if your legs are ti
 
 {{< figure src="images/photos/jeju-naver-lava-coast-01.webp" alt="Black lava rocks with green plants above a bright sea and a distant harbor" caption="Black lava rocks with green plants above a bright sea and a distant harbor. Photo: Naver blog pozitzno (blog.naver.com/pozitzno/224386918152)" >}}
 
+{{< figure src="images/photos/jeju-naver-beach-swim-01.webp" alt="A turquoise beach with black lava rocks and swimmers in the shallows" caption="A turquoise beach with black lava rocks and swimmers in the shallows. Photo: Naver blog ksm4261 (blog.naver.com/ksm4261/224195303997)" >}}
+
+{{< figure src="images/photos/jeju-naver-sunset-coast-01.webp" alt="A rocky coastline at sunset under an orange and gray sky" caption="A rocky coastline at sunset under an orange and gray sky. Photo: Naver blog ksm4261 (blog.naver.com/ksm4261/224195303997)" >}}
+
+{{< figure src="images/photos/jeju-naver-green-hill-01.webp" alt="A green volcanic hill rising over a quiet road under bright clouds" caption="A green volcanic hill rising over a quiet road under bright clouds. Photo: Naver blog ksm4261 (blog.naver.com/ksm4261/224195303997)" >}}
+
 ## 🛏️ Where should you stay?
 
 Stay in Jeju City for all three nights. Moving hotels eats half a day on an island where the bus is your transport, and Jeju City has the best bus connections in every direction. Pick a place within a 10-minute walk of a trunk bus stop, and check that before you book, not after.

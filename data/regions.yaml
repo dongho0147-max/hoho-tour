@@ -58,7 +58,7 @@ regions:
     cities_ko: [제주시, 성산, 애월]
     subthemes: [itineraries, day-trips, cafes]
     image: images/hubs/jeju-mood.webp
-    card_image: images/cards/jeju-card-udo.webp
+    card_image: images/cards/jeju-card-v3.webp
     blurb: "No rental car needed: buses, the east coast, oreum hills, and seaside cafes."
     blurb_ko: "렌터카 없이: 버스, 동부 해안, 오름, 바닷가 카페."
   - slug: gyeongju
