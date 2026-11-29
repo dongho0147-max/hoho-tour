@@ -120,6 +120,8 @@ stops:
 
 {{< figure src="images/photos/incheon-ig-wolmido-wheel-leaves-01.webp" alt="초록 잎 사이로 보이는 대관람차" caption="초록 잎 사이로 보이는 대관람차이에요. 사진: 인스타그램 @arap_show (instagram.com/arap_show/p/DKtmWaFv-lh/)" >}}
 
+{{< figure src="images/photos/incheon-naver-ferris-below-01.webp" alt="파란 하늘과 구름 아래 올려다본 붉은 대관람차와 놀이기구" caption="파란 하늘과 구름 아래 올려다본 붉은 대관람차와 놀이기구이에요. 사진: 네이버 블로그 onvely8417 (blog.naver.com/onvely8417/223972727622)" >}}
+
 월미 바다열차는 월미도를 도는 6.1km 구간을 약 42분에 달리는 모노레일이에요(인천시 관광 안내). 월미바다열차 공식 안내로 비수기인 11월부터 3월까지는 **10:00~18:00**에 운행해요. 18시까지 운영하는 날 월미바다역 기준 막차는 **17:10~17:15**에 출발해요.
 
 월요일은 쉬어요. 요금은 평일과 주말이 달라서 예매 화면에서 확인하세요.

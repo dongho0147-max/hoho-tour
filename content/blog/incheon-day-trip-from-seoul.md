@@ -108,6 +108,8 @@ If you still have energy after the village, go down to the water. The old port a
 
 {{< figure src="images/photos/incheon-ig-wolmido-wheel-leaves-01.webp" alt="A ferris wheel framed by green leaves" caption="A ferris wheel framed by green leaves. Photo: Instagram @arap_show (instagram.com/arap_show/p/DKtmWaFv-lh/)" >}}
 
+{{< figure src="images/photos/incheon-naver-ferris-below-01.webp" alt="Looking up at a red ferris wheel and a swing ride against blue sky and clouds" caption="Looking up at a red ferris wheel and a swing ride against blue sky and clouds. Photo: Naver blog onvely8417 (blog.naver.com/onvely8417/223972727622)" >}}
+
 The Wolmi Sea Train loops the island on an elevated track, about 6 km, and it is the easiest way to see the waterfront without walking the whole promenade. Recent listings put it at about {{< pr "11,000 KRW" >}} on weekdays and {{< pr "14,000 KRW" >}} on weekends, running roughly 10:00 to 18:00 and closed on Mondays (checked November 2026).
 
 > **🔥 Local tip:** Dress for the sea wind. A winter coat, a scarf, gloves. The wind off the water cuts through a light jacket in minutes, and there is nowhere to hide on a promenade.
