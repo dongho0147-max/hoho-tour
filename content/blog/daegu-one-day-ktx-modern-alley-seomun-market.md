@@ -69,6 +69,8 @@ This guide is written from research, not from a single visit. Times and prices b
 
 {{< figure src="images/photos/daegu-01.webp" alt="Gyesan Cathedral in Daegu" caption="Gyesan Cathedral in Daegu. Photo: Šolon, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/daegu-naver-seomun-gate-01.webp" alt="Green arched market gate with a Seomun Market sign (Welcome to Seomun Market) under a blue sky" caption="Green arched market gate with a Seomun Market sign (Welcome to Seomun Market) under a blue sky. Photo: Naver blog mk_sss (blog.naver.com/mk_sss/224435294681)" >}}
+
 ## 🚄 How do you get to Daegu?
 
 By KTX from **Seoul Station** to **Dongdaegu Station**, the trip takes about 1 hour 40 minutes. Since the KTX and SRT systems merged on September 1, 2026, fares vary by train depending on how many stops it makes. A standard one-way adult ticket from Seoul to Dongdaegu runs 32,600 to {{< pr "39,000 KRW" >}}, checked on Korail's own booking site on November 19, 2026. Fares differ by train type and time of day, so the same route can cost quite a bit more or less depending on which departure you pick. Book a few days ahead for weekend mornings.
@@ -97,6 +99,8 @@ On Friday, Saturday, and Sunday evenings the market becomes the **Seomun Night M
 
 {{< figure src="images/photos/daegu-02.webp" alt="Seomun Night Market in Daegu" caption="Seomun Night Market in Daegu. Photo: Choi2451, CC BY-SA 3.0" >}}
 
+{{< figure src="images/photos/daegu-naver-twin-spire-church-01.webp" alt="A red-brick church with twin spires and a round window against a blue sky" caption="A red-brick church with twin spires and a round window against a blue sky. Photo: Naver blog yun_211 (blog.naver.com/yun_211/223925424380)" >}}
+
 🔥 Local tip: Ignore any listing that gives night market hours as 17:30 to midnight. That is the old schedule still floating around on the city's own older pages. The current operator and the city's March 27, 2026 notice both say 19:00, and that is the schedule to plan around.
 
 ## 🎸 Late afternoon: Kim Gwang-seok Street
@@ -112,6 +116,8 @@ Daegu has two cable cars, and one of them fits the end of this day. Apsan Cable 
 Palgongsan Cable Car is the mountain one, an hour northeast at 820 m, and it pairs with the temples on Palgongsan rather than the downtown route. The round trip is {{< pr "14,000 KRW" >}} for adults per the city tourism page, and the November hours are 09:30 to 17:10, with seasonal weekend extensions. The operator posts fares and the timetable as images, which we could not read, so both numbers are worth re-checking on the operator's site (unconfirmed) before you build a day around them.
 
 {{< figure src="images/photos/daegu-03.webp" alt="Palgongsan Cable Car over forested mountains" caption="Palgongsan Cable Car over forested mountains. Photo: Choi2451, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/daegu-naver-flag-alley-01.webp" alt="A stone-paved lane lined with ivy and flags, with apartment towers beyond" caption="A stone-paved lane lined with ivy and flags, with apartment towers beyond. Photo: Naver blog mk_sss (blog.naver.com/mk_sss/224435294681)" >}}
 
 ## 🍽️ What to eat: Daegu's official ten
 

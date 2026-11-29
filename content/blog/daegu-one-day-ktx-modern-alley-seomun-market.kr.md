@@ -82,6 +82,8 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 
 {{< figure src="images/photos/daegu-01.webp" alt="대구 계산성당" caption="대구 계산성당이에요. 사진: Šolon, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/daegu-naver-seomun-gate-01.webp" alt="푸른 하늘 아래 서문시장 간판이 달린 초록색 아치형 시장 입구" caption="푸른 하늘 아래 서문시장 간판이 달린 초록색 아치형 시장 입구이에요. 사진: 네이버 블로그 mk_sss (blog.naver.com/mk_sss/224435294681)" >}}
+
 ## 🚄 대구 가는 길
 
 **서울역에서 동대구역까지 KTX로 약 1시간 40분쯤 걸려요.** 요금은 열차 종류와 시간대마다 달라서, 예매할 때 코레일 앱에서 직접 확인하세요.
@@ -120,6 +122,8 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 
 {{< figure src="images/photos/daegu-02.webp" alt="대구 서문 야시장" caption="대구 서문 야시장이에요. 사진: Choi2451, CC BY-SA 3.0" >}}
 
+{{< figure src="images/photos/daegu-naver-twin-spire-church-01.webp" alt="푸른 하늘 아래 쌍둥이 첨탑과 둥근 창이 있는 붉은 벽돌 성당" caption="푸른 하늘 아래 쌍둥이 첨탑과 둥근 창이 있는 붉은 벽돌 성당이에요. 사진: 네이버 블로그 yun_211 (blog.naver.com/yun_211/223925424380)" >}}
+
 ## 🎸 오후 늦게: 김광석길
 
 **서문시장에서 자동차로 10분쯤(약 3.7km) 가면 김광석다시그리기길이에요.** **방천시장** 뒷골목 담벼락에 350m 이어진 벽화 골목이고, 이곳에서 자란 가수 김광석을 기리는 길이에요.
@@ -145,6 +149,8 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 **매표는 운행 종료 1시간 전에 마감해요.** 팔공산 사찰과 묶는 코스라 도심 일정과는 따로 가야 해요.
 
 {{< figure src="images/photos/daegu-03.webp" alt="팔공산 케이블카" caption="팔공산 케이블카예요. 사진: Choi2451, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/daegu-naver-flag-alley-01.webp" alt="담쟁이와 깃발이 늘어선 돌길, 멀리 아파트 건물이 보이는 골목" caption="담쟁이와 깃발이 늘어선 돌길, 멀리 아파트 건물이 보이는 골목이에요. 사진: 네이버 블로그 mk_sss (blog.naver.com/mk_sss/224435294681)" >}}
 
 ## 🍽️ 먹거리: 대구 향토음식
 
