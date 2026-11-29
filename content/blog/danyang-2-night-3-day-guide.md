@@ -162,6 +162,8 @@ Jando is the cliffside wooden walkway along the river, about 1.2 km and free. Th
 
 {{< figure src="images/photos/danyang-naver-rocks-lake-01.webp" alt="Rock formations rising from a calm lake with mountains and a bridge in the distance" caption="Rock formations rising from a calm lake with mountains and a bridge in the distance. Photo: Naver blog gpalsxm (blog.naver.com/gpalsxm/224485310603)" >}}
 
+{{< figure src="images/photos/danyang-naver-mum-rocks-01.webp" alt="Rows of yellow chrysanthemums in front of rock formations by a lake" caption="Rows of yellow chrysanthemums in front of rock formations by a lake. Photo: Naver blog cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
+
 ## ⛰️ Day 2: How do you fit the cave, the skywalk, and the lights into one day, in order?
 
 **The order is everything.** Cave, skywalk, light tunnel: the tunnel opens when you arrive, and you beat the skywalk ticket cutoff.
@@ -179,6 +181,8 @@ Jando is the cliffside wooden walkway along the river, about 1.2 km and free. Th
 The skywalk is a viewing platform with a walkway reaching out about 80 m above the Namhan River (per Danyang County). Adults pay {{< hl "4,000 KRW" >}}, and youth, children, and seniors pay {{< pr "3,000 KRW" >}} (official site). In winter it runs 09:00 to 17:00, and on-site ticket sales end at 16:30 per the county page (some sites say 16:00), so arrive before 3 pm. You reach the platform by shuttle bus only. It is closed every Tuesday unless the Tuesday is a public holiday (official FAQ). The zipline ({{< pr "30,000 KRW" >}}) and alpine coaster ({{< pr "18,000 KRW" >}}) cost extra.
 
 {{< figure src="images/photos/danyang-skywalk-s4.jpg" alt="Mancheonha Skywalk tower on the ridge above the river and town" caption="The Mancheonha Skywalk tower on the ridge above the river and town. Photo: Korea Tourism Organization" >}}
+
+{{< figure src="images/photos/danyang-naver-cliff-deck-01.webp" alt="A wooden viewing deck on a wooded cliff above a still green lake" caption="A wooden viewing deck on a wooded cliff above a still green lake. Photo: Naver blog cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
 
 {{< collage "images/photos/danyang-skywalk-s1.jpg|Mancheonha Skywalk tower seen from below under a blue sky|Korea Tourism Organization" "images/photos/danyang-skywalk-s5.jpg|Glass walkway reaching out over the river toward the town|Korea Tourism Organization" "images/photos/danyang-skywalk-02.jpg|Aerial view of the Mancheonha Skywalk tower among green hills|Telltrip" >}}
 
@@ -221,6 +225,10 @@ Plan 20 to 40 minutes for the view. There is no official car park, so cars use t
 **Guinsa** is the head temple of the Cheontae Order, and it is built straight up a steep Sobaeksan valley, one hall above the next. The biggest hall is said to hold about 10,000 people at once (Chungbuk tourism site). It is open all day, every day of the year, and **entry is free** (Chungbuk tourism site, VisitKorea). The parking lot is the paid part: blogs report about **₩3,000 for a car**, so check the sign at the gate. The walk up is steep, so wear shoes with grip. It is a working temple, so keep your voice low and stay out of closed areas. Give it 1 to 1.5 hours. Phone: 043-423-7100.
 
 {{< figure src="images/photos/danyang-guinsa-01.jpg" alt="Colorful painted eaves of Guinsa Temple among green trees" caption="Painted eaves and tiled roofs stacked up the Guinsa slope. Photo: Ken Eckert, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/danyang-naver-red-temple-01.webp" alt="A red five-story temple hall with tiered roofs among autumn hills" caption="A red five-story temple hall with tiered roofs among autumn hills. Photo: Naver blog filiteee (blog.naver.com/filiteee/224486288686)" >}}
+
+{{< figure src="images/photos/danyang-naver-maple-stairs-01.webp" alt="Stone stairs with red railings climbing through red maple trees" caption="Stone stairs with red railings climbing through red maple trees. Photo: Naver blog filiteee (blog.naver.com/filiteee/224486288686)" >}}
 
 {{< collage "images/photos/danyang-guinsa-02.jpg|Golden-tiled red roof of a hall at Guinsa|Steve46814, CC BY-SA 3.0" "images/photos/danyang-guinsa-03.jpg|Bell pavilion with a white railing at Guinsa|Steve46814, CC BY-SA 3.0" "images/photos/danyang-guinsa-05.jpg|Red Iljumun entrance gate at Guinsa|Steve46814, CC BY-SA 3.0" >}}
 

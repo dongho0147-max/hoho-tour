@@ -164,6 +164,8 @@ stops:
 
 {{< figure src="images/photos/danyang-naver-rocks-lake-01.webp" alt="잔잔한 호수에 솟은 바위들과 멀리 보이는 산과 다리" caption="잔잔한 호수에 솟은 바위들과 멀리 보이는 산과 다리이에요. 사진: 네이버 블로그 gpalsxm (blog.naver.com/gpalsxm/224485310603)" >}}
 
+{{< figure src="images/photos/danyang-naver-mum-rocks-01.webp" alt="호수의 바위들 앞에 줄지어 핀 노란 국화밭" caption="호수의 바위들 앞에 줄지어 핀 노란 국화밭이에요. 사진: 네이버 블로그 cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
+
 ## ⛰️ 2일 차: 동굴, 스카이워크, 빛터널을 순서대로 다 볼 수 있을까요?
 
 **순서가 전부예요.** 동굴 → 스카이워크 → 빛터널로 가면 빛터널이 열 시간에 맞고, 스카이워크 발권 마감도 지나지 않아요.
@@ -185,6 +187,8 @@ stops:
 전망대는 셔틀버스로만 올라가요. 매주 화요일은 정기 휴장이에요(화요일이 공휴일이면 정상 운영, 만천하 공식 FAQ). 짚와이어(**{{< pr "30,000원" >}}**)와 알파인코스터(**{{< pr "18,000원" >}}**)는 별도 요금이에요.
 
 {{< figure src="images/photos/danyang-skywalk-s4.jpg" alt="강과 시내 위 능선에 선 만천하스카이워크 전망탑" caption="강과 시내 위 능선에 선 만천하스카이워크 전망탑이에요. 사진: 한국관광공사" >}}
+
+{{< figure src="images/photos/danyang-naver-cliff-deck-01.webp" alt="숲이 우거진 절벽 위에서 잔잔한 초록 호수를 내려다보는 나무 전망 데크" caption="숲이 우거진 절벽 위에서 잔잔한 초록 호수를 내려다보는 나무 전망 데크이에요. 사진: 네이버 블로그 cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
 
 {{< collage "images/photos/danyang-skywalk-s1.jpg|파란 하늘 아래에서 올려다본 만천하스카이워크 전망탑|사진: 한국관광공사" "images/photos/danyang-skywalk-s5.jpg|강 위로 뻗은 유리 전망대와 시내|사진: 한국관광공사" "images/photos/danyang-skywalk-02.jpg|초록 산 사이 만천하스카이워크 전망탑 항공 사진|사진: Telltrip" >}}
 
@@ -229,6 +233,10 @@ stops:
 **구인사**는 천태종 총본산이에요. 가파른 소백산 골짜기를 따라 전각이 층층이 올라가요. 가장 큰 법당은 한 번에 1만 명쯤 들어간다고 해요(충북 관광 사이트). 연중무휴로 늘 열려 있고, **입장은 무료**예요(충북 관광 사이트, 한국관광공사). 돈이 드는 건 주차예요. 승용차는 **3,000원쯤**이라는 블로그 후기가 있으니 입구 안내판에서 확인하세요. 오르막이 가파르니 미끄럽지 않은 신발을 신으세요. 지금도 수행하는 사찰이라서 조용히 다니고, 출입을 막은 곳은 들어가지 마세요. 1~1.5시간 잡으세요. 전화는 043-423-7100이에요.
 
 {{< figure src="images/photos/danyang-guinsa-01.jpg" alt="초록 나무 사이로 보이는 구인사의 알록달록한 단청 처마" caption="구인사 비탈에 층층이 쌓인 단청 처마와 기와지붕이에요. 사진: Ken Eckert, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/danyang-naver-red-temple-01.webp" alt="가을 산자락의 붉은 5층 전각과 겹겹이 이어진 지붕" caption="가을 산자락의 붉은 5층 전각과 겹겹이 이어진 지붕이에요. 사진: 네이버 블로그 filiteee (blog.naver.com/filiteee/224486288686)" >}}
+
+{{< figure src="images/photos/danyang-naver-maple-stairs-01.webp" alt="붉은 단풍나무 사이로 올라가는 빨간 난간의 돌계단" caption="붉은 단풍나무 사이로 올라가는 빨간 난간의 돌계단이에요. 사진: 네이버 블로그 filiteee (blog.naver.com/filiteee/224486288686)" >}}
 
 {{< collage "images/photos/danyang-guinsa-02.jpg|구인사의 금빛 기와를 얹은 붉은 전각 지붕|사진: Steve46814, CC BY-SA 3.0" "images/photos/danyang-guinsa-03.jpg|흰 난간이 둘린 구인사 종각|사진: Steve46814, CC BY-SA 3.0" "images/photos/danyang-guinsa-05.jpg|구인사 붉은 일주문|사진: Steve46814, CC BY-SA 3.0" >}}
 
