@@ -122,6 +122,8 @@ If you have energy left, Ueno is two subway stops away. Ameya-Yokocho, the marke
 
 {{< figure src="images/photos/tokyo-03.webp" alt="Tokyo Skytree rising above the city" caption="Tokyo Skytree rising above the city. Photo: Sashimi-b, CC BY 4.0" >}}
 
+{{< figure src="images/photos/tokyo-commons-sensoji-night-01.webp" alt="Senso-ji at night" caption="Senso-ji at night. Photo: Kakidai, CC BY-SA 3.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Sensoji_at_night.JPG)" >}}
+
 ## 🍣 Where and what to eat
 
 The honest answer is that Tokyo makes it hard to eat badly, and the structured answer is to plan meals by neighborhood. Start one morning at the **Tsukiji Outer Market**, where the old market's food stalls still serve sushi breakfasts and tamagoyaki on sticks. Go early, because many stalls close by early afternoon and a lot of them take Sundays and holidays off. A filling market breakfast runs roughly 2,000 to {{< pr "4,000 yen" >}} depending on how serious the sushi is.
@@ -149,6 +151,8 @@ Shinjuku is the world's busiest station and a full day on its own. Start at the 
 For the evening, stay on the west side. Kabukicho and Omoide Yokocho are both a short walk from the station, and the department stores around the east exit run their depachika discounts from about an hour before closing.
 
 {{< sticker kind="photo-spot" >}}
+
+{{< figure src="images/photos/tokyo-commons-tower-night-01.webp" alt="Tokyo Tower lit orange at night above the city" caption="Tokyo Tower lit orange at night above the city. Photo: Kakidai, CC BY-SA 3.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Tokyo_Tower_at_night_3.JPG)" >}}
 
 ## 🎨 If you have a fourth day
 

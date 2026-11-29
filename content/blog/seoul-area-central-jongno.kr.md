@@ -95,7 +95,11 @@ stops:
 
 {{< figure src="images/photos/seoul-namsan-ig-autumn-01.webp" alt="푸른 하늘 아래 N서울타워가 보이는 붉은 단풍과 억새 언덕길" caption="푸른 하늘 아래 N서울타워가 보이는 붉은 단풍과 억새 언덕길이에요. 사진: 인스타그램 @yoonss_17 (instagram.com/p/DerCaQMIEAu/)" >}}
 
+{{< figure src="images/photos/seoul-naver-tower-pond-01.webp" alt="연못 너머로 소나무 가지 사이에 보이는 N서울타워와 물에 비친 모습" caption="연못 너머로 소나무 가지 사이에 보이는 N서울타워와 물에 비친 모습이에요. 사진: 네이버 블로그 traline_tablet (blog.naver.com/traline_tablet/222524437135)" >}}
+
 {{< figure src="images/photos/seoul-namsan-ig-alley-01.webp" alt="작은 가게가 늘어선 골목 뒤로 초록 언덕 위 N서울타워가 솟은 모습" caption="작은 가게가 늘어선 골목 뒤로 초록 언덕 위 N서울타워가 솟은 모습이에요. 사진: 인스타그램 @print_bakery (instagram.com/p/CUY_waXPq2R/)" >}}
+
+{{< figure src="images/photos/seoul-naver-pimatgol-alley-01.webp" alt="피맛골 표지판과 가게 간판이 보이는 좁은 도심 골목" caption="피맛골 표지판과 가게 간판이 보이는 좁은 도심 골목이에요. 사진: 네이버 블로그 sungmoonbook (blog.naver.com/sungmoonbook/222758472608)" >}}
 
 {{< figure src="images/photos/seoul-namsan-ig-night-01.webp" alt="밤에 불 켜진 도시 야경을 바라보는 두 사람의 뒷모습" caption="밤에 불 켜진 도시 야경을 바라보는 두 사람의 뒷모습이에요. 사진: 인스타그램 @sonykorea (instagram.com/p/C3Z81T1P2Il/)" >}}
 

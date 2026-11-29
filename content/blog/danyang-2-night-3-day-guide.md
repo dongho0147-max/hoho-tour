@@ -156,6 +156,8 @@ Jando is the cliffside wooden walkway along the river, about 1.2 km and free. Th
 
 {{< figure src="images/photos/danyang-v10-06.jpg" alt="Danyang River Jando walkway along the river cliff" caption="The Danyang River cliffs, with a bridge in the distance. Photo: Korea Tourism Organization, Kim Jiho, KOGL Type 1" >}}
 
+{{< figure src="images/photos/danyang-naver-river-bridges-01.webp" alt="Looking down from a hillside at a river, two bridges and a small town among green mountains" caption="Looking down from a hillside at a river, two bridges and a small town among green mountains. Photo: Naver blog trace-on (blog.naver.com/trace-on/224482308774)" >}}
+
 {{< collage "images/photos/danyang-jando-autumn-01.jpg|Danyang River Jando beside autumn leaves and blue water|Danyang County, via Telltrip" "images/photos/danyang-jando-night-01.jpg|Lights on around Danyang River Jando at night|Danyang County Culture & Tourism Instagram" >}}
 
 {{< figure src="images/photos/danyang-naver-rock-pavilion-01.webp" alt="A rock outcrop with a small pavilion above a calm lake, with its reflection in the water and mountains behind" caption="A rock outcrop with a small pavilion above a calm lake, with its reflection in the water and mountains behind. Photo: Naver blog bk-1981 (blog.naver.com/bk-1981/224489622554)" >}}
@@ -229,6 +231,8 @@ Plan 20 to 40 minutes for the view. There is no official car park, so cars use t
 {{< figure src="images/photos/danyang-naver-red-temple-01.webp" alt="A red five-story temple hall with tiered roofs among autumn hills" caption="A red five-story temple hall with tiered roofs among autumn hills. Photo: Naver blog filiteee (blog.naver.com/filiteee/224486288686)" >}}
 
 {{< figure src="images/photos/danyang-naver-maple-stairs-01.webp" alt="Stone stairs with red railings climbing through red maple trees" caption="Stone stairs with red railings climbing through red maple trees. Photo: Naver blog filiteee (blog.naver.com/filiteee/224486288686)" >}}
+
+{{< figure src="images/photos/danyang-naver-temple-valley-01.webp" alt="A tiled temple roof in the foreground above a forested mountain valley with small buildings" caption="A tiled temple roof in the foreground above a forested mountain valley with small buildings. Photo: Naver blog cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
 
 {{< collage "images/photos/danyang-guinsa-02.jpg|Golden-tiled red roof of a hall at Guinsa|Steve46814, CC BY-SA 3.0" "images/photos/danyang-guinsa-03.jpg|Bell pavilion with a white railing at Guinsa|Steve46814, CC BY-SA 3.0" "images/photos/danyang-guinsa-05.jpg|Red Iljumun entrance gate at Guinsa|Steve46814, CC BY-SA 3.0" >}}
 

@@ -158,6 +158,8 @@ stops:
 
 {{< figure src="images/photos/danyang-v10-06.jpg" alt="단양강 절벽을 따라 놓인 잔도와 강" caption="단양강과 절벽, 멀리 다리가 보여요. 사진: 한국관광공사, 김지호, KOGL 제1유형" >}}
 
+{{< figure src="images/photos/danyang-naver-river-bridges-01.webp" alt="언덕에서 내려다본 강과 두 개의 다리, 푸른 산에 둘러싸인 작은 마을" caption="언덕에서 내려다본 강과 두 개의 다리, 푸른 산에 둘러싸인 작은 마을이에요. 사진: 네이버 블로그 trace-on (blog.naver.com/trace-on/224482308774)" >}}
+
 {{< collage "images/photos/danyang-jando-autumn-01.jpg|단풍과 푸른 강물 옆으로 이어지는 단양강 잔도|사진: 단양군, 여행을 말하다" "images/photos/danyang-jando-night-01.jpg|밤에 불이 켜진 단양강 잔도 주변|사진: 단양군 문화관광 인스타그램" >}}
 
 {{< figure src="images/photos/danyang-naver-rock-pavilion-01.webp" alt="잔잔한 호수 위 작은 정자가 올라앉은 바위와 물에 비친 모습, 뒤로 산" caption="잔잔한 호수 위 작은 정자가 올라앉은 바위와 물에 비친 모습, 뒤로 산이에요. 사진: 네이버 블로그 bk-1981 (blog.naver.com/bk-1981/224489622554)" >}}
@@ -237,6 +239,8 @@ stops:
 {{< figure src="images/photos/danyang-naver-red-temple-01.webp" alt="가을 산자락의 붉은 5층 전각과 겹겹이 이어진 지붕" caption="가을 산자락의 붉은 5층 전각과 겹겹이 이어진 지붕이에요. 사진: 네이버 블로그 filiteee (blog.naver.com/filiteee/224486288686)" >}}
 
 {{< figure src="images/photos/danyang-naver-maple-stairs-01.webp" alt="붉은 단풍나무 사이로 올라가는 빨간 난간의 돌계단" caption="붉은 단풍나무 사이로 올라가는 빨간 난간의 돌계단이에요. 사진: 네이버 블로그 filiteee (blog.naver.com/filiteee/224486288686)" >}}
+
+{{< figure src="images/photos/danyang-naver-temple-valley-01.webp" alt="앞쪽의 기와 지붕 너머로 숲 우거진 산골짜기와 작은 건물들이 내려다보이는 풍경" caption="앞쪽의 기와 지붕 너머로 숲 우거진 산골짜기와 작은 건물들이 내려다보이는 풍경이에요. 사진: 네이버 블로그 cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
 
 {{< collage "images/photos/danyang-guinsa-02.jpg|구인사의 금빛 기와를 얹은 붉은 전각 지붕|사진: Steve46814, CC BY-SA 3.0" "images/photos/danyang-guinsa-03.jpg|흰 난간이 둘린 구인사 종각|사진: Steve46814, CC BY-SA 3.0" "images/photos/danyang-guinsa-05.jpg|구인사 붉은 일주문|사진: Steve46814, CC BY-SA 3.0" >}}
 

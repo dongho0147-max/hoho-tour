@@ -90,6 +90,10 @@ Come back on the ferry by mid-afternoon and walk or take a short taxi ride to Se
 
 {{< figure src="images/photos/jeju-naver-seongsan-cone-01.webp" alt="Seongsan Ilchulbong under a cloudy sky with a green lawn in front" caption="Seongsan Ilchulbong under a cloudy sky with a green lawn in front. Photo: Naver blog mmmbap (blog.naver.com/mmmbap/224488600642)" >}}
 
+{{< figure src="images/photos/jeju-naver-coast-path-01.webp" alt="A dirt path along a stone wall and green hillside above blue sea, with a stone marker" caption="A dirt path along a stone wall and green hillside above blue sea, with a stone marker. Photo: Naver blog 49joon (blog.naver.com/49joon/224476906955)" >}}
+
+{{< figure src="images/photos/jeju-naver-pavilion-silvergrass-01.webp" alt="A small pavilion on a grassy headland with silvergrass and blue sea beyond" caption="A small pavilion on a grassy headland with silvergrass and blue sea beyond. Photo: Naver blog 49joon (blog.naver.com/49joon/224476906955)" >}}
+
 Then end at **Gwangchigi Beach**, the black-sand beach that faces Seongsan Ilchulbong across the water. It is the classic photo of the east coast: dark sand in front, the cone behind. It is not a swimming beach for most of the year, so treat it as a viewpoint and a walk, not a place to lay out a towel.
 
 {{< collage "images/photos/jeju-east-02.webp|Udo Island|제주영상문화산업진흥원, KOGL Type 1" "images/photos/jeju-east-06.webp|Seongsan Ilchulbong|Republic of Korea from Seoul, Republic of Korea, CC BY-SA 2.0" >}}

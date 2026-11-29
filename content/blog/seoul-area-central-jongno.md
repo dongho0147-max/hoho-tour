@@ -95,7 +95,11 @@ stops:
 
 {{< figure src="images/photos/seoul-namsan-ig-autumn-01.webp" alt="Autumn grass and red foliage on a hillside path, with N Seoul Tower against a clear blue sky" caption="Autumn grass and red foliage on a hillside path, with N Seoul Tower against a clear blue sky. Photo: Instagram @yoonss_17 (instagram.com/p/DerCaQMIEAu/)" >}}
 
+{{< figure src="images/photos/seoul-naver-tower-pond-01.webp" alt="N Seoul Tower seen across a pond with reflections and pine branches" caption="N Seoul Tower seen across a pond with reflections and pine branches. Photo: Naver blog traline_tablet (blog.naver.com/traline_tablet/222524437135)" >}}
+
 {{< figure src="images/photos/seoul-namsan-ig-alley-01.webp" alt="A sunlit city lane with small shops and N Seoul Tower rising over the green hill behind" caption="A sunlit city lane with small shops and N Seoul Tower rising over the green hill behind. Photo: Instagram @print_bakery (instagram.com/p/CUY_waXPq2R/)" >}}
+
+{{< figure src="images/photos/seoul-naver-pimatgol-alley-01.webp" alt="A narrow city alley with a Pimatgol sign and shop signs" caption="A narrow city alley with a Pimatgol sign and shop signs. Photo: Naver blog sungmoonbook (blog.naver.com/sungmoonbook/222758472608)" >}}
 
 {{< figure src="images/photos/seoul-namsan-ig-night-01.webp" alt="Two people seen from behind looking over the lit city skyline at night" caption="Two people seen from behind looking over the lit city skyline at night. Photo: Instagram @sonykorea (instagram.com/p/C3Z81T1P2Il/)" >}}
 

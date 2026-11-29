@@ -102,6 +102,10 @@ stops:
 
 {{< figure src="images/photos/jeju-naver-seongsan-cone-01.webp" alt="흐린 하늘 아래 성산일출봉과 앞쪽 잔디밭이에요" caption="흐린 하늘 아래 성산일출봉과 앞쪽 잔디밭이에요. 사진: 네이버 블로그 mmmbap (blog.naver.com/mmmbap/224488600642)" >}}
 
+{{< figure src="images/photos/jeju-naver-coast-path-01.webp" alt="푸른 바다 위 초록 언덕을 따라 돌담과 흙길이 이어지고 돌 표지석이 서 있는 모습" caption="푸른 바다 위 초록 언덕을 따라 돌담과 흙길이 이어지고 돌 표지석이 서 있는 모습이에요. 사진: 네이버 블로그 49joon (blog.naver.com/49joon/224476906955)" >}}
+
+{{< figure src="images/photos/jeju-naver-pavilion-silvergrass-01.webp" alt="억새가 핀 풀밭 곶 위의 작은 정자와 멀리 보이는 푸른 바다" caption="억새가 핀 풀밭 곶 위의 작은 정자와 멀리 보이는 푸른 바다이에요. 사진: 네이버 블로그 49joon (blog.naver.com/49joon/224476906955)" >}}
+
 마지막은 성산일출봉이 보이는 **광치기해변**이에요. 성산일출봉에서 섭지코지로 가는 길목에 있고, 제주올레 1코스의 마지막이자 2코스가 시작되는 곳이에요. 용암이 굳어 만들어진 지형이라 썰물 때는 바닷물에 가려 있던 모습이 드러나요.
 
 앞에는 바다, 뒤에는 분석구예요. 수영하는 해변보다 전망 포인트이자 산책 코스로 생각하세요.
