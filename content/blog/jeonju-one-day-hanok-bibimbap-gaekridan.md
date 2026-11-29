@@ -106,7 +106,6 @@ Wear shoes you can walk in. The village is all on foot, the lanes are stone and 
 
 {{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="A brick cathedral with two domed towers under a blue sky with autumn trees" caption="A brick cathedral with two domed towers under a blue sky with autumn trees. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
-{{< figure src="images/photos/jeonju-naver-ginkgo-gate-01.webp" alt="A traditional tiled gate beside a golden ginkgo tree" caption="A traditional tiled gate beside a golden ginkgo tree. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
 {{< figure src="images/photos/jeonju-naver-hanok-lane-01.webp" alt="Low hanok buildings along a pink path in autumn light" caption="Low hanok buildings along a pink path in autumn light. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 

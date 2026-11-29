@@ -118,7 +118,6 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 {{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="가을 나무와 푸른 하늘 아래 두 개의 돔 탑이 있는 붉은 벽돌 성당" caption="가을 나무와 푸른 하늘 아래 두 개의 돔 탑이 있는 붉은 벽돌 성당이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
-{{< figure src="images/photos/jeonju-naver-ginkgo-gate-01.webp" alt="황금빛 은행나무 옆의 기와 대문" caption="황금빛 은행나무 옆의 기와 대문이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
 {{< figure src="images/photos/jeonju-naver-hanok-lane-01.webp" alt="가을 햇살 아래 분홍빛 길을 따라 이어진 낮은 한옥들" caption="가을 햇살 아래 분홍빛 길을 따라 이어진 낮은 한옥들이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
