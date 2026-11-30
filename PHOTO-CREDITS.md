@@ -710,3 +710,4 @@ Brightened by the photo PM (mild auto-enhance): danyang-garlic-03, skywalk-aeria
 | hubs/pohang-mood.webp | Pohang hub: Hands of Harmony, Homigot (Wikimedia Commons, cropped 3:2) | 1600x1067 | Mobius6 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Homigot_20240113_004.jpg |
 | hubs/yeosu-mood-cablecar.webp | Yeosu hub: cable car and bridge at sunset (cropped 3:2) | 1600x1067 | 사진 출처: 여수시청 | 공공누리 제1유형 (KOGL Type 1) | | https://www.yeosu.go.kr/tour/operation_guide/photo_download |
 | cards/daejeon-card-ssd-1.webp | Region card, Seongsimdang mascot statue (cropped 3:4) | | 사진 출처: 대전광역시 | 공공누리 제1유형 (변형 허용) | https://photo.daejeon.go.kr/prog/photodbYear/74322/view.do?cateNo=30&downloadType=photo&years=2020 |
+| cards/jeonju-card-free-3.webp | Region card, Jeonju Hanok Village roof tiles and cherry blossom (Wikimedia Commons, cropped 3:4) | | Mobius6 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Village_20230408_003.jpg |
