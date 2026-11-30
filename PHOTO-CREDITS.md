@@ -24,11 +24,8 @@ Long edge is 1600px for 37 photos; 5 photos (seoul-18, 19, 22, 23, 25) are kept 
 | seoul-16.webp | N Seoul Tower seen from a street below, daytime (distant view) | 900x1600, 95 KB | Devianagloria | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:N_Seoul_Tower_from_far.jpg |
 | seoul-17.webp | Jogyesa Temple interior, golden Buddha statues and lanterns | 1600x1062, 210 KB | Severin.stalder | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Jogyesa_Temple_in_Seoul.jpg |
 | seoul-18.webp | Bosingak Pavilion, Jongno (NOT Insadong) | 1024x622, 112 KB | sunbeams879 | CC BY (version not stated in source metadata) | https://www.flickr.com/photos/126817823@N08/15153735415 |
-| seoul-19.webp | Fish vendor cleaning fish at a stall, fresh fish on ice, dried fish hanging above | 1024x768, 173 KB | juanjogasp | CC BY-NC-SA (version not stated in source metadata) | https://www.flickr.com/photos/8170860@N08/3654504917 |
-| seoul-20.webp | Cheonggyecheon at night, illuminated waterfall and crowds | 1600x1200, 218 KB | Justin Adams | CC BY-NC-ND (version not stated in source metadata) | https://www.flickr.com/photos/40423024@N00/288138837 |
 | seoul-21.webp | Kimbap (Korean rice rolls), close-up (NOT bibimbap) | 1600x899, 163 KB | Unknown | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bibimbap_Korean_sushi_roll1.jpg |
 | seoul-22.webp | Changdeokgung Injeongjeon Hall, daytime (NOT the Secret Garden) | 1024x628, 152 KB | Koshyk | CC BY (version not stated in source metadata) | https://www.flickr.com/photos/97235261@N00/38289216211 |
-| seoul-23.webp | Dongdaemun Design Plaza at night, black-and-white | 1024x768, 83 KB | anokarina | CC BY-SA (version not stated in source metadata) | https://www.flickr.com/photos/30760976@N04/25491913303 |
 | seoul-24.webp | Jeonju Hanok Village, rooftops and street, daytime | 1600x1200, 243 KB | Jjw | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:20240727_Jeonju_Hanok_Village_001.jpg |
 | seoul-25.webp | Han River night skyline, apartment towers reflected in the river | 1024x472, 39 KB | valeuf | CC BY (version not stated in source metadata) | https://www.flickr.com/photos/70829855@N00/6792039010 |
 | seoul-26.webp | Buk (traditional drum) at Gyeongbokgung, hanbok wearers at the edges (NOT a hanbok portrait) | 1600x1012, 173 KB | IssamBarhoumi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Buk_a_Korean_Traditional_Drum.jpg |
@@ -46,7 +43,6 @@ Long edge is 1600px for 37 photos; 5 photos (seoul-18, 19, 22, 23, 25) are kept 
 | seoul-38.webp | Busan milmyeon in a metal bowl, wheat noodles in clear broth with egg, shredded egg garnish, red paste and cucumber | 1600x1067, 123 KB | Mobius6 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Busan_Milmyeon_20200522_001.jpg |
 | seoul-39.webp | Tteokbokki rice cakes in glossy red sauce with fish cake, close-up | 1600x1067, 100 KB | Choe Kwangmo | CC0 | https://commons.wikimedia.org/wiki/File:Tteok-bokki.jpg |
 
-Note: seoul-19 is CC BY-NC-SA and seoul-20 is CC BY-NC-ND, which restrict commercial use and (for ND) derivatives - please confirm they fit the site's use. seoul-15 is under KOGL Type 1.
 
 ## AI-generated guidebook illustrations (2026-11-19, revamp phase 1)
 
