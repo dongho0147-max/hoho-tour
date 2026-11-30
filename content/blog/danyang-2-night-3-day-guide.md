@@ -111,7 +111,7 @@ The market and the river walk are on foot from the town center. For the rest, pl
 
 **Sono Belle Danyang** is a large resort hotel in Danyang-eup with everything under one roof. Rates change by date, so check a booking site.
 
-> **⚠️ Closure notice:** Sono Belle Danyang is **closed from December 2 to December 22, 2026** for facility work (official Sono Hotels & Resorts notice, October 28, 2026). If you travel in that window, book somewhere else.
+> **⚠️ Closure notice:** Sono Belle Danyang is **closed from December 2 to December 22, 2026** for facility work (official Sono Hotels & Resorts notice, October 28, 2026). If you travel in that window, book somewhere else. The water park and sauna reopen on December 24. A second closure is announced for January 5 to January 21, 2027. Dates may change, so check the [official notice](https://www.sonohotelsresorts.com/footer/customerCenter/notice).
 
 {{< figure src="images/photos/danyang-sono-02.jpg" alt="Aerial view of Sono Belle Danyang among autumn hills" caption="Aerial view of Sono Belle Danyang among autumn hills. Photo: Korea Tourism Organization (VisitKorea)" >}}
 
