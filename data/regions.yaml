@@ -177,9 +177,9 @@ regions:
     cities: [Yeosu]
     cities_ko: [여수]
     subthemes: [itineraries, food-restaurants]
-    image: images/hubs/yeosu-mood.webp
-    image_alt: "Odongdo island with its lighthouse and rocky coast in Yeosu"
-    image_alt_ko: "여수 오동도의 등대와 바위 해안"
+    image: images/hubs/yeosu-mood-cablecar.webp
+    image_alt: "Yeosu cable car over the sea and bridge at sunset"
+    image_alt_ko: "해 질 녘 여수 해상케이블카와 다리"
     blurb: "Yeosu guides are being written."
     blurb_ko: "여수 가이드를 준비 중입니다."
   - slug: pohang
