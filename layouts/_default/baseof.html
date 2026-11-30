@@ -138,9 +138,9 @@
    AdSense loader: only when params.adsense.client is set.
    emrld.ltd pop-under: OFF by default because pop-under style ads are an
    AdSense approval risk. Set params.enablePopunder: true to restore it. */}}
+{{ $adClient := "ca-pub-3474409526552195" }}{{ with site.Params.adsense }}{{ with .client }}{{ $adClient = . }}{{ end }}{{ end }}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ $adClient }}" crossorigin="anonymous"></script>
 {{ if not $isKR }}
-{{ $adClient := "" }}{{ with site.Params.adsense }}{{ $adClient = .client }}{{ end }}
-{{ with $adClient }}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ . }}" crossorigin="anonymous"></script>{{ end }}
 {{ if site.Params.enablePopunder }}<script data-cfasync="false">
   (function () {
     try {
