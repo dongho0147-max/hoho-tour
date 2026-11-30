@@ -167,6 +167,26 @@ regions:
     card_image: images/cards/danyang-card-iconic-1.webp
     blurb: "Dodamsambong, river cliffs, a skywalk, Gosu Cave, and the market. Two nights, three days."
     blurb_ko: "도담삼봉, 남한강 절벽, 만천하스카이워크, 고수동굴, 시장까지. 2박 3일."
+  - slug: yeosu
+    name: Yeosu
+    name_ko: 여수
+    status: coming-soon
+    center: { lat: 34.7604, lng: 127.6622 }
+    cities: [Yeosu]
+    cities_ko: [여수]
+    subthemes: [itineraries, food-restaurants]
+    blurb: "Yeosu guides are being written."
+    blurb_ko: "여수 가이드를 준비 중입니다."
+  - slug: pohang
+    name: Pohang
+    name_ko: 포항
+    status: coming-soon
+    center: { lat: 36.0190, lng: 129.3435 }
+    cities: [Pohang]
+    cities_ko: [포항]
+    subthemes: [itineraries, food-restaurants]
+    blurb: "Pohang guides are being written."
+    blurb_ko: "포항 가이드를 준비 중입니다."
 # Japan (roadmap stage 2, first entry: Tokyo). Regions outside Korea carry a
 # per-region country override; templates fall back to the global country above
 # when it is absent, so all Korea entries behave exactly as before. No path_id:
