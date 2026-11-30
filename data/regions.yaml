@@ -153,7 +153,7 @@ regions:
     cities_ko: [대전]
     subthemes: [food-restaurants, day-trips, cafes]
     image: images/hubs/daejeon-mood.webp
-    card_image: images/cards/daejeon-card-iconic-1.webp
+    card_image: images/cards/daejeon-card-ssd-1.webp
     blurb: "Seongsimdang bread run, Soje-dong cafes, and the Expo Bridge at night."
     blurb_ko: "성심당 빵 순례, 소제동 카페, 밤의 엑스포다리."
   - slug: chungcheong
