@@ -703,3 +703,5 @@ Brightened by the photo PM (mild auto-enhance): danyang-garlic-03, skywalk-aeria
 | cards/gwangju-card-iconic-1.webp | Region card, iconic place (Naver blog; none stated, used with source credit per Dongho) | | Naver blog sogood100 | none stated | https://blog.naver.com/sogood100/224439070104 |
 | cards/busan-card-iconic-1.webp | Region card, Haeundae Beach (Wikimedia Commons) | | Brit in Seoul | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Haeundae_Beach_May_2024.jpg |
 | cards/seoul-card-lotte-1.webp | Region card, Lotte World Tower and Seokchon Lake (Wikimedia Commons) | | kallerna | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Lotte_World_day_view_10.jpg |
+| cards/jeonju-card-free-2.webp | Jeonju Hanok Village street, blue sky | | Afham Hamsyari | Pexels License | https://www.pexels.com/photo/charming-street-scene-in-jeonju-south-korea-29381897/ |
+| cards/gwangju-card-free-1.webp | Cherry blossoms by the river, Gwangju | | Samual lim | Pexels License | https://www.pexels.com/photo/scenic-spring-view-in-gwangju-south-korea-31078799/ |
