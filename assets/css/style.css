@@ -316,7 +316,8 @@ article th,article td{border-bottom:1px solid var(--line);padding:8px 10px;text-
 .collage-item{margin:0;min-width:0;display:flex;flex-direction:column;position:relative}
 .collage-item img{width:100%;height:auto;flex:none;aspect-ratio:4/3;object-fit:cover}
 .collage-item figcaption{font-size:12px;line-height:1.45;color:var(--ink-3);text-align:center;margin-top:6px;position:static;overflow-wrap:anywhere}
-.sticker img{width:96px;max-width:110px;height:auto;display:block;margin:0 auto}
+.sticker img{width:130px;max-width:140px;height:auto;display:block;margin:0 auto}
+@media (max-width:640px){.sticker img{width:110px;max-width:120px}}
 .sticker img.sticker-still{display:none}
 
 /* FAQ (front matter `faq:` list) */
