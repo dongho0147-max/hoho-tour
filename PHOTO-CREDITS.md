@@ -774,3 +774,16 @@ Brightened by the photo PM (mild auto-enhance): danyang-garlic-03, skywalk-aeria
 | seoul-blog-banpo-fountain-01.webp | Naver blog post image (public, no license stated; author unconfirmed; used per Dongho on 2026-12-01, kept-only, removable) | | Naver blog image | none stated | http://blogfiles.naver.net/MjAyNDEwMTBfMTgw/MDAxNzI4NTE3NjgyNDUy.T39kLmv8TGMnjG2AVO4ucVqLCFthbiPR6QdORH1CHcYg.DAEYhLe30qi3_TfwcwtPEKbO3nKDzY7QhEZk1ZF6scgg.JPEG/1728517681755.jpg ; 네이버 블로그 이미지 (작성자 미확인), 게시물 제목: [서울시 서초구]가볼만한 곳 야경명소 반포한강공원 가는방법 (달빛 무지개분수 시간) |
 | seoul-blog-bukchon-alley-01.webp | Naver blog post image (public, no license stated; author unconfirmed; used per Dongho on 2026-12-01, kept-only, removable) | | Naver blog image | none stated | http://blogfiles.naver.net/MjAyMzAzMDRfMjA4/MDAxNjc3OTM4NTk2MjA0.CWGUQXvaUuo7hIEvzZjgpfjny54Ik0yGTHgBXrc3LgQg.IObRiDstI7Ei63vwX9xalhJlXN--c28p9NsQFFRZH7kg.JPEG.free1206/LSR_6051.jpg ; 네이버 블로그 이미지 (작성자 미확인), 게시물 제목: 서울명소 북촌 한옥마을 |
 | seoul-blog-gwangjang-jeon-01.webp | Naver blog post image (public, no license stated; author unconfirmed; used per Dongho on 2026-12-01, kept-only, removable) | | Naver blog image | none stated | http://blogfiles.naver.net/MjAyMzA3MjlfMTMx/MDAxNjkwNjE5MjY0MzY4.5ozfX35tf8ilSnOtMjh7YrmedBnDJLZnbVCCLisLYzAg.uRVPRl6YLTq-PmMa9wLw0pxiluXLYOixBDrOodTN3Ssg.JPEG.smi0708/20230714%A3%DF160806.jpg ; 네이버 블로그 이미지 (작성자 미확인), 게시물 제목: [서울 광장시장 먹거리탐방]순희네 빈대떡, 꽈배기, 떡볶이, 김밥, 생과일주스 먹부림 후기 |
+
+## Semo stickers (replaced 2026-12-01, new tuxedo-cat set, preview only until user approves)
+
+Semo stickers: AI-generated (ChatGPT image generation) from the user's new Semo tuxedo-cat character sheet sent 2026-12-01. Transparent PNG + WebP, longest side 420 px. Source files: Drive HOHO_LABS/호호투어/00_스티커_신규/semo-<kind>.png.
+
+| File | Pose |
+|---|---|
+| stickers/semo-lets-go.webp / .png | walking forward, tail up |
+| stickers/semo-yum.webp / .png | happy grin beside food bowl |
+| stickers/semo-pro-tip.webp / .png | head tilt with light bulb |
+| stickers/semo-must-visit.webp / .png | looking through magnifying glass |
+| stickers/semo-tired-rest.webp / .png | sleeping curled up |
+| stickers/semo-photo-spot.webp / .png | crouching behind a camera |

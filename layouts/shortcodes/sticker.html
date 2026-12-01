@@ -1,34 +1,43 @@
-{{/* sticker shortcode: renders a Semo sticker figure (animated WebP + still PNG).
+{{/* sticker shortcode: renders a Semo sticker figure (WebP + still PNG).
    Usage: {{< sticker kind="lets-go" >}}
    kind: lets-go | yum | pro-tip | must-visit | tired-rest | photo-spot
-   The still PNG is shown instead of the animated WebP under
-   prefers-reduced-motion (see assets/css/style.css).
-   Stickers follow the authentic Semo character sheet (white cat, thin dark
-   brown #2E1A13 line art, pink blush, mint backpack, small camera, white
-   background, no text in the image). The kind name lives only in the alt
-   text and the shortcode kind, never drawn into the image.
+   The still PNG is shown instead of the WebP under prefers-reduced-motion
+   (see assets/css/style.css).
+   Stickers follow the new Semo tuxedo-cat character sheet (user, 2026-12-01):
+   black fur, white chest and paws, golden eyes, transparent background, no
+   text in the image. The kind name lives only in the alt text and the
+   shortcode kind, never drawn into the image.
    Raw HTML figure markup cannot be used here: markup.goldmark.renderer.unsafe
    is false in hugo.yaml, so raw HTML in Markdown is stripped from the output. */}}
 {{ $alts := dict
-  "lets-go" "Semo the white cat with a mint backpack walks with a map and suitcase (Let's go!)"
-  "yum" "Semo the white cat eats noodles from a bowl with chopsticks, eyes closed happily (Yum!)"
-  "pro-tip" "Semo the white cat holds a checklist with a green check mark (Pro Tip!)"
-  "must-visit" "Semo the white cat looks curious with a magnifier (Must Visit!)"
-  "tired-rest" "Semo the white cat sleeps curled up (Tired-Rest)"
-  "photo-spot" "Semo the white cat holds up a camera to take a photo (Photo Spot!)"
+  "lets-go" "Semo the tuxedo cat walks forward with its tail up (Let's go!)"
+  "yum" "Semo the tuxedo cat grins happily beside a food bowl (Yum!)"
+  "pro-tip" "Semo the tuxedo cat tilts its head with a light bulb above (Pro Tip!)"
+  "must-visit" "Semo the tuxedo cat peers through a magnifying glass (Must Visit!)"
+  "tired-rest" "Semo the tuxedo cat sleeps curled up (Tired-Rest)"
+  "photo-spot" "Semo the tuxedo cat crouches behind a camera (Photo Spot!)"
 }}
 {{ $altsKo := dict
-  "lets-go" "민트 배낭을 멘 하얀 고양이 세모가 지도와 여행 가방을 들고 걷고 있다 (출발!)"
-  "yum" "하얀 고양이 세모가 젓가락으로 그릇에 담긴 국수를 먹고 있다, 눈을 감고 행복하게 (냠!)"
-  "pro-tip" "하얀 고양이 세모가 초록색 체크 표시가 있는 체크리스트를 들고 있다 (꿀팁!)"
-  "must-visit" "하얀 고양이 세모가 돋보기를 들고 호기심 어린 표정을 짓고 있다 (꼭 가봐야 할 곳!)"
-  "tired-rest" "하얀 고양이 세모가 웅크리고 잠을 자고 있다 (피곤할 땐 쉬어가기)"
-  "photo-spot" "하얀 고양이 세모가 카메라를 들고 사진을 찍고 있다 (포토 스팟!)"
+  "lets-go" "꼬리를 세우고 걸어가는 턱시도 고양이 세모 (출발!)"
+  "yum" "밥그릇 옆에서 행복하게 웃는 턱시도 고양이 세모 (냠!)"
+  "pro-tip" "머리 위에 전구가 켜진 채 고개를 갸웃하는 턱시도 고양이 세모 (꿀팁!)"
+  "must-visit" "돋보기로 들여다보는 턱시도 고양이 세모 (꼭 가봐야 할 곳!)"
+  "tired-rest" "웅크리고 잠든 턱시도 고양이 세모 (피곤할 땐 쉬어가기)"
+  "photo-spot" "카메라 뒤에 엎드린 턱시도 고양이 세모 (포토 스팟!)"
+}}
+{{ $dims := dict
+  "lets-go" (slice 259 420)
+  "yum" (slice 332 420)
+  "pro-tip" (slice 275 420)
+  "must-visit" (slice 377 420)
+  "tired-rest" (slice 420 273)
+  "photo-spot" (slice 369 420)
 }}
 {{ $kind := .Get "kind" }}
+{{ $wh := index $dims $kind }}
 {{ $alt := index $alts $kind }}
 {{ if eq site.Language.Lang "kr" }}{{ $alt = index $altsKo $kind }}{{ end }}
 <figure class="sticker">
-  <img class="sticker-anim" src="/images/stickers/semo-{{ $kind }}.webp" alt="{{ $alt }}" width="320" height="320" loading="lazy">
-  <img class="sticker-still" src="/images/stickers/semo-{{ $kind }}.png" alt="{{ $alt }}" width="320" height="320" loading="lazy" hidden>
+  <img class="sticker-anim" src="/images/stickers/semo-{{ $kind }}.webp" alt="{{ $alt }}" width="{{ index $wh 0 }}" height="{{ index $wh 1 }}" loading="lazy">
+  <img class="sticker-still" src="/images/stickers/semo-{{ $kind }}.png" alt="{{ $alt }}" width="{{ index $wh 0 }}" height="{{ index $wh 1 }}" loading="lazy" hidden>
 </figure>
