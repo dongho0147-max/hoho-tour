@@ -4,7 +4,7 @@
 Builds the site into a temp dir and checks: Hugo build passes, visible H1
 on both home pages, Klook aid attached once / Agoda cid absent / no
 forbidden cid values, affiliate disclosure placed before the first
-affiliate link, empty hubs (Pohang, Yeosu) unpublished and absent from
+affiliate link, empty hubs (any region without a guide) unpublished and absent from
 sitemaps, sitemap locs resolve, internal links resolve, no manual
 AdSense units while params.ads.enabled is false, mobile CSS fixes present,
 and data/photo-dims.yaml has no duplicate keys.
@@ -27,8 +27,32 @@ from urllib.parse import unquote, urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FORBIDDEN_CIDS = ("cid=599763", "cid=804616")
-EMPTY_HUBS = ("/korea/pohang/", "/korea/yeosu/",
-              "/kr/korea/pohang/", "/kr/korea/yeosu/")
+
+
+def region_slugs(src):
+    """Every region folder under content/regions/."""
+    base = os.path.join(src, "content", "regions")
+    return sorted(d for d in os.listdir(base)
+                  if os.path.isdir(os.path.join(base, d)))
+
+
+def regions_with_guides(src):
+    """Region slugs that at least one guide in content/blog/ targets."""
+    used = set()
+    blog = os.path.join(src, "content", "blog")
+    for name in sorted(os.listdir(blog)):
+        if not name.endswith(".md") or name.endswith(".kr.md"):
+            continue
+        m = re.search(r"^regions:\s*\[(.*?)\]", read(os.path.join(blog, name)), re.M)
+        if m:
+            used.update(re.findall(r'"([^"]+)"', m.group(1)))
+    return used
+
+
+def empty_hubs(src):
+    """Hubs with no guide yet - these must stay drafts (docs/editorial-guidelines.md)."""
+    used = regions_with_guides(src)
+    return [slug for slug in region_slugs(src) if slug not in used]
 
 RESULTS = []
 
@@ -122,14 +146,22 @@ def main():
     check("photo-dims: no duplicate keys", not dups,
           f"{len(seen)} keys" + (f", duplicates: {sorted(set(dups))}" if dups else ""))
 
-    # 2. Draft hubs.
+    # 2. Draft hubs: a hub stays a draft only while it has no guide.
+    no_guide = empty_hubs(src)
     draft_ok = True
-    for slug in ("pohang", "yeosu"):
+    for slug in region_slugs(src):
+        want_draft = slug in no_guide
         for suffix in ("_index.md", "_index.kr.md"):
             p = os.path.join(src, "content", "regions", slug, suffix)
-            if not (os.path.isfile(p) and "draft: true" in read(p)):
+            if not os.path.isfile(p):
+                continue
+            is_draft = "draft: true" in read(p)
+            if is_draft != want_draft:
                 draft_ok = False
-    check("hubs Pohang/Yeosu are draft", draft_ok)
+    check("hubs without guides are draft (others published)", draft_ok,
+          f"no-guide hubs: {', '.join(no_guide) if no_guide else 'none'}")
+    empty_hub_urls = [f"/{pref}korea/{slug}/" for slug in no_guide
+                      for pref in ("", "kr/")]
 
     # 3. Build.
     hugo = find_hugo()
@@ -210,9 +242,9 @@ def main():
               f"{aff_pages} pages with affiliate links" +
               (f", missing/late on: {', '.join(disc_bad[:3])}" if disc_bad else ""))
 
-        # 7. Empty hubs unpublished + absent from sitemaps.
+        # 7. Guide-less hubs unpublished + absent from sitemaps.
         hub_files = [os.path.join(build_dir, h.strip("/"), "index.html")
-                     for h in EMPTY_HUBS]
+                     for h in empty_hub_urls]
         check("empty hub pages not built", not any(os.path.isfile(f) for f in hub_files))
         sitemap_text = ""
         for sm in ("en/sitemap.xml", "kr/sitemap.xml"):
@@ -220,7 +252,7 @@ def main():
             if os.path.isfile(sp):
                 sitemap_text += read(sp)
         check("empty hubs absent from sitemaps",
-              not any(h.strip("/") in sitemap_text for h in EMPTY_HUBS))
+              not any(h.strip("/") in sitemap_text for h in empty_hub_urls))
         check("EN + KR sitemaps exist",
               os.path.isfile(os.path.join(build_dir, "en/sitemap.xml")) and
               os.path.isfile(os.path.join(build_dir, "kr/sitemap.xml")))

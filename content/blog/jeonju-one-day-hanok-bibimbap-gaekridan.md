@@ -106,7 +106,6 @@ Wear shoes you can walk in. The village is all on foot, the lanes are stone and 
 
 {{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="A brick cathedral with two domed towers under a blue sky with autumn trees" caption="A brick cathedral with two domed towers under a blue sky with autumn trees. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
-
 {{< figure src="images/photos/jeonju-naver-hanok-lane-01.webp" alt="Low hanok buildings along a pink path in autumn light" caption="Low hanok buildings along a pink path in autumn light. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
 {{< figure src="images/photos/jeonju-ig-hanok-lane-01.webp" alt="A paved lane between hanok roofs and green trees under a blue sky" caption="A paved lane between hanok roofs and trees in Jeonju Hanok Village. Photo: Instagram @visitjeonju (instagram.com/visitjeonju/p/BiarAfkFxT0/)" >}}
@@ -114,8 +113,6 @@ Wear shoes you can walk in. The village is all on foot, the lanes are stone and 
 ## 🍚 What to order for lunch
 
 Bibimbap is the dish Jeonju is known for, and the city was named a UNESCO City of Gastronomy in 2012 largely on the strength of it. The famous places have queues at lunch, so go early or go slightly off-peak. If the queue is an hour long, walk two streets over. The village is full of good kitchens, and the rule that has never failed anyone is to eat where the older locals are eating.
-
-{{< figure src="images/photos/seoul-35.webp" alt="Bibimbap in a bowl with carrot, mushroom, egg, meat and gochujang" caption="Bibimbap in a bowl with carrot, mushroom, egg, meat and gochujang. Photo: Chloe Lim, CC BY 2.0" >}}
 
 {{< figure src="images/photos/jeonju-naver-bibimbap-01.webp" alt="Jeonju bibimbap in a brass bowl with raw beef and colorful toppings" caption="Jeonju bibimbap in a brass bowl with raw beef and colorful toppings. Photo: Naver blog sasunnyg1 (blog.naver.com/sasunnyg1/223078702263)" >}}
 
@@ -146,8 +143,6 @@ If you can, yes. The village changes after dark, when the day-trippers leave and
 {{< figure src="images/photos/jeonju-05.webp" alt="A bowl of makgeolli rice wine on a wooden table" caption="A bowl of makgeolli rice wine on a wooden table. Photo: jinho kim, CC0" >}}
 
 The night version of this day, market stalls and makgeolli included, is the [Jeonju after dark guide](/blog/jeonju-night-market-cafes/). And if one market meal is not enough, the [slow food walk through Seoul's old markets](/blog/seoul-market-food-walk/) is the same idea back in the capital: walk, point, eat, repeat.
-
-{{< aff href="https://www.agoda.com/city/jeonju-si-kr.html" text="Compare hanok stays and hotels in Jeonju on Agoda" >}}
 
 If you are doing Jeonju as part of a longer autumn trip, one more option exists: a combined Naejangsan and Jeonju Hanok Village day tour from Seoul, which pairs the mountain foliage with the village in a single 14 to 15 hour day. It is a long day, so only pick it if you actually want both stops.
 

@@ -18,8 +18,6 @@ spot:
   verified_on: "2026-11-28"
   lat: 36.9602399
   lng: 128.3323156
-  sources:
-    - "http://ledtunnel.co.kr/"
   itineraries:
     - "danyang-2-night-3-day-guide"
   nearby:

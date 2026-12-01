@@ -68,7 +68,6 @@ stops:
     lat: 36.9776656
     lng: 128.36255
     note: "단양읍 상진1로 일대의 대형 리조트 호텔이에요. 2일 차 저녁 이후 숙소 후보예요."
-    source: "https://www.sonohotelsresorts.com/belle_dy"
 faq:
   - q: "2박은 너무 긴가요?"
     a: "아니에요. 1박이면 동굴과 스카이워크를 한 오후에 몰아 봐야 해요."
@@ -109,17 +108,15 @@ faq:
 
 ### 🛏️ 숙소는 어디가 좋을까
 
-**소노벨 단양**은 단양읍 안에 있는 대형 리조트 호텔이에요. 시설이 한곳에 모여 있어서 처음 묵기 편해요. 요금은 날짜마다 달라서 예약 사이트에서 확인하세요.
+**소노벨 단양**은 단양읍 안에 있는 대형 리조트 호텔이에요. 시설이 한곳에 모여 있어서 처음 묵기 편해요. 취사형 스탠다드 패밀리룸은 1박 약 126,000~137,000원, 다른 패밀리룸은 약 270,000원으로 올라와 있었어요(예약 사이트 목록, 2026년 8~10월). 주말에는 평일의 거의 두 배까지 올라요.
 
-> **⚠️ 휴장 안내:** 소노벨 단양은 시설 공사로 **2026년 12월 2일~12월 22일 휴장**이에요(소노호텔앤리조트 공식 공지, 2026년 10월 28일). 이 기간에 가신다면 다른 숙소를 알아보세요. 워터파크와 사우나는 12월 24일에 다시 문을 열어요. 2027년 1월 5일~1월 21일에도 휴장이 예정되어 있어요. 날짜는 바뀔 수 있으니 [공식 공지](https://www.sonohotelsresorts.com/footer/customerCenter/notice)를 확인하세요.
+> **⚠️ 휴장 안내:** 소노벨 단양은 시설 공사로 **2026년 12월 2일~12월 22일 휴장**이에요(소노호텔앤리조트 공식 공지, 2026년 10월 28일). 이 기간에 가신다면 다른 숙소를 알아보세요. 워터파크와 사우나는 12월 24일에 다시 문을 열어요. 2027년 1월 5일~1월 21일에도 휴장이 예정되어 있어요. 날짜는 바뀔 수 있으니 공식 공지를 확인하세요.
 
 {{< figure src="images/photos/danyang-sono-02.jpg" alt="가을 산자락에 자리한 소노벨 단양 전경" caption="가을 산자락에 자리한 소노벨 단양 전경이에요. 사진: 한국관광공사(VisitKorea)" >}}
 
 {{< collage "images/photos/danyang-sono-01.jpg|푸른 하늘 아래 소노벨 단양 건물|사진: 한국관광공사(VisitKorea)" "images/photos/danyang-sono-03.jpg|노을 진 남한강과 단양 시내, 호텔 건물|사진: 한국관광공사(VisitKorea)" "images/photos/danyang-sono-04.jpg|소노벨 단양 로비와 프런트|사진: 한국관광공사(VisitKorea)" >}}
 
 시장과 강변 산책로를 걸어서 다니고 싶다면 단양읍 시내의 **단양관광호텔 에델바이스**도 후보예요. 80실 전 객실이 강 전망이에요(호텔 공식 소개).
-
-{{< aff href="https://www.agoda.com/ko-kr/daemyung-resort-danyang/hotel/danyang-gun-kr.html" text="아고다에서 소노벨 단양 확인하기" rel="sponsored noopener" >}}
 
 {{< aff href="https://www.klook.com/ko/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="클룩에서 소노벨 단양 요금 보기" rel="sponsored noopener" >}}
 
@@ -148,7 +145,6 @@ faq:
 {{< figure src="images/photos/danyang-blog-seokmun-01.webp" alt="푸른 강 계곡을 담은 석문 바위 아치" caption="푸른 강 계곡을 담은 석문 바위 아치. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 
 {{< collage "images/photos/danyang-dodam-06.jpg|황금빛 햇살을 받은 도담삼봉과 물그림자|사진: 한국관광공사" "images/photos/danyang-seokmun-04.jpg|강과 나무 전망대를 감싼 석문 바위 아치|사진: 한국관광공사" >}}
-
 
 ### 🧄 구경시장, 마늘 시장 {.stop data-n="2" .stop-market}
 

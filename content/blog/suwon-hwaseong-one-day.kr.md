@@ -136,7 +136,6 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 가격과 영업 시간은 가게마다 달라요. 직원이 구워 주겠다고 하면 맡기세요.
 
-{{< figure src="images/photos/suwon-06.webp" alt="한국식 바비큐 테이블의 숯불 위에서 구워지는 양념 소갈비" caption="한국식 바비큐 테이블의 숯불 위에서 구워지는 양념 소갈비예요. 사진: Jo Hanshin, CC0" >}}
 
 소고기가 취향이 아니라면 팔달문 근처 통닭 거리도 있어요. 갈비보다 가볍고 빨라서 타야 할 기차가 있다면 알맞은 저녁이에요.
 
@@ -157,6 +156,10 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 **비가 오면 돌계단이 미끄럽고 어차도 운행하지 않을 수 있으니 성곽 전체 한 바퀴는 건너뛰세요.** 11월 말에는 궁궐 야간 개장이 끝났으니 건너뛰세요.
 
 {{< sticker kind="warning" >}}
+
+## 🛏️ 어디에 묵을까요?
+
+당일치기 코스예요. 묵는다면 행궁 근처의 No.25 수원화성행궁이 있어요. 현재 1박 요금은 확인하지 못했으니 아고다에서 날짜를 넣어 가격을 보세요.
 
 ## 🗺️ 시간대별 하루 경로
 

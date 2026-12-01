@@ -126,7 +126,6 @@ The trolley is a ride, not a substitute for walking. It shows you the fortress f
 
 Suwon galbi. The city is famous for its marinated beef short ribs, grilled at the table, and the restaurants near Paldalmun and the station have been serving them for decades. Order the galbi, a pot of rice, and a stew to share, and let the staff grill the meat if they offer to.
 
-{{< figure src="images/photos/suwon-06.webp" alt="Marinated beef short ribs grilling on a charcoal grill at a Korean barbecue table" caption="Marinated beef short ribs grilling on a charcoal grill at a Korean barbecue table. Photo: Jo Hanshin, CC0" >}}
 
 If beef is not your thing, Suwon has a second classic: the fried chicken street near Paldalmun, where whole chickens are fried and served with a cold beer. It is cheaper than galbi, it is faster, and it is the right dinner if you have a train to catch.
 
@@ -151,6 +150,10 @@ If you want the full combo day instead, the Starfield Library and Hwaseong tour 
 Skip the full wall loop if it is raining, because the stone steps get slippery and the trolley does not run either. Skip the palace night opening in late November, because the season ended on November 1. And skip the tour bus if you only want the fortress, because the train, the wall, and the palace are all simple on your own, and the tour will spend half your day driving somewhere else.
 
 {{< sticker kind="warning" >}}
+
+## 🛏️ Where to stay
+
+This is a day trip. If you stay, No.25 Suwon Hwaseong Haenggung is near the palace. I could not find a current nightly rate, so enter your dates on Agoda to see the price.
 
 ## 🗺️ Your one-day route, hour by hour
 

@@ -1589,3 +1589,39 @@ seoul-blog-bukchon-alley-01:
 seoul-blog-gwangjang-jeon-01:
   width: 900
   height: 1200
+yeosu-odongdo-aerial-01:
+  width: 1600
+  height: 900
+yeosu-odongdo-fog-01:
+  width: 1600
+  height: 1063
+yeosu-cablecar-01:
+  width: 1600
+  height: 1011
+yeosu-cablecar-02:
+  width: 1600
+  height: 1067
+yeosu-odongdo-lighthouse-01:
+  width: 1600
+  height: 1012
+yeosu-odongdo-cliff-01:
+  width: 1400
+  height: 933
+yeosu-bridge-night-01:
+  width: 1600
+  height: 1067
+yeosu-bridge-night-02:
+  width: 1600
+  height: 1069
+yeosu-ig-night-sea-01:
+  width: 1061
+  height: 1483
+incheon-songdo-aerial-01:
+  width: 1400
+  height: 935
+incheon-songdo-towers-01:
+  width: 1400
+  height: 662
+seoul-jongno-gyerim-01:
+  width: 1400
+  height: 1050

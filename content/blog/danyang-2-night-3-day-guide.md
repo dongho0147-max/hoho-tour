@@ -68,7 +68,6 @@ stops:
     lat: 36.9776656
     lng: 128.36255
     note: "A large resort hotel in Danyang-eup (Sangjin-ro area). A base for nights 1 and 2."
-    source: "https://www.sonohotelsresorts.com/belle_dy"
 faq:
   - q: "Are two nights too long?"
     a: "No. With one night you have to cram the cave and the skywalk into a single afternoon."
@@ -109,17 +108,15 @@ The market and the river walk are on foot from the town center. For the rest, pl
 
 ### 🛏️ Where should you stay?
 
-**Sono Belle Danyang** is a large resort hotel in Danyang-eup with everything under one roof. Rates change by date, so check a booking site.
+**Sono Belle Danyang** is a large resort hotel in Danyang-eup with everything under one roof. A cooking-kitchen standard family room was listed at about 126,000 to 137,000 won a night, and other family rooms about 270,000 won (Korean booking listings, August to October 2026). Weekends can be nearly double the weekday price.
 
-> **⚠️ Closure notice:** Sono Belle Danyang is **closed from December 2 to December 22, 2026** for facility work (official Sono Hotels & Resorts notice, October 28, 2026). If you travel in that window, book somewhere else. The water park and sauna reopen on December 24. A second closure is announced for January 5 to January 21, 2027. Dates may change, so check the [official notice](https://www.sonohotelsresorts.com/footer/customerCenter/notice).
+> **⚠️ Closure notice:** Sono Belle Danyang is **closed from December 2 to December 22, 2026** for facility work (official Sono Hotels & Resorts notice, October 28, 2026). If you travel in that window, book somewhere else. The water park and sauna reopen on December 24. A second closure is announced for January 5 to January 21, 2027. Dates may change, so check the official notice.
 
 {{< figure src="images/photos/danyang-sono-02.jpg" alt="Aerial view of Sono Belle Danyang among autumn hills" caption="Aerial view of Sono Belle Danyang among autumn hills. Photo: Korea Tourism Organization (VisitKorea)" >}}
 
 {{< collage "images/photos/danyang-sono-01.jpg|Sono Belle Danyang tower under a blue sky|Korea Tourism Organization (VisitKorea)" "images/photos/danyang-sono-03.jpg|Sunset over the Namhan River and Danyang town with the hotel towers|Korea Tourism Organization (VisitKorea)" "images/photos/danyang-sono-04.jpg|Front desk and lobby of Sono Belle Danyang|Korea Tourism Organization (VisitKorea)" >}}
 
 If you want the market and river walk on foot, **Danyang Tourist Hotel Edelweiss** in town is another option. All 80 rooms face the river (per the hotel's official page).
-
-{{< aff href="https://www.agoda.com/ko-kr/daemyung-resort-danyang/hotel/danyang-gun-kr.html" text="Check Sono Belle Danyang on Agoda" rel="sponsored noopener" >}}
 
 {{< aff href="https://www.klook.com/en-US/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="See Sono Belle Danyang rates on Klook" rel="sponsored noopener" >}}
 
@@ -146,7 +143,6 @@ For the water-level view, there is a Dodamsambong cruise. In November and Decemb
 {{< figure src="images/photos/danyang-blog-seokmun-01.webp" alt="The Seokmun stone arch framing a green river valley" caption="The Seokmun stone arch framing a green river valley. Photo: Naver blog image (author unconfirmed)" >}}
 
 {{< collage "images/photos/danyang-dodam-06.jpg|Dodamsambong peaks in golden light with their reflection|Korea Tourism Organization" "images/photos/danyang-seokmun-04.jpg|Seokmun rock arch framing the river and a wooden deck|Korea Tourism Organization" >}}
-
 
 ### 🧄 Gugyeong Market, the garlic market {.stop data-n="2" .stop-market}
 

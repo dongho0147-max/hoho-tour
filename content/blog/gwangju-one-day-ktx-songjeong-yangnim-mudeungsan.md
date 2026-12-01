@@ -174,7 +174,7 @@ If you would rather not deal with buses at all, or you want to fold in Damyang's
 
 The city officially named its seven signature dishes in 2019: Gwangju hanjeongsik (the full table dinner), tteokgalbi, kimchi, and four others, and the best place to try them is the **Daein Market** area and the Songjeong alley.
 
-The one table this guide will send you to by name: the original Songjeong Tteokgalbi branch by the market, about {{< pr "15,000 KRW" >}} a set (unconfirmed).
+The one table this guide will send you to by name: the original Songjeong Tteokgalbi branch by the market, about {{< pr "18,000 KRW" >}} for a 200 g tteokgalbi set (Korean listing sites, late 2026). The hanwoo version is about 27,000 won and the duck version about 19,000 won.
 
 {{< figure src="images/photos/gwangju-03.webp" alt="A plate of Songjeong tteokgalbi" caption="A plate of Songjeong tteokgalbi. Photo: Minseong Kim, CC BY-SA 4.0" >}}
 
@@ -200,8 +200,6 @@ Spring is azalea season on Mudeungsan: the royal azaleas bloom in early May and 
 ## 🌙 If you stay the night
 
 One day covers the route above, but two things sit outside a day trip. The National May 18 Cemetery in Buk-gu, where the uprising's dead rest, is open 09:00 to 18:00 with last entry at 17:00 and free parking; it is a separate trip from downtown and the public transport route is unconfirmed, so plan it as its own half day. The **National Gwangju Museum** is free and open 10:00 to 18:00 if you have a spare hour. Staying over also lets you start Mudeungsan at dawn, which is the only sane way to fit Seoseokdae and the city into one trip. If you do stay, the practical bases are downtown around Chungjang-ro and the ACC for restaurants and nightlife, or out by Gwangju-Songjeong Station for an early KTX.
-
-{{< aff href="https://www.agoda.com/city/gwangju-si-kr.html" text="Find Gwangju hotels on Agoda" >}}
 
 And if the southwest has you hooked, Jeonju and its hanok village make the natural next stop: the [Jeonju one-day guide](/blog/jeonju-one-day-hanok-bibimbap-gaekridan/) picks up right where this one ends.
 

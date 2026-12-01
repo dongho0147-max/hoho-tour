@@ -76,19 +76,19 @@ landmarks:
 
 faq:
   - q: "What are Gyeongbokgung's hours and what does it cost?"
-    a: "Admission is 3,000 KRW for adults (19 to 64). It is free for ages 65 and over, for anyone wearing hanbok, and on the last Wednesday of each month. Hours: January to February 09:00 to 17:00 (last entry 16:00), March to May 09:00 to 18:00 (17:00), June to August 09:00 to 18:30 (17:30), September to October 09:00 to 18:00 (17:00), November to December 09:00 to 17:00 (16:00). It is closed every Tuesday. If that Tuesday is a public holiday, it opens and the next non-holiday day is the closed day. The Palaces combined ticket is 10,000 KRW and valid for 3 months. Source: [Korea Heritage Service](https://heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2Fwatch_info%2FpalacesRoyalGuide.jsp)."
+    a: "Admission is 3,000 KRW for adults (19 to 64). It is free for ages 65 and over, for anyone wearing hanbok, and on the last Wednesday of each month. Hours: January to February 09:00 to 17:00 (last entry 16:00), March to May 09:00 to 18:00 (17:00), June to August 09:00 to 18:30 (17:30), September to October 09:00 to 18:00 (17:00), November to December 09:00 to 17:00 (16:00). It is closed every Tuesday. If that Tuesday is a public holiday, it opens and the next non-holiday day is the closed day. The Palaces combined ticket is 10,000 KRW and valid for 3 months. Source: Korea Heritage Service."
   - q: "When is the changing of the guard?"
-    a: "Visit Seoul recommends the royal guard ceremony at Gwanghwamun Gate at 10:00 or 14:00. Source: [Visit Seoul](https://english.visitseoul.net/editorspicks/2026-Timeless/ENNh67f8a)."
+    a: "Visit Seoul recommends the royal guard ceremony at Gwanghwamun Gate at 10:00 or 14:00. Source: Visit Seoul."
   - q: "Can I walk around Bukchon in the evening?"
-    a: "Not in the Red Zone. Tourists, except people with accommodation there or shoppers in the area, cannot enter from 17:00 to 10:00 the next day, and a 100,000 KRW fine has applied since March 2025. Plan Bukchon for the day. Sources: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=215658), [Visit Seoul](https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261)."
+    a: "Not in the Red Zone. Tourists, except people with accommodation there or shoppers in the area, cannot enter from 17:00 to 10:00 the next day, and a 100,000 KRW fine has applied since March 2025. Plan Bukchon for the day. Sources: VISITKOREA, Visit Seoul."
   - q: "What is the cheapest way from Incheon Airport?"
-    a: "The AREX all-stop train to Hongik University Station takes about 1 hour and costs from 4,750 KRW. Limousine bus 6002 takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW. Source: [Visit Seoul, Airport to City](https://english.visitseoul.net/airport-to-seoul) (as of June 2026)."
+    a: "The AREX all-stop train to Hongik University Station takes about 1 hour and costs from 4,750 KRW. Limousine bus 6002 takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW. Source: Visit Seoul, Airport to City (as of June 2026)."
   - q: "How much is the N Seoul Tower observatory?"
-    a: "29,000 KRW for adults and 23,000 KRW for children, weekdays 10:30 to 22:30 and weekends 10:00 to 23:00. Floors 1 to 4 are free, and the tower is open every day. Source: [N Seoul Tower](https://www.seoultower.co.kr/tour/theme03)."
+    a: "29,000 KRW for adults and 23,000 KRW for children, weekdays 10:30 to 22:30 and weekends 10:00 to 23:00. Floors 1 to 4 are free, and the tower is open every day. Source: N Seoul Tower."
   - q: "Is there something to see at Cheonggyecheon at night?"
-    a: "Cheonggye Soul Ocean, a media art show on the stream near the lower section of Gwanggyo Bridge, runs nightly 18:00 to 22:00 until 31 December 2026. Source: [Visit Seoul](https://english.visitseoul.net/exhibition/CheonggyeSoulOcean/ENP20kefn)."
+    a: "Cheonggye Soul Ocean, a media art show on the stream near the lower section of Gwanggyo Bridge, runs nightly 18:00 to 22:00 until 31 December 2026. Source: Visit Seoul."
   - q: "Can I buy single pieces at Dongdaemun?"
-    a: "Visit Seoul warns that some Dongdaemun fashion buildings work as wholesale markets, where vendors may ask for bulk purchases. Several large malls stay open until midnight or later. Source: [Visit Seoul, Seoul After Dark](https://english.visitseoul.net/editorspicks/2026-seoulnight/ENN3bjkpz)."
+    a: "Visit Seoul warns that some Dongdaemun fashion buildings work as wholesale markets, where vendors may ask for bulk purchases. Several large malls stay open until midnight or later. Source: Visit Seoul, Seoul After Dark."
 ---
 
 Three days is the sweet spot for a first trip to Seoul. One day is a blur. Five days lets you add Busan or Jeju. Three days covers the palace and the old streets, with time left over for the food alleys and the river, and you still get an evening to yourself. That is the promise of this guide, and the plan below is built to keep it.
@@ -131,6 +131,8 @@ If you want the express ticket sorted before you land, book it ahead and activat
 ### 🛏️ Where should you stay?
 
 For a first trip, stay near a subway station in one of these three areas. Myeongdong is the most central for sightseeing, and the best for food and shopping. It is crowded, but you can walk to a lot. Hongdae is younger and cheaper, with the best nightlife and cafes, and the AREX all-stop train goes straight there from the airport. Insadong and Jongno are quiet and traditional, closest to the palaces, and best if you want early mornings at Gyeongbokgung.
+
+If you pick Insadong, Ibis Ambassador Seoul Insadong is about 206,000 won a night for two adults on a winter weekday (Agoda rate via Roomrate, late November 2026, and it varies a lot by date). In Myeongdong, Lotte City Hotel Myeongdong was about 240,000 won for a twin room with tax in a 14 September 2026 price check, and quiet dates are cheaper.
 
 ## 🏯 Day 1: Can you beat the crowds at the palace?
 

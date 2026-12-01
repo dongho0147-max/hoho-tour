@@ -21,9 +21,6 @@ spot:
   verified_on: "2026-11-28"
   lat: 36.9804476
   lng: 128.3397335
-  sources:
-    - "https://www.danyang.go.kr/tour/1926"
-    - "https://www.dytc.or.kr/mancheonha/99"
   itineraries:
     - "danyang-2-night-3-day-guide"
   nearby:

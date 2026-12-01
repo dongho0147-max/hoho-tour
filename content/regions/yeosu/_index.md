@@ -1,8 +1,6 @@
 ---
-# Draft (2026-12-01): no guides yet - hub stays unpublished until it meets
-# the hub criteria in docs/editorial-guidelines.md. Drafts are excluded
-# from the sitemap and from /regions/; the map still shows a "soon" pin.
-draft: true
+# Published (2026-12-01): the first Yeosu guide shipped on main on 2026-12-01,
+# so the hub now meets the hub criteria in docs/editorial-guidelines.md.
 title: "Yeosu"
 url: /korea/yeosu/
 ---

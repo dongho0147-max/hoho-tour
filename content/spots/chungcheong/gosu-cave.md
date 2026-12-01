@@ -20,8 +20,6 @@ spot:
   verified_on: "2026-11-28"
   lat: 36.9887326
   lng: 128.3816317
-  sources:
-    - "http://www.gosucave.co.kr/sub/sub02_01.php"
   itineraries:
     - "danyang-2-night-3-day-guide"
   nearby:

@@ -93,7 +93,6 @@ You will pass a tea house, then a shop selling nothing but scissors, then a tiny
 
 This is where the walk stops being a food tour and becomes a wander, and that is the point. Do not plan this part. Turn down whatever alley looks interesting, stop when something smells good, and keep a coffee in your hand for the last stretch. Ikseon-dong, the hanok alley neighborhood a short walk west, is a good place to end up. The old wooden houses there have become cafes and small restaurants, and the lanes are so narrow that two people can barely pass, which is exactly why they are lovely. Sit down, order something warm, and let your feet rest. You have earned it.
 
-{{< figure src="images/photos/seoul-35.webp" alt="Bibimbap in a bowl, rice topped with carrot, mushroom, zucchini, egg strips, meat and gochujang" caption="Bibimbap in a bowl, rice topped with carrot, mushroom, zucchini, egg strips, meat and gochujang. Photo: Chloe Lim, CC BY 2.0" >}}
 
 A few practical things worth knowing before you go. Eat a small breakfast before you come, not a big one, because you want to be hungry enough to try things but not so hungry that you fill up at the first stall. Wear shoes you can stand in for three hours, because there is almost nowhere to sit in a market and you will be on your feet the whole time.
 
