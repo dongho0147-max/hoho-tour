@@ -139,6 +139,10 @@ You can ride a water taxi on the canal. The West Boat House runs it, about 20 mi
 
 > **🍽️ Where to eat:** 송도국제경양식 (Songdo Gukje Gyeongyangsik), a Western-style diner at 194 Centrol-ro, 2F, The Sharp Central Park 2 building C. The signature dish is the tenderloin steak, and there are pork cutlets too. Closed Sundays. Open 11:30 to 21:00 on weekdays with a 15:00 to 17:00 break, and 11:30 to 20:30 on weekends. Menu prices on Korean listing sites are about 16,000 won for the pork cutlet, 18,000 won for the beef cutlet and 35,000 won for the tenderloin steak (approximate, third-party listing).
 
+## 🛏️ Where to stay
+
+This is a day trip, so most people go home to Seoul. If you add Songdo and want to sleep near the park, The Central Park Hotel Songdo is from about 119,000 won a night for two adults (range about 84,000 to 317,000 won, Agoda rates via Roomrate, 30 November 2026). Rates change by date.
+
 ## ✅ Your day at a glance
 
 | Time | Where | What to do |

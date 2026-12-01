@@ -125,7 +125,7 @@ Palgongsan Cable Car is the mountain one, an hour northeast at 820 m, and it pai
 
 Daegu keeps an official list of ten local dishes, and three of them make a good dinner shortlist for first-timers. Ttaro-gukbap is the city's signature soup, served with the rice and broth in separate bowls, and the city says the chili oil is made by melting beef tallow rather than steeping flakes in vegetable oil, which gives it a deeper, rounder heat. Makchang, grilled beef or pork intestine, is the famous one, and Daegu's tourism office lists dedicated restaurants for it, including Dongdongbae near Namsan-ro and Palgong Makchang off Dongseong-ro. Dongin-dong jjimgalbi is the sleeper pick: a whole alley of spicy braised short rib places on Dongdeok-ro 36-gil, with Wolseong and Dongwon among the listed names.
 
-One honest caveat: opening hours and prices for every one of these restaurants are (unconfirmed). The names and addresses come from the city's official listings, but we could not confirm a single menu price against an official page, so check current hours locally before you cross town for a specific spot.
+Approximate prices (Korean listing sites, late November 2026): Dongdongbae is about 10,000 won for 200 g of pork makchang or samgyeopsal. Palgong Makchang is about 10,000 won for 150 g of makchang and about 11,000 won for samgyeopsal. In the Dongin-dong alley, Dongwon and Wolseong charge about 24,000 won per person for Australian beef and 32,000 won for Korean beef jjimgalbi. Ttaro-gukbap is usually about 11,000 to 12,000 won a bowl (not firmly sourced). Hours vary, so check locally before you cross town.
 
 🔥 Local tip: Do the alley, not the app. For makchang and jjimgalbi both, the city-listed restaurants sit in clusters a few doors apart, and the local habit is to walk the alley once and pick the busiest room. If your first choice has a wait, the place next door is usually just as good.
 
@@ -138,6 +138,10 @@ E-World and its 83 Tower, the 202 m landmark over **Duryu Park**, is the add-on 
 ## 🚫 Skip this if...
 
 Skip the night market plan if you are in Daegu Monday to Thursday, because the night market simply does not open on those days and the day market closes at 18:00. Skip Palgongsan on this itinerary if you also want the alley walk and the market, because the mountain eats half a day and deserves its own. And skip Apsan's late car if the forecast is wet, because the summit view is the whole point.
+
+## 🛏️ Where to stay
+
+It works as a day trip. To stay, Toyoko Inn Daegu Dongseongno is about 88,500 won a night with tax for 2 to 3 December (Expedia Korea listing). Rates change by date.
 
 ## 🗓️ Your Daegu day at a glance
 

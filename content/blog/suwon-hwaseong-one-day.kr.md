@@ -157,6 +157,10 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 {{< sticker kind="warning" >}}
 
+## 🛏️ 어디에 묵을까요?
+
+당일치기 코스예요. 묵는다면 행궁 근처의 No.25 수원화성행궁이 있어요. 현재 1박 요금은 확인하지 못했으니 아고다에서 날짜를 넣어 가격을 보세요.
+
 ## 🗺️ 시간대별 하루 경로
 
 아래는 제안 일정이에요.

@@ -113,6 +113,10 @@ The solo route is easy and cheap if you are coming from Seoul, because the KTX p
 
 {{< aff href="https://www.klook.com/en-US/activity/194604-gyeongju-vip-small-group-heritage-nature-day-tour/?aid=145455" text="Book the Gyeongju small-group heritage tour from Busan on Klook" >}}
 
+## 🛏️ Where to stay
+
+Gyeongju Line Hotel on Hwangridan-gil is from about 104,000 won a night for two adults (range about 64,000 to 175,000 won), and Shihyo Hotel is about 94,000 to 154,000 won (Agoda rates via Roomrate, late November 2026). Rates change by date.
+
 ## ✅ Your Gyeongju day at a glance
 
 | Time | Stop | How long | How you get there |

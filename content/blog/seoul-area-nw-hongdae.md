@@ -37,10 +37,10 @@ faq:
 
 ## ☀️ The day
 
-1. **Morning: Hongdae.** The R2 area around Hongik University is a pedestrian street for busking. Visit Seoul lists pop, dance, magic and mime. Walk the shops first, because the performances run mostly later in the day. Hongik University Station, Exit 8, 170 m (Line 2 / AREX / Gyeongui-Jungang). Source: [Visit Seoul](https://english.visitseoul.net/attractions/HONGDAE-R2/ENPjggl5r).
+1. **Morning: Hongdae.** The R2 area around Hongik University is a pedestrian street for busking. Visit Seoul lists pop, dance, magic and mime. Walk the shops first, because the performances run mostly later in the day. Hongik University Station, Exit 8, 170 m (Line 2 / AREX / Gyeongui-Jungang). Source: Visit Seoul.
 2. **Lunch: Eulmildae.** See the pick below. It is a short Line 6 ride or a walk along the Gyeongui Line Forest Park from Yeonnam.
 3. **Afternoon: Yeonnam-dong.** Yeonnam-dong is Seoul's cafe street area, with the Gyeongui Line Forest Park running through it. It is about 1.4 km from Hongdae in a straight line. The [Seoul cafe crawl](/blog/seoul-cafes-seongsu-yeonnam-ikseon/) lists the cafes.
-4. **Late afternoon: Gyeongui Line Forest Park.** A 6.3 km park built on an old rail line, starting at Gajwa Station in Yeonnam-dong. Walk any part of it. Source: [Visit Seoul](https://english.visitseoul.net/nature/Gyeongui-Line-Forest-Park/ENP037160).
+4. **Late afternoon: Gyeongui Line Forest Park.** A 6.3 km park built on an old rail line, starting at Gajwa Station in Yeonnam-dong. Walk any part of it. Source: Visit Seoul.
 
 {{< figure src="images/photos/seoul-cafe-04.webp" alt="Gyeongui Line Forest Park in Yeonnam-dong with trees and a path" caption="Gyeongui Line Forest Park in Yeonnam-dong with trees and a path. Photo: Korea Tourism Organization, Lee Bumsu, KOGL Type 1" >}}
 
@@ -52,19 +52,19 @@ faq:
 
 ## 🍽️ The one lunch pick
 
-**Eulmildae**, Pyongyang-style cold buckwheat noodles. Google rating 4.2 from 4,482 reviews, the most reviews of any Hongdae-area place on the Korea on a Plate list (checked 25 November 2026; counts keep changing). Open daily 11:00 to 22:00, 24 Sungmun-gil, Mapo-gu, 408 m from Daeheung Station (Line 6) Exit 2. Visit Seoul says the noodles use a lot of starch and may not suit everyone. Sources: [Visit Seoul](https://english.visitseoul.net/restaurants/Eulmildae/ENP004240) for hours and address, Korea on a Plate for the rating.
+**Eulmildae**, Pyongyang-style cold buckwheat noodles. Google rating 4.2 from 4,482 reviews, the most reviews of any Hongdae-area place on the Korea on a Plate list (checked 25 November 2026; counts keep changing). Open daily 11:00 to 22:00, 24 Sungmun-gil, Mapo-gu, 408 m from Daeheung Station (Line 6) Exit 2. Visit Seoul says the noodles use a lot of starch and may not suit everyone. Sources: Visit Seoul for hours and address, Korea on a Plate for the rating.
 
 ## 🧭 Good to know before you go
 
-**From Incheon Airport.** The AREX all-stop train runs straight to Hongik University Station in about 1 hour, from 4,750 KRW, with no traffic delays. Airport limousine bus 6002 also stops at Hongik University Station. It takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW, which can work for 3 or 4 people with luggage. Source: [Visit Seoul, Airport to City](https://english.visitseoul.net/airport-to-seoul) (figures as of June 2026, T1).
+**From Incheon Airport.** The AREX all-stop train runs straight to Hongik University Station in about 1 hour, from 4,750 KRW, with no traffic delays. Airport limousine bus 6002 also stops at Hongik University Station. It takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW, which can work for 3 or 4 people with luggage. Source: Visit Seoul, Airport to City (figures as of June 2026, T1).
 
-**How busking works.** Busking is allowed only in designated spots, 11 busking zones in total, so you find performers in the same places each time. Visit Seoul says the pedestrian street has performances 365 days a year. Next to the stage area is a Trick Art Photo Zone with a mural-style timeline of Korean fashion from the 1980s to the 2010s. Source: [Visit Seoul, Hongdae pedestrian street](https://english.visitseoul.net/attractions/A-true-FLEX-Hongdaes-Pedestrian-Friendly-Street/ENN033071).
+**How busking works.** Busking is allowed only in designated spots, 11 busking zones in total, so you find performers in the same places each time. Visit Seoul says the pedestrian street has performances 365 days a year. Next to the stage area is a Trick Art Photo Zone with a mural-style timeline of Korean fashion from the 1980s to the 2010s. Source: Visit Seoul, Hongdae pedestrian street.
 
-**Luggage storage.** The Mapo Tourist Information Center at 22 Hongik-ro hands out free brochures and has luggage storage. It is open every day 10:00 to 19:00 (phone +82-2-334-7878) and is a few minutes' walk from the station. Source: [Visit Seoul, Mapo Tourist Information Center](https://english.visitseoul.net/attractions/Mapo-Tourist-Information-Center/ENP027190).
+**Luggage storage.** The Mapo Tourist Information Center at 22 Hongik-ro hands out free brochures and has luggage storage. It is open every day 10:00 to 19:00 (phone +82-2-334-7878) and is a few minutes' walk from the station. Source: Visit Seoul, Mapo Tourist Information Center.
 
-**Hongdae Free Market.** The Hongdae Art Market runs on Saturdays from March through November, 13:00 to 18:00, with handmade bags, accessories and small goods, plus afternoon stage performances. It is not held from December, so skip it in a winter plan. Source: [Visit Seoul (Korean)](https://korean.visitseoul.net/mapo-aroundx/%ED%99%8D%EB%8C%80%ED%94%84%EB%A6%AC%EB%A7%88%EC%BC%93/KOP000491).
+**Hongdae Free Market.** The Hongdae Art Market runs on Saturdays from March through November, 13:00 to 18:00, with handmade bags, accessories and small goods, plus afternoon stage performances. It is not held from December, so skip it in a winter plan. Source: Visit Seoul (Korean).
 
-**Gyeongui Line Forest Park.** The 6.3 km park follows a former rail line from Gajwa Station in Yeonnam-dong, past Hyochang Park Station, to the Wonhyo 1-dong Community Service Center. It includes Gyeongui Line Book Street and Yeontral Park, the longest stretch, where locals lay down mats on the grass. Some sections keep recreated rails and crossings. To start at the book street, leave Hongik University Station by Exit 6 and walk along the old tracks back toward the station. Sources: [Visit Seoul](https://english.visitseoul.net/nature/Gyeongui-Line-Forest-Park/ENP037160), [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=223590).
+**Gyeongui Line Forest Park.** The 6.3 km park follows a former rail line from Gajwa Station in Yeonnam-dong, past Hyochang Park Station, to the Wonhyo 1-dong Community Service Center. It includes Gyeongui Line Book Street and Yeontral Park, the longest stretch, where locals lay down mats on the grass. Some sections keep recreated rails and crossings. To start at the book street, leave Hongik University Station by Exit 6 and walk along the old tracks back toward the station. Sources: Visit Seoul, VISITKOREA.
 
 ## 🛏️ Where to sleep (night 1)
 

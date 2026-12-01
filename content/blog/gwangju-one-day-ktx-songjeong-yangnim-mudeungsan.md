@@ -174,7 +174,7 @@ If you would rather not deal with buses at all, or you want to fold in Damyang's
 
 The city officially named its seven signature dishes in 2019: Gwangju hanjeongsik (the full table dinner), tteokgalbi, kimchi, and four others, and the best place to try them is the **Daein Market** area and the Songjeong alley.
 
-The one table this guide will send you to by name: the original Songjeong Tteokgalbi branch by the market, about {{< pr "15,000 KRW" >}} a set (unconfirmed).
+The one table this guide will send you to by name: the original Songjeong Tteokgalbi branch by the market, about {{< pr "18,000 KRW" >}} for a 200 g tteokgalbi set (Korean listing sites, late 2026). The hanwoo version is about 27,000 won and the duck version about 19,000 won.
 
 {{< figure src="images/photos/gwangju-03.webp" alt="A plate of Songjeong tteokgalbi" caption="A plate of Songjeong tteokgalbi. Photo: Minseong Kim, CC BY-SA 4.0" >}}
 

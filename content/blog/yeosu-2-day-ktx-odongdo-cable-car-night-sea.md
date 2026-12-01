@@ -117,7 +117,7 @@ The city lists ten signature tastes, and two are the ones to plan around.
 
 **Dolsan gat kimchi** is kimchi made from mustard greens grown on Dolsan island. It has been a protected regional brand (Geographical Indication No. 67) since July 2010, and it took off after the Dolsan Bridge opened in 1984. You will get it as a side dish at most restaurants, and many shops sell it packed to take home.
 
-I am not naming a restaurant, because I could not verify prices or hours for any one place. Use the city's "Yeosu 10 tastes" page to find gejang restaurants, and ask for the gejang baekban set. If you see a price in 2026, treat it as unconfirmed until the menu shows it.
+Gejang baekban usually runs about 15,000 to 20,000 won a person. Three places and their approximate prices (Korean listing sites, late 2026): Ssingssing Gejang Maeul is about 15,000 won a person with a two-person minimum, Ottugi is about 15,000 won, and Daegam is about 24,000 to 26,000 won. Check the menu when you sit down.
 
 ## 🌅 Day two: Hyangiram at sunrise
 
@@ -142,7 +142,7 @@ It is a long way south of the station, so plan a taxi or a tour. I could not con
 
 ## 🛏️ If you stay the night
 
-Staying near Yeosu-Expo Station keeps the cable car, Odongdo and the station within a short ride. The pocha street is a few minutes away by taxi. I have not checked rates for any single hotel, so compare dates on Agoda.
+Staying near Yeosu-Expo Station keeps the cable car, Odongdo and the station within a short ride. The pocha street is a few minutes away by taxi. Shilla Stay Yeosu Expo Station is about 121,000 won a night for two adults (range about 71,000 to 190,000 won, Agoda rates via Roomrate, late November 2026). Compare your dates on Agoda.
 
 {{< aff href="https://www.agoda.com/city/yeosu-si-kr.html" text="Find Yeosu hotels on Agoda" >}}
 

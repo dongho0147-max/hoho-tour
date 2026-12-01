@@ -111,7 +111,7 @@ End the night on Hwangridan-gil, the cafe and snack street. It is livelier after
 | Daereungwon Tomb Park | Main gate 09:00 to 22:00 (last entry 21:30), rear gate and Cheonmachong 09:00 to 21:30 | Park free, Cheonmachong 3,000 KRW | n/a |
 | Bomun Lakeside Road | n/a | Free | After sunset to about 23:00, varies by season |
 
-Source: [Gyeongju City, Night 10 Picks](https://gyeongju.go.kr/tour/page.do?mnu_uid=4859) and [VISITKOREA, Donggung Palace and Wolji Pond](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=94404).
+Source: Gyeongju City, Night 10 Picks and VISITKOREA, Donggung Palace and Wolji Pond.
 
 The site has two names. "Donggung and Wolji" is the current one, and "Anapji" is the older one. Gyeongju City says it was renamed in 2011. Do not mix it up with Donggungwon, the botanical garden near the Bomun resorts. The car park is free (Inwang-dong 504-1), the phone is 054-750-8655, and the online ticket system for heritage sites is gjpass.kr.
 
@@ -134,7 +134,7 @@ The tomb park is free, but Cheonmachong, the only tomb you can step inside, cost
 
 ## 🚄 Getting back: plan around the last train
 
-The KTX from Seoul Station to Singyeongju Station takes about 2 hours 10 minutes. Down trains run about hourly from 07:37 to 00:07, and up trains to Seoul run about hourly from 05:59 to 22:34, according to Gyeongju City. The lights go off around 22:00, so a day trip from Seoul means taking a train earlier than the 22:34 last one. Singyeongju Station is outside the downtown, so leave time to get back. Sources: [Gyeongju City, Directions](https://www.gyeongju.go.kr/open_content/eng/page.do?mnu_uid=1370) and [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=33871).
+The KTX from Seoul Station to Singyeongju Station takes about 2 hours 10 minutes. Down trains run about hourly from 07:37 to 00:07, and up trains to Seoul run about hourly from 05:59 to 22:34, according to Gyeongju City. The lights go off around 22:00, so a day trip from Seoul means taking a train earlier than the 22:34 last one. Singyeongju Station is outside the downtown, so leave time to get back. Sources: Gyeongju City, Directions and VISITKOREA.
 
 ## ☀️ See Gyeongju by day
 

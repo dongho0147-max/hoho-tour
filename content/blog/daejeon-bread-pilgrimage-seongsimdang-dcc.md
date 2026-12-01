@@ -140,6 +140,10 @@ Before the bridge, finish the bread run properly. The Seongsimdang DCC branch si
 
 {{< figure src="images/photos/daejeon-naver-lit-tower-01.webp" alt="A lit tower rising from a round fountain plaza at dusk under a deep blue sky" caption="A lit tower rising from a round fountain plaza at dusk under a deep blue sky. Photo: Naver blog yunsthinks79 (blog.naver.com/yunsthinks79/224436129347)" >}}
 
+## 🛏️ Where to stay
+
+Most people do this as a day trip. If you want to stay, Daeheung Rosy Hotel is from about 67,000 won a night for two adults (range about 45,000 to 140,000 won, 29 November 2026), and Daejeon I Hotel is about 76,000 won (Agoda rates via Roomrate). Rates change by date.
+
 ## 🗺️ Your one-day route, hour by hour
 
 | When | Where | What to do |

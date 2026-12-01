@@ -121,11 +121,11 @@ Skip the night market if you are in Jeonju on a weekday, because the big night m
 
 ## 🥢 Nambu Night Market: how it is laid out
 
-At 17:00 on Fridays and Saturdays, a 100 m stretch of Pungnammun 2-gil, from Pungnammun Intersection toward the Antique Alley, becomes car-free and turns into the night market. Tables are set in the middle of the road, so you can sit with food from the stalls. VISITKOREA says it stays open until midnight on Fridays and Saturdays even without a special event, but many stalls close early after 23:00 when they run out of ingredients. Nambu Market is at 19-3 Pungnammun 1-gil, Wansan-gu. The merchants' association phone is +82-63-284-1344. Sources: [VISITKOREA, Nambu Market all-day adventure](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593611) and [Jeonju City magazine, Nambu Night Market](https://daum.jeonju.go.kr/main/menu?do=view&gc=GROUP&s_wyear=2026&webzine_code=yq5vjPUmY8v6a601a77&wgroup_code=qWvK1I-dLGo6a6008f3).
+At 17:00 on Fridays and Saturdays, a 100 m stretch of Pungnammun 2-gil, from Pungnammun Intersection toward the Antique Alley, becomes car-free and turns into the night market. Tables are set in the middle of the road, so you can sit with food from the stalls. VISITKOREA says it stays open until midnight on Fridays and Saturdays even without a special event, but many stalls close early after 23:00 when they run out of ingredients. Nambu Market is at 19-3 Pungnammun 1-gil, Wansan-gu. The merchants' association phone is +82-63-284-1344. Sources: VISITKOREA, Nambu Market all-day adventure and Jeonju City magazine, Nambu Night Market.
 
 ## ⏰ See these in the daytime
 
-**Gyeonggijeon Shrine** (44 Taejo-ro, +82-63-281-2788) has winter hours of 09:00 to 18:00 (November to February), so it is closed by dusk in winter. Entry is 3,000 KRW for adults, 2,000 KRW for youth and military, and 1,000 KRW for children. It is free on the last Wednesday of each month and 50% off on the 4th Saturday (Hanbok Day). **Jeondong Cathedral** is open 09:00 to 17:00, so after dark you see the outside only. Do both before sunset, then start the night at Omokdae. Omokdae (55 Girin-daero) is listed as open all year. Sources: [VISITKOREA, Gyeonggijeon](https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=508&vcontsId=193196), [Jeonju City, Gyeonggijeon fees](https://tour.jeonju.go.kr/eng/board/view.jeonju?boardId=BBS_0000016&dataSid=10024&menuCd=DOM_000000201005001000&paging=ok&startPage=1), [Jeonju City, Jeondong Cathedral](https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&categoryCode1=A10&dataSid=9752&menuCd=DOM_000000101006001000&paging=ok&startPage=1), [VISITKOREA, Omokdae](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=88320).
+**Gyeonggijeon Shrine** (44 Taejo-ro, +82-63-281-2788) has winter hours of 09:00 to 18:00 (November to February), so it is closed by dusk in winter. Entry is 3,000 KRW for adults, 2,000 KRW for youth and military, and 1,000 KRW for children. It is free on the last Wednesday of each month and 50% off on the 4th Saturday (Hanbok Day). **Jeondong Cathedral** is open 09:00 to 17:00, so after dark you see the outside only. Do both before sunset, then start the night at Omokdae. Omokdae (55 Girin-daero) is listed as open all year. Sources: VISITKOREA, Gyeonggijeon, Jeonju City, Gyeonggijeon fees, Jeonju City, Jeondong Cathedral, VISITKOREA, Omokdae.
 
 {{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="A brick cathedral with a central bell tower and two domed side towers under a blue sky" caption="A brick cathedral with a central bell tower and two domed side towers under a blue sky. Photo: Naver blog hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
 
@@ -137,11 +137,11 @@ At 17:00 on Fridays and Saturdays, a 100 m stretch of Pungnammun 2-gil, from Pun
 
 ## 🌅 If you wake up early
 
-VISITKOREA lists a dawn market every day from 04:00 to 09:00 along the Jeonju Stream, from Ssajeon Bridge to Maegokgyo Bridge. Special events such as a Youth Mall at Nambu Market or a rooftop movie night change, so check the schedule first. Source: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593611).
+VISITKOREA lists a dawn market every day from 04:00 to 09:00 along the Jeonju Stream, from Ssajeon Bridge to Maegokgyo Bridge. Special events such as a Youth Mall at Nambu Market or a rooftop movie night change, so check the schedule first. Source: VISITKOREA.
 
 ## 🚄 Getting there from Seoul
 
-KTX from Yongsan Station to Jeonju Station takes about 1 hour 40 minutes. The express bus from Seoul Central City Terminal to Jeonju Express Bus Terminal takes about 2 hours 40 minutes. Times can change, so check KORAIL for the current timetable, and check the last train back to Seoul before you commit to a late evening. Source: [VISITKOREA, Jeonju, a Slow City](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229053).
+KTX from Yongsan Station to Jeonju Station takes about 1 hour 40 minutes. The express bus from Seoul Central City Terminal to Jeonju Express Bus Terminal takes about 2 hours 40 minutes. Times can change, so check KORAIL for the current timetable, and check the last train back to Seoul before you commit to a late evening. Source: VISITKOREA, Jeonju, a Slow City.
 
 ## 🍽️ Keep eating around Jeonju
 

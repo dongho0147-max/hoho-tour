@@ -828,3 +828,6 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 ## Incheon, Songdo section (2026-12-01)
 - incheon-songdo-aerial-01.webp: Jaehyuk Lee, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Songdo_Central_Park_and_Posco_Tower_Songdo.jpg (resized only; shown in a collage).
 - incheon-songdo-towers-01.webp: José Carioca, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Songdo_Central_Park_in_2021.jpg (resized only; shown in a collage).
+
+## Seoul Central, Gyerim (2026-12-01)
+- seoul-jongno-gyerim-01.webp: 종로계림닭도리탕원조 본점, Naver Place owner-provided photo (user allowed Naver business photos 2026-11-30 23:52). Resized only. Removed on request.

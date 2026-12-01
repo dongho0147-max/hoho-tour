@@ -127,7 +127,7 @@ End the morning at Ojukheon, the historic house in town where the scholar Yulgok
 
 | Stay | What you get | Cost |
 |---|---|---|
-| One night | Coffee street, both beaches, lake, Jumunjin, Ojukheon | One hotel night, about 80,000 to 150,000 KRW |
+| One night | Coffee street, both beaches, lake, Jumunjin, Ojukheon | One hotel night, from about 80,000 KRW |
 | Two nights | Everything above plus a slow second day and the sunrise at Jeongdongjin | Two hotel nights |
 | Day trip only | Coffee street and one beach, no lake walk | No hotel, but a 12-hour day |
 
@@ -141,7 +141,7 @@ Stay near Gyeongpo Beach or Anmok Beach, not near the station. The station area 
 
 {{< aff href="https://www.agoda.com/city/gangneung-si-kr.html" text="Compare Gangneung hotels on Agoda" >}}
 
-For a mid-range stay near the beach, check the hotels around Gyeongpo before you book, and confirm the walk to the beach on the map, not just the listing.
+For a mid-range stay near the beach, Skybay Hotel Gyeongpo is about 224,000 won a night for two adults, within a range of about 80,000 to 258,000 won (Agoda rates via Roomrate, late November 2026). Confirm the walk to the beach on the map, not just the listing.
 
 {{< aff href="https://www.agoda.com/value-hotel-gangneung_2/hotel/gangneung-si-kr.html" text="Check SL Hotel Gangneung on Agoda" >}}
 

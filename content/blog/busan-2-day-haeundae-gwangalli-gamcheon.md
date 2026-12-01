@@ -37,13 +37,13 @@ faq:
   - q: "How much is the Sky Capsule?"
     a: "The price is per capsule, one way: 40,000 KRW for 2 seats, 45,000 KRW for 3 and 50,000 KRW for 4. The average speed is 4 km/h and one trip takes about 30 minutes. To get back, buy a one-way ticket from the other end or take the Beach Train. A one-way Sky Capsule plus Beach Train package costs 65,000 KRW (2 people), 78,000 KRW (3) or 94,000 KRW (4). Source: Haeundae Blueline Park fares (Korean)."
   - q: "What are Gamcheon Culture Village's hours?"
-    a: "The tourist information center at 203 Gamnae 2-ro, Saha-gu, has guides and baggage storage. It is open 09:00 to 18:00 from March to October and 09:00 to 17:00 from November to February (phone 051-204-1444). Tourist visits to the residential area are limited to 09:00 to 18:00. Sources: [Visit Busan](https://www.visitbusan.net/index.do?lang_cd=en&menuCd=DOM_000000304012001000&uio_seq=6), [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1592902)."
+    a: "The tourist information center at 203 Gamnae 2-ro, Saha-gu, has guides and baggage storage. It is open 09:00 to 18:00 from March to October and 09:00 to 17:00 from November to February (phone 051-204-1444). Tourist visits to the residential area are limited to 09:00 to 18:00. Sources: Visit Busan, VISITKOREA."
   - q: "When is Jagalchi Market open?"
-    a: "05:00 to 22:00, closed on the 1st and 3rd Tuesdays of each month. Address: 52 Jagalchihaean-ro, Jung-gu. Source: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=69318)."
+    a: "05:00 to 22:00, closed on the 1st and 3rd Tuesdays of each month. Address: 52 Jagalchihaean-ro, Jung-gu. Source: VISITKOREA."
   - q: "How long is the train from Seoul?"
-    a: "About 3 hours by KTX from Seoul Station to Busan Station and about 4 hours by express bus, per VISITKOREA (an April 2025 article, so check the timetable). Source: [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=222586)."
+    a: "About 3 hours by KTX from Seoul Station to Busan Station and about 4 hours by express bus, per VISITKOREA (an April 2025 article, so check the timetable). Source: VISITKOREA."
   - q: "Is there a show at Gwangalli Beach at night?"
-    a: "Visit Busan lists the Gwangalli M Drone Light Show on Saturdays in November 2026. Rain, strong wind or a typhoon can cancel or delay it. Source: [Visit Busan](http://visitbusan.net/schedule/view.do?boardId=BBS_0000010&dataSid=6450&menuCd=DOM_000000304010000000)."
+    a: "Visit Busan lists the Gwangalli M Drone Light Show on Saturdays in November 2026. Rain, strong wind or a typhoon can cancel or delay it. Source: Visit Busan."
 ---
 
 Two days is enough for Busan if you split it by coast, not by checklist. Day 1 is Haeundae and the eastern beaches, ending with the lit bridge at Gwangalli. Day 2 is the old town: Gamcheon in the morning, Jagalchi for lunch, and BIFF Square for street food. That is the whole trip, and it works on foot, by subway, and by one short taxi ride.
