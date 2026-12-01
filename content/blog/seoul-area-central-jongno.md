@@ -78,6 +78,8 @@ stops:
 
 **Lunch pick, day 1: Tosokchon Samgyetang** (ginseng chicken soup). Google rating 4.2 from 12,148 reviews, the most of any place on the Korea on a Plate Jongno list (checked November 2026). Open 10:00 to 22:00 (last order 21:00), 5 Jahamun-ro 5-gil, 203 m from Gyeongbokgung Station Exit 2. Sources: Visit Seoul and VisitKorea for hours and address, Korea on a Plate for the rating.
 
+{{< sticker kind="must-visit" >}}
+
 ## 🍢 Day 2: Insadong, Gwangjang, then Namsan at sunset
 
 1. **Morning: Insadong.** The traditional craft and tea street, south of Bukchon. Insadong-gil is about 1.4 km from Gwangjang Market in a straight line, so you can end the street walk at the market.
@@ -117,10 +119,14 @@ stops:
 
 **Lunch pick, day 2: Gyerim Dakdoritang** (spicy braised chicken). Google rating 4.1 from 1,745 reviews, the most on the Jongno list within the Insadong and Jongno 3-ga area (as of 22 November 2026). Open 11:30 to 21:30 with a break from 15:30 to 16:30, closed Sundays, 39 Donhwamun-ro 4-gil, near Jongno 3-ga Station Exit 12. Prices are about 30,000 won for the small pot (2 people), 42,000 for medium and 55,000 for large (Korean listing sites, September 2026; Naver menu photos show 28,000, 40,000 and 53,000). Sources: VisitKorea for hours and address, Korea on a Plate for the rating. If day 2 is a Sunday, swap in the Gwangjang Market stalls for lunch.
 
-{{< figure src="images/photos/seoul-jongno-gyerim-01.webp" alt="A brass pot of spicy braised chicken with a mound of minced garlic, rice cakes and scallions, with raw ingredients around it" caption="Dakdoritang, spicy braised chicken with garlic, at Gyerim. Photo: 종로계림닭도리탕원조 본점 (네이버 업체 제공), 요청 시 삭제" >}}
+{{< figure src="images/photos/seoul-jongno-gyerim-01.webp" alt="A brass pot of spicy braised chicken with a mound of minced garlic, rice cakes and scallions, with raw ingredients around it" caption="Dakdoritang, spicy braised chicken with garlic, at Gyerim. Photo: 종로계림닭도리탕원조 본점 (네이버 업체 제공)" >}}
+
+{{< sticker kind="photo-spot" >}}
 
 ## 🛏️ Where to sleep (nights 2 and 3)
 
 **Rakkojae Seoul Bukchon**, a hanok stay at 98 Gye-dong, Jongno-gu, about 6 minutes on foot from Anguk Station Exit 2. Check-in 15:00, check-out 11:00. Source: Visit Seoul Stay. Rooms start at about 281,000 won a night (Seoulog, November 2026); other listings show a range of about 250,000 to 495,000 won. Approximate, and it changes by date and room.
 
 Next: [southeast, 2 days](/blog/seoul-area-southeast-seongsu-gangnam/).
+
+{{< sticker kind="tired-rest" >}}

@@ -70,7 +70,7 @@ stops:
 
 {{< figure src="images/photos/incheon-01.webp" alt="그릇에 담긴 짜장면" caption="그릇에 담긴 짜장면이에요. 사진: Stegano, CC BY-SA 3.0" >}}
 
-{{< figure src="images/photos/incheon-chinatown-gate-ed-01.webp" alt="인천 차이나타운의 알록달록한 문" caption="인천 차이나타운의 알록달록한 문. 사진: 차이나타운 (네이버 업체 제공), 네이버 업체 제공 사진, 요청 시 삭제 (Wikimedia Commons), 하늘 보정" >}}
+{{< figure src="images/photos/incheon-chinatown-gate-ed-01.webp" alt="인천 차이나타운의 알록달록한 문" caption="인천 차이나타운의 알록달록한 문. 사진: 차이나타운 (네이버 업체 제공), 하늘 보정" >}}
 
 특정 식당 한 곳을 추천하지는 않을게요. 유명한 오래된 식당은 가볼 만하고 주말에는 줄도 길어요. 하지만 골목마다 좋은 주방이 많아요.
 

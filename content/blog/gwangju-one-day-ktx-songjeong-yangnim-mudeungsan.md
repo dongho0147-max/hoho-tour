@@ -108,6 +108,8 @@ Take the KTX from **Yongsan Station** to Gwangju-**Songjeong Station**. The fast
 
 Book the round trip as soon as your dates are fixed. Weekend morning trains down and evening trains back sell out first, and the last KTX from Gwangju-Songjeong to Yongsan leaves at 22:57 (unconfirmed).
 
+{{< sticker kind="lets-go" >}}
+
 ## 🥩 First stop: 1913 Songjeong Station Market and the tteokgalbi alley
 
 The day starts two minutes from the KTX gates. The 1913 **Songjeong Station Market** has traded next to the station since 1913, and its market alley still feels like a country market that grew up around the rails. It is open 08:00 to 20:00, seven days a week (unconfirmed; the market's own hours vary by stall), and it costs nothing to wander. Come for the tteokgalbi smoke first, then the dried fish and the rice cakes.
@@ -117,6 +119,8 @@ The day starts two minutes from the KTX gates. The 1913 **Songjeong Station Mark
 {{< figure src="images/photos/gwangju-naver-songjeong-market-night-01.webp" alt="The lit alley and clock tower of 1913 Songjeong Station Market at night" caption="The lit alley and clock tower of 1913 Songjeong Station Market at night. Photo: Naver blog jbcafe (blog.naver.com/jbcafe/223672451392)" >}}
 
 Walk on into the alley behind the market and you are on Songjeong Tteokgalbi Street: roughly ten tteokgalbi restaurants in a single 350-meter alley, all grilling the same dish, all with their own queue. The original branch, the one this guide recommends, is the first shop on the left as you enter from the market, and a set runs about {{< pr "15,000 KRW" >}} per person (unconfirmed). Eat it with the rice and the kimchi that come with it, and do not order the second helping until you have finished the first.
+
+{{< sticker kind="yum" >}}
 
 ## 🚇 Into town on Line 1
 
@@ -153,6 +157,8 @@ Fifteen minutes south on foot from the square (walking route unconfirmed, so che
 {{< figure src="images/photos/gwangju-blog-yangnim-alley-01.webp" alt="A narrow Yangnim-dong lane with brightly painted house walls" caption="A narrow Yangnim-dong lane with brightly painted house walls. Photo: Naver blog image (author unconfirmed)" >}}
 
 Start at the **Yangnim Village** Story Center, the tourist information point, open 10:00 to 17:00. Then walk the lanes to the Horace Underwood house, the old missionary homes, and **Penguin Village**, the alley of penguin statues and small shops that locals love for photos.
+
+{{< sticker kind="curious" >}}
 
 ## ⛰️ If you have half a day more: Mudeungsan
 
@@ -196,6 +202,8 @@ Spring is azalea season on Mudeungsan: the royal azaleas bloom in early May and 
 - 14:30 ACC and Dongmyeong-dong, 2 hours, Next door, then across the road
 - 16:30 Yangnim-dong lanes, 1.5 hours, 15-minute walk south (unconfirmed)
 - 19:00 KTX home from Gwangju-Songjeong, -, **Line 1** back, last train 23:31 weekdays
+
+{{< sticker kind="checklist" >}}
 
 ## 🌙 If you stay the night
 

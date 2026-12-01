@@ -90,6 +90,8 @@ This guide is built for November to March from Seoul. The route is planned to fl
 
 > **💡 Insider tip:** On day 2, go Gosu Cave (morning), then the skywalk (early afternoon), then the light tunnel (evening). The skywalk and the tunnel are a little over 2 km apart on the map, so the transfer is short, and the tunnel opens just as you arrive.
 
+{{< sticker kind="warning" >}}
+
 ## 🧳 Before you go: how do you get to Danyang?
 
 - **Train:** Jungang Line trains (KTX-Eum, ITX-Maum, Mugunghwa) run from **Cheongnyangni Station** to **Danyang Station**. Check times and fares on Korail.
@@ -122,6 +124,8 @@ If you want the market and river walk on foot, **Danyang Tourist Hotel Edelweiss
 
 {{< aff href="https://www.klook.com/ko/hotels/detail/278013-danyang-tourist-hotel-edelweiss/?aid=145455" text="See Danyang Tourist Hotel Edelweiss rates on Klook (Korean page)" rel="sponsored noopener" >}}
 
+{{< sticker kind="backpack" >}}
+
 ## 🏯 Day 1: Can you see Danyang's famous views the moment you arrive?
 
 Yes. Arrive by early afternoon and keep it light. Dodamsambong, then the market, then the Jando walkway flows with no wasted travel.
@@ -143,6 +147,8 @@ For the water-level view, there is a Dodamsambong cruise. In November and Decemb
 {{< figure src="images/photos/danyang-blog-seokmun-01.webp" alt="The Seokmun stone arch framing a green river valley" caption="The Seokmun stone arch framing a green river valley. Photo: Naver blog image (author unconfirmed)" >}}
 
 {{< collage "images/photos/danyang-dodam-06.jpg|Dodamsambong peaks in golden light with their reflection|Korea Tourism Organization" "images/photos/danyang-seokmun-04.jpg|Seokmun rock arch framing the river and a wooden deck|Korea Tourism Organization" >}}
+
+{{< sticker kind="must-visit" >}}
 
 ### 🧄 Gugyeong Market, the garlic market {.stop data-n="2" .stop-market}
 
@@ -273,12 +279,16 @@ Walk the river once more, buy a box of garlic bread, and head home by train or b
 | Day 2 | Gosu Cave | Skywalk, optional paragliding | Suyanggae Light Tunnel |
 | Day 3 | River walk, or Bobaljae and Guinsa by car | Sogari maeuntang, head home | |
 
+{{< sticker kind="map" >}}
+
 ## 💡 Tips that save time
 
 - **Do not schedule the skywalk or the light tunnel on a Tuesday.** Both close every Tuesday.
 - **Winter days are short.** Skywalk on-site tickets and the last cave entry end by mid-afternoon.
 - **Lock in the paragliding date first** and fit the rest around it.
 - **Check your return bus first.** Some Danyang departures do not run on certain weekdays.
+
+{{< sticker kind="pro-tip" >}}
 
 ## 🎟️ Danyang tours you can book on Klook
 

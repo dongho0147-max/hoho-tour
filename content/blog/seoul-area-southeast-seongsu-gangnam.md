@@ -56,6 +56,8 @@ faq:
 
 **Lunch pick, day 1: Seogam Saengsogeumgui**, salt-grilled pork. Google rating 5.0 from 1,256 reviews (Google listing checked 4 October 2026 by Korea on a Plate), the best rating among the Seongsu places with 1,000 or more reviews on its list. Open daily 12:00 to 24:00, on Achasan-ro, about 110 m from Seongsu Station. Source: Korea on a Plate. We found no official page for hours, so check the map listing.
 
+{{< sticker kind="photo-spot" >}}
+
 ## 🏙️ Day 2: Lotte World Tower and a Han River picnic
 
 1. **Afternoon: Seoul Sky.** The observatory is at 500 m in Lotte World Tower, 300 Olympic-ro, Songpa-gu. It opens at 10:30 and the official hours page shows a 22:00 deadline, with ticket sales and admission closing one hour before the end of business hours. Check the official hours calendar for your date. Adult ticket 33,000 KRW, youth 29,000 KRW. Sources: Seoul Sky official and Visit Seoul.
@@ -88,6 +90,8 @@ faq:
 
 **Lunch pick, day 2: Bongpiyang, Bangi branch**, charcoal pork galbi with Pyongyang cold noodles. Google rating 4.1 from 2,115 reviews, the most on the Korea on a Plate Jamsil and Songpa list among places rated 4.0 or higher (as of 13 September 2026). Open daily 11:30 to 22:00, 1-4 Yangjae-daero 71-gil, Songpa-gu, 200 m from Bangi Station (Line 5) Exit 4. Sources: Visit Seoul for hours and address, Korea on a Plate for the rating. It is in Bangi-dong, not at the tower, so allow a separate ride.
 
+{{< sticker kind="happy" >}}
+
 ## 🧭 Good to know before you go
 
 **Seongsu Yeonmujang-gil.** The street (1 Yeonmujang-gil, Seongdong-gu) is a row of former shoe factories turned into cafes, galleries, boutiques and brand pop-up stores. The Daelim Warehouse, a red brick warehouse, is the cultural complex at its center, 533 m from Seongsu Station (Line 2, Exit 3). Opening hours vary by store, and Visit Seoul asks visitors to check the current pop-up schedule first, because pop-ups change often. Source: Visit Seoul.
@@ -100,6 +104,10 @@ faq:
 
 **Jamsil Hangang Park.** The official facility page lists a basketball court, a multi-purpose field, an in-line skating area, five fitness areas, a lawn bowling green, three Han River convenience stores (listed as partly operating when checked), 12 public restrooms, drinking fountains, areas where shade tents are allowed, a food delivery drop zone, and a separate bicycle rental shop. Bring picnic food, or order to the delivery zone, and buy drinks before you arrive. Source: Seoul Han River Parks.
 
+{{< sticker kind="pro-tip" >}}
+
 ## 🛏️ Where to sleep (night 4)
 
 **GLAD Gangnam COEX Center**, 610 Teheran-ro, right outside Samseong Station (Line 2) Exit 1, with a 24-hour gym. Visit Seoul says COEX is a 10-minute walk away. Source: Visit Seoul. Rooms start at about 160,000 won a night (booking-data roundup, June 2026), and sale prices vary a lot by date.
+
+{{< sticker kind="tired-rest" >}}

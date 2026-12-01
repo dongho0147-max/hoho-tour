@@ -35,6 +35,8 @@ faq:
 
 **How long: 1 day, 1 night.** Seoul is too big for one trip plan, so we split it into three areas. This is the first. You land by AREX at Hongik University Station, so the northwest is the easiest place to start. The full plan is 5 days: this area for 1 day and night, then [central Jongno](/blog/seoul-area-central-jongno/) for 2 days, then the [southeast](/blog/seoul-area-southeast-seongsu-gangnam/) for 2 days.
 
+{{< sticker kind="lets-go" >}}
+
 ## ☀️ The day
 
 1. **Morning: Hongdae.** The R2 area around Hongik University is a pedestrian street for busking. Visit Seoul lists pop, dance, magic and mime. Walk the shops first, because the performances run mostly later in the day. Hongik University Station, Exit 8, 170 m (Line 2 / AREX / Gyeongui-Jungang). Source: Visit Seoul.
@@ -54,6 +56,8 @@ faq:
 
 **Eulmildae**, Pyongyang-style cold buckwheat noodles. Google rating 4.2 from 4,482 reviews, the most reviews of any Hongdae-area place on the Korea on a Plate list (checked 25 November 2026; counts keep changing). Open daily 11:00 to 22:00, 24 Sungmun-gil, Mapo-gu, 408 m from Daeheung Station (Line 6) Exit 2. Visit Seoul says the noodles use a lot of starch and may not suit everyone. Sources: Visit Seoul for hours and address, Korea on a Plate for the rating.
 
+{{< sticker kind="yum" >}}
+
 ## 🧭 Good to know before you go
 
 **From Incheon Airport.** The AREX all-stop train runs straight to Hongik University Station in about 1 hour, from 4,750 KRW, with no traffic delays. Airport limousine bus 6002 also stops at Hongik University Station. It takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW, which can work for 3 or 4 people with luggage. Source: Visit Seoul, Airport to City (figures as of June 2026, T1).
@@ -66,8 +70,12 @@ faq:
 
 **Gyeongui Line Forest Park.** The 6.3 km park follows a former rail line from Gajwa Station in Yeonnam-dong, past Hyochang Park Station, to the Wonhyo 1-dong Community Service Center. It includes Gyeongui Line Book Street and Yeontral Park, the longest stretch, where locals lay down mats on the grass. Some sections keep recreated rails and crossings. To start at the book street, leave Hongik University Station by Exit 6 and walk along the old tracks back toward the station. Sources: Visit Seoul, VISITKOREA.
 
+{{< sticker kind="pro-tip" >}}
+
 ## 🛏️ Where to sleep (night 1)
 
 **L7 Hongdae by Lotte**, 340 rooms at 141 Yanghwa-ro, Mapo-gu, with a rooftop pool. It is the hotel we checked on its own site: lottehotel.com/hongdae-l7. Rooms run about 190,000 to 240,000 won a night off-season (Korean booking-data roundups, June to October 2026), and more on busy weekends. The AREX all-stop train from the airport goes straight to Hongik University Station.
 
 Next: [central Jongno, 2 days](/blog/seoul-area-central-jongno/).
+
+{{< sticker kind="tired-rest" >}}

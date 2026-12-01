@@ -85,6 +85,8 @@ If you would rather have the day organized for you, the Daegu city tour bus leav
 
 {{< aff href="https://www.klook.com/en-US/activity/194467-daegu-one-day-tour-palgongsan-cable-car-e-world-night-view/?aid=145455" text="Book the Daegu one-day tour with Palgongsan Cable Car and E-World night view on Klook" >}}
 
+{{< sticker kind="lets-go" >}}
+
 ## 🚶 Morning: the Modern Alley walk
 
 Start at Cheongna Hill and walk the Modern Alley course 2, Daegu's signature history walk. The whole loop is 1.64 km and takes about two hours on foot, and it is free and open at all hours. The route strings together the old missionaries' houses on the hill, the March 1st Independence Movement road, **Gyesan Cathedral**, the former homes of the poets Lee Sang-hwa and Seo Sang-don, and Jin-golmok, the old herbal medicine lane. Free guided tours run on Saturdays at 10:00 and 14:00 from the tourist information center, though the center's own opening hours differ between sources (unconfirmed), so arrive a few minutes early and ask in person.
@@ -105,11 +107,15 @@ On Friday, Saturday, and Sunday evenings the market becomes the **Seomun Night M
 
 🔥 Local tip: Ignore any listing that gives night market hours as 17:30 to midnight. That is the old schedule still floating around on the city's own older pages. The current operator and the city's March 27, 2026 notice both say 19:00, and that is the schedule to plan around.
 
+{{< sticker kind="yum" >}}
+
 ## 🎸 Late afternoon: Kim Gwang-seok Street
 
 Ride or walk east to Kim Gwang-seok Street, a 350-meter mural lane beside **Bangcheon Market** dedicated to the folk singer who grew up here. It is free, always open, and best taken slowly: the walls carry his lyrics, buskers play his songs on weekends, and the cafes along the lane are the kind you sit in for an hour without meaning to. The nearest station is Kyungpook National University Hospital on **Line 2**, per secondary sources; the exact walking time from the platform is (unconfirmed), so give yourself fifteen minutes.
 
 {{< figure src="images/photos/daegu-kim-street-01.webp" alt="Song lyrics written on a wall of Kim Gwang-seok Street in Daegu" caption="Song lyrics written on a wall of Kim Gwang-seok Street in Daegu. Photo: Choi2451, CC BY-SA 3.0" >}}
+
+{{< sticker kind="curious" >}}
 
 ## 🚡 Before dark: pick a cable car
 
@@ -139,6 +145,8 @@ E-World and its 83 Tower, the 202 m landmark over **Duryu Park**, is the add-on 
 
 Skip the night market plan if you are in Daegu Monday to Thursday, because the night market simply does not open on those days and the day market closes at 18:00. Skip Palgongsan on this itinerary if you also want the alley walk and the market, because the mountain eats half a day and deserves its own. And skip Apsan's late car if the forecast is wet, because the summit view is the whole point.
 
+{{< sticker kind="warning" >}}
+
 ## 🛏️ Where to stay
 
 It works as a day trip. To stay, Toyoko Inn Daegu Dongseongno is about 88,500 won a night with tax for 2 to 3 December (Expedia Korea listing). Rates change by date.
@@ -154,6 +162,8 @@ It works as a day trip. To stay, Toyoko Inn Daegu Dongseongno is about 88,500 wo
 - 18:30 Makchang or jjimgalbi dinner, 1.5 hours, Back to the center
 - 20:00 Seomun Night Market (Fri to Sun only), 1.5 hours, **Line 3**, **Seomun Market Station**
 - 22:00 KTX home from Dongdaegu, -, Check the last train the day before (unconfirmed)
+
+{{< sticker kind="checklist" >}}
 
 ## 🧭 Keep going from Daegu
 
