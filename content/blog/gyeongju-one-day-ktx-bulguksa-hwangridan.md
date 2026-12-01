@@ -82,6 +82,8 @@ Come back into town for the afternoon, and walk the Daereungwon Tomb Complex. It
 
 {{< figure src="images/photos/gyeongju-naver-pagoda-dusk-01.webp" alt="A stone pagoda at dusk beside a low hall under a soft blue sky" caption="A stone pagoda at dusk beside a low hall under a soft blue sky. Photo: Naver blog dusduss_ (blog.naver.com/dusduss_/224491232629)" >}}
 
+{{< figure src="images/photos/gyeongju-cheomseongdae-ed-01.webp" alt="Cheomseongdae Observatory standing in a green field under a blue sky" caption="Cheomseongdae Observatory standing in a green field under a blue sky. Photo: Basile Morin, CC BY-SA 4.0 (Wikimedia Commons), digitally enhanced" >}}
+
 Right next to the tombs stands Cheomseongdae, the oldest surviving observatory in East Asia. It is a stone tower from the 7th century, and it is smaller than most visitors expect, which is part of its charm. You look at it from the grass, take your photo, and move on. Ten minutes is enough, and that is fine.
 
 ## 🍞 Late afternoon: Hwangridan-gil

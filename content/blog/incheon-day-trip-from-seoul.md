@@ -116,7 +116,8 @@ If you still have energy after the village, go down to the water. The old port a
 
 {{< figure src="images/photos/incheon-naver-ferris-below-01.webp" alt="Looking up at a red ferris wheel and a swing ride against blue sky and clouds" caption="Looking up at a red ferris wheel and a swing ride against blue sky and clouds. Photo: Naver blog onvely8417 (blog.naver.com/onvely8417/223972727622)" >}}
 
-{{< figure src="images/photos/incheon-naver-wolmi-walk-01.webp" alt="A wooden walkway at Wolmi with the Ferris wheel under a blue sky" caption="A wooden walkway at Wolmi with the Ferris wheel under a blue sky. Photo: Naver blog shinny96 (blog.naver.com/shinny96/221729748976)" >}}
+{{< figure src="images/photos/incheon-wolmi-train-ed-01.webp" alt="The Wolmi Sea Train crossing a blue bridge over the water" caption="The Wolmi Sea Train crossing a blue bridge over the water. Photo: Trainholic, CC BY-SA 4.0 International (Wikimedia Commons), digitally enhanced" >}}
+
 
 The Wolmi Sea Train loops the island on an elevated track, about 6 km, and it is the easiest way to see the waterfront without walking the whole promenade.
 

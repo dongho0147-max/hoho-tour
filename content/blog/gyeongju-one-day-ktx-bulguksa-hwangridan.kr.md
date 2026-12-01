@@ -96,6 +96,8 @@ stops:
 
 {{< figure src="images/photos/gyeongju-naver-pagoda-dusk-01.webp" alt="부드러운 푸른 하늘 아래 낮은 건물 옆 해 질 녘의 석탑" caption="부드러운 푸른 하늘 아래 낮은 건물 옆 해 질 녘의 석탑이에요. 사진: 네이버 블로그 dusduss_ (blog.naver.com/dusduss_/224491232629)" >}}
 
+{{< figure src="images/photos/gyeongju-cheomseongdae-ed-01.webp" alt="푸른 하늘 아래 초록 들판에 선 첨성대" caption="푸른 하늘 아래 초록 들판에 선 첨성대. 사진: Basile Morin, CC BY-SA 4.0 (Wikimedia Commons), 하늘 보정" >}}
+
 고분 바로 옆에는 현존하는 동양에서 가장 오래된 천문대로 알려진 첨성대가 서 있어요. 7세기의 돌탑이고 방문객들이 예상하는 것보다 작은데, 그것이 매력의 일부예요.
 
 잔디 위에서 바라보고 사진을 찍고 다음으로 넘어가세요. 10분이면 충분해요.
