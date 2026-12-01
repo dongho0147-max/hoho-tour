@@ -97,7 +97,7 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 > **💡 꿀팁:** 줄에 서기 전에 살 빵을 정해 두세요. 튀김 소보로는 1980년에 나온 성심당의 대표 빵이에요(성심당 공식). 소보로, 앙금빵, 도넛을 한 번에 합친 빵이라고 소개해요. 부추빵도 많이들 사요.
 
-{{< sticker kind="pro-tip" >}}
+{{< sticker kind="must-visit" >}}
 
 
 {{< figure src="images/photos/daejeon-p13-01.webp" alt="저녁에 불이 켜진 성심당 본점 입구" caption="저녁에 불이 켜진 성심당 본점 입구예요. 사진: Trainholic, CC BY-SA 4.0" >}}
@@ -184,3 +184,5 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 {{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="코레일패스(KTX) 구매하기" >}}
 
 {{< aff href="https://www.klook.com/activity/105340-daejeon-o-world-cherry-blossom-tulip-jangtaesan-recreational-forest/?aid=145455" text="클룩에서 대전 장태산숲·중앙시장 종일 투어 보기" >}}
+
+{{< sticker kind="warning" >}}

@@ -99,7 +99,7 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 
 > **🔥 현지 팁:** 상호가 비슷한 가게가 여럿이니 상호보다 주소(광복로 56-14)로 찾으세요. 만두를 곁들이는 사람이 많아요.
 
-{{< sticker kind="pro-tip" >}}
+{{< sticker kind="curious" >}}
 
 {{< figure src="images/photos/seoul-38.webp" alt="스테인리스 그릇에 담긴 부산 밀면, 맑은 육수에 달걀, 빨간 양념, 오이를 올린 밀가루 면" caption="스테인리스 그릇에 담긴 부산 밀면, 맑은 육수에 달걀, 빨간 양념, 오이를 올린 밀가루 면이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
 
@@ -148,7 +148,7 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 | 1일차 | 서면 송정삼대 국밥 | 남포동 할매가야밀면, 국제시장 | 늦은 오후 감천문화마을 (11월엔 17:00 마감) |
 | 2일차 | 해변 산책 후 해운대 소고기국밥 | 우암동 내호냉면, 시간이 되면 | 자갈치시장과 BIFF 광장 간식 |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="celebrate" >}}
 
 ## 🗺️ 2일 코스로 그릇 따라가기
 

@@ -174,7 +174,7 @@ stops:
 | 다음 날 늦은 오전 | 오죽헌 |
 | 다음 날 오후 | 서울행 KTX |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="map" >}}
 
 ## 🍽️ 강릉을 계속 먹어보세요
 

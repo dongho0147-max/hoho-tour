@@ -149,7 +149,7 @@ stops:
 
 {{< figure src="images/photos/seoul-gyeongui-sunny-01.webp" alt="맑은 날의 홍대 근처 경의선숲길 거리" caption="맑은 날의 홍대 근처 경의선숲길 거리예요. 사진: Christian Bolz, CC BY-SA 4.0" >}}
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="map" >}}
 
 이제 도시를 탈 줄 알게 되었으니, 먹으러 가 보세요. [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 광장시장에서 시작하고, [서울 카페 크롤](/kr/blog/seoul-cafes-seongsu-yeonnam-ikseon/)은 하루에 카페 동네 세 곳을 돌아요.
 

@@ -104,7 +104,7 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 걷기 편한 신발을 신으세요. 마을은 전부 도보이고 골목은 돌과 벽돌이라 생각보다 많이 걷게 돼요.
 
-{{< sticker kind="photo-spot" >}}
+{{< sticker kind="map" >}}
 
 {{< figure src="images/photos/jeonju1-p13-01.webp" alt="푸른 기와지붕이 이어진 한옥 지붕들" caption="푸른 기와지붕이 이어진 한옥 지붕들이에요. 사진: Pexels" >}}
 
@@ -167,7 +167,7 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 시장 가판과 막걸리까지 포함한 이 하루의 밤 버전이 [해 진 뒤의 전주 가이드](/kr/blog/jeonju-night-market-cafes/)예요. 그리고 시장 한 끼로 부족하다면 [서울의 옛 시장을 천천히 걷는 먹거리 산책](/kr/blog/seoul-market-food-walk/)이 서울에서의 같은 아이디어예요. 걷고, 가리키고, 먹고, 반복하세요.
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="thinking" >}}
 
 {{< aff href="https://www.klook.com/en-HK/activity/75845-naejang-mountain-jeonju-hanok-village/?aid=145455" text="클룩에서 내장산·전주 한옥마을 당일투어 보기" >}}
 
@@ -176,6 +176,8 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 **내 속도로 움직이는 게 좋다면 가이드 투어는 건너뛰세요.** KTX와 마을 도보 코스는 단순해요. 유명한 비빔밥집의 줄이 너무 길면 건너뛰세요.
 
 한두 골목 건너의 다른 집도 충분히 맛있어요. 그리고 비가 오면 한복 대여는 건너뛰세요. 젖은 한옥 골목과 빌린 옷은 나쁜 조합이에요.
+
+{{< sticker kind="warning" >}}
 
 ## 🗺️ 시간별 하루 경로
 

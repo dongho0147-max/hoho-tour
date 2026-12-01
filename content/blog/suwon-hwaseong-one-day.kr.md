@@ -156,7 +156,7 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 **비가 오면 돌계단이 미끄럽고 어차도 운행하지 않을 수 있으니 성곽 전체 한 바퀴는 건너뛰세요.** 11월 말에는 궁궐 야간 개장이 끝났으니 건너뛰세요.
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="warning" >}}
 
 ## 🗺️ 시간대별 하루 경로
 
