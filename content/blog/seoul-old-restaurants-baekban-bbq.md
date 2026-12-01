@@ -118,6 +118,12 @@ If you want the palace and the food in one guided morning, a half-day tour pairs
 
 {{< collage "images/photos/seoul-wangbijip-bbq-01.webp|Yukhoe bibimbap with side dishes at Wangbijib|Photo: Naver blog" "images/photos/seoul-wangbijip-bbq-02.webp|A full tray of bibimbap and side dishes at Wangbijib|Photo: Naver blog" "images/photos/seoul-wangbijip-bbq-03.webp|Marinated galbi on a plate at Wangbijib|Photo: Naver blog" "images/photos/seoul-wangbijip-bbq-04.webp|The Wangbijib storefront in Myeongdong|Photo: Naver blog" >}}
 
+## 🍽️ More places worth a table
+
+Prices and hours are as of December 2026 from the sources named; check Naver Map before you go.
+
+- **Woo Lae Oak**, 62-29 Changgyeonggung-ro, Jung-gu, for Pyongyang naengmyeon, {{< pr "18,000 KRW" >}} a bowl. Open 11:30 to 21:00, last order 20:40, closed Mondays (secondary guides, September 2026). One October 2026 report mentions a 70-minute Sunday wait, so go on a weekday.
+
 ## 🗺️ Your two days at a glance
 
 | Day | Morning | Noon | Evening |

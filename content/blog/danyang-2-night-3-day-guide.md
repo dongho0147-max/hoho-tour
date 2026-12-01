@@ -271,6 +271,12 @@ Sogari (mandarin fish) maeuntang is the local dish: a spicy river-fish stew, sha
 
 Walk the river once more, buy a box of garlic bread, and head home by train or bus.
 
+## 🍽️ More places worth a table
+
+Prices and hours are as of December 2026 from the sources named; check Naver Map before you go.
+
+- **Jangdari Sikdang**, a garlic set-meal restaurant, from about {{< pr "25,000 KRW" >}} a set. Open 10:00 to 20:00 with a 15:30 to 17:30 break, closed Mondays (local reservation listing). I could not confirm the address, so search it on Naver Map.
+
 ## 🗺️ The 3 days at a glance
 
 | Day | Morning | Afternoon | Evening |

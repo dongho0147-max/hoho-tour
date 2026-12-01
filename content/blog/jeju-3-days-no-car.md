@@ -137,6 +137,13 @@ Here is how the transport options compare for this exact route. The bus column a
 
 Hallasan is free to enter, Seongsan costs {{< pr "5,000 KRW" >}} for an adult, and the village and beaches are free.
 
+## 🍽️ More places worth a table
+
+Prices and hours are as of December 2026 from the sources named; check Naver Map before you go.
+
+- **Ujin Haejangguk**, 11 Seosa-ro, Jeju-si, known for its bracken yukgaejang (gosari yukgaejang). The main building is open 06:00 to 22:00 and the annex 08:00 to 16:00 (annex closed Tuesdays), and it closes for Seollal and Chuseok. About {{< pr "11,000 KRW" >}} a bowl (hours: Visit Jeju; price from a secondary listing).
+- **Ollae Guksu, main branch**, 24 Gwiarang-gil, Jeju-si, for gogi guksu (pork noodle soup), {{< pr "11,000 KRW" >}} (Jeju restaurant listing, checked October 2026). Open Monday to Saturday 08:00 to 15:00, closed Sundays and on Seollal and Chuseok, so it is a breakfast or early-lunch stop.
+
 ## 🗓️ Your 3 days at a glance
 
 | Day | Morning | Afternoon | Evening | Last bus check |

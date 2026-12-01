@@ -155,6 +155,13 @@ Skip the full wall loop if it is raining, because the stone steps get slippery a
 
 This is a day trip. If you stay, No.25 Suwon Hwaseong Haenggung is near the palace. I could not find a current nightly rate, so enter your dates on Agoda to see the price.
 
+## 🍽️ More places worth a table
+
+Prices and hours are as of December 2026 from the sources named; check Naver Map before you go.
+
+- **Yongseong Tongdak**, 15 Jeongjo-ro 800beon-gil, Paldal-gu, on the Suwon chicken street. Open 11:00 to 23:00, closed Tuesdays (Suwon chicken street site). Fried chicken {{< pr "21,000 KRW" >}}, half-and-half {{< pr "22,000 KRW" >}}.
+- **Kabojung**, 282 Jangdari-ro, Paldal-gu, for hanu galbi. Open 11:00 to 21:30, reservations by phone only (1600-3883). This is the expensive option: raw hanu galbi from {{< pr "130,000 KRW" >}} and marinated galbi from {{< pr "79,000 KRW" >}} (marketplace listing; official site kabojung.co.kr).
+
 ## 🗺️ Your one-day route, hour by hour
 
 | When | Where | What to do |

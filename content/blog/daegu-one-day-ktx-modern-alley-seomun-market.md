@@ -151,6 +151,13 @@ Skip the night market plan if you are in Daegu Monday to Thursday, because the n
 
 It works as a day trip. To stay, Toyoko Inn Daegu Dongseongno is about 88,500 won a night with tax for 2 to 3 December (Expedia Korea listing). Rates change by date.
 
+## 🍽️ More places worth a table
+
+Prices and hours are as of December 2026 from the sources named; check Naver Map before you go.
+
+- **Miseongdang**, a flat-dumpling (napjak mandu) shop since 1963, 93 Myeongdeok-ro, near Namsan Station (Visit Korea). Reported hours are 10:30 to 21:00, Sundays to 20:00, closed Mondays; this is secondary, so check Naver Map.
+- **Gukil Ttaro Gukbap**, 571 Gukchaebosang-ro, Jung-gu (tel 053-253-7623), for ttaro gukbap, about {{< pr "10,000 to 20,000 KRW" >}} per person (secondary listings). Hours are unconfirmed, so check before you go.
+
 ## 🗓️ Your Daegu day at a glance
 
 - 09:00 **Arrive Dongdaegu Station**, -, KTX from Seoul, about 1 h 40 min

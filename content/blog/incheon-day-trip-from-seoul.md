@@ -145,6 +145,12 @@ You can ride a water taxi on the canal. The West Boat House runs it, about 20 mi
 
 This is a day trip, so most people go home to Seoul. If you add Songdo and want to sleep near the park, The Central Park Hotel Songdo is from about 119,000 won a night for two adults (range about 84,000 to 317,000 won, Agoda rates via Roomrate, 30 November 2026). Rates change by date.
 
+## 🍽️ More places worth a table
+
+Prices and hours are as of December 2026 from the sources named; check Naver Map before you go.
+
+- **Sinpo International Market**, 11-5 Uhyeon-ro 49beon-gil, Jemulpo-gu (tel 032-772-5812), is the place for Sinpo dakgangjeong, crisp sweet fried chicken. Shop hours vary, around 10:00 to 21:30 (Incheon city tourism page). I could not verify a specific stall or price, so compare a few counters.
+
 ## ✅ Your day at a glance
 
 | Time | Where | What to do |

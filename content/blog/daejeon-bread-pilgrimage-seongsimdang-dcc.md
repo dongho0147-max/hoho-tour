@@ -143,6 +143,13 @@ Before the bridge, finish the bread run properly. The Seongsimdang DCC branch si
 
 Most people do this as a day trip. If you want to stay, Daeheung Rosy Hotel is from about 67,000 won a night for two adults (range about 45,000 to 140,000 won, 29 November 2026), and Daejeon I Hotel is about 76,000 won (Agoda rates via Roomrate). Rates change by date.
 
+## 🍽️ More places worth a table
+
+Prices and hours are as of December 2026 from the sources named; check Naver Map before you go.
+
+- **Gwangcheon Sikdang**, 29 Daejong-ro 505beon-gil, Jung-gu, for tofu duruchigi, {{< pr "18,000 KRW" >}} (two servings, blog listing November 2026). Open Tuesday to Sunday 10:30 to 21:30 with a 15:00 to 17:00 break, closed Mondays.
+- **Oh-ssi Kalguksu**, 13 Yetsintanjin-ro, Dong-gu, for clam kalguksu. Open 11:00 to 21:00, closed Mondays, with a short prep break on weekdays 15:00 to 15:30 (Visit Korea). Hand-cut kalguksu about {{< pr "9,000 KRW" >}} (secondary listing).
+
 ## 🗺️ Your one-day route, hour by hour
 
 | When | Where | What to do |

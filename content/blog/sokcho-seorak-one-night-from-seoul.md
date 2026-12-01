@@ -157,6 +157,13 @@ The Gaetbae boat, a small hand-pulled ferry across the harbor channel, is the ch
 
 {{< figure src="images/photos/sokcho-blog-gaetbae-01.webp" alt="The Gaetbae ferry at Abai Village with the Sokcho skyline behind" caption="The Gaetbae ferry at Abai Village with the Sokcho skyline behind. Photo: Naver blog image (author unconfirmed)" >}}
 
+## 🍽️ More places worth a table
+
+Prices and hours are as of December 2026 from the sources named; check Naver Map before you go.
+
+- **Bongpo Meoguri-jip**, 223 Yeongnanghaean-gil, Sokcho, for mulhoe (spicy cold raw-fish bowl). Open weekdays 10:00 to 21:00, last order 20:15, all year (local tourism listing). I did not confirm a price.
+- **Cheongcho Su Mulhoe**, by Cheongchoho Lake, whose official menu lists haejeon mulhoe at {{< pr "49,000 KRW" >}} (two servings, as of December 2026). Check the hours on Naver Map.
+
 ## 🚫 Skip this if...
 
 Skip the overnight plan if you only want the mountain and nothing else. A day tour from Seoul covers Seoraksan and Naksansa in one long day, and you sleep in your own bed. Skip Ulsanbawi if your knees complain on stairs, if the forecast is wet, or if you arrive after midday. And skip Daepohang if you want a quiet dinner, because the port is busy, loud, and full of hawkers, and that is exactly the point of it.

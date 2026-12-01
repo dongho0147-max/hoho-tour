@@ -157,6 +157,12 @@ If you want the temple and the coast covered without planning the buses, the ful
 
 {{< aff href="https://www.klook.com/en-US/activity/13011-skywalk-haedong-yonggungsa-temple-tour-busan/?aid=145455" text="Book the Busan full-day tour with Haedong Yonggungsa Temple on Klook" >}}
 
+## 🍽️ More places worth a table
+
+Prices and hours are as of December 2026 from the sources named; check Naver Map before you go.
+
+- **Haeundae Amso Galbijip** (since 1964), by Haeundae Beach, for hanu grilled beef. Open 11:30 to 22:00 with a weekend break from 15:15 to 16:30 (Visit Korea). Around {{< pr "70,000 KRW" >}} per person (secondary estimate), so it is a splurge dinner.
+
 ## ✅ Your 2 days at a glance
 
 | Day | Morning | Afternoon | Evening |

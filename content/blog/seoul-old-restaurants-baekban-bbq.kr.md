@@ -115,6 +115,12 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 
 {{< collage "images/photos/seoul-wangbijip-bbq-01.webp|왕비집 육회비빔밥 상차림|사진: 네이버 블로그" "images/photos/seoul-wangbijip-bbq-02.webp|왕비집 비빔밥과 반찬 한상|사진: 네이버 블로그" "images/photos/seoul-wangbijip-bbq-03.webp|왕비집 양념갈비|사진: 네이버 블로그" "images/photos/seoul-wangbijip-bbq-04.webp|명동 왕비집 외관|사진: 네이버 블로그" >}}
 
+## 🍽️ 한 끼 더 챙길 만한 곳
+
+가격과 영업시간은 2026년 12월 기준이고 아래 출처를 따랐어요. 가기 전에 네이버 지도로 한 번 더 확인하세요.
+
+- **우래옥**(중구 창경궁로 62-29)은 평양냉면집이에요. 한 그릇 {{< pr "18,000원" >}}이에요. 11:30~21:00, 마지막 주문 20:40, 월요일 휴무예요(2차 자료, 2026년 9월). 2026년 10월 후기에 일요일 대기 70분이라는 글이 있으니 평일에 가세요.
+
 ## 🗺️ 이틀 일정 한눈에
 
 | 일차 | 아침 | 점심 | 저녁 |

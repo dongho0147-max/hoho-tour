@@ -117,6 +117,12 @@ The solo route is easy and cheap if you are coming from Seoul, because the KTX p
 
 Gyeongju Line Hotel on Hwangridan-gil is from about 104,000 won a night for two adults (range about 64,000 to 175,000 won), and Shihyo Hotel is about 94,000 to 154,000 won (Agoda rates via Roomrate, late November 2026). Rates change by date.
 
+## 🍽️ More places worth a table
+
+Prices and hours are as of December 2026 from the sources named; check Naver Map before you go.
+
+- **Gyori Gimbap, main branch**, near Oreung. Open weekdays 08:30 to 17:30 and weekends 08:30 to 18:30, closed Wednesdays (secondary listings). Plain gimbap is takeout only; to sit down you order gimbap plus noodles, and the gyori guksu is {{< pr "7,500 KRW" >}}. Check the address on Naver Map.
+
 ## ✅ Your Gyeongju day at a glance
 
 | Time | Stop | How long | How you get there |

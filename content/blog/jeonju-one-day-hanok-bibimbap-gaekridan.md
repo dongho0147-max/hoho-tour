@@ -156,6 +156,14 @@ Skip the guided tour if you like moving at your own pace, because the KTX and bu
 
 {{< sticker kind="warning" >}}
 
+## 🍽️ More places worth a table
+
+Prices and hours are as of December 2026 from the sources named; check Naver Map before you go.
+
+- **Veteran Kalguksa** (since 1977), 135 Gyeonggijeon-gil, for perilla-seed kalguksa. Open daily 09:00 to 20:00, last order 19:30 (Visit Korea). Kalguksa about {{< pr "10,000 KRW" >}} and jjolmyeon {{< pr "9,000 KRW" >}} (price from a magazine listing, October 2026).
+- **Hanguk-jip** (since 1952), 119 Ejin-gil, in a hanok courtyard near Gyeonggijeon, for bibimbap. Open 09:50 to 20:50, last order 20:10 (Visit Korea). I could not confirm a menu price, so check it at the door.
+- **Sambaek-jip, main branch**, 22 Jeonju Gaeksa 2-gil, for kongnamul gukbap (bean sprout rice soup). Open 06:00 to 22:00 all year (Jeonbuk food site), about {{< pr "9,000 KRW" >}} (secondary listings).
+
 ## 🗺️ Your one-day route, hour by hour
 
 | When | Where | What to do |
