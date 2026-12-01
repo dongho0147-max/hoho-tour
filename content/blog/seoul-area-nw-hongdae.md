@@ -52,7 +52,7 @@ faq:
 
 ## 🍽️ The one lunch pick
 
-**Eulmildae**, Pyongyang-style cold buckwheat noodles. Google rating 4.2 from 4,482 reviews, the most reviews of any Hongdae-area place on the Korea on a Plate list (checked 25 November 2026; counts keep changing). Open daily 11:00 to 22:00, 24 Sungmun-gil, Mapo-gu, 408 m from Daeheung Station (Line 6) Exit 2. Visit Seoul says the noodles use a lot of starch and may not suit everyone. Sources: [Visit Seoul](https://english.visitseoul.net/restaurants/Eulmildae/ENP004240) for hours and address, [Korea on a Plate](https://koreaplate.com/best/hongdae/) for the rating.
+**Eulmildae**, Pyongyang-style cold buckwheat noodles. Google rating 4.2 from 4,482 reviews, the most reviews of any Hongdae-area place on the Korea on a Plate list (checked 25 November 2026; counts keep changing). Open daily 11:00 to 22:00, 24 Sungmun-gil, Mapo-gu, 408 m from Daeheung Station (Line 6) Exit 2. Visit Seoul says the noodles use a lot of starch and may not suit everyone. Sources: [Visit Seoul](https://english.visitseoul.net/restaurants/Eulmildae/ENP004240) for hours and address, Korea on a Plate for the rating.
 
 ## 🧭 Good to know before you go
 
@@ -68,6 +68,6 @@ faq:
 
 ## 🛏️ Where to sleep (night 1)
 
-**L7 Hongdae by Lotte**, 340 rooms at 141 Yanghwa-ro, Mapo-gu, with a rooftop pool. It is the hotel we checked on its own site: [lottehotel.com/hongdae-l7](https://www.lottehotel.com/hongdae-l7/en/rooms). Room prices not verified. The AREX all-stop train from the airport goes straight to Hongik University Station.
+**L7 Hongdae by Lotte**, 340 rooms at 141 Yanghwa-ro, Mapo-gu, with a rooftop pool. It is the hotel we checked on its own site: lottehotel.com/hongdae-l7. Rooms run about 190,000 to 240,000 won a night off-season (Korean booking-data roundups, June to October 2026), and more on busy weekends. The AREX all-stop train from the airport goes straight to Hongik University Station.
 
 Next: [central Jongno, 2 days](/blog/seoul-area-central-jongno/).

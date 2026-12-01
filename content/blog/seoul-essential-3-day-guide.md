@@ -84,7 +84,7 @@ faq:
   - q: "What is the cheapest way from Incheon Airport?"
     a: "The AREX all-stop train to Hongik University Station takes about 1 hour and costs from 4,750 KRW. Limousine bus 6002 takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW. Source: [Visit Seoul, Airport to City](https://english.visitseoul.net/airport-to-seoul) (as of June 2026)."
   - q: "How much is the N Seoul Tower observatory?"
-    a: "29,000 KRW for adults and 23,000 KRW for children, weekdays 10:30 to 22:30 and weekends 10:00 to 23:00. Floors 1 to 4 are free, and the tower is open every day. Source: [N Seoul Tower](https://www.seoultower.co.kr/tour/theme03)."
+    a: "29,000 KRW for adults and 23,000 KRW for children, weekdays 10:30 to 22:30 and weekends 10:00 to 23:00. Floors 1 to 4 are free, and the tower is open every day. Source: N Seoul Tower."
   - q: "Is there something to see at Cheonggyecheon at night?"
     a: "Cheonggye Soul Ocean, a media art show on the stream near the lower section of Gwanggyo Bridge, runs nightly 18:00 to 22:00 until 31 December 2026. Source: [Visit Seoul](https://english.visitseoul.net/exhibition/CheonggyeSoulOcean/ENP20kefn)."
   - q: "Can I buy single pieces at Dongdaemun?"

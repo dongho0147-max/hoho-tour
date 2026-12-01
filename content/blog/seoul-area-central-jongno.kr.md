@@ -76,14 +76,14 @@ stops:
 
 {{< figure src="images/photos/seoul-blog-bukchon-alley-01.webp" alt="한옥 담장 사이의 한적한 북촌 골목" caption="한옥 담장 사이의 한적한 북촌 골목. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 
-**1일 차 점심: 토속촌삼계탕.** 구글 평점 4.2, 리뷰 12,148개로 Korea on a Plate 종로 목록에서 리뷰가 가장 많아요(2026년 11월 기준). 매일 10:00~22:00(주문 마감 21:00), 자하문로5길 5, 경복궁역 2번 출구에서 203m예요. 출처: 시간·주소는 [비짓서울](https://korean.visitseoul.net/restaurants/TosokchonSamgyetang/KOPywjsmm), [VisitKorea](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=97919), 평점은 [Korea on a Plate](https://koreaplate.com/best/jongno/).
+**1일 차 점심: 토속촌삼계탕.** 구글 평점 4.2, 리뷰 12,148개로 Korea on a Plate 종로 목록에서 리뷰가 가장 많아요(2026년 11월 기준). 매일 10:00~22:00(주문 마감 21:00), 자하문로5길 5, 경복궁역 2번 출구에서 203m예요. 출처: 시간·주소는 [비짓서울](https://korean.visitseoul.net/restaurants/TosokchonSamgyetang/KOPywjsmm), [VisitKorea](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=97919), 평점은 Korea on a Plate.
 
 ## 🍢 2일 차: 인사동, 광장시장, 해 질 녘 남산
 
 1. **오전: 인사동.** 북촌 남쪽의 전통 공예·찻집 거리예요. 인사동길에서 광장시장까지는 직선거리로 약 1.4km라서 거리를 걷다 시장에서 마무리할 수 있어요.
 2. **점심: 계림닭도리탕**(아래).
 3. **오후: 광장시장.** 🚇 1호선 종로5가역 8번 출구. 먹자골목은 매일 09:00~23:00에 열지만 노점마다 시간이 달라요. 빈대떡과 마약김밥을 간식으로 드세요.
-4. **일몰: N서울타워.** 남산케이블카는 비짓서울 기준 4호선 명동역 4번 출구에서 571m예요. 매일 10:00~23:00 운행하고 날씨가 나쁘면 멈출 수 있어요. 왕복 성인 15,000원이에요. 전망대는 성인 29,000원, 평일 10:00~22:30, 주말·공휴일 10:00~23:00에 열어요. 야외 테라스는 무료예요. 출처: [N서울타워](https://www.nseoultower.co.kr/eng/visit/use2.asp), [남산케이블카](https://www.namsancablecar.com/usage.html), [비짓서울](https://english.visitseoul.net/attractions/Namsan-Cable-Car/ENP035015).
+4. **일몰: N서울타워.** 남산케이블카는 비짓서울 기준 4호선 명동역 4번 출구에서 571m예요. 매일 10:00~23:00 운행하고 날씨가 나쁘면 멈출 수 있어요. 왕복 성인 15,000원이에요. 전망대는 성인 29,000원, 평일 10:00~22:30, 주말·공휴일 10:00~23:00에 열어요. 야외 테라스는 무료예요. 출처: N서울타워, 남산케이블카, [비짓서울](https://english.visitseoul.net/attractions/Namsan-Cable-Car/ENP035015).
 
 {{< figure src="images/photos/seoul-insadong-trees-01.webp" alt="나무 그늘이 드리운 가게 거리와 멀리 보이는 몇몇 보행자" caption="나무 그늘이 드리운 가게 거리와 멀리 보이는 몇몇 보행자이에요. 사진: 인스타그램 @sonykorea (instagram.com/p/DNvFUyA3sYO/)" >}}
 
@@ -115,10 +115,10 @@ stops:
 
 {{< figure src="images/photos/seoul-gwangjang-tteokbokki-01.webp" alt="시장 노점에서 김이 나는 팬에 담긴 빨간 떡볶이를 젓는 모습" caption="시장 노점에서 김이 나는 팬에 담긴 빨간 떡볶이를 젓는 모습이에요. 사진: 인스타그램 @masisdda (instagram.com/p/Cm3swV_ych8/)" >}}
 
-**2일 차 점심: 계림식당(계림닭도리탕).** 구글 평점 4.1, 리뷰 1,745개로 인사동·종로3가 일대에서 리뷰가 가장 많아요(2026년 11월 22일 기준). 11:30~21:30, 15:30~16:30 브레이크타임, 일요일 휴무, 돈화문로4길 39, 종로3가역 12번 출구 근처예요. 출처: 시간·주소는 [VisitKorea](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=57035), 평점은 [Korea on a Plate](https://koreaplate.com/restaurants/gyerim-dakdoritang/). 2일 차가 일요일이면 점심은 광장시장 노점으로 바꾸세요.
+**2일 차 점심: 계림식당(계림닭도리탕).** 구글 평점 4.1, 리뷰 1,745개로 인사동·종로3가 일대에서 리뷰가 가장 많아요(2026년 11월 22일 기준). 11:30~21:30, 15:30~16:30 브레이크타임, 일요일 휴무, 돈화문로4길 39, 종로3가역 12번 출구 근처예요. 가격은 소(2인) 약 30,000원, 중 약 42,000원, 대 약 55,000원이에요(맛집 정보 사이트, 2026년 9월 기준. 네이버 메뉴판 사진에는 28,000원, 40,000원, 53,000원으로 나와요). 출처: 시간·주소는 [VisitKorea](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=57035), 평점은 Korea on a Plate. 2일 차가 일요일이면 점심은 광장시장 노점으로 바꾸세요.
 
 ## 🛏️ 숙소(2·3박)
 
-**락고재 서울 북촌**, 종로구 계동 98의 한옥 숙소예요. 안국역 2번 출구에서 걸어서 약 6분이에요. 체크인 15:00, 체크아웃 11:00. 출처: [비짓서울 스테이](https://stay.visitseoul.net/seoul-stay/view/RakkojaeSeoulBukchon?lang=en&us=133). 가격은 확인하지 못했어요.
+**락고재 서울 북촌**, 종로구 계동 98의 한옥 숙소예요. 안국역 2번 출구에서 걸어서 약 6분이에요. 체크인 15:00, 체크아웃 11:00. 출처: [비짓서울 스테이](https://stay.visitseoul.net/seoul-stay/view/RakkojaeSeoulBukchon?lang=en&us=133). 객실은 1박 약 281,000원부터예요(서울로그, 2026년 11월 기준). 다른 소개 글에는 약 250,000~495,000원으로 나와요. 날짜와 객실에 따라 달라지는 대략적인 값이에요.
 
 다음: [남동권, 2일](/kr/blog/seoul-area-southeast-seongsu-gangnam/).

@@ -35,7 +35,7 @@ stops:
     note: "Day 2 afternoon street food near Jagalchi."
 faq:
   - q: "How much is the Sky Capsule?"
-    a: "The price is per capsule, one way: 40,000 KRW for 2 seats, 45,000 KRW for 3 and 50,000 KRW for 4. The average speed is 4 km/h and one trip takes about 30 minutes. To get back, buy a one-way ticket from the other end or take the Beach Train. A one-way Sky Capsule plus Beach Train package costs 65,000 KRW (2 people), 78,000 KRW (3) or 94,000 KRW (4). Source: [Haeundae Blueline Park fares (Korean)](https://www.bluelinepark.com/skyCapsuleFare.do)."
+    a: "The price is per capsule, one way: 40,000 KRW for 2 seats, 45,000 KRW for 3 and 50,000 KRW for 4. The average speed is 4 km/h and one trip takes about 30 minutes. To get back, buy a one-way ticket from the other end or take the Beach Train. A one-way Sky Capsule plus Beach Train package costs 65,000 KRW (2 people), 78,000 KRW (3) or 94,000 KRW (4). Source: Haeundae Blueline Park fares (Korean)."
   - q: "What are Gamcheon Culture Village's hours?"
     a: "The tourist information center at 203 Gamnae 2-ro, Saha-gu, has guides and baggage storage. It is open 09:00 to 18:00 from March to October and 09:00 to 17:00 from November to February (phone 051-204-1444). Tourist visits to the residential area are limited to 09:00 to 18:00. Sources: [Visit Busan](https://www.visitbusan.net/index.do?lang_cd=en&menuCd=DOM_000000304012001000&uio_seq=6), [VISITKOREA](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1592902)."
   - q: "When is Jagalchi Market open?"
@@ -151,7 +151,7 @@ Finish at BIFF Square, the street-food square a short walk from Jagalchi. It is 
 
 ## 🛏️ Where to stay
 
-Haeundae is the best base for this route. The beach, the Blueline Park, and the subway are all in one place, and the cafes stay open late. Budget rooms near **Haeundae Station** run about 50,000 to {{< pr "80,000 KRW" >}}.
+Haeundae is the best base for this route. The beach, the Blueline Park, and the subway are all in one place, and the cafes stay open late. Budget rooms near **Haeundae Station** run about 50,000 to {{< pr "80,000 KRW" >}}. Shilla Stay Haeundae, the hotel linked below, is about 100,000 to 210,000 won a night depending on the date (Korean booking blogs, November 2026), with the low end on quiet weekdays.
 
 {{< aff href="https://www.agoda.com/shilla-stay-haeundae/hotel/busan-kr.html" text="Check Shilla Stay Haeundae on Agoda" >}}
 

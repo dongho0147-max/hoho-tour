@@ -76,14 +76,14 @@ stops:
 
 {{< figure src="images/photos/seoul-blog-bukchon-alley-01.webp" alt="A quiet Bukchon lane between traditional hanok walls" caption="A quiet Bukchon lane between traditional hanok walls. Photo: Naver blog image (author unconfirmed)" >}}
 
-**Lunch pick, day 1: Tosokchon Samgyetang** (ginseng chicken soup). Google rating 4.2 from 12,148 reviews, the most of any place on the Korea on a Plate Jongno list (checked November 2026). Open 10:00 to 22:00 (last order 21:00), 5 Jahamun-ro 5-gil, 203 m from Gyeongbokgung Station Exit 2. Sources: [Visit Seoul](https://english.visitseoul.net/restaurants/TosokchonSamgyetang/ENPywjsmm) and [VisitKorea](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=97919) for hours and address, [Korea on a Plate](https://koreaplate.com/best/jongno/) for the rating.
+**Lunch pick, day 1: Tosokchon Samgyetang** (ginseng chicken soup). Google rating 4.2 from 12,148 reviews, the most of any place on the Korea on a Plate Jongno list (checked November 2026). Open 10:00 to 22:00 (last order 21:00), 5 Jahamun-ro 5-gil, 203 m from Gyeongbokgung Station Exit 2. Sources: [Visit Seoul](https://english.visitseoul.net/restaurants/TosokchonSamgyetang/ENPywjsmm) and [VisitKorea](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=97919) for hours and address, Korea on a Plate for the rating.
 
 ## 🍢 Day 2: Insadong, Gwangjang, then Namsan at sunset
 
 1. **Morning: Insadong.** The traditional craft and tea street, south of Bukchon. Insadong-gil is about 1.4 km from Gwangjang Market in a straight line, so you can end the street walk at the market.
 2. **Lunch: Gyerim Dakdoritang** (below).
 3. **Afternoon: Gwangjang Market.** Jongno 5-ga Station, Line 1, Exit 8. The food alley opens daily 09:00 to 23:00, though each stall sets its own hours. Try bindaetteok and mayak gimbap as snacks.
-4. **Sunset: N Seoul Tower.** Take the Namsan cable car; Visit Seoul lists it 571 m from Myeongdong Station (Line 4) Exit 4. It runs 10:00 to 23:00 daily and can stop in bad weather. Round trip is 15,000 KRW for adults. The tower observatory is 29,000 KRW for adults, open 10:00 to 22:30 on weekdays and 10:00 to 23:00 on weekends and holidays. The outdoor terrace is free. Sources: [N Seoul Tower](https://www.nseoultower.co.kr/eng/visit/use2.asp), [Namsan Cable Car](https://www.namsancablecar.com/usage.html), [Visit Seoul](https://english.visitseoul.net/attractions/Namsan-Cable-Car/ENP035015).
+4. **Sunset: N Seoul Tower.** Take the Namsan cable car; Visit Seoul lists it 571 m from Myeongdong Station (Line 4) Exit 4. It runs 10:00 to 23:00 daily and can stop in bad weather. Round trip is 15,000 KRW for adults. The tower observatory is 29,000 KRW for adults, open 10:00 to 22:30 on weekdays and 10:00 to 23:00 on weekends and holidays. The outdoor terrace is free. Sources: N Seoul Tower, Namsan Cable Car, [Visit Seoul](https://english.visitseoul.net/attractions/Namsan-Cable-Car/ENP035015).
 
 {{< figure src="images/photos/seoul-insadong-trees-01.webp" alt="A tree-lined shop street in daylight with a few pedestrians in the distance" caption="A tree-lined shop street in daylight with a few pedestrians in the distance. Photo: Instagram @sonykorea (instagram.com/p/DNvFUyA3sYO/)" >}}
 
@@ -115,10 +115,10 @@ stops:
 
 {{< figure src="images/photos/seoul-gwangjang-tteokbokki-01.webp" alt="A steaming pan of red tteokbokki rice cakes being stirred at a market stall" caption="A steaming pan of red tteokbokki rice cakes being stirred at a market stall. Photo: Instagram @masisdda (instagram.com/p/Cm3swV_ych8/)" >}}
 
-**Lunch pick, day 2: Gyerim Dakdoritang** (spicy braised chicken). Google rating 4.1 from 1,745 reviews, the most on the Jongno list within the Insadong and Jongno 3-ga area (as of 22 November 2026). Open 11:30 to 21:30 with a break from 15:30 to 16:30, closed Sundays, 39 Donhwamun-ro 4-gil, near Jongno 3-ga Station Exit 12. Sources: [VisitKorea](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=57035) for hours and address, [Korea on a Plate](https://koreaplate.com/restaurants/gyerim-dakdoritang/) for the rating. If day 2 is a Sunday, swap in the Gwangjang Market stalls for lunch.
+**Lunch pick, day 2: Gyerim Dakdoritang** (spicy braised chicken). Google rating 4.1 from 1,745 reviews, the most on the Jongno list within the Insadong and Jongno 3-ga area (as of 22 November 2026). Open 11:30 to 21:30 with a break from 15:30 to 16:30, closed Sundays, 39 Donhwamun-ro 4-gil, near Jongno 3-ga Station Exit 12. Prices are about 30,000 won for the small pot (2 people), 42,000 for medium and 55,000 for large (Korean listing sites, September 2026; Naver menu photos show 28,000, 40,000 and 53,000). Sources: [VisitKorea](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=57035) for hours and address, Korea on a Plate for the rating. If day 2 is a Sunday, swap in the Gwangjang Market stalls for lunch.
 
 ## 🛏️ Where to sleep (nights 2 and 3)
 
-**Rakkojae Seoul Bukchon**, a hanok stay at 98 Gye-dong, Jongno-gu, about 6 minutes on foot from Anguk Station Exit 2. Check-in 15:00, check-out 11:00. Source: [Visit Seoul Stay](https://stay.visitseoul.net/seoul-stay/view/RakkojaeSeoulBukchon?lang=en&us=133). Prices not verified.
+**Rakkojae Seoul Bukchon**, a hanok stay at 98 Gye-dong, Jongno-gu, about 6 minutes on foot from Anguk Station Exit 2. Check-in 15:00, check-out 11:00. Source: [Visit Seoul Stay](https://stay.visitseoul.net/seoul-stay/view/RakkojaeSeoulBukchon?lang=en&us=133). Rooms start at about 281,000 won a night (Seoulog, November 2026); other listings show a range of about 250,000 to 495,000 won. Approximate, and it changes by date and room.
 
 Next: [southeast, 2 days](/blog/seoul-area-southeast-seongsu-gangnam/).
