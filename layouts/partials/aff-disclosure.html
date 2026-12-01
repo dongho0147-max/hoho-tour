@@ -1,0 +1,10 @@
+{{/* aff-disclosure.html: affiliate disclosure naming only the partners
+   that actually have tracked links right now (2026-12-01).
+   Klook (aid 145455) is active; Agoda appears only once agodaCid is set,
+   so the sentence can never claim a partner whose links carry no
+   tracking. Used by the footer, guide pages, hub pages and spot pages.
+   Renders nothing when no partner is active. */}}
+{{ $partners := slice }}
+{{ if site.Params.affiliate.klookAid }}{{ $partners = $partners | append "Klook" }}{{ end }}
+{{ if site.Params.affiliate.agodaCid }}{{ $partners = $partners | append "Agoda" }}{{ end }}
+{{ if $partners }}{{ i18n "affiliateDisclosure" (dict "Partners" (delimit $partners ", ")) }}{{ end }}

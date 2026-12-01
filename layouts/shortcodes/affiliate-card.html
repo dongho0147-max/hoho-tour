@@ -1,0 +1,21 @@
+{{/* affiliate-card.html: one simple booking card (2026-12-01, Top 4).
+   A richer companion to the inline {{< aff >}} CTA: partner name, one
+   short line about what it books, and a tracked button. Tracking goes
+   through the same aff-link partial, so Klook gets aid=145455 and Agoda
+   gets a cid only once one exists. Keep cards rare: at most one or two
+   per guide, next to the price / where-to-book moment, never stacked.
+   Usage:
+     {{< affiliate-card href="https://www.klook.com/..." partner="Klook"
+        title="Book the AREX airport train" text="Trains every 30 min, no queue at the counter." >}}
+   partner defaults to Klook; title defaults to the link text. */}}
+{{ $href := .Get "href" }}
+{{ $partner := .Get "partner" | default "Klook" }}
+{{ $title := .Get "title" | default (.Get "text" | default $partner) }}
+{{ $text := .Get "text" | default "" }}
+{{ $final := partial "aff-link.html" (dict "href" $href) }}
+<div class="affiliate-card">
+<p class="affiliate-card__partner">{{ $partner }}</p>
+<p class="affiliate-card__title">{{ $title }}</p>
+{{ with $text }}<p class="affiliate-card__text">{{ . }}</p>{{ end }}
+<p class="affiliate-card__cta"><a href="{{ $final }}" target="_blank" rel="sponsored noopener">{{ $title }} &rarr;</a></p>
+</div>

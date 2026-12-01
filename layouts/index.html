@@ -48,7 +48,7 @@
 </ul>
 <ul class="quick__regions" id="quick-regs">
 <li><a href="{{ "/regions/" | relLangURL }}">{{ cond $isKR "전체 지역" "All regions" }}</a></li>
-{{ range site.Data.regions.regions }}{{ if eq .status "active" }}<li><a href="{{ printf "/korea/%s/" .slug | relLangURL }}">{{ cond $isKR .name_ko .name }}</a></li>{{ end }}{{ end }}
+{{ range site.Data.regions.regions }}{{ if eq .status "active" }}<li><a href="{{ printf "/%s/%s/" (.country | default "korea") .slug | relLangURL }}">{{ cond $isKR .name_ko .name }}</a></li>{{ end }}{{ end }}
 </ul>
 <script>(function(){var b=document.getElementById('quick-reg-btn'),r=document.getElementById('quick-regs');if(!b||!r)return;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));b.classList.toggle('is-on',!o);r.hidden=o;});})();</script>
 </nav>
@@ -85,14 +85,16 @@
 <h2 id="about-band-title">{{ i18n "trustTitle" }}</h2>
 <p>{{ i18n "trustBody" }}</p>
 <a class="btn btn-primary" href="{{ "/about/" | relLangURL }}">{{ $aboutCta }}</a>
-<p class="disclosure"><strong>{{ i18n "affiliateDisclosureLabel" }}</strong> {{ i18n "affiliateDisclosure" }}</p>
+<p class="disclosure"><strong>{{ i18n "affiliateDisclosureLabel" }}</strong> {{ partial "aff-disclosure.html" . }}</p>
 </div>
 </section>
 
 {{/* Ad slot: EN only (/kr stays ad-free), rendered only when params.adsense
-   has client + slot_home. During `hugo server` a labelled preview box shows
-   where the unit will sit. Label text is one of the two AdSense-approved ones. */}}
-{{ if not $isKR }}
+   has client + slot_home AND params.ads.enabled is true (false until the
+   AdSense site review passes, 2026-12-01). During `hugo server` a labelled
+   preview box shows where the unit will sit. Label text is one of the two
+   AdSense-approved ones. */}}
+{{ if and (not $isKR) site.Params.ads.enabled }}
 {{ $adClient := "" }}{{ $adSlot := "" }}
 {{ with site.Params.adsense }}{{ $adClient = .client }}{{ $adSlot = .slot_home }}{{ end }}
 {{ if and $adClient $adSlot }}
@@ -134,6 +136,7 @@ function render(){
 function sync(slug){
   shapes.forEach(function(s){s.classList.remove("is-hot");s.classList.toggle("is-selected",s.getAttribute("data-region")===slug);}); // exactly one active region
   root.setAttribute("data-active",slug);
+  shapes.forEach(function(s){if(s.tagName==="g"&&s.classList.contains("is-selected")&&s.parentNode)s.parentNode.appendChild(s);}); // popped label draws above its neighbours
   [].slice.call(root.querySelectorAll(".sdetail")).forEach(function(d){d.hidden=d.getAttribute("data-for")!==slug;});
 }
 function loop(){

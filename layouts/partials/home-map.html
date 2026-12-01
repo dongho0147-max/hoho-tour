@@ -8,6 +8,10 @@
      the old rule (label right, or left past lng 128.5) piled labels up in the
      north-west (Seoul / Incheon / Gyeonggi-Suwon) and let "Jeonju 2" run into
      "Gyeongju 2" at the same latitude. Do not edit data/regions.yaml for this.
+   - 2026-12-01: mobile label font dropped to 16px (style.css). Label
+     positions are main's 7a086d3 fix (Daegu/Jeonju flipped to end-anchor,
+     Gyeongju pushed right); Daejeon/Gwangju got a little extra clearance
+     in the table below.
    - Filtering: assets/js/home-map.js. Cards live in #latest-guides (layouts/index.html). */}}
 {{ $map := site.Data.korea_provinces }}
 {{ $regions := site.Data.regions.regions }}
@@ -16,11 +20,11 @@
   "incheon" (dict "dx" -12 "dy" 18 "anchor" "end" "label" "")
   "gyeonggi-suwon" (dict "dx" 12 "dy" 20 "anchor" "start" "label" "Suwon" "label_ko" "수원")
   "gangwon" (dict "dx" -12 "dy" -14 "anchor" "end" "label" "")
-  "daejeon" (dict "dx" -12 "dy" -24 "anchor" "end" "label" "")
-  "daegu" (dict "dx" 12 "dy" 34 "anchor" "start" "label" "")
-  "jeonju" (dict "dx" 12 "dy" 18 "anchor" "start" "label" "")
-  "gwangju" (dict "dx" -12 "dy" -14 "anchor" "end" "label" "")
-  "gyeongju" (dict "dx" -12 "dy" -20 "anchor" "end" "label" "")
+  "daejeon" (dict "dx" -12 "dy" -28 "anchor" "end" "label" "")
+  "daegu" (dict "dx" -12 "dy" 30 "anchor" "end" "label" "")
+  "jeonju" (dict "dx" -12 "dy" 4 "anchor" "end" "label" "")
+  "gwangju" (dict "dx" -12 "dy" -18 "anchor" "end" "label" "")
+  "gyeongju" (dict "dx" 58 "dy" -16 "anchor" "end" "label" "")
   "busan" (dict "dx" -12 "dy" 2 "anchor" "end" "label" "")
   "jeju" (dict "dx" 12 "dy" 4 "anchor" "start" "label" "")
 }}
@@ -64,6 +68,7 @@
   {{ $n := len (index $tax $r.slug | default slice) }}
   {{ $x := mul (sub (float $r.center.lng) $map.lng_min) $map.kx }}
   {{ $y := mul (sub $map.lat_max (float $r.center.lat)) $map.ky }}
+  {{ with $r.map_inset }}{{ $x = float .px }}{{ $y = float .py }}{{ end }}
   {{ $left := or (gt (float $r.center.lng) 128.5) (eq $n 0) }}
   {{ $o := index $labelOff $r.slug }}
   {{ $rName := $r.name }}{{ if eq site.Language.Lang "kr" }}{{ $rName = $r.name_ko }}{{ end }}
@@ -71,9 +76,10 @@
   {{ with $o }}{{ with .label }}{{ $pinLabel = . }}{{ end }}{{ end }}
   {{ if eq site.Language.Lang "kr" }}{{ with $o }}{{ with .label_ko }}{{ $pinLabel = . }}{{ end }}{{ end }}{{ end }}
 {{/* Pins only for regions with a path_id (Korea provinces). Regions without
-   one (Tokyo: no Japan shape in the Korea SVG) get no pin: their lng would
-   plot far outside the viewBox. */}}
-{{ if $r.path_id }}
+   one get a pin only when regions.yaml gives them map_inset {px,py} (viewBox
+   units, e.g. Tokyo parked in the empty sea at the bottom right); otherwise
+   their lng would plot far outside the viewBox and they get no pin. */}}
+{{ if or $r.path_id $r.map_inset }}
 <g class="map-pin{{ if eq $n 0 }} map-pin--soon{{ end }}"{{ if gt $n 0 }} data-region="{{ $r.slug }}" data-href="{{ (printf "/%s/%s/" ($r.country | default $country) $r.slug) | relLangURL }}"{{ end }} transform="translate({{ printf "%.1f" $x }} {{ printf "%.1f" $y }})">
 <circle r="{{ if gt $n 0 }}6{{ else }}4.5{{ end }}"></circle>
 <text x="{{ with $o }}{{ .dx }}{{ else }}{{ if $left }}-12{{ else }}12{{ end }}{{ end }}" y="{{ with $o }}{{ .dy }}{{ else }}0.35em{{ end }}" text-anchor="{{ with $o }}{{ .anchor }}{{ else }}{{ if $left }}end{{ else }}start{{ end }}{{ end }}">{{ $pinLabel }}{{ if gt $n 0 }} {{ $n }}{{ end }}</text>
@@ -132,7 +138,7 @@
 <div class="map-noscript">
 <p>{{ i18n "browseByRegion" }}</p>
 <ul>
-{{ range $regions }}{{ $rc := .country | default $country }}<li><a href="{{ (printf "/%s/%s/" $rc .slug) | relLangURL }}">{{ if eq site.Language.Lang "kr" }}{{ .name_ko }}{{ else }}{{ .name }}{{ end }}</a></li>{{ end }}
+{{ range $regions }}{{ $rc := .country | default $country }}{{ $n := len (index $tax .slug | default slice) }}{{ if gt $n 0 }}<li><a href="{{ (printf "/%s/%s/" $rc .slug) | relLangURL }}">{{ if eq site.Language.Lang "kr" }}{{ .name_ko }}{{ else }}{{ .name }}{{ end }}</a></li>{{ end }}{{ end }}
 </ul>
 </div>
 </noscript>

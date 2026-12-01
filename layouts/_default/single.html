@@ -33,6 +33,14 @@
 <div class="post-body">
 {{ partial "tour-summary.html" . }}
 
+{{/* Affiliate disclosure, before the first affiliate link (2026-12-01):
+   guides link out to Klook/Agoda mid-article, so the disclosure sits here
+   instead of only at the bottom. Names only partners with tracked links. */}}
+{{ $hasAff := or (in .Content "klook.com") (in .Content "agoda.com") }}
+{{ if and (eq .Section "blog") $hasAff }}
+<div class="disclosure disclosure--top">{{ partial "aff-disclosure.html" . }}</div>
+{{ end }}
+
 {{ .Content }}
 
 {{/* FAQ: front matter
@@ -55,8 +63,9 @@
 {{ end }}
 
 {{/* In-article ad slot: after the content, away from navigation and CTAs.
-   EN blog posts only; needs params.adsense.client + slot_article. */}}
-{{ if and (not $isKR) (eq .Section "blog") }}
+   EN blog posts only; needs params.adsense.client + slot_article AND
+   params.ads.enabled (false until the AdSense site review passes). */}}
+{{ if and (not $isKR) (eq .Section "blog") site.Params.ads.enabled }}
 {{ $adClient := "" }}{{ $adSlot := "" }}
 {{ with site.Params.adsense }}{{ $adClient = .client }}{{ $adSlot = .slot_article }}{{ end }}
 {{ if and $adClient $adSlot }}
@@ -81,8 +90,8 @@
 </p>
 {{ end }}
 {{ partial "related-posts.html" . }}
-{{ if eq .Section "blog" }}
-<div class="disclosure">{{ i18n "affiliateDisclosure" }}</div>
+{{ if and (eq .Section "blog") $hasAff }}
+<div class="disclosure">{{ partial "aff-disclosure.html" . }}</div>
 {{ end }}
 </div>
 </article>
