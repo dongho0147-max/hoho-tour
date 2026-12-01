@@ -68,6 +68,8 @@ A bowl usually runs about 7,000 to {{< pr "12,000 KRW" >}}, and the difference b
 
 {{< figure src="images/photos/incheon-01.webp" alt="Jajangmyeon, black bean noodles in a bowl" caption="Jajangmyeon, black bean noodles in a bowl. Photo: Stegano, CC BY-SA 3.0" >}}
 
+{{< figure src="images/photos/incheon-chinatown-gate-ed-01.webp" alt="The colorful gate at Incheon Chinatown" caption="The colorful gate at Incheon Chinatown. Photo: 차이나타운 (네이버 업체 제공), 네이버 업체 제공 사진, 요청 시 삭제 (Wikimedia Commons), digitally enhanced" >}}
+
 {{< figure src="images/photos/incheon-ig-chinatown-street-01.webp" alt="A street with red Chinese-style gates and shopfronts under a pale sky" caption="A street with red Chinese-style gates and shopfronts under a pale sky. Photo: Instagram @tophj53 (instagram.com/tophj53/p/DdMBS-oH3he/)" >}}
 
 {{< figure src="images/photos/incheon-ig-lit-street-01.webp" alt="A street strung with warm lights at dusk" caption="A street strung with warm lights at dusk. Photo: Instagram @lpics_31 (instagram.com/lpics_31/p/CmJQ3umPGMA/)" >}}

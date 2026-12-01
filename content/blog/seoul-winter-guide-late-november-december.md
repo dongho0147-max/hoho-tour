@@ -89,6 +89,10 @@ If you want the observatory ticket sorted ahead, it is easy to book before you g
 
 {{< figure src="images/photos/seoul-bukchon-snow-01.webp" alt="Snow-covered hanok rooftops on a hillside street at dusk, with N Seoul Tower and city lights beyond" caption="Snow-covered hanok rooftops on a hillside street at dusk, with N Seoul Tower and city lights beyond. Photo: Instagram @bewoom_ (instagram.com/p/DgIHimbGpnJ/)" >}}
 
+{{< figure src="images/photos/seoul-gbg-snow-ed-01.webp" alt="Snow-dusted palace roof at Gyeongbokgung at sunrise" caption="Snow-dusted palace roof at Gyeongbokgung at sunrise. Photo: Korea.net, CC BY-SA 2.0 (Wikimedia Commons), digitally enhanced" >}}
+
+{{< figure src="images/photos/seoul-gbg-snow-ed-02.webp" alt="Snowy palace eaves with the city behind" caption="Snowy palace eaves with the city behind. Photo: Korea.net, CC BY-SA 2.0 (Wikimedia Commons), digitally enhanced" >}}
+
 Downtown has its own winter pleasures. Dongdaemun Design Plaza, the curved silver building in the east of the city, looks like a spaceship at night, and the plaza around it hosts a Christmas market and light displays in December. It is {{< mk "free to walk" >}} around, it is open late, and it is the kind of place that is better in the dark than in the day. Go after dinner, when the lights are on and the air is sharp, and give yourself half an hour of just looking.
 
 {{< figure src="images/photos/seoul-ddp-naver-dusk-01.webp" alt="Dongdaemun Design Plaza curving above a walkway at dusk with blue accent lighting" caption="Dongdaemun Design Plaza curving above a walkway at dusk with blue accent lighting. Photo: Naver blog tmxk0729 (blog.naver.com/tmxk0729/224496660302)" >}}

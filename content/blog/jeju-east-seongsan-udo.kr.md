@@ -62,6 +62,10 @@ stops:
 
 {{< figure src="images/photos/jejue-p13-01.webp" alt="검은 모래 해변 너머로 보이는 성산일출봉" caption="검은 모래 해변 너머로 보이는 성산일출봉이에요. 사진: Pexels" >}}
 
+{{< figure src="images/photos/jeju-seongsan-ed-01.webp" alt="푸른 들판 위로 솟은 성산일출봉" caption="푸른 들판 위로 솟은 성산일출봉. 사진: Bernard Gagnon, CC0 (Wikimedia Commons), 하늘 보정" >}}
+
+{{< figure src="images/photos/jeju-seongsan-view-ed-01.webp" alt="이끼 낀 바위 너머로 보이는 성산 마을과 바다" caption="이끼 낀 바위 너머로 보이는 성산 마을과 바다. 사진: Bernard Gagnon, CC0 (Wikimedia Commons), 하늘 보정" >}}
+
 ## ⛴️ 우도행 배를 타세요
 
 **우도행 배는 성산항과 종달항에서 떠나고, 건너는 데 10~15분쯤 걸려요.** 성산항 배는 천진항이나 하우목동항에 닿아요. 표는 예약 없이 터미널 매표소에서 사고, 신분증을 가져가세요.

@@ -72,6 +72,12 @@ Start at Paldalmun, the south gate, and walk the wall clockwise. The walls and g
 
 {{< figure src="images/photos/suwon-paldalmun-01.webp" alt="Paldalmun, the south gate of Hwaseong Fortress" caption="Paldalmun, the south gate of Hwaseong Fortress. Photo: Piotrus, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/suwon-hwaseong-wall-ed-01.webp" alt="The Hwaseong Fortress wall curving over green hills" caption="The Hwaseong Fortress wall curving over green hills. Photo: Bernard Gagnon, CC0 (Wikimedia Commons), digitally enhanced" >}}
+
+{{< figure src="images/photos/suwon-hwahongmun-ed-01.webp" alt="Hwahongmun floodgate and pavilion at golden hour" caption="Hwahongmun floodgate and pavilion at golden hour. Photo: Jpbarrass, Public domain (Wikimedia Commons), digitally enhanced" >}}
+
+{{< figure src="images/photos/suwon-hwahongmun-ed-02.webp" alt="Hwahongmun with the wall in the foreground" caption="Hwahongmun with the wall in the foreground. Photo: Bernard Gagnon, CC0 (Wikimedia Commons), digitally enhanced" >}}
+
 {{< figure src="images/photos/suwon-ig-ginkgo-01.webp" alt="Yellow ginkgo tree beside the Hwaseong Fortress wall" caption="A yellow ginkgo beside the Hwaseong wall. Photo: Instagram @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/DfbNB9oGXpt)" >}}
 
 {{< collage "images/photos/suwon-banghwasuryujeong-01.webp|Banghwasuryujeong sits at the northeast wall corner, a good rest stop on the wall walk|Photo: Fckmarcsaar, CC BY-SA 4.0" "images/photos/suwon-changnyongmun-01.webp|Changnyongmun gate and the fortress wall path in warm evening light|Photo: Wundermacht, CC BY-SA 4.0" >}}

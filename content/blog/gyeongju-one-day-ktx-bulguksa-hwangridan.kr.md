@@ -66,6 +66,8 @@ stops:
 
 {{< figure src="images/photos/gyeongju-01.webp" alt="불국사의 연못과 돌다리" caption="불국사의 연못과 돌다리예요. 사진: Basile Morin, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/gyeongju-bulguksa-daeungjeon-ed-01.webp" alt="푸른 하늘 아래 불국사 대웅전" caption="푸른 하늘 아래 불국사 대웅전. 사진: Bernard Gagnon, CC0 (Wikimedia Commons), 하늘 보정" >}}
+
 {{< figure src="images/photos/gyeongju-naver-autumn-stairs-01.webp" alt="주황빛 가을 나무가 감싼 전통 건물로 이어지는 돌계단" caption="주황빛 가을 나무가 감싼 전통 건물로 이어지는 돌계단이에요. 사진: 네이버 블로그 tkfkdgo83180 (blog.naver.com/tkfkdgo83180/224482482749)" >}}
 
 {{< mk "입장은 무료예요" >}}. 개정된 문화재보호법에 따라 2023년 5월 4일부터 관람료를 받지 않아요. 입장 시간은 09:00부터이고, 11월부터 1월까지는 17:00에 입장이 마감돼요.
@@ -89,6 +91,8 @@ stops:
 천마총은 안으로 들어가 볼 수 있는 고분이고, 그 안에서 나온 금관과 부장품을 볼 수 있어요. 천마총은 별도 입장료가 있어요(한국관광공사 안내 기준 성인 **{{< pr "3,000원" >}}**). 공원은 약 한 시간을 잡고 천천히 걸으세요. 봉분은 문 앞이 아니라 그 사이 길에서 볼 때 가장 좋아요.
 
 {{< figure src="images/photos/gyeongju-04.webp" alt="오래된 돌 관측소 첨성대" caption="오래된 돌 관측소 첨성대예요. 사진: Zsinj, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/gyeongju-daereungwon-ed-01.webp" alt="대릉원의 푸른 고분" caption="대릉원의 푸른 고분. 사진: Bernard Gagnon, CC0 (Wikimedia Commons), 하늘 보정" >}}
 
 {{< figure src="images/photos/gyeongju-naver-pagoda-dusk-01.webp" alt="부드러운 푸른 하늘 아래 낮은 건물 옆 해 질 녘의 석탑" caption="부드러운 푸른 하늘 아래 낮은 건물 옆 해 질 녘의 석탑이에요. 사진: 네이버 블로그 dusduss_ (blog.naver.com/dusduss_/224491232629)" >}}
 

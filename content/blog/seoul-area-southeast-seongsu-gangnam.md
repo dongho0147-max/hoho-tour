@@ -50,6 +50,8 @@ faq:
 
 {{< figure src="images/photos/seoul-seongsu-brick-cafe-01.webp" alt="A red-brick cafe with a patio umbrella under a blue sky" caption="A red-brick cafe with a patio umbrella under a blue sky. Photo: Naver blog someonell_b (blog.naver.com/someonell_b/224482688229)" >}}
 
+{{< figure src="images/photos/seoul-forest-ed-01.webp" alt="Seoul Forest and the towers beyond Dongho Bridge" caption="Seoul Forest and the towers beyond Dongho Bridge. Photo: Ox1997cow, CC BY-SA 4.0 (Wikimedia Commons), digitally enhanced" >}}
+
 {{< figure src="images/photos/seoul-forest-ig-autumn-01.webp" alt="A hand holding a paper coffee cup on a park path covered in yellow ginkgo leaves" caption="A hand holding a paper coffee cup on a park path covered in yellow ginkgo leaves. Photo: Instagram @heyrex.kr (instagram.com/heyrex.kr/p/DfrE92lJw95/)" >}}
 
 **Lunch pick, day 1: Seogam Saengsogeumgui**, salt-grilled pork. Google rating 5.0 from 1,256 reviews (Google listing checked 4 October 2026 by Korea on a Plate), the best rating among the Seongsu places with 1,000 or more reviews on its list. Open daily 12:00 to 24:00, on Achasan-ro, about 110 m from Seongsu Station. Source: [Korea on a Plate](https://koreaplate.com/restaurants/seogam-saengsogeumgui-seongsu/). We found no official page for hours, so check the map listing.
@@ -63,6 +65,8 @@ faq:
 
 
 {{< figure src="images/photos/seoul-hangang-picnic-tent-01.webp" alt="A pop-up tent, mat and low table set up on a park lawn" caption="A pop-up tent, mat and low table set up on a park lawn. Photo: Naver blog hye__nning (blog.naver.com/hye__nning/224458437699)" >}}
+
+{{< figure src="images/photos/seoul-lotte-sunset-ed-01.webp" alt="Lotte World Tower and the Han River at sunset" caption="Lotte World Tower and the Han River at sunset. Photo: Teddy Cross, CC BY-SA 2.0 (Wikimedia Commons), digitally enhanced" >}}
 
 {{< figure src="images/photos/seoul-jamsil-ig-sunset-01.webp" alt="A riverside picnic table at sunset with N Seoul Tower in the distance" caption="A riverside picnic table at sunset with N Seoul Tower in the distance. Photo: Instagram @young_kor (instagram.com/p/DOfzVEBkXEJ/)" >}}
 

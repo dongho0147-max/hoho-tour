@@ -1404,3 +1404,90 @@ seoul-commons-tmoney-bus-reader-01:
 seoul-commons-arex-interior-01:
   width: 1000
   height: 1250
+incheon-mood-ed:
+  width: 1411
+  height: 941
+jeju-mood-ed:
+  width: 1536
+  height: 1024
+gyeongju-mood-ed:
+  width: 1535
+  height: 1023
+gangwon-mood-ed:
+  width: 1448
+  height: 965
+jeonju-mood-ed:
+  width: 1536
+  height: 1024
+gwangju-mood-ed:
+  width: 1448
+  height: 965
+gyeonggi-suwon-mood-ed:
+  width: 1470
+  height: 980
+danyang-mood-ed:
+  width: 1452
+  height: 968
+yeosu-mood-ed:
+  width: 1495
+  height: 997
+danyang-dodamsambong-ed-01:
+  width: 1600
+  height: 953
+gangneung-anmok-cup-ed-01:
+  width: 1535
+  height: 1024
+gangneung-anmok-letterbox-ed-01:
+  width: 1518
+  height: 1036
+sokcho-seoraksan-ridge-ed-01:
+  width: 1448
+  height: 1086
+sokcho-seoraksan-valley-ed-01:
+  width: 1448
+  height: 1086
+gyeongju-bulguksa-daeungjeon-ed-01:
+  width: 1535
+  height: 1024
+gyeongju-daereungwon-ed-01:
+  width: 1535
+  height: 1024
+incheon-chinatown-gate-ed-01:
+  width: 1086
+  height: 1448
+jeonju-gyeonggijeon-ed-01:
+  width: 1539
+  height: 1022
+jeonju-pungnammun-ed-01:
+  width: 1536
+  height: 1024
+gwangju-mudeungsan-ed-01:
+  width: 1448
+  height: 1086
+jeju-seongsan-ed-01:
+  width: 1536
+  height: 1024
+jeju-seongsan-view-ed-01:
+  width: 1535
+  height: 1024
+suwon-hwaseong-wall-ed-01:
+  width: 1600
+  height: 977
+suwon-hwahongmun-ed-01:
+  width: 1448
+  height: 1086
+suwon-hwahongmun-ed-02:
+  width: 1535
+  height: 1024
+seoul-gbg-snow-ed-01:
+  width: 1600
+  height: 1067
+seoul-gbg-snow-ed-02:
+  width: 1600
+  height: 868
+seoul-forest-ed-01:
+  width: 1600
+  height: 716
+seoul-lotte-sunset-ed-01:
+  width: 1586
+  height: 992

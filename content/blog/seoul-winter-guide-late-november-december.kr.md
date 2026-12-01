@@ -103,6 +103,10 @@ stops:
 
 {{< figure src="images/photos/seoul-bukchon-snow-01.webp" alt="해 질 녘 눈 덮인 한옥 지붕 너머로 N서울타워와 도시 불빛이 보이는 언덕길" caption="해 질 녘 눈 덮인 한옥 지붕 너머로 N서울타워와 도시 불빛이 보이는 언덕길이에요. 사진: 인스타그램 @bewoom_ (instagram.com/p/DgIHimbGpnJ/)" >}}
 
+{{< figure src="images/photos/seoul-gbg-snow-ed-01.webp" alt="일출 무렵 눈 덮인 경복궁 지붕" caption="일출 무렵 눈 덮인 경복궁 지붕. 사진: Korea.net, CC BY-SA 2.0 (Wikimedia Commons), 하늘 보정" >}}
+
+{{< figure src="images/photos/seoul-gbg-snow-ed-02.webp" alt="눈 덮인 처마 너머의 도시" caption="눈 덮인 처마 너머의 도시. 사진: Korea.net, CC BY-SA 2.0 (Wikimedia Commons), 하늘 보정" >}}
+
 도심에도 겨울 즐거움이 있어요. 동대문디자인플라자(DDP)는 밤에 우주선처럼 보이고, 12월 17일부터 31일까지 서울라이트 DDP 겨울이라는 이름으로 외벽 미디어파사드와 크리스마스 연출이 열려요(서울시 펀서울). 저녁을 먹은 뒤 조명이 켜졌을 때 가서 30분쯤 바라보세요.
 
 {{< figure src="images/photos/seoul-ddp-naver-dusk-01.webp" alt="저녁 파란 조명이 비치는 동대문디자인플라자의 곡선 외관" caption="저녁 파란 조명이 비치는 동대문디자인플라자의 곡선 외관이에요. 사진: 네이버 블로그 tmxk0729 (blog.naver.com/tmxk0729/224496660302)" >}}

@@ -137,6 +137,8 @@ faq:
 
 {{< figure src="images/photos/danyang-dodam-04.jpg" alt="파란 하늘 아래 푸른 물 위에 솟은 도담삼봉 세 봉우리" caption="파란 하늘 아래 푸른 물 위에 솟은 도담삼봉이에요. 사진: 한국관광공사" >}}
 
+{{< figure src="images/photos/danyang-dodamsambong-ed-01.webp" alt="남한강에 비친 도담삼봉 바위 봉우리" caption="남한강에 비친 도담삼봉 바위 봉우리. 사진: Seongbin Im, CC BY-SA 2.0 (Wikimedia Commons), 하늘 보정" >}}
+
 물 위에서 보고 싶다면 도담삼봉 유람선이 있어요. 11~12월에는 단축 운항이라 요금과 시간표는 도담삼봉유람선 공식 누리집(danyangcruise.co.kr)에서 확인하세요. 승선할 때 신분증이 필요할 수 있어요.
 
 {{< figure src="images/photos/danyang-seokmun-02.jpg" alt="바위 아치 너머로 푸른 남한강과 들판이 보이는 석문" caption="석문 아치 너머로 보이는 남한강과 들판이에요. 사진: Douglas Perkins, CC BY 4.0" >}}

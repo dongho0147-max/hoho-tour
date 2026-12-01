@@ -70,6 +70,12 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 {{< figure src="images/photos/suwon-paldalmun-01.webp" alt="수원화성의 남문 팔달문" caption="수원화성의 남문 팔달문이에요. 사진: Piotrus, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/suwon-hwaseong-wall-ed-01.webp" alt="푸른 언덕 위로 이어지는 화성 성곽" caption="푸른 언덕 위로 이어지는 화성 성곽. 사진: Bernard Gagnon, CC0 (Wikimedia Commons), 하늘 보정" >}}
+
+{{< figure src="images/photos/suwon-hwahongmun-ed-01.webp" alt="해 질 녘의 화홍문과 방화수류정 방향 성곽" caption="해 질 녘의 화홍문과 방화수류정 방향 성곽. 사진: Jpbarrass, Public domain (Wikimedia Commons), 하늘 보정" >}}
+
+{{< figure src="images/photos/suwon-hwahongmun-ed-02.webp" alt="성곽 앞에서 본 화홍문" caption="성곽 앞에서 본 화홍문. 사진: Bernard Gagnon, CC0 (Wikimedia Commons), 하늘 보정" >}}
+
 {{< figure src="images/photos/suwon-ig-ginkgo-01.webp" alt="Yellow ginkgo tree beside the Hwaseong Fortress wall" caption="화성 성벽 옆 노란 은행나무이에요. 사진: 인스타그램 @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/DfbNB9oGXpt)" >}}
 
 **전체 길이는 약 5.7km예요.** 한 구간만 걷는다면 북문인 장안문에서 동쪽 성벽의 방화수류정까지를 추천해요.

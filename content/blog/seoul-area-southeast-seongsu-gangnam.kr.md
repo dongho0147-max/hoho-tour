@@ -50,6 +50,8 @@ faq:
 
 {{< figure src="images/photos/seoul-seongsu-brick-cafe-01.webp" alt="푸른 하늘 아래 파라솔이 있는 붉은 벽돌 카페" caption="푸른 하늘 아래 파라솔이 있는 붉은 벽돌 카페예요. 사진: 네이버 블로그 someonell_b (blog.naver.com/someonell_b/224482688229)" >}}
 
+{{< figure src="images/photos/seoul-forest-ed-01.webp" alt="동호대교에서 본 서울숲과 고층 건물" caption="동호대교에서 본 서울숲과 고층 건물. 사진: Ox1997cow, CC BY-SA 4.0 (Wikimedia Commons), 하늘 보정" >}}
+
 {{< figure src="images/photos/seoul-forest-ig-autumn-01.webp" alt="노란 은행잎이 깔린 공원길에서 종이컵 커피를 든 손" caption="노란 은행잎이 깔린 공원길에서 종이컵 커피를 든 손이에요. 사진: 인스타그램 @heyrex.kr (instagram.com/heyrex.kr/p/DfrE92lJw95/)" >}}
 
 **1일 차 점심: Seogam Saengsogeumgui**, 소금구이 돼지고기집이에요. 구글 평점 5.0, 리뷰 1,256개(Korea on a Plate가 2026년 10월 4일 구글 정보를 확인), 리뷰 1,000개 이상인 성수권 후보 중 평점이 가장 높아요. 매일 12:00~24:00, 아차산로, 성수역에서 약 110m예요. 출처: [Korea on a Plate](https://koreaplate.com/restaurants/seogam-saengsogeumgui-seongsu/). 영업시간의 공식 페이지는 찾지 못했으니 지도 정보로 확인하세요.
@@ -63,6 +65,8 @@ faq:
 
 
 {{< figure src="images/photos/seoul-hangang-picnic-tent-01.webp" alt="공원 잔디밭에 펼친 팝업 텐트와 돗자리, 낮은 테이블" caption="공원 잔디밭에 펼친 팝업 텐트와 돗자리, 낮은 테이블이에요. 사진: 네이버 블로그 hye__nning (blog.naver.com/hye__nning/224458437699)" >}}
+
+{{< figure src="images/photos/seoul-lotte-sunset-ed-01.webp" alt="해 질 녘 롯데월드타워와 한강" caption="해 질 녘 롯데월드타워와 한강. 사진: Teddy Cross, CC BY-SA 2.0 (Wikimedia Commons), 하늘 보정" >}}
 
 {{< figure src="images/photos/seoul-jamsil-ig-sunset-01.webp" alt="석양 속 강변 피크닉 테이블과 멀리 보이는 남산서울타워" caption="석양 속 강변 피크닉 테이블과 멀리 보이는 남산서울타워이에요. 사진: 인스타그램 @young_kor (instagram.com/p/DOfzVEBkXEJ/)" >}}
 

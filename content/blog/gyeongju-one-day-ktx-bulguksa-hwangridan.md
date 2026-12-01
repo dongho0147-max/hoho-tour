@@ -60,6 +60,8 @@ Go to Bulguksa first, while the light is good and the tour buses are still arriv
 
 {{< figure src="images/photos/gyeongju-01.webp" alt="The pond and stone bridge at Bulguksa Temple" caption="The pond and stone bridge at Bulguksa Temple. Photo: Basile Morin, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/gyeongju-bulguksa-daeungjeon-ed-01.webp" alt="Daeungjeon hall at Bulguksa Temple under a blue sky" caption="Daeungjeon hall at Bulguksa Temple under a blue sky. Photo: Bernard Gagnon, CC0 (Wikimedia Commons), digitally enhanced" >}}
+
 {{< figure src="images/photos/gyeongju-naver-autumn-stairs-01.webp" alt="Stone stairs up to a traditional hall, framed by an orange autumn tree" caption="Stone stairs up to a traditional hall, framed by an orange autumn tree. Photo: Naver blog tkfkdgo83180 (blog.naver.com/tkfkdgo83180/224482482749)" >}}
 
 {{< mk "Admission is free" >}} - the temple stopped charging on May 4, 2023, under the revised Cultural Heritage Protection Act (checked November 2026). Parking runs {{< pr "2,000 KRW" >}} for a car and {{< pr "4,000 KRW" >}} for a bus. If you have time and legs, the walk up to Seokguram Grotto takes about 1.5 hours each way on a forest path, and a bus runs part of the way. The grotto holds a stone Buddha carved in the 8th century, and it is the quieter half of the UNESCO listing.
@@ -75,6 +77,8 @@ Go to Bulguksa first, while the light is good and the tour buses are still arriv
 Come back into town for the afternoon, and walk the Daereungwon Tomb Complex. It is a park of huge grass-covered mounds, and each one is a royal tomb from the Silla dynasty. The park is free to enter, and Cheonmachong, the one tomb you can walk inside, shows the gold crown and goods found in it. Give the park about an hour, and walk slowly: the mounds are best seen from the paths between them, not from the gate.
 
 {{< figure src="images/photos/gyeongju-04.webp" alt="Cheomseongdae, the old stone observatory" caption="Cheomseongdae, the old stone observatory. Photo: Zsinj, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/gyeongju-daereungwon-ed-01.webp" alt="Green burial mounds at Daereungwon Tomb Complex" caption="Green burial mounds at Daereungwon Tomb Complex. Photo: Bernard Gagnon, CC0 (Wikimedia Commons), digitally enhanced" >}}
 
 {{< figure src="images/photos/gyeongju-naver-pagoda-dusk-01.webp" alt="A stone pagoda at dusk beside a low hall under a soft blue sky" caption="A stone pagoda at dusk beside a low hall under a soft blue sky. Photo: Naver blog dusduss_ (blog.naver.com/dusduss_/224491232629)" >}}
 

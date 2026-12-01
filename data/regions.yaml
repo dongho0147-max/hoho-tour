@@ -48,8 +48,10 @@ regions:
     cities: [Incheon]
     cities_ko: [인천]
     subthemes: [day-trips]
-    image: images/hubs/incheon-mood.webp
-    card_image: images/cards/incheon-card-iconic-1.webp
+    image: images/hubs/incheon-mood-ed.webp
+    image_alt: "Songdo Central Park bridge and glass towers at dusk"
+    image_alt_ko: "해 질 녘 송도 센트럴파크 다리와 유리 고층 건물"
+    card_image: images/cards/incheon-card-chinatown-ed.webp
     blurb: "Chinatown, the old port, and the sea, an hour from Seoul by subway."
     blurb_ko: "차이나타운, 옛 항구, 바다, 서울에서 지하철로 한 시간."
   - slug: jeju
@@ -61,7 +63,9 @@ regions:
     cities: [Jeju City, Seongsan, Aewol]
     cities_ko: [제주시, 성산, 애월]
     subthemes: [itineraries, day-trips, cafes]
-    image: images/hubs/jeju-mood.webp
+    image: images/hubs/jeju-mood-ed.webp
+    image_alt: "Seongsan Ilchulbong crater rim above green fields under a blue sky"
+    image_alt_ko: "푸른 하늘 아래 초록 들판 위로 솟은 성산일출봉"
     card_image: images/cards/jeju-card-iconic-1.webp
     blurb: "No rental car needed: buses, the east coast, oreum hills, and seaside cafes."
     blurb_ko: "렌터카 없이: 버스, 동부 해안, 오름, 바닷가 카페."
@@ -74,7 +78,9 @@ regions:
     cities: [Gyeongju]
     cities_ko: [경주]
     subthemes: [itineraries, nightlife, day-trips]
-    image: images/hubs/gyeongju-mood.webp
+    image: images/hubs/gyeongju-mood-ed.webp
+    image_alt: "Green burial mounds at Daereungwon in Gyeongju"
+    image_alt_ko: "경주 대릉원의 푸른 고분"
     card_image: images/cards/gyeongju-card-iconic-1.webp
     blurb: "KTX in, tombs and temples by day, Wolji Pond lit up at night."
     blurb_ko: "KTX로 들어와 낮에는 고분과 사찰, 밤에는 불 밝힌 월지."
@@ -87,7 +93,9 @@ regions:
     cities: [Gangneung, Sokcho]
     cities_ko: [강릉, 속초]
     subthemes: [itineraries, cafes, day-trips]
-    image: images/hubs/gangwon-mood.webp
+    image: images/hubs/gangwon-mood-ed.webp
+    image_alt: "Granite ridge of Seoraksan under a clear blue sky"
+    image_alt_ko: "맑은 하늘 아래 설악산 화강암 능선"
     card_image: images/cards/gangwon-card.webp
     blurb: "Coffee street and Gyeongpo in Gangneung, Seoraksan and the sea in Sokcho."
     blurb_ko: "강릉의 커피거리와 경포, 속초의 설악산과 바다."
@@ -100,7 +108,9 @@ regions:
     cities: [Jeonju]
     cities_ko: [전주]
     subthemes: [itineraries, food-restaurants, cafes, nightlife, day-trips]
-    image: images/hubs/jeonju-mood.webp
+    image: images/hubs/jeonju-mood-ed.webp
+    image_alt: "Pungnammun Gate in Jeonju"
+    image_alt_ko: "전주 풍남문"
     card_image: images/cards/jeonju-card-free-3.webp
     blurb: "Hanok village, bibimbap, and the night market."
     blurb_ko: "한옥마을, 비빔밥, 야시장."
@@ -127,7 +137,9 @@ regions:
     cities: [Gwangju]
     cities_ko: [광주]
     subthemes: [itineraries, food-restaurants, day-trips]
-    image: images/hubs/gwangju-mood.webp
+    image: images/hubs/gwangju-mood-ed.webp
+    image_alt: "Mudeungsan ridgeline above Gwangju"
+    image_alt_ko: "광주 무등산 능선"
     card_image: images/cards/gwangju-card-acc-1.webp
     blurb: "KTX in, Songjeong Station, Yangnim's old houses, and Mudeungsan in a day."
     blurb_ko: "KTX로 들어와 하루에 송정역, 양림동 옛집, 무등산."
@@ -140,7 +152,9 @@ regions:
     cities: [Suwon]
     cities_ko: [수원]
     subthemes: [itineraries, day-trips]
-    image: images/hubs/gyeonggi-suwon-mood.webp
+    image: images/hubs/gyeonggi-suwon-mood-ed.webp
+    image_alt: "Hwaseong Fortress wall over green hills in Suwon"
+    image_alt_ko: "수원 푸른 언덕 위의 화성 성곽"
     card_image: images/cards/suwon-card-iconic-1.webp
     blurb: "Hwaseong Fortress, a day trip from Seoul."
     blurb_ko: "화성, 서울에서 당일 여행."
@@ -167,7 +181,9 @@ regions:
     cities: [Danyang]
     cities_ko: [단양]
     subthemes: [itineraries, food-restaurants, day-trips]
-    image: images/hubs/danyang-mood.webp
+    image: images/hubs/danyang-mood-ed.webp
+    image_alt: "Dodamsambong rock peaks reflected in the Namhan River, Danyang"
+    image_alt_ko: "남한강에 비친 단양 도담삼봉"
     card_image: images/cards/danyang-card-iconic-1.webp
     blurb: "Dodamsambong, river cliffs, a skywalk, Gosu Cave, and the market. Two nights, three days."
     blurb_ko: "도담삼봉, 남한강 절벽, 만천하스카이워크, 고수동굴, 시장까지. 2박 3일."
@@ -179,7 +195,7 @@ regions:
     cities: [Yeosu]
     cities_ko: [여수]
     subthemes: [itineraries, food-restaurants]
-    image: images/hubs/yeosu-mood-cablecar.webp
+    image: images/hubs/yeosu-mood-ed.webp
     image_alt: "Yeosu cable car over the sea and bridge at sunset"
     image_alt_ko: "해 질 녘 여수 해상케이블카와 다리"
     blurb: "Yeosu guides are being written."

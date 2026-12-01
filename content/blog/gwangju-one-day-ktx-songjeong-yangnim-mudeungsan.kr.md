@@ -184,6 +184,8 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 
 {{< figure src="images/photos/gwangju-mudeung-snow-01.webp" alt="눈 덮인 무등산 숲길과 돌계단" caption="눈 덮인 무등산 숲길과 돌계단이에요. 사진: gary4now, CC BY 3.0" >}}
 
+{{< figure src="images/photos/gwangju-mudeungsan-ed-01.webp" alt="무등산 능선과 바위 사면" caption="무등산 능선과 바위 사면. 사진: gary4now, CC BY 3.0 (Wikimedia Commons), 하늘 보정" >}}
+
 {{< figure src="images/photos/gwangju-mudeung-ridge-01.webp" alt="맑은 하늘 아래 무등산 능선으로 이어진 탐방로" caption="맑은 하늘 아래 무등산 능선으로 이어진 탐방로예요. 사진: gary4now, CC BY 3.0" >}}
 
 {{< figure src="images/photos/gwangju-commons-paragliders-01.webp" alt="무등산에서 본, 초록 능선 위를 나는 패러글라이더와 멀리 아래 펼쳐진 도시" caption="무등산에서 본, 초록 능선 위를 나는 패러글라이더와 멀리 아래 펼쳐진 도시이에요. 사진: VaneTrz20, CC BY-SA 4.0, 위키미디어 커먼즈 (commons.wikimedia.org/wiki/File:View_from_Mudeungsan.jpg)" >}}

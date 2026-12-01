@@ -140,6 +140,10 @@ faq:
 
 {{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="푸른 하늘 아래 종탑과 둥근 지붕의 탑이 있는 벽돌 성당" caption="푸른 하늘 아래 종탑과 둥근 지붕의 탑이 있는 벽돌 성당이에요. 사진: 네이버 블로그 hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
 
+{{< figure src="images/photos/jeonju-gyeonggijeon-ed-01.webp" alt="맑은 날의 전주 경기전" caption="맑은 날의 전주 경기전. 사진: Bernard Gagnon, CC0 (Wikimedia Commons), 하늘 보정" >}}
+
+{{< figure src="images/photos/jeonju-pungnammun-ed-01.webp" alt="전주 풍남문" caption="전주 풍남문. 사진: Bcody80 at English Wikipedia, Public domain (Wikimedia Commons), 하늘 보정" >}}
+
 {{< figure src="images/photos/jeonju-naver-gate-01.webp" alt="노랗게 물든 은행나무 옆의 기와지붕 목조 문" caption="노랗게 물든 은행나무 옆의 기와지붕 목조 문이에요. 사진: 네이버 블로그 cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
 
 ## 🌅 일찍 일어났다면 새벽시장

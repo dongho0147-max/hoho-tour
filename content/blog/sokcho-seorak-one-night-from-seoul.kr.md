@@ -102,6 +102,8 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-p13-01.webp" alt="소나무 사이로 보이는 설악산 입구의 전통 문" caption="소나무 사이로 보이는 설악산 입구의 전통 문이에요. 사진: Pexels" >}}
 
+{{< figure src="images/photos/sokcho-seoraksan-ridge-ed-01.webp" alt="맑은 하늘 아래 설악산 화강암 능선" caption="맑은 하늘 아래 설악산 화강암 능선. 사진: Taewangkorea, CC BY-SA 4.0 (Wikimedia Commons), 하늘 보정" >}}
+
 ## 🥾 등산은 얼마나 힘들까?
 
 **울산바위는 만만치 않은 코스예요.** 국립공원공단 안내로는 편도 3.8km, 약 2시간이에요. 왕복으로는 4시간쯤 잡아야 해요.
@@ -115,6 +117,8 @@ landmarks:
 물을 챙기고, 미끄럽지 않은 신발을 신고, 옷은 여러 겹으로 입으세요. 산은 속초 시내보다 춥고 바람이 강해요.
 
 {{< figure src="images/photos/sokcho-p13-02.webp" alt="구름이 걸린 설악산 화강암 봉우리" caption="구름이 걸린 설악산 화강암 봉우리예요. 사진: Pexels" >}}
+
+{{< figure src="images/photos/sokcho-seoraksan-valley-ed-01.webp" alt="설악산국립공원의 푸른 계곡과 바위 봉우리" caption="설악산국립공원의 푸른 계곡과 바위 봉우리. 사진: Raki_Man, CC BY 3.0 (Wikimedia Commons), 하늘 보정" >}}
 
 ## 🍽️ 어디에서 자고, 무엇을 먹을까?
 

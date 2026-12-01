@@ -127,6 +127,10 @@ At 17:00 on Fridays and Saturdays, a 100 m stretch of Pungnammun 2-gil, from Pun
 
 {{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="A brick cathedral with a central bell tower and two domed side towers under a blue sky" caption="A brick cathedral with a central bell tower and two domed side towers under a blue sky. Photo: Naver blog hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
 
+{{< figure src="images/photos/jeonju-gyeonggijeon-ed-01.webp" alt="Gyeonggijeon Shrine in Jeonju on a clear day" caption="Gyeonggijeon Shrine in Jeonju on a clear day. Photo: Bernard Gagnon, CC0 (Wikimedia Commons), digitally enhanced" >}}
+
+{{< figure src="images/photos/jeonju-pungnammun-ed-01.webp" alt="Pungnammun Gate in Jeonju" caption="Pungnammun Gate in Jeonju. Photo: Bcody80 at English Wikipedia, Public domain (Wikimedia Commons), digitally enhanced" >}}
+
 {{< figure src="images/photos/jeonju-naver-gate-01.webp" alt="A tiled-roof wooden gate beside a yellow ginkgo tree" caption="A tiled-roof wooden gate beside a yellow ginkgo tree. Photo: Naver blog cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
 
 ## 🌅 If you wake up early

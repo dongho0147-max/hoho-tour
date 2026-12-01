@@ -99,6 +99,8 @@ A guided day tour from Seoul does the driving for you. The Seoraksan and [Naksan
 
 Start at **Seoraksan National Park**, at the Sogongwon entrance on the Sokcho side. The park is huge, so do not try to see all of it. Pick one route and walk it properly. The most popular first-timer route is the cable car up to **Gwongeumseong Fortress**, a short walk to the viewpoint, and then back down to the valley floor for Sinheungsa Temple.
 
+{{< figure src="images/photos/sokcho-seoraksan-ridge-ed-01.webp" alt="Granite ridge of Seoraksan under a clear blue sky" caption="Granite ridge of Seoraksan under a clear blue sky. Photo: Taewangkorea, CC BY-SA 4.0 (Wikimedia Commons), digitally enhanced" >}}
+
 The cable car is the part people remember. It lifts you over the valley in a few minutes, and the granite peaks open up below you. Go early if you can, because the queue grows fast on clear weekends, and the car can pause in strong wind. If the cable car is closed for weather, the valley walk to Sinheungsa is still worth your time. The temple sits in a quiet clearing with a large bronze Buddha, and the stream beside the path is the kind of place that slows you down without trying.
 
 {{< collage "images/photos/sokcho-03.webp|Sinheungsa Temple in Seoraksan National Park|Photo: De-Shao Liu, CC BY-SA 4.0" "images/photos/sokcho-06.webp|Ulsanbawi Rock seen from the Misiryeong Ridge|Photo: Misiryeong, CC BY-SA 4.0" >}}
@@ -106,6 +108,8 @@ The cable car is the part people remember. It lifts you over the valley in a few
 ## 🥾 How hard is the hiking, really?
 
 Ulsanbawi Rock is the famous hard hike, and you should know what you are signing up for. It is a steep stone-step climb of about 3.8 km one way, and most people take two to three hours up and less coming down. The view from the top is superb, but it is a real workout, and it eats half a day. If you only have one night, skip it and take the cable car instead.
+
+{{< figure src="images/photos/sokcho-seoraksan-valley-ed-01.webp" alt="A green valley and rocky peak in Seoraksan National Park" caption="A green valley and rocky peak in Seoraksan National Park. Photo: Raki_Man, CC BY 3.0 (Wikimedia Commons), digitally enhanced" >}}
 
 {{< sticker kind="tired-rest" >}}
 

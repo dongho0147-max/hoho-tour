@@ -72,6 +72,10 @@ stops:
 
 {{< figure src="images/photos/gangneung-p13-01.webp" alt="바다가 보이는 난간 위에 놓인 아이스커피 두 잔" caption="바다가 보이는 난간 위에 놓인 아이스커피 두 잔이에요. 사진: Pexels" >}}
 
+{{< figure src="images/photos/gangneung-anmok-cup-ed-01.webp" alt="푸른 하늘 아래 안목해변의 커피잔 조형물" caption="푸른 하늘 아래 안목해변의 커피잔 조형물. 사진: Mobius6, CC BY-SA 4.0 (Wikimedia Commons), 하늘 보정" >}}
+
+{{< figure src="images/photos/gangneung-anmok-letterbox-ed-01.webp" alt="안목해변 모래 위의 눈 달린 빨간 우체통" caption="안목해변 모래 위의 눈 달린 빨간 우체통. 사진: Sergiy Galyonkin, CC BY-SA 4.0 (Wikimedia Commons), 하늘 보정" >}}
+
 ## 🌅 일몰: 경포해변과 경포호
 
 **안목에서 강릉의 대표 해변인 경포해변까지 걷거나 택시를 짧게 타고 가세요.** 해변 중앙통로에는 소나무와 해를 모티브로 한 포토존 조형물이 있어요. 모두가 찍는 사진이니 일몰 무렵 사람이 줄어들 때 찍으세요.
