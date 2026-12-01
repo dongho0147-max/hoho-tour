@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Pre-deploy checks for HOHO Tour (2026-12-01, Top 3).
 
-Builds the site into a temp dir and checks: Hugo build passes, visible H1
-on both home pages, Klook aid attached once / Agoda cid absent / no
+Builds the site into a temp dir and checks: Hugo build passes, an H1 (sr-only
+ok) on both home pages, Klook aid attached once / Agoda cid absent / no
 forbidden cid values, affiliate disclosure placed before the first
 affiliate link, empty hubs (any region without a guide) unpublished and absent from
 sitemaps, sitemap locs resolve, internal links resolve, no manual
@@ -184,13 +184,20 @@ def main():
         pages = html_files(build_dir)
         check("built HTML pages found", len(pages) > 50, f"{len(pages)} pages")
 
-        # 4. Visible H1 on both home pages (minifier strips attribute quotes).
+        # 4. H1 on both home pages. It may be sr-only: since 2026-12-01 the home
+        # page opens on the destinations map and has no visible hero band, so
+        # any <h1> carrying text passes; the label says whether it is sr-only.
+        # (The minifier strips attribute quotes.)
         for rel, lang in (("index.html", "EN"), ("kr/index.html", "KR")):
             p = os.path.join(build_dir, rel)
             html = read(p) if os.path.isfile(p) else ""
-            m = re.search(r'<h1 class=["\']?hero-title["\']?>(.*?)</h1>', html, re.S)
+            m = re.search(r"<h1\b[^>]*>(.*?)</h1>", html, re.S)
             text = re.sub(r"<[^>]+>", "", m.group(1)).strip() if m else ""
-            check(f"home {lang}: visible H1", bool(text), text[:60])
+            sr_only = bool(m and re.search(r'class=["\']?[^"\'>]*sr-only',
+                                           m.group(0)))
+            label = "sr-only" if sr_only else "visible"
+            check(f"home {lang}: H1 text ({label} ok)", bool(text),
+                  text[:60])
 
         # 5. Affiliate tracking across all built pages (minifier may drop
         # attribute quotes, so the href pattern allows unquoted values).

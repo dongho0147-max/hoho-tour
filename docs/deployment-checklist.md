@@ -30,7 +30,8 @@ absent) and no one calls `wrangler` or the Cloudflare API from this repo.
 
 ## After deploy (live, hoho-tour.com)
 
-1. Home EN `/` and KR `/kr/` return 200 and show the visible H1.
+1. Home EN `/` and KR `/kr/` return 200, open straight on the destinations
+   map (no hero band, no quick-nav row), and the H1 is `sr-only`.
 2. Spot-check 2-3 guide URLs (EN + KR) return 200, images load.
 3. `https://hoho-tour.com/sitemap.xml` (and `/en/` + `/kr/` sitemaps)
    list the newest guides with a current `lastmod`.
