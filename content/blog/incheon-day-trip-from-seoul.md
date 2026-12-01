@@ -127,6 +127,18 @@ The Wolmi Sea Train loops the island on an elevated track, about 6 km, and it is
 
 That winter emptiness is the real reason to do this trip in the cold months. Seoul in winter is warm indoors and sharp outdoors, and Incheon doubles the effect: the sea air, the quiet streets, the steam from a noodle shop window. If your trip falls in late November or December, the [Seoul winter guide](/blog/seoul-winter-guide-late-november-december/) has the full version of how to dress for this weather, because the difference between a miserable day and a great one is usually one extra layer and a pair of proper gloves.
 
+## 🌃 Got extra time? Add Songdo Central Park
+
+Songdo is a separate area from the old port, so treat it as a second half-day or a different day. Take Incheon Line 1 to Central Park Station (센트럴파크역). The park is about a 5 minute walk from there.
+
+Songdo Central Park is Korea's first seawater park, built around a 1.8 km canal, at 160 Convensia-daero, Yeonsu-gu. Entry is free and the park can be walked at any hour. The facilities keep shorter hours that change with the season and weather: the Incheon tourism site lists 10:00 to 19:00 on weekdays and 10:00 to 21:00 on weekends (check before you go).
+
+{{< collage "images/photos/incheon-songdo-aerial-01.webp|Songdo Central Park from above, a canal running through the park between tall towers|Photo: Jaehyuk Lee, CC BY-SA 2.0" "images/photos/incheon-songdo-towers-01.webp|Towers beside the Songdo Central Park canal at sunset, with autumn trees along the walkway|Photo: José Carioca, CC BY-SA 4.0" >}}
+
+You can ride a water taxi on the canal. The West Boat House runs it, about 20 minutes round trip. The price is not confirmed: the official listing shows 4,000 won for adults, and some 2026 blogs say about 7,000 won, so check at the counter (unconfirmed). The East Boat House rents self-operated boats and kayaks in 30 minute slots. The two boat houses are a 20 to 30 minute walk apart.
+
+> **🍽️ Where to eat:** 송도국제경양식 (Songdo Gukje Gyeongyangsik), a Western-style diner at 194 Centrol-ro, 2F, The Sharp Central Park 2 building C. The signature dish is the tenderloin steak, and there are pork cutlets too. Closed Sundays. Open 11:30 to 21:00 on weekdays with a 15:00 to 17:00 break, and 11:30 to 20:30 on weekends. Prices are not confirmed, so check the menu at the door.
+
 ## ✅ Your day at a glance
 
 | Time | Where | What to do |

@@ -824,3 +824,7 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - yeosu-bridge-night-02.webp: Yeosu City tourism photo "이순신대교 야경", KOGL Type 1. Resized only.
 - yeosu-ig-night-sea-01.webp: Instagram @cj_pic_, instagram.com/p/DVjAVBVk1N4/ (digitally edited: Instagram UI removed, cropped; shown in a collage).
 - cards/yeosu-card-cablecar-1.webp: crop of yeosu-cablecar-01 (Yeosu City, KOGL Type 1), 900x1200.
+
+## Incheon, Songdo section (2026-12-01)
+- incheon-songdo-aerial-01.webp: Jaehyuk Lee, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Songdo_Central_Park_and_Posco_Tower_Songdo.jpg (resized only; shown in a collage).
+- incheon-songdo-towers-01.webp: José Carioca, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Songdo_Central_Park_in_2021.jpg (resized only; shown in a collage).
