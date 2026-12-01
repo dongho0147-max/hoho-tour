@@ -167,7 +167,7 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 - **광천식당**(중구 대종로505번길 29)은 두부두루치기집이에요. {{< pr "18,000원" >}}(2인분, 블로그 정보 2026년 11월)이고 화~일 10:30~21:30, 15:00~17:00 브레이크타임, 월요일 휴무예요.
 - **오씨칼국수**(동구 옛신탄진로 13)는 바지락칼국수집이에요. 11:00~21:00, 월요일 휴무, 평일 15:00~15:30에 잠깐 쉬어요(비짓코리아). 손칼국수 약 {{< pr "9,000원" >}}이에요(2차 자료).
 
-{{< collage "images/photos/daejeon-ohssi-kalguksu-naver-01.webp|오씨칼국수 음식 사진 1|Photo: Naver blog" "images/photos/daejeon-ohssi-kalguksu-naver-03.webp|오씨칼국수 음식 사진 2|Photo: Naver blog" >}}
+{{< collage "images/photos/daejeon-ohssi-kalguksu-naver-01.webp|오씨칼국수 음식 사진 1|사진: 네이버 블로그" "images/photos/daejeon-ohssi-kalguksu-naver-03.webp|오씨칼국수 음식 사진 2|사진: 네이버 블로그" >}}
 
 ## 🗺️ 하루 코스, 시간대별 정리
 

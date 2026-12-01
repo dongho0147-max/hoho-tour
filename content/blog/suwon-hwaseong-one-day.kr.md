@@ -168,9 +168,9 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 - **용성통닭**(팔달구 정조로800번길 15)은 수원통닭거리에 있어요. 11:00~23:00, 화요일 휴무예요(수원통닭거리 사이트). 후라이드 {{< pr "21,000원" >}}, 반반 {{< pr "22,000원" >}}이에요.
 - **가보정**(팔달구 장다리로 282)은 한우갈비집이에요. 11:00~21:30, 예약은 전화로만 받아요(1600-3883). 가격대가 높아요. 생갈비 {{< pr "130,000원" >}}부터, 양념갈비 {{< pr "79,000원" >}}부터예요(중고거래 앱 정보, 공식 사이트 kabojung.co.kr).
 
-{{< collage "images/photos/suwon-yongseong-tongdak-naver-01.webp|용성통닭 음식 사진 1|Photo: Naver blog" "images/photos/suwon-yongseong-tongdak-naver-03.webp|용성통닭 음식 사진 2|Photo: Naver blog" >}}
+{{< collage "images/photos/suwon-yongseong-tongdak-naver-01.webp|용성통닭 음식 사진 1|사진: 네이버 블로그" "images/photos/suwon-yongseong-tongdak-naver-03.webp|용성통닭 음식 사진 2|사진: 네이버 블로그" >}}
 
-{{< collage "images/photos/suwon-gabojung-galbi-naver-01.webp|가보정 음식 사진 1|Photo: Naver blog" "images/photos/suwon-gabojung-galbi-naver-03.webp|가보정 음식 사진 2|Photo: Naver blog" >}}
+{{< collage "images/photos/suwon-gabojung-galbi-naver-01.webp|가보정 음식 사진 1|사진: 네이버 블로그" "images/photos/suwon-gabojung-galbi-naver-03.webp|가보정 음식 사진 2|사진: 네이버 블로그" >}}
 
 ## 🗺️ 시간대별 하루 경로
 

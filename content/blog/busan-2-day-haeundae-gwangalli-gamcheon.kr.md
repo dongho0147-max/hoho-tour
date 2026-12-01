@@ -185,7 +185,7 @@ faq:
 
 - **해운대암소갈비집**(1964년부터)은 해운대해변 근처 한우구이집이에요. 11:30~22:00, 주말 15:15~16:30 브레이크타임이에요(비짓코리아). 1인 약 {{< pr "70,000원" >}}(2차 추정)이라 특별한 저녁에 어울려요.
 
-{{< collage "images/photos/busan-haeundae-amso-galbijip-naver-01.webp|해운대암소갈비집 음식 사진 1|Photo: Naver blog" "images/photos/busan-haeundae-amso-galbijip-naver-05.webp|해운대암소갈비집 음식 사진 2|Photo: Naver blog" >}}
+{{< collage "images/photos/busan-haeundae-amso-galbijip-naver-01.webp|해운대암소갈비집 음식 사진 1|사진: 네이버 블로그" "images/photos/busan-haeundae-amso-galbijip-naver-05.webp|해운대암소갈비집 음식 사진 2|사진: 네이버 블로그" >}}
 
 ## ✅ 2일 일정 한눈에 보기
 

@@ -188,11 +188,11 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 - **한국집**(1952년부터, 어진길 119)은 경기전 근처 한옥 마당에서 비빔밥을 내요. 09:50~20:50, 마지막 주문 20:10이에요(비짓코리아). 메뉴 가격은 확인하지 못했으니 현장에서 보세요.
 - **삼백집 본점**(전주객사2길 22)은 콩나물국밥집이에요. 연중무휴 06:00~22:00(전북 음식 사이트), 약 {{< pr "9,000원" >}}이에요(2차 자료).
 
-{{< collage "images/photos/jeonju-veteran-kalguksu-naver-01.webp|베테랑칼국수 음식 사진 1|Photo: Naver blog" "images/photos/jeonju-veteran-kalguksu-naver-02.webp|베테랑칼국수 음식 사진 2|Photo: Naver blog" >}}
+{{< collage "images/photos/jeonju-veteran-kalguksu-naver-01.webp|베테랑칼국수 음식 사진 1|사진: 네이버 블로그" "images/photos/jeonju-veteran-kalguksu-naver-02.webp|베테랑칼국수 음식 사진 2|사진: 네이버 블로그" >}}
 
-{{< collage "images/photos/jeonju-hangukjip-bibimbap-naver-02.webp|한국집 음식 사진 1|Photo: Naver blog" "images/photos/jeonju-hangukjip-bibimbap-naver-01.webp|한국집 음식 사진 2|Photo: Naver blog" >}}
+{{< collage "images/photos/jeonju-hangukjip-bibimbap-naver-02.webp|한국집 음식 사진 1|사진: 네이버 블로그" "images/photos/jeonju-hangukjip-bibimbap-naver-01.webp|한국집 음식 사진 2|사진: 네이버 블로그" >}}
 
-{{< collage "images/photos/jeonju-sambaekjip-kongnamul-naver-01.webp|삼백집 음식 사진 1|Photo: Naver blog" "images/photos/jeonju-sambaekjip-kongnamul-naver-03.webp|삼백집 음식 사진 2|Photo: Naver blog" >}}
+{{< collage "images/photos/jeonju-sambaekjip-kongnamul-naver-01.webp|삼백집 음식 사진 1|사진: 네이버 블로그" "images/photos/jeonju-sambaekjip-kongnamul-naver-03.webp|삼백집 음식 사진 2|사진: 네이버 블로그" >}}
 
 ## 🗺️ 시간별 하루 경로
 

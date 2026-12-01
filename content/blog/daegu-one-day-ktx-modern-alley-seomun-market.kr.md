@@ -168,7 +168,7 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 
 > **🔥 현지 팁:** {{< mk "앱만 보지 말고 골목을 한 바퀴 돌아 보세요." >}} 막창도 찜갈비도 가게가 몇 집씩 모여 있어요. 첫 집에 줄이 서 있다면 옆집도 대개 비슷해요.
 
-{{< collage "images/photos/daegu-miseongdang-napjakmandu-naver-01.webp|미성당 납작만두 음식 사진 1|Photo: Naver blog" "images/photos/daegu-miseongdang-napjakmandu-naver-04.webp|미성당 납작만두 음식 사진 2|Photo: Naver blog" >}}
+{{< collage "images/photos/daegu-miseongdang-napjakmandu-naver-01.webp|미성당 납작만두 음식 사진 1|사진: 네이버 블로그" "images/photos/daegu-miseongdang-napjakmandu-naver-04.webp|미성당 납작만두 음식 사진 2|사진: 네이버 블로그" >}}
 
 ## 🎡 하루 더 있으면
 
