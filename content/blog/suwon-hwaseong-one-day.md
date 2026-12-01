@@ -126,7 +126,6 @@ The trolley is a ride, not a substitute for walking. It shows you the fortress f
 
 Suwon galbi. The city is famous for its marinated beef short ribs, grilled at the table, and the restaurants near Paldalmun and the station have been serving them for decades. Order the galbi, a pot of rice, and a stew to share, and let the staff grill the meat if they offer to.
 
-{{< figure src="images/photos/suwon-06.webp" alt="Marinated beef short ribs grilling on a charcoal grill at a Korean barbecue table" caption="Marinated beef short ribs grilling on a charcoal grill at a Korean barbecue table. Photo: Jo Hanshin, CC0" >}}
 
 If beef is not your thing, Suwon has a second classic: the fried chicken street near Paldalmun, where whole chickens are fried and served with a cold beer. It is cheaper than galbi, it is faster, and it is the right dinner if you have a train to catch.
 

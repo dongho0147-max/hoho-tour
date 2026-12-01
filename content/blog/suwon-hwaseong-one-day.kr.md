@@ -136,7 +136,6 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 가격과 영업 시간은 가게마다 달라요. 직원이 구워 주겠다고 하면 맡기세요.
 
-{{< figure src="images/photos/suwon-06.webp" alt="한국식 바비큐 테이블의 숯불 위에서 구워지는 양념 소갈비" caption="한국식 바비큐 테이블의 숯불 위에서 구워지는 양념 소갈비예요. 사진: Jo Hanshin, CC0" >}}
 
 소고기가 취향이 아니라면 팔달문 근처 통닭 거리도 있어요. 갈비보다 가볍고 빨라서 타야 할 기차가 있다면 알맞은 저녁이에요.
 

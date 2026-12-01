@@ -115,7 +115,6 @@ Wear shoes you can walk in. The village is all on foot, the lanes are stone and 
 
 Bibimbap is the dish Jeonju is known for, and the city was named a UNESCO City of Gastronomy in 2012 largely on the strength of it. The famous places have queues at lunch, so go early or go slightly off-peak. If the queue is an hour long, walk two streets over. The village is full of good kitchens, and the rule that has never failed anyone is to eat where the older locals are eating.
 
-{{< figure src="images/photos/seoul-35.webp" alt="Bibimbap in a bowl with carrot, mushroom, egg, meat and gochujang" caption="Bibimbap in a bowl with carrot, mushroom, egg, meat and gochujang. Photo: Chloe Lim, CC BY 2.0" >}}
 
 {{< figure src="images/photos/jeonju-naver-bibimbap-01.webp" alt="Jeonju bibimbap in a brass bowl with raw beef and colorful toppings" caption="Jeonju bibimbap in a brass bowl with raw beef and colorful toppings. Photo: Naver blog sasunnyg1 (blog.naver.com/sasunnyg1/223078702263)" >}}
 

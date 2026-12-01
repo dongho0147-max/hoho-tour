@@ -129,7 +129,6 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 줄이 길면 한두 골목 건너로 가세요. 마을에는 좋은 부엌이 가득하고, 현지 분들이 먹는 곳에서 먹는 게 가장 안전해요.
 
-{{< figure src="images/photos/seoul-35.webp" alt="당근, 버섯, 달걀, 고기, 고추장이 올라간 비빔밥 한 그릇" caption="당근, 버섯, 달걀, 고기, 고추장이 올라간 비빔밥 한 그릇이에요. 사진: Chloe Lim, CC BY 2.0" >}}
 
 > **🔥 현지 팁:** 이름난 비빔밥집은 주말 점심에 줄이 길어요. 11시 정각이나 14시 이후에 가면 덜 기다려요. 가격과 브레이크타임은 가게마다 다르니 방문 전에 확인하세요.
 
