@@ -8,10 +8,6 @@
      the old rule (label right, or left past lng 128.5) piled labels up in the
      north-west (Seoul / Incheon / Gyeonggi-Suwon) and let "Jeonju 2" run into
      "Gyeongju 2" at the same latitude. Do not edit data/regions.yaml for this.
-   - 2026-12-01: mobile label font dropped to 16px (style.css). Label
-     positions are main's 7a086d3 fix (Daegu/Jeonju flipped to end-anchor,
-     Gyeongju pushed right); Daejeon/Gwangju got a little extra clearance
-     in the table below.
    - Filtering: assets/js/home-map.js. Cards live in #latest-guides (layouts/index.html). */}}
 {{ $map := site.Data.korea_provinces }}
 {{ $regions := site.Data.regions.regions }}
@@ -20,10 +16,10 @@
   "incheon" (dict "dx" -12 "dy" 18 "anchor" "end" "label" "")
   "gyeonggi-suwon" (dict "dx" 12 "dy" 20 "anchor" "start" "label" "Suwon" "label_ko" "수원")
   "gangwon" (dict "dx" -12 "dy" -14 "anchor" "end" "label" "")
-  "daejeon" (dict "dx" -12 "dy" -28 "anchor" "end" "label" "")
+  "daejeon" (dict "dx" -12 "dy" -24 "anchor" "end" "label" "")
   "daegu" (dict "dx" -12 "dy" 30 "anchor" "end" "label" "")
   "jeonju" (dict "dx" -12 "dy" 4 "anchor" "end" "label" "")
-  "gwangju" (dict "dx" -12 "dy" -18 "anchor" "end" "label" "")
+  "gwangju" (dict "dx" -12 "dy" -14 "anchor" "end" "label" "")
   "gyeongju" (dict "dx" 58 "dy" -16 "anchor" "end" "label" "")
   "busan" (dict "dx" -12 "dy" 2 "anchor" "end" "label" "")
   "jeju" (dict "dx" 12 "dy" 4 "anchor" "start" "label" "")
