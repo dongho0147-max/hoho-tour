@@ -807,3 +807,9 @@ stickers/semo-curious, semo-warning, semo-backpack, semo-map, semo-thinking, sem
 - busan-haeundae-ig-moon-lights-01.webp: Instagram @beoms_pic, instagram.com/p/DRwZjx-kRKT/ (digitally edited)
 
 Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checklist, semo-happy (.webp / .png). AI-generated from the user's Semo character sheet, transparent background, 420px long side.
+
+## Instagram photos, batch 3 (collage pairs)
+- busan-haeundae-ig-capsule-01.webp: Instagram @trazy_korea, instagram.com/p/CWaeGPeNXv_/ (digitally edited: Instagram UI removed, cropped; shown in a 2-photo collage)
+- danyang-ig-dodam-flowers-01.webp: Instagram @jeje.atelier, instagram.com/p/CyA3DG9PCq9/ (digitally edited: Instagram UI removed, cropped; shown in a 2-photo collage)
+- seoul-namsan-ig-street-tower-01.webp: Instagram @ssteart, instagram.com/p/DQrP_9rktGG/ (digitally edited: Instagram UI removed, cropped; shown in a 2-photo collage)
+- suwon-ig-sunset-wall-01.webp: Instagram @seoul.southkorea, instagram.com/p/Ch1pN0WPzKV/ (digitally edited: Instagram UI removed, cropped; shown in a 2-photo collage)

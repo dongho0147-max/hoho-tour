@@ -92,7 +92,7 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 {{< figure src="images/photos/suwon-seosangdae-night-01.webp" alt="밤에 불이 켜진 수원화성 서장대" caption="밤에 불이 켜진 수원화성 서장대예요. 사진: Jpbarrass, Public domain" >}}
 
-{{< figure src="images/photos/suwon-ig-snow-pavilion-01.webp" alt="Snow-covered roofs and pavilion at Hwaseong Fortress" caption="눈 덮인 화성의 지붕과 정자이에요. 사진: 인스타그램 @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/Df_28JLE7t7)" >}}
+{{< collage "images/photos/suwon-ig-snow-pavilion-01.webp|Snow-covered roofs and pavilion at Hwaseong Fortress|사진: 인스타그램 @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/Df_28JLE7t7)" "images/photos/suwon-ig-sunset-wall-01.webp|붉은 노을 아래 수원 화성 성벽과 누각|Photo: Instagram @seoul.southkorea (instagram.com/p/Ch1pN0WPzKV/)" >}}
 
 {{< figure src="images/photos/suwon-naver-wall-walk-view-01.webp" alt="도시 위 푸른 언덕을 따라 이어지는 화성 성곽" caption="도시 위 푸른 언덕을 따라 이어지는 화성 성곽. 사진: Naver blog itski486 (blog.naver.com/itski486/224034112483)" >}}
 

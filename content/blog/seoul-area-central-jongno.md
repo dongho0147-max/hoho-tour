@@ -99,7 +99,7 @@ stops:
 
 {{< figure src="images/photos/seoul-naver-tower-pond-01.webp" alt="N Seoul Tower seen across a pond with reflections and pine branches" caption="N Seoul Tower seen across a pond with reflections and pine branches. Photo: Naver blog traline_tablet (blog.naver.com/traline_tablet/222524437135)" >}}
 
-{{< figure src="images/photos/seoul-namsan-ig-alley-01.webp" alt="A sunlit city lane with small shops and N Seoul Tower rising over the green hill behind" caption="A sunlit city lane with small shops and N Seoul Tower rising over the green hill behind. Photo: Instagram @print_bakery (instagram.com/p/CUY_waXPq2R/)" >}}
+{{< collage "images/photos/seoul-namsan-ig-alley-01.webp|A sunlit city lane with small shops and N Seoul Tower rising over the green hill behind|Photo: Instagram @print_bakery (instagram.com/p/CUY_waXPq2R/)" "images/photos/seoul-namsan-ig-street-tower-01.webp|A lit shop street at dusk with N Seoul Tower on the hill above|Photo: Instagram @ssteart (instagram.com/p/DQrP_9rktGG/)" >}}
 
 {{< figure src="images/photos/seoul-naver-pimatgol-alley-01.webp" alt="A narrow city alley with a Pimatgol sign and shop signs" caption="A narrow city alley with a Pimatgol sign and shop signs. Photo: Naver blog sungmoonbook (blog.naver.com/sungmoonbook/222758472608)" >}}
 

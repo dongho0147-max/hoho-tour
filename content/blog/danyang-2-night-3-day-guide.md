@@ -141,7 +141,7 @@ For the water-level view, there is a Dodamsambong cruise. In November and Decemb
 
 {{< figure src="images/photos/danyang-seokmun-02.jpg" alt="The Namhan River and green fields seen through the rock arch of Seokmun" caption="The Namhan River and fields framed by the Seokmun rock arch. Photo: Douglas Perkins, CC BY 4.0" >}}
 
-{{< figure src="images/photos/danyang-naver-dodam-garden-01.webp" alt="Yellow flower fields with green mountains behind the river at Danyang" caption="Yellow flower fields with green mountains behind the river at Danyang. Photo: Naver blog newoasis21 (blog.naver.com/newoasis21/224297083983)" >}}
+{{< collage "images/photos/danyang-naver-dodam-garden-01.webp|Yellow flower fields with green mountains behind the river at Danyang|Photo: Naver blog newoasis21 (blog.naver.com/newoasis21/224297083983)" "images/photos/danyang-ig-dodam-flowers-01.webp|A tour boat on the river below a green cliff, with colorful wildflowers in front|Photo: Instagram @jeje.atelier (instagram.com/p/CyA3DG9PCq9/)" >}}
 
 {{< figure src="images/photos/danyang-blog-seokmun-01.webp" alt="The Seokmun stone arch framing a green river valley" caption="The Seokmun stone arch framing a green river valley. Photo: Naver blog image (author unconfirmed)" >}}
 

@@ -143,7 +143,7 @@ faq:
 
 {{< figure src="images/photos/danyang-seokmun-02.jpg" alt="바위 아치 너머로 푸른 남한강과 들판이 보이는 석문" caption="석문 아치 너머로 보이는 남한강과 들판이에요. 사진: Douglas Perkins, CC BY 4.0" >}}
 
-{{< figure src="images/photos/danyang-naver-dodam-garden-01.webp" alt="단양 강가 뒤로 푸른 산이 있는 노란 꽃밭" caption="단양 강가 뒤로 푸른 산이 있는 노란 꽃밭. 사진: Naver blog newoasis21 (blog.naver.com/newoasis21/224297083983)" >}}
+{{< collage "images/photos/danyang-naver-dodam-garden-01.webp|단양 강가 뒤로 푸른 산이 있는 노란 꽃밭|사진: Naver blog newoasis21 (blog.naver.com/newoasis21/224297083983)" "images/photos/danyang-ig-dodam-flowers-01.webp|초록 절벽 아래 강 위의 유람선과 앞쪽의 알록달록한 들꽃|Photo: Instagram @jeje.atelier (instagram.com/p/CyA3DG9PCq9/)" >}}
 
 {{< figure src="images/photos/danyang-blog-seokmun-01.webp" alt="푸른 강 계곡을 담은 석문 바위 아치" caption="푸른 강 계곡을 담은 석문 바위 아치. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 

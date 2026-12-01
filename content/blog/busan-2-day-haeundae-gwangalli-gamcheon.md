@@ -76,7 +76,7 @@ If you want the capsule, the temple, and Gamcheon done for you in one day, the g
 
 {{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="A round white dessert on a bamboo tray held up against a harbor and city skyline" caption="A round white dessert on a bamboo tray held up against a harbor and city skyline. Photo: Naver blog ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
-{{< figure src="images/photos/busan-naver-sky-capsule-01.webp" alt="A yellow Sky Capsule car on the rail beside the sea at Haeundae" caption="A yellow Sky Capsule car on the rail beside the sea at Haeundae. Photo: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" >}}
+{{< collage "images/photos/busan-naver-sky-capsule-01.webp|A yellow Sky Capsule car on the rail beside the sea at Haeundae|Photo: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" "images/photos/busan-haeundae-ig-capsule-01.webp|A yellow Sea Capsule Train on its elevated track beside the sea, with towers behind|Photo: Instagram @trazy_korea (instagram.com/p/CWaeGPeNXv_/)" >}}
 
 {{< figure src="images/photos/busan-haeundae-ig-moon-lights-01.webp" alt="A glowing moon and astronaut light display at night with colorful lights on the ground" caption="A moon and astronaut light display lit up at night. Photo: Instagram @beoms_pic (instagram.com/p/DRwZjx-kRKT/)" >}}
 
