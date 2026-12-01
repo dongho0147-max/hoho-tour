@@ -141,6 +141,8 @@ faq:
 
 직통열차 표는 **미리 예약**해 두고, 입국심사를 마친 뒤 앱에서 활성화하세요.
 
+{{< sticker kind="pointing" >}}
+
 {{< aff href="https://www.klook.com/ko/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="클룩에서 AREX 직통열차 표 예약하기" rel="sponsored noopener" >}}
 
 > **📌 이것만은 알고 가기:** 서울역까지 직통열차 43분·13,000원 - 표는 미리 예약하고 입국심사 마친 뒤 앱에서 활성화하세요.
@@ -366,7 +368,7 @@ faq:
 
 새벽의 소고기 국물과 밤의 바비큐처럼 옛 방식 그대로의 저녁은 [서울의 노포](/kr/blog/seoul-old-restaurants-baekban-bbq/)에 동선으로 정리해 뒀어요.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 {{< sticker kind="celebrate" >}}
 

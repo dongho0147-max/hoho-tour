@@ -140,7 +140,7 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 소고기가 취향이 아니라면 팔달문 근처 통닭 거리도 있어요. 갈비보다 가볍고 빨라서 타야 할 기차가 있다면 알맞은 저녁이에요.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 ## 🎫 투어를 탈까요, 직접 갈까요?
 

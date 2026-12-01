@@ -85,6 +85,8 @@ Here is the honest answer: the bus is cheaper and more flexible, and the tour is
 
 A guided day tour from Seoul does the driving for you. The Seoraksan and [Naksansa](https://www.klook.com/en-US/activity/2529-mount-seorak-naksansa-temple-gangwon-do/?aid=145455) Temple full-day tour on Klook runs about 12.5 hours, from 07:20 to 19:50, with an English and Chinese speaking guide, and recent listings rate it 4.7 out of 5 from more than 1,100 reviews. Read the fine print before you book: on that listing the cable car is not included, so budget for it separately if you want the ride up.
 
+{{< sticker kind="pointing" >}}
+
 {{< aff href="https://www.klook.com/activity/2529-mount-seorak-naksansa-temple-gangwon-do/?aid=145455" text="See the Seoraksan and Naksansa Temple full-day tour from Seoul on Klook" >}}
 
 | Option | Time | Freedom | Best for |

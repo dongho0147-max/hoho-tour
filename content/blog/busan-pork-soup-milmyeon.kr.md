@@ -133,6 +133,8 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 
 부산에서 하루뿐이라면 이동 시간을 먼저 계산해 보세요. 식당들이 서로 떨어져 있어서 하루에 다 가려면 욕심을 줄이는 편이 좋아요.
 
+{{< sticker kind="pointing" >}}
+
 {{< aff href="https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/?aid=145455" text="클룩에서 부산 일일 투어(스카이캡슐·감천) 둘러보기" >}}
 
 {{< figure src="images/photos/busan-naver-hillside-village-01.webp" alt="짙푸른 하늘 아래 언덕을 따라 알록달록한 낮은 집들이 모인 마을" caption="짙푸른 하늘 아래 언덕을 따라 알록달록한 낮은 집들이 모인 마을이에요. 사진: 네이버 블로그 marinebong0429 (blog.naver.com/marinebong0429/224462883137)" >}}

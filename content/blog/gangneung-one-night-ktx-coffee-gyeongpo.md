@@ -52,6 +52,8 @@ Take the KTX from **Seoul Station** or **Cheongnyangni Station** to Gangneung St
 
 If you would rather not plan the transport at all, a day tour from Seoul covers the Gangneung highlights and brings you back the same evening. It is a good option if you cannot stay the night.
 
+{{< sticker kind="pointing" >}}
+
 {{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="Book the Gangneung day tour from Seoul on Klook" >}}
 
 {{< figure src="images/photos/gangneung-naver-station-01.webp" alt="Gangneung Station, a white curved building with a blue sign, under a clear sky" caption="Gangneung Station, a white curved building with a blue sign, under a clear sky. Photo: Naver blog teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}
@@ -105,7 +107,7 @@ For dinner, walk to **Gangneung Jungang Market** for dakgangjeong, the sweet and
 
 > **🔥 Local tip:** The dakgangjeong stalls sell mild, spicy, and half-and-half boxes, and the half-and-half is the safe pick for a first try. **Jungang Market** is closed on Sundays and the stalls close around 18:00, so buy your box before dinner and eat it back at your hotel or on the beach. Chodang-dong, near Gyeongpo, is the place for the soft tofu set: the tofu is made with seawater and comes with rice and side dishes, about 8,000 to {{< pr "12,000 KRW" >}}.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 ## 🌊 Next morning: Jumunjin and Ojukheon
 
@@ -159,7 +161,7 @@ For a mid-range stay near the beach, check the hotels around Gyeongpo before you
 | Next 11:00 | Ojukheon House | 1 hour |
 | Next 13:00 | KTX back to Seoul | 2 hours |
 
-{{< sticker kind="map" >}}
+{{< sticker kind="checklist" >}}
 
 ## 🍽️ Keep eating around Gangneung
 

@@ -117,7 +117,7 @@ stops:
 
 {{< figure src="images/photos/seoul-seongsu-ig-snowman-tart-01.webp" alt="캔들이 놓인 카페 테이블 위 눈사람 모양 크림 페이스트리" caption="캔들이 놓인 카페 테이블 위 눈사람 모양 크림 페이스트리이에요. 사진: 인스타그램 @cheonsang_seongsu (instagram.com/cheonsang_seongsu/p/DgAYLINEkcj/)" >}}
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="클룩에서 광장시장 먹거리·성곽 워킹투어 보기" >}}
 
@@ -140,7 +140,7 @@ stops:
 | 늦은 오후 | 홍대 가장자리 | 짧은 산책, 원하면 베이커리 들르기 |
 | 저녁 | 익선동 | 한옥 골목, 디저트 카페, 해 진 뒤 등불 |
 
-{{< sticker kind="map" >}}
+{{< sticker kind="checklist" >}}
 
 카페 크롤 후에도 배가 고픈가요? [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 **광장시장**에서 빈대떡과 마약김밥으로 시작하고, [서울의 오래된 식당](/kr/blog/seoul-old-restaurants-baekban-bbq/)은 새벽 소고기 국물, 낮 삼계탕, 밤 바비큐로 이어져요.
 

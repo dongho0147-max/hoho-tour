@@ -805,3 +805,5 @@ stickers/semo-curious, semo-warning, semo-backpack, semo-map, semo-thinking, sem
 - seoul-namsan-ig-locks-tower-01.webp: Instagram @asyem.t, instagram.com/p/Db8O-TOk1O-/ (digitally edited)
 - sokcho-seorak-ig-snow-ridge-01.webp: Instagram @rok_tographer, instagram.com/p/CouWazjPGu4/ (digitally edited)
 - busan-haeundae-ig-moon-lights-01.webp: Instagram @beoms_pic, instagram.com/p/DRwZjx-kRKT/ (digitally edited)
+
+Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checklist, semo-pointing, semo-happy (.webp / .png). AI-generated from the user's Semo character sheet, transparent background, 420px long side.

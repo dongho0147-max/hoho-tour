@@ -99,7 +99,7 @@ stops:
 
 겉옷을 챙기세요. 해 진 뒤 강바람은 포근한 저녁에도 차요.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 > **🔥 현지 팁:** 편의점은 공원마다 위치와 운영 시간이 달라요. 도착하면 안내 지도로 가장 가까운 편의점을 먼저 찾으세요.
 
@@ -138,8 +138,10 @@ stops:
 | 크루즈 후 | 반포한강공원 | 강변 산책, 다리 조명 감상 |
 | 늦은 저녁 | 반포 또는 뚝섬한강공원 | 편의점 한강 라면 |
 
-{{< sticker kind="map" >}}
+{{< sticker kind="checklist" >}}
 
 서울의 저녁을 이어 가세요. [서울 카페 크롤](/kr/blog/seoul-cafes-seongsu-yeonnam-ikseon/)은 낮엔 창고 카페, 해 진 뒤엔 한옥 골목을 돌고, [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 다음 날 아침 **광장시장**에서 시작해요.
+
+{{< sticker kind="pointing" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/6874-eland-han-river-cruise-seoul/?aid=145455" text="한강 이랜드 크루즈 예약하기" >}}

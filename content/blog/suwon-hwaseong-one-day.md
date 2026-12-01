@@ -132,7 +132,7 @@ If beef is not your thing, Suwon has a second classic: the fried chicken street 
 
 > **🔥 Local tip:** The chicken street's claim to fame is Suwon wang-galbi-tongdak: a whole fried chicken brushed with sweet galbi sauce, made famous by a movie. The Suwon Cultural Foundation lists it alongside galbi as the city's two signature foods, and the stalls sit in the Namdaemun market area by Paldalmun. Order one chicken to share if you are two or more, and pair it with the market's sundae town if you are still hungry.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 ## 🎫 Should you take a tour, or go yourself?
 

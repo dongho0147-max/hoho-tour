@@ -63,6 +63,8 @@ faq:
 버스로 하루를 다 도는 게 부담스럽다면, 소그룹 데이[투어](https://www.klook.com/en-US/activity/189127-jeju-east-west-south-shared-day-tour/?aid=145455)가 호텔 픽업으로 똑같은 동쪽 코스를 돌아줘요. 2일차를 해결하는 가장 간단한 방법이에요.
 
 
+{{< sticker kind="pointing" >}}
+
 {{< aff href="https://www.klook.com/en-US/activity/237266-jeju-udo-east-jeju-full-day-tour-with-tangerine-picking/?aid=145455" text="클룩에서 우도·제주 동부 종일 투어 예약하기" >}}
 
 ## 🌅 1일차: 제주시를 걷고 버스로 다니기

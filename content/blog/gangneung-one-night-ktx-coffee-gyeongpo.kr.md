@@ -54,6 +54,8 @@ stops:
 
 > **🔥 현지 팁:** 버스 시간은 강릉 버스정보시스템(bis.gn.go.kr)에서 미리 확인하세요. 배차 간격은 노선과 요일에 따라 달라요.
 
+{{< sticker kind="pointing" >}}
+
 {{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="클룩에서 서울 출발 강릉 당일투어 예약하기" >}}
 
 {{< figure src="images/photos/gangneung-naver-station-01.webp" alt="맑은 하늘 아래 파란 표지판이 보이는 흰색 곡선 건물, 강릉역" caption="맑은 하늘 아래 파란 표지판이 보이는 흰색 곡선 건물, 강릉역이에요. 사진: 네이버 블로그 teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}
@@ -116,7 +118,7 @@ stops:
 
 > **🔥 현지 팁:** 닭강정은 맛을 섞어서 파는 곳이 많아요. 처음이면 순한 맛과 매운 맛이 섞인 반반을 고르는 편이 안전해요. 사서 호텔이나 해변에서 드세요. 경포 근처 초당동에는 **초당순두부마을**이 있어요. 한국관광공사 안내로는 콩을 갈아 동해 바닷물로 응고시켜 만들어서 부드럽고 고소해요. 두부전골, 모두부, 짬뽕순두부가 대표 메뉴예요.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 ## 🌊 다음 날 아침: 주문진과 오죽헌
 
@@ -174,7 +176,7 @@ stops:
 | 다음 날 늦은 오전 | 오죽헌 |
 | 다음 날 오후 | 서울행 KTX |
 
-{{< sticker kind="map" >}}
+{{< sticker kind="checklist" >}}
 
 ## 🍽️ 강릉을 계속 먹어보세요
 

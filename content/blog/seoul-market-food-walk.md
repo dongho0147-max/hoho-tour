@@ -106,7 +106,7 @@ A few practical things worth knowing before you go. Eat a small breakfast before
 | 11:00-12:00 | Jongno alleys | Wander, tea house, the restaurant with the line |
 | 12:00 onward | Ikseon-dong | Coffee in a hanok lane, feet up |
 
-{{< sticker kind="map" >}}
+{{< sticker kind="checklist" >}}
 
 Still hungry after the market? [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/) runs beef soup at dawn, baekban at noon, and barbecue at night, and the [Seoul cafe crawl](/blog/seoul-cafes-seongsu-yeonnam-ikseon/) ends the day in the hanok lanes of Ikseon-dong.
 

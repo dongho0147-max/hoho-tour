@@ -116,6 +116,8 @@ You land at Incheon Airport, about an hour from central Seoul. Pick one of these
 
 If you want the express ticket sorted before you land, book it ahead and activate it in the app after immigration.
 
+{{< sticker kind="pointing" >}}
+
 {{< aff href="https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="Book the AREX express ticket on Klook" >}}
 
 ### 💳 What should you sort out on day one?
@@ -238,7 +240,7 @@ Back down from the tower, you are a short walk from Myeongdong's food street. Fo
 
 The old-school version of that dinner, beef soup at dawn and barbecue at night, is mapped out in [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/).
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 {{< sticker kind="celebrate" >}}
 
 ## 🗺️ Your 3 days at a glance

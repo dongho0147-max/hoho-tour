@@ -139,7 +139,7 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 > **🔥 현지 팁:** 마을의 또 다른 줄은 디저트예요. 풍년제과의 초코파이가 대표적이에요. **남부시장** 쪽에는 먹거리 가게가 모여 있으니 저녁까지 머문다면 들러 보세요.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 이동을 남에게 맡기고 싶다면, 서울 출발 가이드 데이투어도 있어요. 상품마다 일정과 복귀 시간이 다르고 교통 체증으로 늦어질 수 있으니 예약 전에 상세 페이지를 확인하세요.
 

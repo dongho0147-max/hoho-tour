@@ -101,7 +101,7 @@ You do not need a fixed order, but it helps to have a plan. In Seongsu, order a 
 
 {{< figure src="images/photos/seoul-seongsu-ig-snowman-tart-01.webp" alt="Snowman-shaped cream pastries on a cafe table with candles" caption="Snowman-shaped cream pastries on a cafe table with candles. Photo: Instagram @cheonsang_seongsu (instagram.com/cheonsang_seongsu/p/DgAYLINEkcj/)" >}}
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 If you want a guided food walk to go with the cafe day, the **Gwangjang Market** food walk runs from the market to Cheonggyecheon and **Heunginjimun Gate**, and it is a good way to eat before the cafes. It includes a kimbap, bindaetteok, or tteokbokki tasting, and it pairs well with an afternoon in Ikseon-dong, which is nearby.
 
@@ -122,7 +122,7 @@ Skip the crawl if you only like one kind of cafe, because the whole point is the
 | Late afternoon | Hongdae edge | Short walk, a bakery stop if you want one |
 | Evening | Ikseon-dong | Hanok lanes, dessert cafe, lanterns after dark |
 
-{{< sticker kind="map" >}}
+{{< sticker kind="checklist" >}}
 
 Still hungry after the crawl? The [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts at Gwangjang Market with bindaetteok and mayak gimbap, and [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/) runs beef soup at dawn, baekban at noon, and barbecue at night.
 

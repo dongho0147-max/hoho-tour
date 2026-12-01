@@ -149,13 +149,15 @@ faq:
 | 3 | 첨성대 | 동절기는 21:00까지 |
 | 4 | 황리단길 카페와 간식 | 원하는 만큼 |
 
-{{< sticker kind="map" >}}
+{{< sticker kind="checklist" >}}
 
 ## 🛏️ 숙소는 보문단지에
 
 **소노캄 경주**는 보문호 옆 보문단지에 있는 리조트 호텔이에요. 야경 명소가 모인 시내와는 떨어져 있어서, 밤 일정은 이동을 따로 계획하세요.
 
 가격은 제3자 사이트 기준 약 {{< pr "15만원" >}}대~이고, 날짜별로 달라요.
+
+{{< sticker kind="pointing" >}}
 
 {{< aff href="https://www.agoda.com/ko-kr/daemyung-resort-gyeongju/hotel/gyeongju-si-kr.html" text="아고다에서 소노캄 경주 확인하기" rel="sponsored noopener" >}}
 

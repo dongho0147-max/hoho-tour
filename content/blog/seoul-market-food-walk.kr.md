@@ -130,7 +130,7 @@ stops:
 | 늦은 오전 | 종로 골목 | 산책, 찻집, 줄 서는 식당 |
 | 점심 무렵 | 익선동 | 한옥 골목에서 커피 마시며 쉬기 |
 
-{{< sticker kind="map" >}}
+{{< sticker kind="checklist" >}}
 
 시장을 나와도 배가 고프다면 [서울의 노포](/kr/blog/seoul-old-restaurants-baekban-bbq/)가 이어지고, [서울 카페 크롤](/kr/blog/seoul-cafes-seongsu-yeonnam-ikseon/)은 익선동 한옥 골목에서 하루를 마무리해요.
 

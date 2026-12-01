@@ -143,7 +143,7 @@ The bus option works, but it has one weak point: the last bus from Seongsan to J
 | 16:00 | Seopjikoji cliffs | 1 hour | Walk or short taxi |
 | 17:00 | Gwangchigi Beach | 30 minutes | Walk from Seopjikoji |
 
-{{< sticker kind="map" >}}
+{{< sticker kind="checklist" >}}
 
 ## 🍽️ Keep eating around Jeju
 

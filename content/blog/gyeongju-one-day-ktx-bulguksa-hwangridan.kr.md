@@ -56,6 +56,8 @@ stops:
 
 버스 계획을 아예 하고 싶지 않다면, 부산 출발 가이드 데이투어가 불국사, 고분군, **한옥마을**을 부산 픽업과 함께 한 번의 예약으로 묶어 돌아요. 상품마다 포함 내용과 취소 조건이 다르니 예약 전에 상세 페이지를 읽어 보세요.
 
+{{< sticker kind="pointing" >}}
+
 {{< aff href="https://www.klook.com/ko/activity/161323-gyeongju-unesco-legacy-1-day-tour-from-busan/?aid=145455" text="클룩에서 경주 유네스코 1일 투어 예약하기" rel="sponsored noopener" >}}
 
 ## 🏯 오전: 불국사
@@ -145,7 +147,7 @@ stops:
 | 16:30 | 황리단길 | 2시간 | 먹고, 쇼핑하고, 카페 |
 | 19:00 | 신경주역으로 이동, KTX 귀가 | - | 전날 막차와 버스 시간 확인 |
 
-{{< sticker kind="map" >}}
+{{< sticker kind="checklist" >}}
 
 ## 🌙 해가 진 뒤에도 계속
 

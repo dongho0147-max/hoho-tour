@@ -130,7 +130,7 @@ faq:
 | 식사 후 | 전주천 | 조용한 강변 산책 |
 | 늦은 시간 | 객리단길 | 카페나 술집 한 곳, 이후 한옥 숙소에서 휴식 |
 
-{{< sticker kind="map" >}}
+{{< sticker kind="checklist" >}}
 
 ## 🥢 남부시장 야시장은 이렇게 열려요
 
@@ -159,5 +159,7 @@ VISITKOREA에는 전주천을 따라 싸전다리부터 매곡교까지 매일 0
 ## 🍽️ 전주에서 계속 먹어보기
 
 - [서울에서 전주 당일치기: 한옥마을, 비빔밥, 객리단길](/kr/blog/jeonju-one-day-hanok-bibimbap-gaekridan/) - 이 저녁과 짝을 이루는 낮 일정이에요.
+
+{{< sticker kind="pointing" >}}
 
 {{< aff href="https://www.klook.com/en-US/destination/p50001575-jeonju-hanok-village/?aid=145455" text="클룩에서 전주 한옥마을 액티비티 보기" >}}

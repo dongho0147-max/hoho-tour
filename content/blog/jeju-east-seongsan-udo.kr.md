@@ -160,7 +160,7 @@ stops:
 
 우도에서 11월 막배는 오후 5시 전후이니 일정이 밀리지 않게 하세요.
 
-{{< sticker kind="map" >}}
+{{< sticker kind="checklist" >}}
 
 ## 🍽️ 제주를 계속 먹어보세요
 
