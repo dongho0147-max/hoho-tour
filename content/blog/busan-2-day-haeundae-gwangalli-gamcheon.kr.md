@@ -93,6 +93,8 @@ faq:
 
 {{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="항구와 도시 스카이라인을 배경으로 대나무 쟁반에 올린 둥근 흰색 디저트" caption="항구와 도시 스카이라인을 배경으로 대나무 쟁반에 올린 둥근 흰색 디저트이에요. 사진: 네이버 블로그 ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
+{{< insta url="https://www.instagram.com/p/CWaeGPeNXv_/" user="trazy_korea" >}}
+
 ## 🌉 첫째 날 저녁: 광안리 해변과 광안대교
 
 **지하철이나 짧은 택시로 광안리 해변에 가서 저녁을 보내세요.** 해변이 만을 따라 둥글게 이어지고, 해가 지면 **광안대교**가 물 위에서 불을 밝혀요. 해변을 걷다가 2층 창가 자리가 있는 카페를 골라 야경을 보며 쉬어 가세요.
@@ -132,6 +134,8 @@ faq:
 {{< figure src="images/photos/busan-naver-blue-house-01.webp" alt="A bright blue house beside a stone staircase" caption="돌계단 옆 파란 집이에요. 사진: 네이버 블로그 dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
 
 {{< figure src="images/photos/busan-naver-gamcheon-sign-01.webp" alt="A heart-shaped letter sign in front of a colorful hillside town" caption="알록달록한 언덕 마을 앞의 하트 글자 조형물이에요. 사진: 네이버 블로그 dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
+
+{{< insta url="https://www.instagram.com/p/DN8VIdigUoH/" user="Instagram" >}}
 
 ## 🍜 둘째 날 점심: 자갈치시장과 밀면
 

@@ -65,6 +65,8 @@ Admission is {{< pr "3,000 KRW" >}} for an adult, {{< pr "2,000 KRW" >}} for you
 
 {{< sticker kind="pro-tip" >}}
 
+{{< insta url="https://www.instagram.com/p/CqesWuOvomo/" user="rchrkn" >}}
+
 ## 🌉 Walk to Woljeonggyo Bridge
 
 From the pond, walk about 15 minutes to **Woljeonggyo Bridge**, a wooden bridge about 61 m long. What you see is a restoration, rebuilt over about ten years and opened to the public in 2018. It is lit after sunset until 22:00, and its reflection sits in the stream below. It is free and open 09:00 to 22:00, and the gatehouse exhibition hall opens at 10:00. Cross the stepping stones in front of it only when it is dry, and watch your step.

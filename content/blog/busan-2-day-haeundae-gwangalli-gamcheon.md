@@ -76,6 +76,8 @@ If you want the capsule, the temple, and Gamcheon done for you in one day, the g
 
 {{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="A round white dessert on a bamboo tray held up against a harbor and city skyline" caption="A round white dessert on a bamboo tray held up against a harbor and city skyline. Photo: Naver blog ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
+{{< insta url="https://www.instagram.com/p/CWaeGPeNXv_/" user="trazy_korea" >}}
+
 ## 🌉 Day 1 evening: Gwangalli Beach and the bridge
 
 Take the subway or a short taxi to **Gwangalli Beach** for the evening. The beach curves around the bay, and the **Gwangan Bridge** lights up over the water after dark. Walk the beachfront, pick a cafe with a second-floor window, and stay for the light show. The bridge puts on a light display on weekend evenings, and the beachfront is at its best then.
@@ -109,6 +111,8 @@ Wear proper shoes. The alleys are steep, the steps are uneven, and the loop up t
 {{< figure src="images/photos/busan-naver-blue-house-01.webp" alt="A bright blue house beside a stone staircase" caption="A bright blue house beside a stone staircase. Photo: Naver blog dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
 
 {{< figure src="images/photos/busan-naver-gamcheon-sign-01.webp" alt="A heart-shaped letter sign in front of a colorful hillside town" caption="A heart-shaped letter sign in front of a colorful hillside town. Photo: Naver blog dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
+
+{{< insta url="https://www.instagram.com/p/DN8VIdigUoH/" user="Instagram" >}}
 
 ## 🍜 Day 2 lunch: Jagalchi Market and milmyeon
 

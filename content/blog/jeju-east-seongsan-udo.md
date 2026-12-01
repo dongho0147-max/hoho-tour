@@ -58,6 +58,10 @@ The free part is worth your time too. A coastal path drops to Umutgae Coast, whe
 
 > **🔥 Local tip:** Bring water and a hat. There is almost no shade on the stairs, and the wind at the top is stronger than it feels at the ticket office. If the morning is foggy, climb anyway and do the coastal path first: the fog often lifts by 10:00.
 
+{{< insta url="https://www.instagram.com/p/Dam3csCkhPW/" user="traveling_with_sarah_" >}}
+
+{{< insta url="https://www.instagram.com/p/DYY27z2DCQh/" user="sofikraus_travelmoments" >}}
+
 ## ⛴️ Take the ferry to Udo Island
 
 From the peak, walk 10 minutes to Seongsan Port. Ferries to Udo leave about every 30 minutes, and the crossing takes about 15 minutes. Bring your passport: you show it when you buy the ticket and when you board. In November, boats from Seongsan run only until about 17:00, and the last boat back leaves Udo around 17:00 as well, so do not cut it close.

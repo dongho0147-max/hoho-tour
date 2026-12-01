@@ -1,0 +1,7 @@
+{{/* insta shortcode: url (post permalink), user (account handle, for credit). Official embed only; no image copied. */}}
+{{ $url := .Get "url" }}
+<figure class="shortcode-figure insta-embed">
+<blockquote class="instagram-media" data-instgrm-permalink="{{ $url }}?utm_source=ig_embed" data-instgrm-version="14" style="max-width:540px;width:100%;margin:0 auto;"><a href="{{ $url }}" target="_blank" rel="noopener nofollow">View this post on Instagram</a></blockquote>
+{{ if not (.Page.Scratch.Get "igscript") }}{{ .Page.Scratch.Set "igscript" true }}<script async src="https://www.instagram.com/embed.js"></script>{{ end }}
+<figcaption>{{ if eq site.Language.Lang "kr" }}인스타그램 게시물{{ else }}Instagram post{{ end }}{{ with .Get "user" }} by @{{ . }}{{ end }}. <a href="{{ $url }}" target="_blank" rel="noopener nofollow">{{ if eq site.Language.Lang "kr" }}원문 보기{{ else }}View original{{ end }}</a></figcaption>
+</figure>

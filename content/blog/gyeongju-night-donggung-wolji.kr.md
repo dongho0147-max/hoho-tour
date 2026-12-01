@@ -78,6 +78,8 @@ faq:
 
 {{< sticker kind="pro-tip" >}}
 
+{{< insta url="https://www.instagram.com/p/CqesWuOvomo/" user="rchrkn" >}}
+
 ## 🌉 월정교까지 걷기
 
 **동궁과 월지에서 월정교까지는 걸어서 이동할 수 있어요.** 월정교는 10년에 걸친 복원 사업 끝에 2018년에 일반에 공개된 목조 다리예요.

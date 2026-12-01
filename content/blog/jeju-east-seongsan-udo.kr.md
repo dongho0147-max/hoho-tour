@@ -66,6 +66,10 @@ stops:
 
 {{< figure src="images/photos/jeju-seongsan-view-ed-01.webp" alt="이끼 낀 바위 너머로 보이는 성산 마을과 바다" caption="이끼 낀 바위 너머로 보이는 성산 마을과 바다. 사진: Bernard Gagnon, CC0 (Wikimedia Commons), 하늘 보정" >}}
 
+{{< insta url="https://www.instagram.com/p/Dam3csCkhPW/" user="traveling_with_sarah_" >}}
+
+{{< insta url="https://www.instagram.com/p/DYY27z2DCQh/" user="sofikraus_travelmoments" >}}
+
 ## ⛴️ 우도행 배를 타세요
 
 **우도행 배는 성산항과 종달항에서 떠나고, 건너는 데 10~15분쯤 걸려요.** 성산항 배는 천진항이나 하우목동항에 닿아요. 표는 예약 없이 터미널 매표소에서 사고, 신분증을 가져가세요.
