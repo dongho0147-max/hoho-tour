@@ -48,7 +48,7 @@ faq:
 
 {{< figure src="images/photos/jeju-naver-turquoise-surf-01.webp" alt="푸른 하늘 아래 야자나무와 에메랄드빛 파도가 있는 바위 해안" caption="야자나무와 에메랄드빛 파도가 있는 바위 해안이에요. 사진: 네이버 블로그 49joon (blog.naver.com/49joon/224476906955)" >}}
 
-{{< sticker kind="lets-go" >}}
+{{< sticker kind="backpack" >}}
 
 ## 🚌 렌터카 없이 제주를 어떻게 다닐까요?
 

@@ -65,7 +65,7 @@ faq:
 
 **이 글은 공식 안내 페이지를 바탕으로 2026년 11월에 정리했어요.** 운영 시간과 요금은 바뀔 수 있으니 가기 전에 공식 안내를 한 번 더 확인하세요.
 
-{{< sticker kind="lets-go" >}}
+{{< sticker kind="backpack" >}}
 
 {{< figure src="images/photos/busan-gwangan-night-01.webp" alt="밤에 파란 조명이 켜진 광안대교와 광안리 해변" caption="밤에 파란 조명이 켜진 광안대교와 광안리 해변이에요. 사진: lumoplank, CC0" >}}
 

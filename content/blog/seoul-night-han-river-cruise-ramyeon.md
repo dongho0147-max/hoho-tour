@@ -81,7 +81,7 @@ One thing to know before you book: the Klook listing for this cruise is not avai
 
 {{< collage "images/photos/seoul-04.webp|Rental bicycles along the Han River at night|Photo: TurnOnTheNight, CC BY-SA 4.0" "images/photos/seoul-25.webp|The Han River skyline at night|Photo: valeuf, CC BY" >}}
 
-{{< sticker kind="photo-spot" >}}
+{{< sticker kind="curious" >}}
 
 ## 🍜 What is Han River ramyeon, and where do you eat it?
 
@@ -111,6 +111,8 @@ If you want a proper dinner instead of ramyeon, the restaurants around Yeouido a
 
 Skip the cruise if the forecast is heavy rain or strong wind, because the sailing can be cancelled and the river is not fun in a storm. Skip the Moonlight Cruise if you only care about the fountain and it is November, because the fountain is off until April. And skip the late Starlight Cruise if you have an early morning the next day, because the river will still be there tomorrow and your alarm will not care.
 
+{{< sticker kind="warning" >}}
+
 ## 🕐 Your evening route, hour by hour
 
 | When | Where | What to do |
@@ -120,7 +122,7 @@ Skip the cruise if the forecast is heavy rain or strong wind, because the sailin
 | After the cruise | Banpo Hangang Park | Walk the riverside, watch the bridge lights |
 | Late evening | Banpo or Ttukseom Hangang Park | Han River ramyeon from the convenience store |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="map" >}}
 
 Keep the Seoul evening going: the [Seoul cafe crawl](/blog/seoul-cafes-seongsu-yeonnam-ikseon/) runs warehouse cafes by day and hanok lanes after dark, and the [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts the next morning at **Gwangjang Market**.
 

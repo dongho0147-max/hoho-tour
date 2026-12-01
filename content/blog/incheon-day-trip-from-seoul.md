@@ -80,7 +80,7 @@ There is no single restaurant to send you to, and that is deliberate. The famous
 
 > **🔥 Local tip:** Eat before 11:00 or after the lunch rush: the famous jajangmyeon shops queue from late morning on weekends. Before lunch, stop at the Jjajangmyeon Museum in the old Gonghwachun building: {{< pr "1,000 KRW" >}}, Tuesday to Sunday 09:00 to 18:00, last entry 17:30.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="must-visit" >}}
 
 After lunch, walk it off. The main street is short, and the pleasure is in the edges: the small shops selling Chinese snacks and tea, the stairways that lead up to viewpoints over the rooftops, and the quiet lanes behind the restaurants where the neighborhood stops performing and goes back to being a neighborhood. Give Chinatown an hour, maybe two if you are a slow wanderer. It is compact, and that is part of its charm.
 
@@ -137,7 +137,7 @@ That winter emptiness is the real reason to do this trip in the cold months. Seo
 | 15:00-17:00 | Wolmido | Sea Train or promenade walk |
 | 17:00 onward | Line 1 back to Seoul | Dinner back in the city |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="map" >}}
 
 ## 🍜 Keep eating back in Seoul
 

@@ -130,7 +130,7 @@ The tomb park is free, but Cheonmachong, the only tomb you can step inside, cost
 | 19:45 | Cheomseongdae under lights | 15 to 20 minutes |
 | 20:15 | Hwangridan-gil cafes and snacks | As long as you like |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="map" >}}
 
 ## 🚄 Getting back: plan around the last train
 

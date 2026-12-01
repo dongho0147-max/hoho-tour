@@ -93,7 +93,7 @@ faq:
 
 Three days is the sweet spot for a first trip to Seoul. One day is a blur. Five days lets you add Busan or Jeju. Three days covers the palace and the old streets, with time left over for the food alleys and the river, and you still get an evening to yourself. That is the promise of this guide, and the plan below is built to keep it.
 
-{{< sticker kind="lets-go" >}}
+{{< sticker kind="backpack" >}}
 
 How was this guide checked? Prices and hours come from recent listings and official pages, checked November 2026. We are a Seoul local blog, and we label anything we have not verified the same way. Treat the big numbers as a shape, not a promise, and check the expensive ones before you go.
 
@@ -235,7 +235,7 @@ Back down from the tower, you are a short walk from Myeongdong's food street. Fo
 The old-school version of that dinner, beef soup at dawn and barbecue at night, is mapped out in [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/).
 
 {{< sticker kind="yum" >}}
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="celebrate" >}}
 
 ## 🗺️ Your 3 days at a glance
 

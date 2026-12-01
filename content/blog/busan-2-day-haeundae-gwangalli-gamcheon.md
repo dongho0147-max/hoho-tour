@@ -50,7 +50,7 @@ Two days is enough for Busan if you split it by coast, not by checklist. Day 1 i
 
 This guide was put together from recent listings, reviews, and official pages, checked November 2026. Prices and hours change, so treat the numbers below as ranges.
 
-{{< sticker kind="lets-go" >}}
+{{< sticker kind="backpack" >}}
 
 {{< figure src="images/photos/busan-gwangan-night-01.webp" alt="The Gwangan Bridge lit blue at night over Gwangalli Beach" caption="The Gwangan Bridge lit blue at night over Gwangalli Beach. Photo: lumoplank, CC0" >}}
 
@@ -164,7 +164,7 @@ If you want the temple and the coast covered without planning the buses, the ful
 | Day 1 | Haeundae Beach, Dongbaekseom walk | Sky Capsule or Beach Train | Gwangalli Beach, bridge lights |
 | Day 2 | Gamcheon Culture Village | Jagalchi Market, milmyeon | BIFF Square street food |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="celebrate" >}}
 
 ## 🍜 Keep eating in Busan
 

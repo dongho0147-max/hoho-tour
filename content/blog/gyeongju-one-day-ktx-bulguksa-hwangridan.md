@@ -38,7 +38,7 @@ Gyeongju is the best one-day history trip in Korea, and the [KTX](https://www.kl
 
 This guide was put together from recent listings, reviews, and official pages, checked November 2026. Train times and bus numbers change, so check them the day before you travel.
 
-{{< sticker kind="lets-go" >}}
+{{< sticker kind="backpack" >}}
 
 {{< figure src="images/photos/gyeongju-02.webp" alt="The grass tombs of Daereungwon Tomb Complex" caption="The grass tombs of Daereungwon Tomb Complex. Photo: Bernard Gagnon, CC0" >}}
 
@@ -70,7 +70,7 @@ Go to Bulguksa first, while the light is good and the tour buses are still arriv
 
 > **🔥 Local tip:** Be there when it opens at 09:00. From November to January the last entry is 17:00, for both Bulguksa and Seokguram. School groups start arriving mid-morning, and the first hour after opening has the best light and the thinnest crowds. For the way back, city buses 10 and 11 loop between downtown and Bulguksa from the Hwangridan-gil parking lot, about 28 runs a day each, so gaps can pass 30 minutes: check the next departure before you leave the temple.
 
-{{< sticker kind="photo-spot" >}}
+{{< sticker kind="must-visit" >}}
 
 ## 🪦 Afternoon: tombs and the observatory
 
@@ -126,7 +126,7 @@ The solo route is easy and cheap if you are coming from Seoul, because the KTX p
 | 16:30 | Hwangridan-gil | 2 hours | Eat, shop, cafe |
 | 19:00 | Bus to Gyeongju Station, KTX home | - | Last trains run late |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="map" >}}
 
 ## 🌙 Keep going after dark
 

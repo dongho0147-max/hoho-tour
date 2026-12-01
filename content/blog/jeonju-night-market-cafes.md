@@ -73,7 +73,7 @@ The food is the point. Stalls sell grilled skewers, fried snacks, rice cakes, an
 
 > **🔥 Local tip:** Go to the night market hungry and bring cash in small bills. Many stalls are cash-only, the card readers are slow, and the queue behind you will not wait while you fumble with an app. The stalls are fully stocked and the lines shortest before 19:00, and the market starts to thin out after 21:00, so eat in the first hour. Many stalls close after 23:00 when they sell out, so go early for anything you want.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="curious" >}}
 
 ## 🍶 What to order after the market
 
@@ -105,6 +105,8 @@ If you are staying overnight, a hanok guesthouse in the village is the move. Boo
 
 Skip the night market if you are in Jeonju on a weekday, because the big night market is a Friday and Saturday thing, and a Tuesday evening in the village is quiet. That is not a bad thing, but it is a different evening: cafes, a walk, and an early night. Skip the makgeolli crawl if you have an early KTX the next morning, because Jeonju makgeolli is stronger than it tastes and the side dishes keep you eating longer than you planned. And skip the late-night bar round if you want the morning light in the village, because you cannot have both.
 
+{{< sticker kind="warning" >}}
+
 ## 🗓️ Your evening route, hour by hour
 
 | When | Where | What to do |
@@ -115,7 +117,7 @@ Skip the night market if you are in Jeonju on a weekday, because the big night m
 | After dinner | Jeonju River path | Quiet riverside walk to reset the evening |
 | Late | Gaekridan-gil | One cafe or bar, then bed in a hanok guesthouse |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="map" >}}
 
 ## 🥢 Nambu Night Market: how it is laid out
 

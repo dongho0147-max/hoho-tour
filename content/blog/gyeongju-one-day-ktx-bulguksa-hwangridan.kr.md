@@ -38,7 +38,7 @@ stops:
 
 **이 글은 공식 안내 페이지를 바탕으로 2026년 11월에 정리했어요.** 열차 시간과 버스 노선은 바뀔 수 있으니 출발 전날 확인하세요.
 
-{{< sticker kind="lets-go" >}}
+{{< sticker kind="backpack" >}}
 
 {{< figure src="images/photos/gyeongju-02.webp" alt="대릉원 고분군의 잔디 덮인 무덤들" caption="대릉원 고분군의 잔디 덮인 무덤들이에요. 사진: Bernard Gagnon, CC0" >}}
 

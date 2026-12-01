@@ -48,7 +48,7 @@ This guide was put together from recent listings, reviews, and official transpor
 
 {{< figure src="images/photos/jeju-naver-turquoise-surf-01.webp" alt="A rocky headland with turquoise surf and palm trees under a blue sky" caption="A rocky coast with turquoise surf and palm trees. Photo: Naver blog 49joon (blog.naver.com/49joon/224476906955)" >}}
 
-{{< sticker kind="lets-go" >}}
+{{< sticker kind="backpack" >}}
 
 ## 🚌 How do you get around Jeju without a car?
 
@@ -148,7 +148,7 @@ Hallasan is free to enter, Seongsan costs {{< pr "5,000 KRW" >}} for an adult, a
 | Day 2 | Express bus 101 to Hamdeok | Seongeup Village, Seongsan climb | Bus back to Jeju City | Leave Seongsan by early evening |
 | Day 3 | Hallasan Eorimok or Olle walk | Cafe stop, slow afternoon | Pack, one last market snack | City buses run late |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="celebrate" >}}
 
 ## 🍽️ Keep eating around Jeju
 

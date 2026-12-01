@@ -775,7 +775,7 @@ Brightened by the photo PM (mild auto-enhance): danyang-garlic-03, skywalk-aeria
 | seoul-blog-bukchon-alley-01.webp | Naver blog post image (public, no license stated; author unconfirmed; used per Dongho on 2026-12-01, kept-only, removable) | | Naver blog image | none stated | http://blogfiles.naver.net/MjAyMzAzMDRfMjA4/MDAxNjc3OTM4NTk2MjA0.CWGUQXvaUuo7hIEvzZjgpfjny54Ik0yGTHgBXrc3LgQg.IObRiDstI7Ei63vwX9xalhJlXN--c28p9NsQFFRZH7kg.JPEG.free1206/LSR_6051.jpg ; 네이버 블로그 이미지 (작성자 미확인), 게시물 제목: 서울명소 북촌 한옥마을 |
 | seoul-blog-gwangjang-jeon-01.webp | Naver blog post image (public, no license stated; author unconfirmed; used per Dongho on 2026-12-01, kept-only, removable) | | Naver blog image | none stated | http://blogfiles.naver.net/MjAyMzA3MjlfMTMx/MDAxNjkwNjE5MjY0MzY4.5ozfX35tf8ilSnOtMjh7YrmedBnDJLZnbVCCLisLYzAg.uRVPRl6YLTq-PmMa9wLw0pxiluXLYOixBDrOodTN3Ssg.JPEG.smi0708/20230714%A3%DF160806.jpg ; 네이버 블로그 이미지 (작성자 미확인), 게시물 제목: [서울 광장시장 먹거리탐방]순희네 빈대떡, 꽈배기, 떡볶이, 김밥, 생과일주스 먹부림 후기 |
 
-## Semo stickers (replaced 2026-12-01, new tuxedo-cat set, preview only until user approves)
+## Semo stickers (replaced 2026-12-01, new tuxedo-cat set, user-approved 2026-12-01)
 
 Semo stickers: AI-generated (ChatGPT image generation) from the user's new Semo tuxedo-cat character sheet sent 2026-12-01. Transparent PNG + WebP, longest side 420 px. Source files: Drive HOHO_LABS/호호투어/00_스티커_신규/semo-<kind>.png.
 
@@ -793,3 +793,7 @@ Semo stickers: AI-generated (ChatGPT image generation) from the user's new Semo 
 - jeju-seongsan-ig-aerial-02.webp: Instagram @sofikraus_travelmoments, instagram.com/p/DYY27z2DCQh/ (digitally edited)
 - busan-gamcheon-ig-night-01.webp: Instagram post, account unconfirmed, instagram.com/p/DN8VIdigUoH/ (digitally edited)
 - gyeongju-wolji-ig-night-01.webp: Instagram @rchrkn, instagram.com/p/CqesWuOvomo/ (digitally edited)
+
+## Semo tuxedo-cat stickers, extra kinds (2026-12-01)
+AI-generated from the user's Semo tuxedo-cat character sheet (same set as semo-lets-go etc.). Still images, transparent background, trimmed, 420px long side, WebP + PNG.
+stickers/semo-curious, semo-warning, semo-backpack, semo-map, semo-thinking, semo-celebrate (.webp / .png).

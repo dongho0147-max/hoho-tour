@@ -85,7 +85,7 @@ Two things to know before you go. First, the tea fields are a working farm, so s
 
 [Aewol](https://www.klook.com/en-US/activity/198295-mt-halla-aewol-cafe-street-full-day-unesco-tour/?aid=145455) has more cafes than any other stretch of coast on Jeju, and they split into two kinds. Here is how to pick.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="thinking" >}}
 
 | Cafe type | What it is like | Best for |
 |---|---|---|

@@ -159,7 +159,7 @@ For a mid-range stay near the beach, check the hotels around Gyeongpo before you
 | Next 11:00 | Ojukheon House | 1 hour |
 | Next 13:00 | KTX back to Seoul | 2 hours |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="map" >}}
 
 ## 🍽️ Keep eating around Gangneung
 
