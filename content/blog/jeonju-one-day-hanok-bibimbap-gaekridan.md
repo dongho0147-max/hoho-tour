@@ -115,6 +115,8 @@ Bibimbap is the dish Jeonju is known for, and the city was named a UNESCO City o
 
 {{< figure src="images/photos/seoul-35.webp" alt="Bibimbap in a bowl with carrot, mushroom, egg, meat and gochujang" caption="Bibimbap in a bowl with carrot, mushroom, egg, meat and gochujang. Photo: Chloe Lim, CC BY 2.0" >}}
 
+{{< figure src="images/photos/jeonju-naver-bibimbap-01.webp" alt="Jeonju bibimbap in a brass bowl with raw beef and colorful toppings" caption="Jeonju bibimbap in a brass bowl with raw beef and colorful toppings. Photo: Naver blog sasunnyg1 (blog.naver.com/sasunnyg1/223078702263)" >}}
+
 > **🔥 Local tip:** The big-name bibimbap houses queue 30 to 40 minutes on weekend lunches, and the village default is to wait. Two names come up in nearly every recent roundup, checked November 2026: Hangukjip (1952, third generation, bibimbap {{< pr "15,000 KRW" >}}, yukhoe bibimbap {{< pr "17,000 KRW" >}}, 09:50 to 20:50, one hour of free parking with a meal) and Pungnamjeong (yukhoe bibimbap {{< pr "13,000 KRW" >}}, tteokgalbi {{< pr "5,000 KRW" >}}, break time 15:00 to 16:00). The honest shortcut: go at 11:00 sharp or after 14:00, and order the bibimbap plus tteokgalbi combo. If the line is still an hour, the bowl two streets over is nearly as good and you eat it an hour earlier.
 
 After bibimbap, try the street food. The village lanes sell choco pies, rice cakes, and hotteok from small stalls, and most snacks run {{< pr "2,000-5,000 KRW" >}} each. Buy one thing, walk, then buy the next. That is the whole method, and it works better than sitting down for a second full meal.

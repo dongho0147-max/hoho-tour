@@ -92,6 +92,8 @@ A large milmyeon is {{< hl "9,000 KRW" >}}. The bibim version with spicy sauce i
 
 {{< figure src="images/photos/seoul-38.webp" alt="Busan milmyeon in a metal bowl, wheat noodles in clear broth with egg, red paste and cucumber" caption="Busan milmyeon in a metal bowl, wheat noodles in clear broth with egg, red paste and cucumber. Photo: Mobius6, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/busan-naver-milmyeon-bowl-01.webp" alt="A bowl of milmyeon cold noodles with egg, cucumber and a red sauce topping" caption="A bowl of milmyeon cold noodles with egg, cucumber and a red sauce topping. Photo: Naver blog imonlymine (blog.naver.com/imonlymine/224316971362)" >}}
+
 ## 🏛️ Where did milmyeon begin? Naeho Naengmyeon
 
 Naeho Naengmyeon is the bowl with the story. The shop sits in a narrow alley of **Uam Market** in Uam-dong, Nam-gu, at 17 Uambeonyeong-ro 26beon-gil. It opened in 1952, run by a family from Hungnam who had made naengmyeon there since 1919, and it is widely called the birthplace of milmyeon. The Korea Tourism Organization lists its hours as 10:30 to 19:00, last order 18:30, with no closing day.

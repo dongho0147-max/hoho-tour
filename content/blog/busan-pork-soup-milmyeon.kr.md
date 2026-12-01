@@ -103,6 +103,8 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 
 {{< figure src="images/photos/seoul-38.webp" alt="스테인리스 그릇에 담긴 부산 밀면, 맑은 육수에 달걀, 빨간 양념, 오이를 올린 밀가루 면" caption="스테인리스 그릇에 담긴 부산 밀면, 맑은 육수에 달걀, 빨간 양념, 오이를 올린 밀가루 면이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/busan-naver-milmyeon-bowl-01.webp" alt="달걀과 오이, 양념을 올린 밀면 한 그릇" caption="달걀과 오이, 양념을 올린 밀면 한 그릇. 사진: Naver blog imonlymine (blog.naver.com/imonlymine/224316971362)" >}}
+
 ## 🏛️ 밀면은 어디서 시작됐을까요? 내호냉면
 
 **내호냉면은 이야기가 있는 그릇이에요.** 가게는 남구 우암동 **우암시장**의 좁은 골목, 우암번영로26번길 17에 있어요. 부산시 자료에 따르면 내호냉면은 부산을 대표하는 향토음식인 밀면의 원조로 꼽혀요.

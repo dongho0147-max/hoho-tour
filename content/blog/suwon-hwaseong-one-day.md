@@ -94,6 +94,8 @@ Free guided tours with a cultural heritage guide leave from the guide offices at
 
 {{< figure src="images/photos/suwon-ig-snow-pavilion-01.webp" alt="Snow-covered roofs and pavilion at Hwaseong Fortress" caption="Snow-covered roofs and a pavilion at Hwaseong Fortress. Photo: Instagram @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/Df_28JLE7t7)" >}}
 
+{{< figure src="images/photos/suwon-naver-wall-walk-view-01.webp" alt="The Hwaseong Fortress wall running over green hills above the city" caption="The Hwaseong Fortress wall running over green hills above the city. Photo: Naver blog itski486 (blog.naver.com/itski486/224034112483)" >}}
+
 ## 🏯 What is inside Hwaseong Haenggung?
 
 Hwaseong Haenggung is the temporary palace inside the fortress, built for King Jeongjo when he visited his father's tomb. It opens 09:00 to 18:00 year-round, with last entry at 17:00. {{< mk "Entry is free" >}} in hanbok, for ages 65 and over with ID, and for children 6 and under, and for everyone on the last Wednesday of the month during daytime hours.
@@ -107,6 +109,8 @@ One thing to know about timing: the palace night opening ran on Friday, Saturday
 {{< figure src="images/photos/suwon-haenggung-gate-01.webp" alt="The stone gate of Hwaseong Haenggung palace in Suwon" caption="The stone gate of Hwaseong Haenggung palace in Suwon. Photo: G41rn8, CC BY-SA 4.0" >}}
 
 {{< figure src="images/photos/suwon-ig-autumn-roofs-01.webp" alt="Autumn hill and tiled roofs at Hwaseong Fortress, Suwon" caption="Autumn hill and tiled roofs at Hwaseong Fortress. Photo: Instagram @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/DfovS2hGbyX)" >}}
+
+{{< figure src="images/photos/suwon-naver-pavilion-night-01.webp" alt="Banghwasuryujeong pavilion lit at night and reflected in the pond" caption="Banghwasuryujeong pavilion lit at night and reflected in the pond. Photo: Naver blog ideabox7 (blog.naver.com/ideabox7/222071935485)" >}}
 
 ## 🚋 Should you ride the trolley?
 

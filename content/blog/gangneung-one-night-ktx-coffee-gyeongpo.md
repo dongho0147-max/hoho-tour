@@ -64,6 +64,8 @@ Start at Anmok Beach Coffee Street, the row of cafes along Anmok Beach. Gangneun
 
 {{< figure src="images/photos/gangneung-anmok-letterbox-ed-01.webp" alt="A red letterbox with eyes on the sand at Anmok Beach" caption="A red letterbox with eyes on the sand at Anmok Beach. Photo: Sergiy Galyonkin, CC BY-SA 4.0 (Wikimedia Commons), digitally enhanced" >}}
 
+{{< figure src="images/photos/gangneung-naver-anmok-cafe-view-01.webp" alt="A bright cafe with floor-to-ceiling windows facing pine trees and the sea" caption="A bright cafe with floor-to-ceiling windows facing pine trees and the sea. Photo: Naver blog sn98143 (blog.naver.com/sn98143/224454924063)" >}}
+
 > **🔥 Local tip:** The window seats on the sea side fill fast on weekends, so go to your first cafe straight off the train instead of browsing the whole street first. The cafes open early, and the morning light on the water is the quietest hour on the street.
 
 Do not try to do five cafes in one afternoon. Pick two at most: one for the coffee, one for the view. The street is short, and the point is the slow afternoon, not the count. Walk the beach between them. Anmok Beach is a wide sand beach, and the walk from one end of the coffee street to the other takes about 20 minutes.

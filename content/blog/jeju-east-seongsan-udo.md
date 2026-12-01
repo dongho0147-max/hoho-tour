@@ -72,6 +72,8 @@ Udo is about 6 square km, home to around 1,800 people, and shaped like a cow lyi
 
 {{< figure src="images/photos/jeju-east-02.webp" alt="Udo Island off the east coast of Jeju" caption="Udo Island off the east coast of Jeju. Photo: 제주영상문화산업진흥원, KOGL Type 1" >}}
 
+{{< figure src="images/photos/jeju-naver-udo-ebike-01.webp" alt="A rider on a pink electric scooter on the seaside road of Udo" caption="A rider on a pink electric scooter on the seaside road of Udo. Photo: Naver blog goddns1220 (blog.naver.com/goddns1220/222391291095)" >}}
+
 The loop road is about 17 km around the coast, and it takes about two hours by e-bike at an easy pace, or closer to three or four hours if you stop at every beach and cafe, which is the point. Start at Cheonjin Port, where the ferry lands, and work your way around. **Hagosudong Beach** has white coral sand, **Geommeolle Beach** has dark sand, and Udobong Peak has the lighthouse and the view back to Seongsan.
 
 > **🔥 Local tip:** Take the first bus you can from Jeju City and aim to be at Seongsan Port by 08:30 on weekends and holidays. The ferry lines and the e-bike shops at Udo fill up fast after 10:00, so arriving early gets you a bike with a full battery and a calm first hour on the island.

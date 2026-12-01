@@ -124,6 +124,8 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 
 {{< figure src="images/photos/daegu-naver-twin-spire-church-01.webp" alt="푸른 하늘 아래 쌍둥이 첨탑과 둥근 창이 있는 붉은 벽돌 성당" caption="푸른 하늘 아래 쌍둥이 첨탑과 둥근 창이 있는 붉은 벽돌 성당이에요. 사진: 네이버 블로그 yun_211 (blog.naver.com/yun_211/223925424380)" >}}
 
+{{< figure src="images/photos/daegu-naver-seomun-street-food-01.webp" alt="서문시장 철판 위에서 토치로 굽는 길거리 음식" caption="서문시장 철판 위에서 토치로 굽는 길거리 음식. 사진: Naver blog pama13 (blog.naver.com/pama13/221633705216)" >}}
+
 ## 🎸 오후 늦게: 김광석길
 
 **서문시장에서 자동차로 10분쯤(약 3.7km) 가면 김광석다시그리기길이에요.** **방천시장** 뒷골목 담벼락에 350m 이어진 벽화 골목이고, 이곳에서 자란 가수 김광석을 기리는 길이에요.

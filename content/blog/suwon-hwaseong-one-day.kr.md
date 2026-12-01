@@ -94,6 +94,8 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 {{< figure src="images/photos/suwon-ig-snow-pavilion-01.webp" alt="Snow-covered roofs and pavilion at Hwaseong Fortress" caption="눈 덮인 화성의 지붕과 정자이에요. 사진: 인스타그램 @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/Df_28JLE7t7)" >}}
 
+{{< figure src="images/photos/suwon-naver-wall-walk-view-01.webp" alt="도시 위 푸른 언덕을 따라 이어지는 화성 성곽" caption="도시 위 푸른 언덕을 따라 이어지는 화성 성곽. 사진: Naver blog itski486 (blog.naver.com/itski486/224034112483)" >}}
+
 ## 🏯 화성행궁 안에는 무엇이 있나요?
 
 **화성행궁은 정조 임금이 아버지의 능을 찾을 때 머물도록 지은 성곽 안의 임시 궁궐이에요.** **09:00~18:00**에 열고 연중무휴예요. 입장 마감은 관람시간 1시간 전이에요.
@@ -111,6 +113,8 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 {{< figure src="images/photos/suwon-haenggung-gate-01.webp" alt="수원 화성행궁의 석문, 한옥 지붕 아래 열린 문" caption="수원 화성행궁의 석문, 한옥 지붕 아래 열린 문이에요. 사진: G41rn8, CC BY-SA 4.0" >}}
 
 {{< figure src="images/photos/suwon-ig-autumn-roofs-01.webp" alt="Autumn hill and tiled roofs at Hwaseong Fortress, Suwon" caption="수원 화성의 가을 산과 기와지붕이에요. 사진: 인스타그램 @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/DfovS2hGbyX)" >}}
+
+{{< figure src="images/photos/suwon-naver-pavilion-night-01.webp" alt="밤에 불을 밝히고 연못에 비친 방화수류정" caption="밤에 불을 밝히고 연못에 비친 방화수류정. 사진: Naver blog ideabox7 (blog.naver.com/ideabox7/222071935485)" >}}
 
 ## 🚋 화성어차를 탈까요?
 

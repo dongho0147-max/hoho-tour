@@ -114,6 +114,8 @@ The day starts two minutes from the KTX gates. The 1913 **Songjeong Station Mark
 
 {{< figure src="images/photos/gwangju-02.webp" alt="Gwangju-Songjeong Station building" caption="Gwangju-Songjeong Station building. Photo: Saigen Jiro, CC0" >}}
 
+{{< figure src="images/photos/gwangju-naver-songjeong-market-night-01.webp" alt="The lit alley and clock tower of 1913 Songjeong Station Market at night" caption="The lit alley and clock tower of 1913 Songjeong Station Market at night. Photo: Naver blog jbcafe (blog.naver.com/jbcafe/223672451392)" >}}
+
 Walk on into the alley behind the market and you are on Songjeong Tteokgalbi Street: roughly ten tteokgalbi restaurants in a single 350-meter alley, all grilling the same dish, all with their own queue. The original branch, the one this guide recommends, is the first shop on the left as you enter from the market, and a set runs about {{< pr "15,000 KRW" >}} per person (unconfirmed). Eat it with the rice and the kimchi that come with it, and do not order the second helping until you have finished the first.
 
 ## 🚇 Into town on Line 1

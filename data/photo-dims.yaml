@@ -1491,3 +1491,54 @@ seoul-forest-ed-01:
 seoul-lotte-sunset-ed-01:
   width: 1586
   height: 992
+busan-naver-milmyeon-bowl-01:
+  width: 900
+  height: 1200
+busan-naver-sky-capsule-01:
+  width: 900
+  height: 900
+busan-naver-jagalchi-fish-01:
+  width: 1600
+  height: 1067
+jeju-naver-udo-ebike-01:
+  width: 900
+  height: 674
+gyeongju-naver-hwangnam-bread-01:
+  width: 1600
+  height: 1600
+daegu-naver-seomun-street-food-01:
+  width: 960
+  height: 960
+gwangju-naver-songjeong-market-night-01:
+  width: 900
+  height: 675
+jeonju-naver-bibimbap-01:
+  width: 1350
+  height: 1800
+danyang-naver-dodam-garden-01:
+  width: 1200
+  height: 900
+danyang-naver-jando-day-01:
+  width: 1220
+  height: 816
+danyang-naver-mancheonha-skywalk-01:
+  width: 900
+  height: 991
+sokcho-naver-seorak-cablecar-01:
+  width: 1448
+  height: 1086
+gangneung-naver-anmok-cafe-view-01:
+  width: 1024
+  height: 1024
+suwon-naver-wall-walk-view-01:
+  width: 900
+  height: 1200
+suwon-naver-pavilion-night-01:
+  width: 1600
+  height: 1068
+incheon-naver-chinatown-stairs-01:
+  width: 1200
+  height: 900
+incheon-naver-wolmi-walk-01:
+  width: 900
+  height: 1200

@@ -93,6 +93,8 @@ faq:
 
 {{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="항구와 도시 스카이라인을 배경으로 대나무 쟁반에 올린 둥근 흰색 디저트" caption="항구와 도시 스카이라인을 배경으로 대나무 쟁반에 올린 둥근 흰색 디저트이에요. 사진: 네이버 블로그 ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
+{{< figure src="images/photos/busan-naver-sky-capsule-01.webp" alt="해운대 바다 옆 레일 위의 노란 스카이캡슐" caption="해운대 바다 옆 레일 위의 노란 스카이캡슐. 사진: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" >}}
+
 {{< insta url="https://www.instagram.com/p/CWaeGPeNXv_/" user="trazy_korea" >}}
 
 ## 🌉 첫째 날 저녁: 광안리 해변과 광안대교
@@ -150,6 +152,8 @@ faq:
 좀 더 가볍게 먹고 싶다면 밀면을 드셔 보세요. 맑은 육수에 밀가루 면을 말아 내는 부산식 국수로, 부산식 냉면이라 할 만해요. 부산역 앞 초량밀면 같은 밀면집에서 달걀, 오이, 빨간 양념을 얹어 드세요.
 
 {{< figure src="images/photos/busan-06.webp" alt="스테인리스 그릇에 담긴 부산 밀면" caption="스테인리스 그릇에 담긴 부산 밀면이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/busan-naver-jagalchi-fish-01.webp" alt="자갈치시장 쟁반 위의 신선한 조개와 생선" caption="자갈치시장 쟁반 위의 신선한 조개와 생선. 사진: Naver blog uinawe (blog.naver.com/uinawe/221467903771)" >}}
 
 {{< sticker kind="yum" >}}
 

@@ -112,6 +112,8 @@ stops:
 
 {{< figure src="images/photos/gyeongju-03.webp" alt="황리단길의 길거리 간식 십원빵" caption="황리단길의 길거리 간식 십원빵이에요. 사진: Seefooddiet, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/gyeongju-naver-hwangnam-bread-01.webp" alt="팥소를 채운 황남빵, 하나는 반으로 갈랐어요" caption="팥소를 채운 황남빵, 하나는 반으로 갈랐어요. 사진: Naver blog baemju (blog.naver.com/baemju/222533749146)" >}}
+
 > **🔥 현지 팁:** 황남빵은 거리의 원조 가게에서 따뜻할 때 사세요. 얇은 피의 팥빵은 당일에 가장 맛있어요. 그다음 **교촌한옥마을**까지 걸어가 보세요. **교촌마을**은 정해진 관람 시간이 없고, 마을 안 체험장은 대부분 09:00~18:00에 운영해요. 가까운 월정교는 09:00~22:00에 무료로 열고, 해가 진 뒤에는 조명이 켜져요.
 
 {{< sticker kind="yum" >}}

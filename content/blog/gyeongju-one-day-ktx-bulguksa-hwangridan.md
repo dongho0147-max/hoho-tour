@@ -90,6 +90,8 @@ End the day on Hwangridan-gil, the cafe and snack street that runs past the tomb
 
 {{< figure src="images/photos/gyeongju-03.webp" alt="10-won bread, a street snack on Hwangridan-gil" caption="10-won bread, a street snack on Hwangridan-gil. Photo: Seefooddiet, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/gyeongju-naver-hwangnam-bread-01.webp" alt="Hwangnam bread with red bean filling, one cut open" caption="Hwangnam bread with red bean filling, one cut open. Photo: Naver blog baemju (blog.naver.com/baemju/222533749146)" >}}
+
 > **🔥 Local tip:** Buy Hwangnam-ppang warm from the original shops on the street: a bag of 10 runs about {{< pr "6,000 KRW" >}}, and the thin-skinned red-bean cakes are best the same day. Then walk on to **Gyochon Traditional Village**: the hanok lanes have no gate and no fixed hours, and **Woljeonggyo Bridge** at its edge stays open and lit until 22:00.
 
 {{< sticker kind="yum" >}}

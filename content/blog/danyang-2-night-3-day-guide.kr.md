@@ -143,6 +143,8 @@ faq:
 
 {{< figure src="images/photos/danyang-seokmun-02.jpg" alt="바위 아치 너머로 푸른 남한강과 들판이 보이는 석문" caption="석문 아치 너머로 보이는 남한강과 들판이에요. 사진: Douglas Perkins, CC BY 4.0" >}}
 
+{{< figure src="images/photos/danyang-naver-dodam-garden-01.webp" alt="단양 강가 뒤로 푸른 산이 있는 노란 꽃밭" caption="단양 강가 뒤로 푸른 산이 있는 노란 꽃밭. 사진: Naver blog newoasis21 (blog.naver.com/newoasis21/224297083983)" >}}
+
 {{< collage "images/photos/danyang-dodam-06.jpg|황금빛 햇살을 받은 도담삼봉과 물그림자|사진: 한국관광공사" "images/photos/danyang-seokmun-04.jpg|강과 나무 전망대를 감싼 석문 바위 아치|사진: 한국관광공사" >}}
 
 
@@ -177,6 +179,8 @@ faq:
 
 {{< figure src="images/photos/danyang-naver-mum-rocks-01.webp" alt="호수의 바위들 앞에 줄지어 핀 노란 국화밭" caption="호수의 바위들 앞에 줄지어 핀 노란 국화밭이에요. 사진: 네이버 블로그 cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
 
+{{< figure src="images/photos/danyang-naver-jando-day-01.webp" alt="잔잔한 강 위 바위 절벽을 따라 놓인 단양강 잔도" caption="잔잔한 강 위 바위 절벽을 따라 놓인 단양강 잔도. 사진: Naver blog smc0863 (blog.naver.com/smc0863/224295758547)" >}}
+
 ## ⛰️ 2일 차: 동굴, 스카이워크, 빛터널을 순서대로 다 볼 수 있을까요?
 
 **순서가 전부예요.** 동굴 → 스카이워크 → 빛터널로 가면 빛터널이 열 시간에 맞고, 스카이워크 발권 마감도 지나지 않아요.
@@ -200,6 +204,8 @@ faq:
 {{< figure src="images/photos/danyang-skywalk-s4.jpg" alt="강과 시내 위 능선에 선 만천하스카이워크 전망탑" caption="강과 시내 위 능선에 선 만천하스카이워크 전망탑이에요. 사진: 한국관광공사" >}}
 
 {{< figure src="images/photos/danyang-naver-cliff-deck-01.webp" alt="숲이 우거진 절벽 위에서 잔잔한 초록 호수를 내려다보는 나무 전망 데크" caption="숲이 우거진 절벽 위에서 잔잔한 초록 호수를 내려다보는 나무 전망 데크이에요. 사진: 네이버 블로그 cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
+
+{{< figure src="images/photos/danyang-naver-mancheonha-skywalk-01.webp" alt="짙푸른 하늘 아래 나선형 철골 만천하 스카이워크" caption="짙푸른 하늘 아래 나선형 철골 만천하 스카이워크. 사진: Naver blog coral2016 (blog.naver.com/coral2016/224386671234)" >}}
 
 {{< collage "images/photos/danyang-skywalk-s1.jpg|파란 하늘 아래에서 올려다본 만천하스카이워크 전망탑|사진: 한국관광공사" "images/photos/danyang-skywalk-s5.jpg|강 위로 뻗은 유리 전망대와 시내|사진: 한국관광공사" "images/photos/danyang-skywalk-02.jpg|초록 산 사이 만천하스카이워크 전망탑 항공 사진|사진: Telltrip" >}}
 

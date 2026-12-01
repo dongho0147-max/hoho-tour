@@ -90,6 +90,8 @@ stops:
 
 {{< figure src="images/photos/incheon-ig-lit-street-01.webp" alt="해 질 녘 따뜻한 전구가 걸린 거리" caption="해 질 녘 따뜻한 전구가 걸린 거리이에요. 사진: 인스타그램 @lpics_31 (instagram.com/lpics_31/p/CmJQ3umPGMA/)" >}}
 
+{{< figure src="images/photos/incheon-naver-chinatown-stairs-01.webp" alt="인천 차이나타운의 알록달록한 무늬 계단" caption="인천 차이나타운의 알록달록한 무늬 계단. 사진: Naver blog bakilhong66 (blog.naver.com/bakilhong66/224427831967)" >}}
+
 ## 🌊 항구 위 공원의 전망은 어떨까요?
 
 **차이나타운에서 옛 항구 위 언덕에 있는 자유공원으로 걸어 올라가세요.** 오르막이지만 그만큼 인천 최고의 전망을 보여 줘요. 아래로 항구와 크레인, 바다가 보여요.
@@ -125,6 +127,8 @@ stops:
 {{< figure src="images/photos/incheon-ig-wolmido-wheel-leaves-01.webp" alt="초록 잎 사이로 보이는 대관람차" caption="초록 잎 사이로 보이는 대관람차이에요. 사진: 인스타그램 @arap_show (instagram.com/arap_show/p/DKtmWaFv-lh/)" >}}
 
 {{< figure src="images/photos/incheon-naver-ferris-below-01.webp" alt="파란 하늘과 구름 아래 올려다본 붉은 대관람차와 놀이기구" caption="파란 하늘과 구름 아래 올려다본 붉은 대관람차와 놀이기구이에요. 사진: 네이버 블로그 onvely8417 (blog.naver.com/onvely8417/223972727622)" >}}
+
+{{< figure src="images/photos/incheon-naver-wolmi-walk-01.webp" alt="푸른 하늘 아래 월미도의 나무 산책로와 관람차" caption="푸른 하늘 아래 월미도의 나무 산책로와 관람차. 사진: Naver blog shinny96 (blog.naver.com/shinny96/221729748976)" >}}
 
 월미 바다열차는 월미도를 도는 6.1km 구간을 약 42분에 달리는 모노레일이에요(인천시 관광 안내). 월미바다열차 공식 안내로 비수기인 11월부터 3월까지는 **10:00~18:00**에 운행해요. 18시까지 운영하는 날 월미바다역 기준 막차는 **17:10~17:15**에 출발해요.
 

@@ -143,6 +143,8 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 {{< figure src="images/photos/jeonju1-p13-02.webp" alt="돌길로 이어지는 한옥 대문" caption="돌길로 이어지는 한옥 대문이에요. 사진: Pexels" >}}
 
+{{< figure src="images/photos/jeonju-naver-bibimbap-01.webp" alt="놋그릇에 담긴 육회 비빔밥과 알록달록한 고명" caption="놋그릇에 담긴 육회 비빔밥과 알록달록한 고명. 사진: Naver blog sasunnyg1 (blog.naver.com/sasunnyg1/223078702263)" >}}
+
 {{< aff href="https://www.klook.com/activity/86815-jeonju-day-tour/?aid=145455" text="클룩에서 서울 출발 전주 한옥마을 당일투어 보기" >}}
 
 ## ☕ 객리단길은 무엇이고, 왜 하루를 거기서 끝낼까요?

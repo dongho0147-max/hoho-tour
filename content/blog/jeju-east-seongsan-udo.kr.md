@@ -84,6 +84,8 @@ stops:
 
 {{< figure src="images/photos/jeju-east-02.webp" alt="제주 동쪽 해안 앞바다의 우도" caption="제주 동쪽 해안 앞바다의 우도예요. 사진: 제주영상문화산업진흥원, KOGL Type 1" >}}
 
+{{< figure src="images/photos/jeju-naver-udo-ebike-01.webp" alt="우도 해안도로를 달리는 분홍색 전기 스쿠터" caption="우도 해안도로를 달리는 분홍색 전기 스쿠터. 사진: Naver blog goddns1220 (blog.naver.com/goddns1220/222391291095)" >}}
+
 **우도 순환 도로는 해안을 따라 약 17km예요.** 쉬지 않고 걸으면 3~4시간쯤 걸려요.
 
 해변과 카페마다 서면 더 걸리는데, 그게 바로 포인트예요. 하고수동 해변은 하얀 산호 모래, 검멀레 해변은 검은 모래이고, 우도봉에는 등대가 있고 성산 쪽을 돌아보는 전망이 좋아요.

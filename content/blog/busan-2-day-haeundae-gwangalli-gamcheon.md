@@ -76,6 +76,8 @@ If you want the capsule, the temple, and Gamcheon done for you in one day, the g
 
 {{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="A round white dessert on a bamboo tray held up against a harbor and city skyline" caption="A round white dessert on a bamboo tray held up against a harbor and city skyline. Photo: Naver blog ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
+{{< figure src="images/photos/busan-naver-sky-capsule-01.webp" alt="A yellow Sky Capsule car on the rail beside the sea at Haeundae" caption="A yellow Sky Capsule car on the rail beside the sea at Haeundae. Photo: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" >}}
+
 {{< insta url="https://www.instagram.com/p/CWaeGPeNXv_/" user="trazy_korea" >}}
 
 ## 🌉 Day 1 evening: Gwangalli Beach and the bridge
@@ -125,6 +127,8 @@ From Gamcheon, take the bus or subway to **Jagalchi Market**, the big seafood ma
 For something lighter, try milmyeon, the Busan wheat noodle in clear broth. It is the local answer to cold noodles, and eat it at a market stall or a small shop near Jagalchi, with the egg, cucumber, and red paste on top.
 
 {{< figure src="images/photos/busan-06.webp" alt="Busan milmyeon in a metal bowl" caption="Busan milmyeon in a metal bowl. Photo: Mobius6, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/busan-naver-jagalchi-fish-01.webp" alt="Fresh shellfish and fish laid out on trays at Jagalchi Market" caption="Fresh shellfish and fish laid out on trays at Jagalchi Market. Photo: Naver blog uinawe (blog.naver.com/uinawe/221467903771)" >}}
 
 {{< sticker kind="yum" >}}
 

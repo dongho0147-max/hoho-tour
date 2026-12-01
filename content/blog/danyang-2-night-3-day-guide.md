@@ -141,6 +141,8 @@ For the water-level view, there is a Dodamsambong cruise. In November and Decemb
 
 {{< figure src="images/photos/danyang-seokmun-02.jpg" alt="The Namhan River and green fields seen through the rock arch of Seokmun" caption="The Namhan River and fields framed by the Seokmun rock arch. Photo: Douglas Perkins, CC BY 4.0" >}}
 
+{{< figure src="images/photos/danyang-naver-dodam-garden-01.webp" alt="Yellow flower fields with green mountains behind the river at Danyang" caption="Yellow flower fields with green mountains behind the river at Danyang. Photo: Naver blog newoasis21 (blog.naver.com/newoasis21/224297083983)" >}}
+
 {{< collage "images/photos/danyang-dodam-06.jpg|Dodamsambong peaks in golden light with their reflection|Korea Tourism Organization" "images/photos/danyang-seokmun-04.jpg|Seokmun rock arch framing the river and a wooden deck|Korea Tourism Organization" >}}
 
 
@@ -175,6 +177,8 @@ Jando is the cliffside wooden walkway along the river, about 1.2 km and free. Th
 
 {{< figure src="images/photos/danyang-naver-mum-rocks-01.webp" alt="Rows of yellow chrysanthemums in front of rock formations by a lake" caption="Rows of yellow chrysanthemums in front of rock formations by a lake. Photo: Naver blog cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
 
+{{< figure src="images/photos/danyang-naver-jando-day-01.webp" alt="The Danyang River Jando walkway along the rock face above calm water" caption="The Danyang River Jando walkway along the rock face above calm water. Photo: Naver blog smc0863 (blog.naver.com/smc0863/224295758547)" >}}
+
 ## ⛰️ Day 2: How do you fit the cave, the skywalk, and the lights into one day, in order?
 
 **The order is everything.** Cave, skywalk, light tunnel: the tunnel opens when you arrive, and you beat the skywalk ticket cutoff.
@@ -194,6 +198,8 @@ The skywalk is a viewing platform with a walkway reaching out about 80 m above t
 {{< figure src="images/photos/danyang-skywalk-s4.jpg" alt="Mancheonha Skywalk tower on the ridge above the river and town" caption="The Mancheonha Skywalk tower on the ridge above the river and town. Photo: Korea Tourism Organization" >}}
 
 {{< figure src="images/photos/danyang-naver-cliff-deck-01.webp" alt="A wooden viewing deck on a wooded cliff above a still green lake" caption="A wooden viewing deck on a wooded cliff above a still green lake. Photo: Naver blog cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
+
+{{< figure src="images/photos/danyang-naver-mancheonha-skywalk-01.webp" alt="The spiral steel Mancheonha Skywalk tower under a deep blue sky" caption="The spiral steel Mancheonha Skywalk tower under a deep blue sky. Photo: Naver blog coral2016 (blog.naver.com/coral2016/224386671234)" >}}
 
 {{< collage "images/photos/danyang-skywalk-s1.jpg|Mancheonha Skywalk tower seen from below under a blue sky|Korea Tourism Organization" "images/photos/danyang-skywalk-s5.jpg|Glass walkway reaching out over the river toward the town|Korea Tourism Organization" "images/photos/danyang-skywalk-02.jpg|Aerial view of the Mancheonha Skywalk tower among green hills|Telltrip" >}}
 

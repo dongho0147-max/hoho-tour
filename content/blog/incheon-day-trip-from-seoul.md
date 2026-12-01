@@ -74,6 +74,8 @@ A bowl usually runs about 7,000 to {{< pr "12,000 KRW" >}}, and the difference b
 
 {{< figure src="images/photos/incheon-ig-lit-street-01.webp" alt="A street strung with warm lights at dusk" caption="A street strung with warm lights at dusk. Photo: Instagram @lpics_31 (instagram.com/lpics_31/p/CmJQ3umPGMA/)" >}}
 
+{{< figure src="images/photos/incheon-naver-chinatown-stairs-01.webp" alt="Colorful patterned stairs in Incheon Chinatown" caption="Colorful patterned stairs in Incheon Chinatown. Photo: Naver blog bakilhong66 (blog.naver.com/bakilhong66/224427831967)" >}}
+
 There is no single restaurant to send you to, and that is deliberate. The famous old restaurants are worth trying, and the queues outside them on weekends are real, but the side streets are full of good kitchens. The rule that has never failed, based on recent reviews, is to eat where the older locals are eating. Point at the pictures on the wall if there is no English menu. Smile. It works every time.
 
 > **🔥 Local tip:** Eat before 11:00 or after the lunch rush: the famous jajangmyeon shops queue from late morning on weekends. Before lunch, stop at the Jjajangmyeon Museum in the old Gonghwachun building: {{< pr "1,000 KRW" >}}, Tuesday to Sunday 09:00 to 18:00, last entry 17:30.
@@ -113,6 +115,8 @@ If you still have energy after the village, go down to the water. The old port a
 {{< figure src="images/photos/incheon-ig-wolmido-wheel-leaves-01.webp" alt="A ferris wheel framed by green leaves" caption="A ferris wheel framed by green leaves. Photo: Instagram @arap_show (instagram.com/arap_show/p/DKtmWaFv-lh/)" >}}
 
 {{< figure src="images/photos/incheon-naver-ferris-below-01.webp" alt="Looking up at a red ferris wheel and a swing ride against blue sky and clouds" caption="Looking up at a red ferris wheel and a swing ride against blue sky and clouds. Photo: Naver blog onvely8417 (blog.naver.com/onvely8417/223972727622)" >}}
+
+{{< figure src="images/photos/incheon-naver-wolmi-walk-01.webp" alt="A wooden walkway at Wolmi with the Ferris wheel under a blue sky" caption="A wooden walkway at Wolmi with the Ferris wheel under a blue sky. Photo: Naver blog shinny96 (blog.naver.com/shinny96/221729748976)" >}}
 
 The Wolmi Sea Train loops the island on an elevated track, about 6 km, and it is the easiest way to see the waterfront without walking the whole promenade.
 

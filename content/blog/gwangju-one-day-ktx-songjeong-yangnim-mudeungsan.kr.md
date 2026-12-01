@@ -134,6 +134,8 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 
 {{< figure src="images/photos/gwangju-02.webp" alt="광주송정역 건물" caption="광주송정역 건물이에요. 사진: Saigen Jiro, CC0" >}}
 
+{{< figure src="images/photos/gwangju-naver-songjeong-market-night-01.webp" alt="밤에 불을 밝힌 1913송정역시장 골목과 시계탑" caption="밤에 불을 밝힌 1913송정역시장 골목과 시계탑. 사진: Naver blog jbcafe (blog.naver.com/jbcafe/223672451392)" >}}
+
 시장 뒤쪽에는 송정 떡갈비 거리가 있어요. 떡갈비는 광주 대표음식 7가지 가운데 하나예요. 떡갈비 가게가 모여 있고 가게마다 줄이 따로 서요.
 
 가격은 가게마다 다르니 메뉴판을 보고 고르세요. 밥과 김치를 같이 드세요.
