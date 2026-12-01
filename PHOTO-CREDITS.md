@@ -813,3 +813,14 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - danyang-ig-dodam-flowers-01.webp: Instagram @jeje.atelier, instagram.com/p/CyA3DG9PCq9/ (digitally edited: Instagram UI removed, cropped; shown in a 2-photo collage)
 - seoul-namsan-ig-street-tower-01.webp: Instagram @ssteart, instagram.com/p/DQrP_9rktGG/ (digitally edited: Instagram UI removed, cropped; shown in a 2-photo collage)
 - suwon-ig-sunset-wall-01.webp: Instagram @seoul.southkorea, instagram.com/p/Ch1pN0WPzKV/ (digitally edited: Instagram UI removed, cropped; shown in a 2-photo collage)
+
+## Yeosu guide (2026-12-01)
+- yeosu-odongdo-aerial-01.webp: Yeosu City tourism photo "오동도" (yeosu.go.kr/tour/operation_guide/photo_download), KOGL Type 1 (credit: Yeosu City). Resized only.
+- yeosu-odongdo-fog-01.webp: Yeosu City tourism photo "오동도 해무", KOGL Type 1. Resized only.
+- yeosu-cablecar-01.webp, yeosu-cablecar-02.webp: Yeosu City tourism photos of the Maritime Cable Car, KOGL Type 1. Resized only.
+- yeosu-odongdo-lighthouse-01.webp: Mobius6, CC BY-SA 4.0, commons.wikimedia.org/wiki/File:Yeosu_Odongdo_20180929_002.jpg. Resized only.
+- yeosu-odongdo-cliff-01.webp: Mobius6, CC BY-SA 4.0, commons.wikimedia.org/wiki/File:Yeosu_Odongdo_20180929_003.jpg. Resized only.
+- yeosu-bridge-night-01.webp: Yeosu City tourism photo "거북선대교 야경", KOGL Type 1. Resized only.
+- yeosu-bridge-night-02.webp: Yeosu City tourism photo "이순신대교 야경", KOGL Type 1. Resized only.
+- yeosu-ig-night-sea-01.webp: Instagram @cj_pic_, instagram.com/p/DVjAVBVk1N4/ (digitally edited: Instagram UI removed, cropped; shown in a collage).
+- cards/yeosu-card-cablecar-1.webp: crop of yeosu-cablecar-01 (Yeosu City, KOGL Type 1), 900x1200.

@@ -190,16 +190,18 @@ regions:
   - slug: yeosu
     name: Yeosu
     name_ko: 여수
-    status: coming-soon
-    center: { lat: 34.7604, lng: 127.6622 }
+    status: active
+    center: { lat: 34.7395, lng: 127.7360 }
+    map_pin: true
     cities: [Yeosu]
     cities_ko: [여수]
-    subthemes: [itineraries, food-restaurants]
-    image: images/hubs/yeosu-mood-ed.webp
-    image_alt: "Yeosu cable car over the sea and bridge at sunset"
-    image_alt_ko: "해 질 녘 여수 해상케이블카와 다리"
-    blurb: "Yeosu guides are being written."
-    blurb_ko: "여수 가이드를 준비 중입니다."
+    subthemes: [itineraries, food-restaurants, day-trips]
+    image: images/photos/yeosu-odongdo-aerial-01.webp
+    card_image: images/cards/yeosu-card-cablecar-1.webp
+    image_alt: "Odongdo island and its breakwater road seen from above, with Yeosu harbor and blue sea"
+    image_alt_ko: "위에서 내려다본 오동도와 방파제 길, 여수 항구와 푸른 바다"
+    blurb: "KTX in, Odongdo, the sea cable car, the night-sea pocha street, and Hyangiram at sunrise."
+    blurb_ko: "KTX로 들어와 오동도, 해상케이블카, 밤바다 포차거리, 향일암 일출까지."
   - slug: pohang
     name: Pohang
     name_ko: 포항

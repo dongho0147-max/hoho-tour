@@ -221,3 +221,13 @@ suwon-hwaseong-one-day.kr:
     - note_ko: "행궁."
     - note_ko: "북문."
     - note_ko: "지휘소."
+yeosu-2-day-ktx-odongdo-cable-car-night-sea.kr:
+  map_note_ko: "용산역은 서울 출발점이라 지도에서 제외했습니다. 향일암은 다른 장소보다 훨씬 남쪽이라 처음 지도에는 들어가지 않으니 축소해서 보세요."
+  stops:
+    - note_ko: "KTX 출발 (서울 출발점, 지도에서 제외)."
+    - note_ko: "KTX 도착."
+    - note_ko: "무료 섬, 상시 개방."
+    - note_ko: "케이블카 육지 쪽 정류장."
+    - note_ko: "케이블카 돌산도 쪽 정류장."
+    - note_ko: "거북선대교 아래 포장마차, 18:00~01:00."
+    - note_ko: "돌산도 남쪽 끝의 일출 암자."
