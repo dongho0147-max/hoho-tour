@@ -115,6 +115,8 @@ Ulsanbawi Rock is the famous hard hike, and you should know what you are signing
 
 {{< figure src="images/photos/sokcho-blog-ulsanbawi-01.webp" alt="Autumn-colored Seoraksan ridges and the granite Ulsanbawi" caption="Autumn-colored Seoraksan ridges and the granite Ulsanbawi. Photo: Naver blog image (author unconfirmed)" >}}
 
+{{< figure src="images/photos/sokcho-seorak-ig-snow-ridge-01.webp" alt="A hiker standing on a snowy rock above a snow-covered Seoraksan ridge" caption="Seoraksan ridges under snow in winter. Photo: Instagram @rok_tographer (instagram.com/p/CouWazjPGu4/)" >}}
+
 {{< sticker kind="backpack" >}}
 
 The valley trails near the entrance are the opposite: flat, shaded, and easy for anyone in walking shoes. That is the right call for a short trip. Bring water, wear shoes with grip, and dress in layers. The mountain is noticeably colder and windier than Sokcho town, even on a mild day, and the weather can turn while you are up there.

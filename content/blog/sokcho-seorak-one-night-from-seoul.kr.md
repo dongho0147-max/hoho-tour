@@ -124,6 +124,8 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-blog-ulsanbawi-01.webp" alt="가을빛 설악산 능선과 화강암 울산바위" caption="가을빛 설악산 능선과 화강암 울산바위. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 
+{{< figure src="images/photos/sokcho-seorak-ig-snow-ridge-01.webp" alt="눈 덮인 설악산 능선 위 바위에 서 있는 등산객" caption="눈 덮인 겨울 설악산 능선이에요. Photo: Instagram @rok_tographer (instagram.com/p/CouWazjPGu4/)" >}}
+
 ## 🍽️ 어디에서 자고, 무엇을 먹을까?
 
 **숙소는 공원 입구보다 속초 시내의 해변이나 항구 근처로 잡으세요.** **속초해수욕장** 주변에는 게스트하우스와 호텔이 모여 있어요. 주말에는 바다 가까운 객실부터 차니 미리 비교해 두세요.

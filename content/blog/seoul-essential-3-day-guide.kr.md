@@ -232,6 +232,8 @@ faq:
 
 {{< collage "images/photos/bukchon-sunny-01.webp|푸른 하늘 아래 북촌 한옥 골목|Basile Morin, CC BY-SA 4.0" "images/photos/seoul-26.webp|경복궁의 북|IssamBarhoumi, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/seoul-bukchon-ig-autumn-lane-01.webp" alt="기와지붕과 가을 단풍이 어우러진 조용한 북촌 한옥 골목" caption="단풍이 든 조용한 북촌 한옥 골목이에요. Photo: Instagram (instagram.com/p/DRody88Ad3P/)" >}}
+
 북촌 남쪽이 **인사동**이에요. 전통 공예품 가게와 찻집이 모인 거리예요.
 
 - 도자기, 종이, 차처럼 오래 간직할 기념품을 고르기 좋아요.
@@ -351,6 +353,8 @@ faq:
 > **⚠️ 참고:** 일몰 시간대에는 케이블카 줄이 길어질 수 있어요. 기상이 나쁘면 운행이 멈추기도 해요. **무료인 광장 전망도** 유료 전망대 못지않게 좋아요.
 
 {{< figure src="images/photos/seoul-new-nseoultower.webp" alt="전망대에서 내려다본 해 질 무렵의 서울 시내 야경" caption="전망대에서 내려다본 해 질 무렵의 서울 시내 야경이에요. 사진: kallerna, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/seoul-namsan-ig-locks-tower-01.webp" alt="사랑의 자물쇠가 가득 달린 울타리 너머로 보이는 밤의 N서울타워" caption="자물쇠 울타리 너머로 보이는 밤의 N서울타워예요. Photo: Instagram @asyem.t (instagram.com/p/Db8O-TOk1O-/)" >}}
 
 ### 마지막 저녁 식사로 마무리
 

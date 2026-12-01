@@ -95,6 +95,8 @@ faq:
 
 {{< figure src="images/photos/busan-naver-sky-capsule-01.webp" alt="해운대 바다 옆 레일 위의 노란 스카이캡슐" caption="해운대 바다 옆 레일 위의 노란 스카이캡슐. 사진: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" >}}
 
+{{< figure src="images/photos/busan-haeundae-ig-moon-lights-01.webp" alt="땅 위 알록달록한 조명 사이에서 빛나는 달과 우주인 조형 야간 조명" caption="밤에 불을 밝힌 달과 우주인 조명 조형이에요. Photo: Instagram @beoms_pic (instagram.com/p/DRwZjx-kRKT/)" >}}
+
 ## 🌉 첫째 날 저녁: 광안리 해변과 광안대교
 
 **지하철이나 짧은 택시로 광안리 해변에 가서 저녁을 보내세요.** 해변이 만을 따라 둥글게 이어지고, 해가 지면 **광안대교**가 물 위에서 불을 밝혀요. 해변을 걷다가 2층 창가 자리가 있는 카페를 골라 야경을 보며 쉬어 가세요.

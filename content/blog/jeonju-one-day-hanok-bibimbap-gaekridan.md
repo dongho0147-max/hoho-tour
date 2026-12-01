@@ -109,6 +109,8 @@ Wear shoes you can walk in. The village is all on foot, the lanes are stone and 
 
 {{< figure src="images/photos/jeonju-naver-hanok-lane-01.webp" alt="Low hanok buildings along a pink path in autumn light" caption="Low hanok buildings along a pink path in autumn light. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
+{{< figure src="images/photos/jeonju-ig-hanok-lane-01.webp" alt="A paved lane between hanok roofs and green trees under a blue sky" caption="A paved lane between hanok roofs and trees in Jeonju Hanok Village. Photo: Instagram @visitjeonju (instagram.com/visitjeonju/p/BiarAfkFxT0/)" >}}
+
 ## 🍚 What to order for lunch
 
 Bibimbap is the dish Jeonju is known for, and the city was named a UNESCO City of Gastronomy in 2012 largely on the strength of it. The famous places have queues at lunch, so go early or go slightly off-peak. If the queue is an hour long, walk two streets over. The village is full of good kitchens, and the rule that has never failed anyone is to eat where the older locals are eating.

@@ -78,6 +78,8 @@ If you want the capsule, the temple, and Gamcheon done for you in one day, the g
 
 {{< figure src="images/photos/busan-naver-sky-capsule-01.webp" alt="A yellow Sky Capsule car on the rail beside the sea at Haeundae" caption="A yellow Sky Capsule car on the rail beside the sea at Haeundae. Photo: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" >}}
 
+{{< figure src="images/photos/busan-haeundae-ig-moon-lights-01.webp" alt="A glowing moon and astronaut light display at night with colorful lights on the ground" caption="A moon and astronaut light display lit up at night. Photo: Instagram @beoms_pic (instagram.com/p/DRwZjx-kRKT/)" >}}
+
 ## 🌉 Day 1 evening: Gwangalli Beach and the bridge
 
 Take the subway or a short taxi to **Gwangalli Beach** for the evening. The beach curves around the bay, and the **Gwangan Bridge** lights up over the water after dark. Walk the beachfront, pick a cafe with a second-floor window, and stay for the light show. The bridge puts on a light display on weekend evenings, and the beachfront is at its best then.

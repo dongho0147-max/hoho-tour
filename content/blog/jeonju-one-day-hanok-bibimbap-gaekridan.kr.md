@@ -121,6 +121,8 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 {{< figure src="images/photos/jeonju-naver-hanok-lane-01.webp" alt="가을 햇살 아래 분홍빛 길을 따라 이어진 낮은 한옥들" caption="가을 햇살 아래 분홍빛 길을 따라 이어진 낮은 한옥들이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
+{{< figure src="images/photos/jeonju-ig-hanok-lane-01.webp" alt="푸른 하늘 아래 한옥 지붕과 초록 나무 사이로 난 포장 골목" caption="전주 한옥마을, 한옥 지붕과 나무 사이로 난 골목이에요. Photo: Instagram @visitjeonju (instagram.com/visitjeonju/p/BiarAfkFxT0/)" >}}
+
 ## 🍚 점심은 무엇을 먹을까요?
 
 **비빔밥은 전주를 대표하는 음식이고, 전주가 2012년 유네스코 음식 창의도시로 지정된 것도 주로 이 덕분이에요.** 전주 비빔밥은 놋그릇에 밥과 여러 가지 고명, 날 쇠고기, 달걀노른자가 담겨 나와요. 유명한 집은 점심에 줄이 서니 일찍 가거나 시간을 살짝 피해서 가세요.

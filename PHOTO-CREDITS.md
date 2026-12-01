@@ -797,3 +797,11 @@ Semo stickers: AI-generated (ChatGPT image generation) from the user's new Semo 
 ## Semo tuxedo-cat stickers, extra kinds (2026-12-01)
 AI-generated from the user's Semo tuxedo-cat character sheet (same set as semo-lets-go etc.). Still images, transparent background, trimmed, 420px long side, WebP + PNG.
 stickers/semo-curious, semo-warning, semo-backpack, semo-map, semo-thinking, semo-celebrate (.webp / .png).
+
+## Instagram photos, batch 2 (cropped, UI removed, source credited in caption)
+- jeonju-ig-hanok-lane-01.webp: Instagram @visitjeonju, instagram.com/visitjeonju/p/BiarAfkFxT0/ (digitally edited: Instagram UI removed, cropped)
+- jeju-hyeopjae-ig-cairn-01.webp: Instagram @thiagoaround, instagram.com/p/DHOTGRnMosR/ (digitally edited)
+- seoul-bukchon-ig-autumn-lane-01.webp: Instagram post, account unconfirmed, instagram.com/p/DRody88Ad3P/ (digitally edited)
+- seoul-namsan-ig-locks-tower-01.webp: Instagram @asyem.t, instagram.com/p/Db8O-TOk1O-/ (digitally edited)
+- sokcho-seorak-ig-snow-ridge-01.webp: Instagram @rok_tographer, instagram.com/p/CouWazjPGu4/ (digitally edited)
+- busan-haeundae-ig-moon-lights-01.webp: Instagram @beoms_pic, instagram.com/p/DRwZjx-kRKT/ (digitally edited)

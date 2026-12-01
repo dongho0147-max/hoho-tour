@@ -164,6 +164,8 @@ Bukchon is the hillside neighborhood of traditional wooden houses between the tw
 
 {{< collage "images/photos/bukchon-sunny-01.webp|Bukchon hanok alley under a blue sky|Basile Morin, CC BY-SA 4.0" "images/photos/seoul-26.webp|Buk drum at Gyeongbokgung|IssamBarhoumi, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/seoul-bukchon-ig-autumn-lane-01.webp" alt="A quiet Bukchon hanok lane with tiled roofs and autumn leaves" caption="A quiet Bukchon hanok lane with autumn leaves. Photo: Instagram (instagram.com/p/DRody88Ad3P/)" >}}
+
 Insadong sits just south of Bukchon. It is the traditional craft and tea street, good for souvenirs that are not airport junk: ceramics, paper, tea. Stop at a traditional tea house for a break. Your feet will want one by then.
 
 {{< sticker kind="photo-spot" >}}
@@ -227,6 +229,8 @@ Take the cable car up from Myeongdong (the line is part of the walk: do your sho
 One warning: the cable car line at sunset can eat 40 minutes. The plaza view is almost as good as the paid observatory, and it costs nothing.
 
 {{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
+
+{{< figure src="images/photos/seoul-namsan-ig-locks-tower-01.webp" alt="N Seoul Tower at night seen past a fence covered in love-lock padlocks" caption="N Seoul Tower at night beyond a fence of love locks. Photo: Instagram @asyem.t (instagram.com/p/Db8O-TOk1O-/)" >}}
 
 ### End with a farewell dinner
 
