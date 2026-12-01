@@ -774,3 +774,42 @@ Brightened by the photo PM (mild auto-enhance): danyang-garlic-03, skywalk-aeria
 | seoul-blog-banpo-fountain-01.webp | Naver blog post image (public, no license stated; author unconfirmed; used per Dongho on 2026-12-01, kept-only, removable) | | Naver blog image | none stated | http://blogfiles.naver.net/MjAyNDEwMTBfMTgw/MDAxNzI4NTE3NjgyNDUy.T39kLmv8TGMnjG2AVO4ucVqLCFthbiPR6QdORH1CHcYg.DAEYhLe30qi3_TfwcwtPEKbO3nKDzY7QhEZk1ZF6scgg.JPEG/1728517681755.jpg ; 네이버 블로그 이미지 (작성자 미확인), 게시물 제목: [서울시 서초구]가볼만한 곳 야경명소 반포한강공원 가는방법 (달빛 무지개분수 시간) |
 | seoul-blog-bukchon-alley-01.webp | Naver blog post image (public, no license stated; author unconfirmed; used per Dongho on 2026-12-01, kept-only, removable) | | Naver blog image | none stated | http://blogfiles.naver.net/MjAyMzAzMDRfMjA4/MDAxNjc3OTM4NTk2MjA0.CWGUQXvaUuo7hIEvzZjgpfjny54Ik0yGTHgBXrc3LgQg.IObRiDstI7Ei63vwX9xalhJlXN--c28p9NsQFFRZH7kg.JPEG.free1206/LSR_6051.jpg ; 네이버 블로그 이미지 (작성자 미확인), 게시물 제목: 서울명소 북촌 한옥마을 |
 | seoul-blog-gwangjang-jeon-01.webp | Naver blog post image (public, no license stated; author unconfirmed; used per Dongho on 2026-12-01, kept-only, removable) | | Naver blog image | none stated | http://blogfiles.naver.net/MjAyMzA3MjlfMTMx/MDAxNjkwNjE5MjY0MzY4.5ozfX35tf8ilSnOtMjh7YrmedBnDJLZnbVCCLisLYzAg.uRVPRl6YLTq-PmMa9wLw0pxiluXLYOixBDrOodTN3Ssg.JPEG.smi0708/20230714%A3%DF160806.jpg ; 네이버 블로그 이미지 (작성자 미확인), 게시물 제목: [서울 광장시장 먹거리탐방]순희네 빈대떡, 꽈배기, 떡볶이, 김밥, 생과일주스 먹부림 후기 |
+
+## Semo stickers (replaced 2026-12-01, new tuxedo-cat set, user-approved 2026-12-01)
+
+Semo stickers: AI-generated (ChatGPT image generation) from the user's new Semo tuxedo-cat character sheet sent 2026-12-01. Transparent PNG + WebP, longest side 420 px. Source files: Drive HOHO_LABS/호호투어/00_스티커_신규/semo-<kind>.png.
+
+| File | Pose |
+|---|---|
+| stickers/semo-lets-go.webp / .png | walking forward, tail up |
+| stickers/semo-yum.webp / .png | happy grin beside food bowl |
+| stickers/semo-pro-tip.webp / .png | head tilt with light bulb |
+| stickers/semo-must-visit.webp / .png | looking through magnifying glass |
+| stickers/semo-tired-rest.webp / .png | sleeping curled up |
+| stickers/semo-photo-spot.webp / .png | crouching behind a camera |
+
+## Instagram photos (cropped, UI removed, source credited in caption)
+- jeju-seongsan-ig-aerial-01.webp: Instagram @traveling_with_sarah_, instagram.com/p/Dam3csCkhPW/ (digitally edited: Instagram UI removed)
+- jeju-seongsan-ig-aerial-02.webp: Instagram @sofikraus_travelmoments, instagram.com/p/DYY27z2DCQh/ (digitally edited)
+- busan-gamcheon-ig-night-01.webp: Instagram post, account unconfirmed, instagram.com/p/DN8VIdigUoH/ (digitally edited)
+- gyeongju-wolji-ig-night-01.webp: Instagram @rchrkn, instagram.com/p/CqesWuOvomo/ (digitally edited)
+
+## Semo tuxedo-cat stickers, extra kinds (2026-12-01)
+AI-generated from the user's Semo tuxedo-cat character sheet (same set as semo-lets-go etc.). Still images, transparent background, trimmed, 420px long side, WebP + PNG.
+stickers/semo-curious, semo-warning, semo-backpack, semo-map, semo-thinking, semo-celebrate (.webp / .png).
+
+## Instagram photos, batch 2 (cropped, UI removed, source credited in caption)
+- jeonju-ig-hanok-lane-01.webp: Instagram @visitjeonju, instagram.com/visitjeonju/p/BiarAfkFxT0/ (digitally edited: Instagram UI removed, cropped)
+- jeju-hyeopjae-ig-cairn-01.webp: Instagram @thiagoaround, instagram.com/p/DHOTGRnMosR/ (digitally edited)
+- seoul-bukchon-ig-autumn-lane-01.webp: Instagram post, account unconfirmed, instagram.com/p/DRody88Ad3P/ (digitally edited)
+- seoul-namsan-ig-locks-tower-01.webp: Instagram @asyem.t, instagram.com/p/Db8O-TOk1O-/ (digitally edited)
+- sokcho-seorak-ig-snow-ridge-01.webp: Instagram @rok_tographer, instagram.com/p/CouWazjPGu4/ (digitally edited)
+- busan-haeundae-ig-moon-lights-01.webp: Instagram @beoms_pic, instagram.com/p/DRwZjx-kRKT/ (digitally edited)
+
+Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checklist, semo-happy (.webp / .png). AI-generated from the user's Semo character sheet, transparent background, 420px long side.
+
+## Instagram photos, batch 3 (collage pairs)
+- busan-haeundae-ig-capsule-01.webp: Instagram @trazy_korea, instagram.com/p/CWaeGPeNXv_/ (digitally edited: Instagram UI removed, cropped; shown in a 2-photo collage)
+- danyang-ig-dodam-flowers-01.webp: Instagram @jeje.atelier, instagram.com/p/CyA3DG9PCq9/ (digitally edited: Instagram UI removed, cropped; shown in a 2-photo collage)
+- seoul-namsan-ig-street-tower-01.webp: Instagram @ssteart, instagram.com/p/DQrP_9rktGG/ (digitally edited: Instagram UI removed, cropped; shown in a 2-photo collage)
+- suwon-ig-sunset-wall-01.webp: Instagram @seoul.southkorea, instagram.com/p/Ch1pN0WPzKV/ (digitally edited: Instagram UI removed, cropped; shown in a 2-photo collage)

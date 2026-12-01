@@ -48,7 +48,7 @@ faq:
 
 {{< figure src="images/photos/jeju-naver-turquoise-surf-01.webp" alt="푸른 하늘 아래 야자나무와 에메랄드빛 파도가 있는 바위 해안" caption="야자나무와 에메랄드빛 파도가 있는 바위 해안이에요. 사진: 네이버 블로그 49joon (blog.naver.com/49joon/224476906955)" >}}
 
-{{< sticker kind="lets-go" >}}
+{{< sticker kind="backpack" >}}
 
 ## 🚌 렌터카 없이 제주를 어떻게 다닐까요?
 
@@ -159,7 +159,7 @@ faq:
 | 2일차 | 급행 101번으로 함덕 | 성읍마을(선택), 성산일출봉 | 버스로 제주시 복귀 |
 | 3일차 | 한라산 어리목 또는 올레 걷기 | 카페, 느긋한 오후 | 짐 싸기, 동문야시장 간식 |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="celebrate" >}}
 
 ## 🍽️ 제주를 계속 먹어보세요
 

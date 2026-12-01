@@ -105,7 +105,7 @@ For dinner, walk to **Gangneung Jungang Market** for dakgangjeong, the sweet and
 
 > **🔥 Local tip:** The dakgangjeong stalls sell mild, spicy, and half-and-half boxes, and the half-and-half is the safe pick for a first try. **Jungang Market** is closed on Sundays and the stalls close around 18:00, so buy your box before dinner and eat it back at your hotel or on the beach. Chodang-dong, near Gyeongpo, is the place for the soft tofu set: the tofu is made with seawater and comes with rice and side dishes, about 8,000 to {{< pr "12,000 KRW" >}}.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 ## 🌊 Next morning: Jumunjin and Ojukheon
 
@@ -159,7 +159,7 @@ For a mid-range stay near the beach, check the hotels around Gyeongpo before you
 | Next 11:00 | Ojukheon House | 1 hour |
 | Next 13:00 | KTX back to Seoul | 2 hours |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="checklist" >}}
 
 ## 🍽️ Keep eating around Gangneung
 

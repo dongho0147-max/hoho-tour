@@ -93,7 +93,7 @@ Now the queue game. Arrive at 07:40 to 08:10, right at opening, and you walk in 
 
 > **💡 Pro Tip:** Decide your order before you join the queue. The two names to remember are twigim soboro, the fried streusel bun with red bean from 1980, and buchu-ppang, the chive bread from 1986. Both are the reason the shop exists. If you stand inside staring at 200 kinds of bread with no plan, the crowd will decide for you.
 
-{{< sticker kind="pro-tip" >}}
+{{< sticker kind="must-visit" >}}
 
 
 ## 🛒 What to order, and what it costs
@@ -104,7 +104,7 @@ Buy five to ten pieces if you plan to share. A dozen comes to roughly {{< pr "21
 
 Two practical notes. First, the main store has no dedicated parking lot. Nearby paid parking works, and the Woori-deul Park lot is the one local blogs point to, with a receipt discount, based on recent reviews. Second, if your haul is huge, there is a bread storage locker about a minute on foot from the store, called Euneungirang Seongsimirang, where you can stash boxes while you walk around.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 ## ☕ Stop 3: Soje-dong cafes, the breather
 
@@ -166,3 +166,5 @@ If you stay the night, stay near Daejeon Station or in Dunsan. The station side 
 One last thing: eat the soboro on the day you buy it. It is fried, it is best warm, and tomorrow it is just a bun. The train home is the right place for the last one.
 
 {{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="Get a Korea Rail Pass for KTX day trips" >}}
+
+{{< sticker kind="warning" >}}

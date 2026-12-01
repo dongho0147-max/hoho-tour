@@ -94,7 +94,7 @@ Jeondong Cathedral is worth a stop on the main road. It is a large Romanesque ch
 
 Wear shoes you can walk in. The village is all on foot, the lanes are stone and brick, and you will cover several kilometers without noticing.
 
-{{< sticker kind="photo-spot" >}}
+{{< sticker kind="map" >}}
 
 {{< figure src="images/photos/jeonju-cathedral-01.webp" alt="Red brick front of Jeondong Cathedral under a blue sky" caption="Red brick front of Jeondong Cathedral under a blue sky. Photo: Mobius6, CC BY-SA 4.0" >}}
 
@@ -108,6 +108,8 @@ Wear shoes you can walk in. The village is all on foot, the lanes are stone and 
 
 
 {{< figure src="images/photos/jeonju-naver-hanok-lane-01.webp" alt="Low hanok buildings along a pink path in autumn light" caption="Low hanok buildings along a pink path in autumn light. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
+
+{{< figure src="images/photos/jeonju-ig-hanok-lane-01.webp" alt="A paved lane between hanok roofs and green trees under a blue sky" caption="A paved lane between hanok roofs and trees in Jeonju Hanok Village. Photo: Instagram @visitjeonju (instagram.com/visitjeonju/p/BiarAfkFxT0/)" >}}
 
 ## 🍚 What to order for lunch
 
@@ -123,7 +125,7 @@ After bibimbap, try the street food. The village lanes sell choco pies, rice cak
 
 > **🔥 Local tip:** The village's other queue is dessert: PNB Pungnyeon Bakery's choco pie and the baguette burger stall on the main street both draw lines, and the southern market's pajeon and makgeolli alley is the local move for the evening.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 If you would rather let someone else handle the transport, a guided day tour from Seoul covers the village with about five hours of free time there, plus a village map. The Klook Jeonju day tour lists 4.7 out of 5 from 695 reviews, and a hanbok and foodie package adds a premium hanbok rental. Plan on a 12.5 to 13.5 hour day, since the operator warns the return can run late in traffic.
 
@@ -151,11 +153,13 @@ If you are doing Jeonju as part of a longer autumn trip, one more option exists:
 
 {{< aff href="https://www.klook.com/en-HK/activity/75845-naejang-mountain-jeonju-hanok-village/?aid=145455" text="See the Naejangsan and Jeonju Hanok Village day tour on Klook" >}}
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="thinking" >}}
 
 ## 🚫 Skip this if...
 
 Skip the guided tour if you like moving at your own pace, because the KTX and bus route is simple and the village is made for wandering. Skip the famous bibimbap restaurant queue if it is longer than 30 minutes, because the second-best bowl two streets over is nearly as good and you will eat it an hour earlier. And skip the hanbok rental if it is raining, because wet hanok lanes and a rented outfit are a bad combination.
+
+{{< sticker kind="warning" >}}
 
 ## 🗺️ Your one-day route, hour by hour
 

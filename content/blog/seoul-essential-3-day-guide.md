@@ -93,7 +93,7 @@ faq:
 
 Three days is the sweet spot for a first trip to Seoul. One day is a blur. Five days lets you add Busan or Jeju. Three days covers the palace and the old streets, with time left over for the food alleys and the river, and you still get an evening to yourself. That is the promise of this guide, and the plan below is built to keep it.
 
-{{< sticker kind="lets-go" >}}
+{{< sticker kind="backpack" >}}
 
 How was this guide checked? Prices and hours come from recent listings and official pages, checked November 2026. We are a Seoul local blog, and we label anything we have not verified the same way. Treat the big numbers as a shape, not a promise, and check the expensive ones before you go.
 
@@ -164,6 +164,8 @@ Bukchon is the hillside neighborhood of traditional wooden houses between the tw
 
 {{< collage "images/photos/bukchon-sunny-01.webp|Bukchon hanok alley under a blue sky|Basile Morin, CC BY-SA 4.0" "images/photos/seoul-26.webp|Buk drum at Gyeongbokgung|IssamBarhoumi, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/seoul-bukchon-ig-autumn-lane-01.webp" alt="A quiet Bukchon hanok lane with tiled roofs and autumn leaves" caption="A quiet Bukchon hanok lane with autumn leaves. Photo: Instagram (instagram.com/p/DRody88Ad3P/)" >}}
+
 Insadong sits just south of Bukchon. It is the traditional craft and tea street, good for souvenirs that are not airport junk: ceramics, paper, tea. Stop at a traditional tea house for a break. Your feet will want one by then.
 
 {{< sticker kind="photo-spot" >}}
@@ -228,14 +230,16 @@ One warning: the cable car line at sunset can eat 40 minutes. The plaza view is 
 
 {{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
 
+{{< figure src="images/photos/seoul-namsan-ig-locks-tower-01.webp" alt="N Seoul Tower at night seen past a fence covered in love-lock padlocks" caption="N Seoul Tower at night beyond a fence of love locks. Photo: Instagram @asyem.t (instagram.com/p/Db8O-TOk1O-/)" >}}
+
 ### End with a farewell dinner
 
 Back down from the tower, you are a short walk from Myeongdong's food street. For a farewell dinner, Korean BBQ runs {{< pr "15,000-30,000 KRW" >}} per person. A fried chicken and beer night costs less and is just as local. If you want one last real experience, eat at a place with no English menu. Point, smile, and let the staff guide you.
 
 The old-school version of that dinner, beef soup at dawn and barbecue at night, is mapped out in [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/).
 
-{{< sticker kind="yum" >}}
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="happy" >}}
+{{< sticker kind="celebrate" >}}
 
 ## 🗺️ Your 3 days at a glance
 

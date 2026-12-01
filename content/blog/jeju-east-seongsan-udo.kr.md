@@ -66,9 +66,9 @@ stops:
 
 {{< figure src="images/photos/jeju-seongsan-view-ed-01.webp" alt="이끼 낀 바위 너머로 보이는 성산 마을과 바다" caption="이끼 낀 바위 너머로 보이는 성산 마을과 바다. 사진: Bernard Gagnon, CC0 (Wikimedia Commons), 하늘 보정" >}}
 
-{{< insta url="https://www.instagram.com/p/Dam3csCkhPW/" user="traveling_with_sarah_" >}}
+{{< figure src="images/photos/jeju-seongsan-ig-aerial-01.webp" alt="푸른 바다 위로 솟은 초록빛 화구, 성산일출봉을 하늘에서 내려다본 모습" caption="성산일출봉을 하늘에서 내려다본 모습이에요. Photo: Instagram @traveling_with_sarah_ (instagram.com/p/Dam3csCkhPW/)" >}}
 
-{{< insta url="https://www.instagram.com/p/DYY27z2DCQh/" user="sofikraus_travelmoments" >}}
+{{< figure src="images/photos/jeju-seongsan-ig-aerial-02.webp" alt="성산일출봉 화구와 뒤로 이어진 해안을 하늘에서 본 모습" caption="성산일출봉 화구와 뒤로 이어진 제주 동쪽 해안이에요. Photo: Instagram @sofikraus_travelmoments (instagram.com/p/DYY27z2DCQh/)" >}}
 
 {{< figure src="images/photos/jeju-blog-seongsan-sunrise-01.webp" alt="멀리 성산일출봉이 보이는 바다 위 일출" caption="멀리 성산일출봉이 보이는 바다 위 일출. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 
@@ -160,7 +160,7 @@ stops:
 
 우도에서 11월 막배는 오후 5시 전후이니 일정이 밀리지 않게 하세요.
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="checklist" >}}
 
 ## 🍽️ 제주를 계속 먹어보세요
 

@@ -73,7 +73,7 @@ landmarks:
 
 Sokcho is the best one-night escape from Seoul if you want a mountain, a beach, and a working fishing port in a single trip. You leave Seoul in the morning, you are on a cable car above Seoraksan by the afternoon, and you eat dinner next to fishing boats while the sun goes down over the East Sea. One night is enough. Two would be better, but one works, and this plan shows you how.
 
-{{< sticker kind="lets-go" >}}
+{{< sticker kind="backpack" >}}
 
 This guide is written from research, not from a single visit. Routes, times, and prices below come from recent listings and reviews, checked November 2026. Treat prices as ranges, not promises, and check the bus timetable in Naver Map before you go.
 
@@ -115,7 +115,9 @@ Ulsanbawi Rock is the famous hard hike, and you should know what you are signing
 
 {{< figure src="images/photos/sokcho-blog-ulsanbawi-01.webp" alt="Autumn-colored Seoraksan ridges and the granite Ulsanbawi" caption="Autumn-colored Seoraksan ridges and the granite Ulsanbawi. Photo: Naver blog image (author unconfirmed)" >}}
 
-{{< sticker kind="tired-rest" >}}
+{{< figure src="images/photos/sokcho-seorak-ig-snow-ridge-01.webp" alt="A hiker standing on a snowy rock above a snow-covered Seoraksan ridge" caption="Seoraksan ridges under snow in winter. Photo: Instagram @rok_tographer (instagram.com/p/CouWazjPGu4/)" >}}
+
+{{< sticker kind="backpack" >}}
 
 The valley trails near the entrance are the opposite: flat, shaded, and easy for anyone in walking shoes. That is the right call for a short trip. Bring water, wear shoes with grip, and dress in layers. The mountain is noticeably colder and windier than Sokcho town, even on a mild day, and the weather can turn while you are up there.
 
@@ -135,7 +137,7 @@ Dinner belongs to Daepohang Port. The port is a working harbor with a long row o
 
 > **🔥 Local tip:** Dakgangjeong is a takeaway game, not a sit-down one. Buy it in the afternoon, eat it cold at the hotel that night: that is exactly what it is made for. A box runs about {{< pr "20,000 KRW" >}} for boneless, based on the official online shop, checked September 2026.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="thinking" >}}
 
 {{< figure src="images/photos/sokcho-05.webp" alt="Daepo Port in Sokcho with boats and harbor buildings" caption="Daepo Port in Sokcho with boats and harbor buildings. Photo: Bernard Gagnon, CC0" >}}
 
@@ -160,6 +162,8 @@ The Gaetbae boat, a small hand-pulled ferry across the harbor channel, is the ch
 ## 🚫 Skip this if...
 
 Skip the overnight plan if you only want the mountain and nothing else. A day tour from Seoul covers Seoraksan and Naksansa in one long day, and you sleep in your own bed. Skip Ulsanbawi if your knees complain on stairs, if the forecast is wet, or if you arrive after midday. And skip Daepohang if you want a quiet dinner, because the port is busy, loud, and full of hawkers, and that is exactly the point of it.
+
+{{< sticker kind="warning" >}}
 
 ## 🗺️ Your one-night route, hour by hour
 

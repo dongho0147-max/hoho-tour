@@ -92,7 +92,7 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 {{< figure src="images/photos/suwon-seosangdae-night-01.webp" alt="밤에 불이 켜진 수원화성 서장대" caption="밤에 불이 켜진 수원화성 서장대예요. 사진: Jpbarrass, Public domain" >}}
 
-{{< figure src="images/photos/suwon-ig-snow-pavilion-01.webp" alt="Snow-covered roofs and pavilion at Hwaseong Fortress" caption="눈 덮인 화성의 지붕과 정자이에요. 사진: 인스타그램 @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/Df_28JLE7t7)" >}}
+{{< collage "images/photos/suwon-ig-snow-pavilion-01.webp|Snow-covered roofs and pavilion at Hwaseong Fortress|사진: 인스타그램 @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/Df_28JLE7t7)" "images/photos/suwon-ig-sunset-wall-01.webp|붉은 노을 아래 수원 화성 성벽과 누각|Photo: Instagram @seoul.southkorea (instagram.com/p/Ch1pN0WPzKV/)" >}}
 
 {{< figure src="images/photos/suwon-naver-wall-walk-view-01.webp" alt="도시 위 푸른 언덕을 따라 이어지는 화성 성곽" caption="도시 위 푸른 언덕을 따라 이어지는 화성 성곽. 사진: Naver blog itski486 (blog.naver.com/itski486/224034112483)" >}}
 
@@ -140,7 +140,7 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 소고기가 취향이 아니라면 팔달문 근처 통닭 거리도 있어요. 갈비보다 가볍고 빨라서 타야 할 기차가 있다면 알맞은 저녁이에요.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 ## 🎫 투어를 탈까요, 직접 갈까요?
 
@@ -156,7 +156,7 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 **비가 오면 돌계단이 미끄럽고 어차도 운행하지 않을 수 있으니 성곽 전체 한 바퀴는 건너뛰세요.** 11월 말에는 궁궐 야간 개장이 끝났으니 건너뛰세요.
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="warning" >}}
 
 ## 🗺️ 시간대별 하루 경로
 

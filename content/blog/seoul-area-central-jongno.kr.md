@@ -99,7 +99,7 @@ stops:
 
 {{< figure src="images/photos/seoul-naver-tower-pond-01.webp" alt="연못 너머로 소나무 가지 사이에 보이는 N서울타워와 물에 비친 모습" caption="연못 너머로 소나무 가지 사이에 보이는 N서울타워와 물에 비친 모습이에요. 사진: 네이버 블로그 traline_tablet (blog.naver.com/traline_tablet/222524437135)" >}}
 
-{{< figure src="images/photos/seoul-namsan-ig-alley-01.webp" alt="작은 가게가 늘어선 골목 뒤로 초록 언덕 위 N서울타워가 솟은 모습" caption="작은 가게가 늘어선 골목 뒤로 초록 언덕 위 N서울타워가 솟은 모습이에요. 사진: 인스타그램 @print_bakery (instagram.com/p/CUY_waXPq2R/)" >}}
+{{< collage "images/photos/seoul-namsan-ig-alley-01.webp|작은 가게가 늘어선 골목 뒤로 초록 언덕 위 N서울타워가 솟은 모습|사진: 인스타그램 @print_bakery (instagram.com/p/CUY_waXPq2R/)" "images/photos/seoul-namsan-ig-street-tower-01.webp|해 질 녘 불이 켜진 상점가와 언덕 위의 N서울타워|Photo: Instagram @ssteart (instagram.com/p/DQrP_9rktGG/)" >}}
 
 {{< figure src="images/photos/seoul-naver-pimatgol-alley-01.webp" alt="피맛골 표지판과 가게 간판이 보이는 좁은 도심 골목" caption="피맛골 표지판과 가게 간판이 보이는 좁은 도심 골목이에요. 사진: 네이버 블로그 sungmoonbook (blog.naver.com/sungmoonbook/222758472608)" >}}
 

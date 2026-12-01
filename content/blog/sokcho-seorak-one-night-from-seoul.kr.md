@@ -72,7 +72,7 @@ landmarks:
 
 서울에서 하룻밤만 다녀오면서 산과 해변, 활기찬 어항까지 보고 싶다면 속초가 제격이에요. 오후에는 [설악산](https://www.klook.com/en-US/activity/2529-mount-seorak-naksansa-temple-gangwon-do/?aid=145455) 케이블카를 타고, 저녁에는 어선이 정박한 항구 옆에서 식사를 즐기고, 다음 날 아침에는 바닷가를 걸어요. 2박이면 더 여유롭겠지만 1박으로도 충분해요.
 
-{{< sticker kind="lets-go" >}}
+{{< sticker kind="backpack" >}}
 
 **이 글은 설악 케이블카, 국립공원공단, 속초시시설관리공단 등 공식 안내를 바탕으로 2026년 11월에 정리했어요.** 버스 시간과 케이블카 운행은 당일 기준으로 다시 확인하세요.
 
@@ -112,7 +112,7 @@ landmarks:
 
 흔들바위에서 울산바위로 올라가는 구간은 계단이 많고 경사가 있어요. 1박 일정이라면 울산바위 대신 케이블카를 추천해요. 국립공원은 일몰 후 일부 탐방로의 출입을 제한하고, 시기에 따라 일부 탐방로가 통제될 수 있으니 출발 전에 국립공원공단 안내를 확인하세요.
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="backpack" >}}
 
 입구 주변 계곡 산책로는 정반대예요. 소공원에서 흔들바위까지는 경사가 완만한 편이고 국립공원공단 안내로 편도 약 1시간이에요.
 
@@ -123,6 +123,8 @@ landmarks:
 {{< figure src="images/photos/sokcho-seoraksan-valley-ed-01.webp" alt="설악산국립공원의 푸른 계곡과 바위 봉우리" caption="설악산국립공원의 푸른 계곡과 바위 봉우리. 사진: Raki_Man, CC BY 3.0 (Wikimedia Commons), 하늘 보정" >}}
 
 {{< figure src="images/photos/sokcho-blog-ulsanbawi-01.webp" alt="가을빛 설악산 능선과 화강암 울산바위" caption="가을빛 설악산 능선과 화강암 울산바위. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+
+{{< figure src="images/photos/sokcho-seorak-ig-snow-ridge-01.webp" alt="눈 덮인 설악산 능선 위 바위에 서 있는 등산객" caption="눈 덮인 겨울 설악산 능선이에요. Photo: Instagram @rok_tographer (instagram.com/p/CouWazjPGu4/)" >}}
 
 ## 🍽️ 어디에서 자고, 무엇을 먹을까?
 
@@ -138,7 +140,7 @@ landmarks:
 
 > **🔥 현지 팁:** 닭강정은 앉아서 먹는 음식이라기보다 들고 가는 음식이에요. 오후에 사서 호텔에서 드세요. 인기 가게는 주말에 줄이 길 수 있어요.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="thinking" >}}
 
 {{< figure src="images/photos/sokcho-05.webp" alt="배와 항구 건물이 있는 속초 대포항" caption="배와 항구 건물이 있는 속초 대포항이에요. 사진: Bernard Gagnon, CC0" >}}
 
@@ -169,6 +171,8 @@ landmarks:
 **산만 보고 싶다면 굳이 1박할 필요는 없어요.** 일일투어로 하루에 다녀올 수도 있어요. 계단을 오를 때 무릎이 불편하거나, 비 예보가 있거나, 정오가 지나 도착했다면 울산바위는 빼세요.
 
 조용한 저녁 식사를 원한다면 대포항은 맞지 않을 수 있어요. 북적이고 시끌시끌한 곳이지만, 그 활기가 대포항의 매력이기도 해요.
+
+{{< sticker kind="warning" >}}
 
 ## 🗺️ 속초 1박 2일 시간대별 코스
 

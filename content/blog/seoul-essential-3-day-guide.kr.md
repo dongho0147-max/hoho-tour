@@ -113,7 +113,7 @@ faq:
 
 사흘이면 궁궐과 옛 골목, 먹자골목과 한강을 다 볼 수 있고 나만의 저녁 시간도 남아요. 아래 동선은 이 사흘에 맞춰 짰어요.
 
-{{< sticker kind="lets-go" >}}
+{{< sticker kind="backpack" >}}
 
 가격과 운영시간은 공식 안내 페이지를 바탕으로 **2026년 11월 27일**에 확인했어요. 금액은 예산 윤곽을 잡는 용도로 보고, 큰 지출은 방문 전에 한 번 더 확인하세요.
 
@@ -231,6 +231,8 @@ faq:
 > **⚠️ 주민이 사는 곳이에요.** 유명한 사진 명소 골목을 걸을 때는 목소리를 낮춰 주세요. 북촌로11길 일대(레드존)는 관광객이 **10:00~17:00에만** 들어갈 수 있어요. 그 밖의 시간에 관광 목적으로 들어가면 과태료 {{< pr "10만원" >}}이 부과될 수 있어요.
 
 {{< collage "images/photos/bukchon-sunny-01.webp|푸른 하늘 아래 북촌 한옥 골목|Basile Morin, CC BY-SA 4.0" "images/photos/seoul-26.webp|경복궁의 북|IssamBarhoumi, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/seoul-bukchon-ig-autumn-lane-01.webp" alt="기와지붕과 가을 단풍이 어우러진 조용한 북촌 한옥 골목" caption="단풍이 든 조용한 북촌 한옥 골목이에요. Photo: Instagram (instagram.com/p/DRody88Ad3P/)" >}}
 
 북촌 남쪽이 **인사동**이에요. 전통 공예품 가게와 찻집이 모인 거리예요.
 
@@ -352,6 +354,8 @@ faq:
 
 {{< figure src="images/photos/seoul-new-nseoultower.webp" alt="전망대에서 내려다본 해 질 무렵의 서울 시내 야경" caption="전망대에서 내려다본 해 질 무렵의 서울 시내 야경이에요. 사진: kallerna, CC BY-SA 4.0" >}}
 
+{{< figure src="images/photos/seoul-namsan-ig-locks-tower-01.webp" alt="사랑의 자물쇠가 가득 달린 울타리 너머로 보이는 밤의 N서울타워" caption="자물쇠 울타리 너머로 보이는 밤의 N서울타워예요. Photo: Instagram @asyem.t (instagram.com/p/Db8O-TOk1O-/)" >}}
+
 ### 마지막 저녁 식사로 마무리
 
 타워에서 내려오면 명동 먹자골목이 가까워요. 마지막 저녁은 이렇게 정해 보세요.
@@ -362,9 +366,9 @@ faq:
 
 새벽의 소고기 국물과 밤의 바비큐처럼 옛 방식 그대로의 저녁은 [서울의 노포](/kr/blog/seoul-old-restaurants-baekban-bbq/)에 동선으로 정리해 뒀어요.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="celebrate" >}}
 
 경복궁은 화요일에 쉬어요. 여행 날짜에 화요일이 끼면 1일 차와 2일 차를 바꾸세요.
 

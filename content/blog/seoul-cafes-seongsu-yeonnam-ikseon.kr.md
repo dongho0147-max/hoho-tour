@@ -67,7 +67,7 @@ stops:
 
 > **🔥 현지 팁:** {{< mk "동네마다 카페를 다섯 곳씩 가려 하지 마세요." >}} 동네당 좋은 카페 두 곳이 적당한 속도예요. 세 곳이 한계고, 그 이상이면 다 같은 맛이 나고 발이 항복해요.
 
-{{< sticker kind="pro-tip" >}}
+{{< sticker kind="thinking" >}}
 
 ## 🌳 연남동은 어떻게 제대로 즐길까요?
 
@@ -117,7 +117,7 @@ stops:
 
 {{< figure src="images/photos/seoul-seongsu-ig-snowman-tart-01.webp" alt="캔들이 놓인 카페 테이블 위 눈사람 모양 크림 페이스트리" caption="캔들이 놓인 카페 테이블 위 눈사람 모양 크림 페이스트리이에요. 사진: 인스타그램 @cheonsang_seongsu (instagram.com/cheonsang_seongsu/p/DgAYLINEkcj/)" >}}
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="클룩에서 광장시장 먹거리·성곽 워킹투어 보기" >}}
 
@@ -129,6 +129,8 @@ stops:
 
 어느 동네에 있든 하루 다섯 번째 카페는 건너뛰세요. 그쯤이면 즐거움이 아니라 습관으로 마시고 있을 테니까요.
 
+{{< sticker kind="warning" >}}
+
 ## 🕐 하루 경로, 시간대별
 
 | 시간 | 장소 | 할 일 |
@@ -138,7 +140,7 @@ stops:
 | 늦은 오후 | 홍대 가장자리 | 짧은 산책, 원하면 베이커리 들르기 |
 | 저녁 | 익선동 | 한옥 골목, 디저트 카페, 해 진 뒤 등불 |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="checklist" >}}
 
 카페 크롤 후에도 배가 고픈가요? [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 **광장시장**에서 빈대떡과 마약김밥으로 시작하고, [서울의 오래된 식당](/kr/blog/seoul-old-restaurants-baekban-bbq/)은 새벽 소고기 국물, 낮 삼계탕, 밤 바비큐로 이어져요.
 

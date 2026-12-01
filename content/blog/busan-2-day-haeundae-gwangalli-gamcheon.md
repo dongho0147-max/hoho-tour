@@ -50,7 +50,7 @@ Two days is enough for Busan if you split it by coast, not by checklist. Day 1 i
 
 This guide was put together from recent listings, reviews, and official pages, checked November 2026. Prices and hours change, so treat the numbers below as ranges.
 
-{{< sticker kind="lets-go" >}}
+{{< sticker kind="backpack" >}}
 
 {{< figure src="images/photos/busan-gwangan-night-01.webp" alt="The Gwangan Bridge lit blue at night over Gwangalli Beach" caption="The Gwangan Bridge lit blue at night over Gwangalli Beach. Photo: lumoplank, CC0" >}}
 
@@ -76,9 +76,9 @@ If you want the capsule, the temple, and Gamcheon done for you in one day, the g
 
 {{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="A round white dessert on a bamboo tray held up against a harbor and city skyline" caption="A round white dessert on a bamboo tray held up against a harbor and city skyline. Photo: Naver blog ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
-{{< figure src="images/photos/busan-naver-sky-capsule-01.webp" alt="A yellow Sky Capsule car on the rail beside the sea at Haeundae" caption="A yellow Sky Capsule car on the rail beside the sea at Haeundae. Photo: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" >}}
+{{< collage "images/photos/busan-naver-sky-capsule-01.webp|A yellow Sky Capsule car on the rail beside the sea at Haeundae|Photo: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" "images/photos/busan-haeundae-ig-capsule-01.webp|A yellow Sea Capsule Train on its elevated track beside the sea, with towers behind|Photo: Instagram @trazy_korea (instagram.com/p/CWaeGPeNXv_/)" >}}
 
-{{< insta url="https://www.instagram.com/p/CWaeGPeNXv_/" user="trazy_korea" >}}
+{{< figure src="images/photos/busan-haeundae-ig-moon-lights-01.webp" alt="A glowing moon and astronaut light display at night with colorful lights on the ground" caption="A moon and astronaut light display lit up at night. Photo: Instagram @beoms_pic (instagram.com/p/DRwZjx-kRKT/)" >}}
 
 ## 🌉 Day 1 evening: Gwangalli Beach and the bridge
 
@@ -114,7 +114,7 @@ Wear proper shoes. The alleys are steep, the steps are uneven, and the loop up t
 
 {{< figure src="images/photos/busan-naver-gamcheon-sign-01.webp" alt="A heart-shaped letter sign in front of a colorful hillside town" caption="A heart-shaped letter sign in front of a colorful hillside town. Photo: Naver blog dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
 
-{{< insta url="https://www.instagram.com/p/DN8VIdigUoH/" user="Instagram" >}}
+{{< figure src="images/photos/busan-gamcheon-ig-night-01.webp" alt="A Little Prince statue overlooking the lit hillside houses of Gamcheon at night" caption="The Little Prince statue above Gamcheon at night. Photo: Instagram (instagram.com/p/DN8VIdigUoH/)" >}}
 
 ## 🍜 Day 2 lunch: Jagalchi Market and milmyeon
 
@@ -130,7 +130,7 @@ For something lighter, try milmyeon, the Busan wheat noodle in clear broth. It i
 
 {{< figure src="images/photos/busan-naver-jagalchi-fish-01.webp" alt="Fresh shellfish and fish laid out on trays at Jagalchi Market" caption="Fresh shellfish and fish laid out on trays at Jagalchi Market. Photo: Naver blog uinawe (blog.naver.com/uinawe/221467903771)" >}}
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 ## 🍽️ What should you eat in Busan?
 
@@ -166,7 +166,7 @@ If you want the temple and the coast covered without planning the buses, the ful
 | Day 1 | Haeundae Beach, Dongbaekseom walk | Sky Capsule or Beach Train | Gwangalli Beach, bridge lights |
 | Day 2 | Gamcheon Culture Village | Jagalchi Market, milmyeon | BIFF Square street food |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="celebrate" >}}
 
 ## 🍜 Keep eating in Busan
 

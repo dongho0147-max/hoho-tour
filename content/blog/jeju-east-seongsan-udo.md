@@ -58,9 +58,9 @@ The free part is worth your time too. A coastal path drops to Umutgae Coast, whe
 
 > **🔥 Local tip:** Bring water and a hat. There is almost no shade on the stairs, and the wind at the top is stronger than it feels at the ticket office. If the morning is foggy, climb anyway and do the coastal path first: the fog often lifts by 10:00.
 
-{{< insta url="https://www.instagram.com/p/Dam3csCkhPW/" user="traveling_with_sarah_" >}}
+{{< figure src="images/photos/jeju-seongsan-ig-aerial-01.webp" alt="Aerial view of Seongsan Ilchulbong, a green-topped volcanic crater rising from deep blue sea" caption="Seongsan Ilchulbong from the air, green crater above deep blue sea. Photo: Instagram @traveling_with_sarah_ (instagram.com/p/Dam3csCkhPW/)" >}}
 
-{{< insta url="https://www.instagram.com/p/DYY27z2DCQh/" user="sofikraus_travelmoments" >}}
+{{< figure src="images/photos/jeju-seongsan-ig-aerial-02.webp" alt="Aerial view of the Seongsan Ilchulbong crater and the coast behind it" caption="The full crater of Seongsan Ilchulbong with the east Jeju coast behind it. Photo: Instagram @sofikraus_travelmoments (instagram.com/p/DYY27z2DCQh/)" >}}
 
 {{< figure src="images/photos/jeju-blog-seongsan-sunrise-01.webp" alt="Sunrise over the sea with Seongsan Ilchulbong in the distance" caption="Sunrise over the sea with Seongsan Ilchulbong in the distance. Photo: Naver blog image (author unconfirmed)" >}}
 
@@ -143,7 +143,7 @@ The bus option works, but it has one weak point: the last bus from Seongsan to J
 | 16:00 | Seopjikoji cliffs | 1 hour | Walk or short taxi |
 | 17:00 | Gwangchigi Beach | 30 minutes | Walk from Seopjikoji |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="checklist" >}}
 
 ## 🍽️ Keep eating around Jeju
 

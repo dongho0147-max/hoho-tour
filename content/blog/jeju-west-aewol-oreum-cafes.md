@@ -67,6 +67,8 @@ Start at **Hyeopjae Beach**, on the northwest coast. It is the pale-sand beach t
 
 Next door is **Hallim Park**, a garden park built on old lava fields, with palm gardens, a bonsai garden, and two lava caves you walk through underground. Give it 1.5 to 2 hours. Admission is about {{< hl "15,000 KRW" >}} for an adult. From November to February ticket sales stop at 16:30, so do not leave it for late afternoon. The park is the weather-proof part of this day: if the wind picks up on the beach, the palm garden and the caves still work.
 
+{{< figure src="images/photos/jeju-hyeopjae-ig-cairn-01.webp" alt="A stacked-stone cairn on black volcanic rock with turquoise sea and a green island beyond" caption="Stacked stones on black volcanic rock above turquoise water. Photo: Instagram @thiagoaround (instagram.com/p/DHOTGRnMosR/)" >}}
+
 {{< figure src="images/photos/jeju-west-07.webp" alt="Tea fields at O'Sulloc, Jeju" caption="Tea fields at O'Sulloc, Jeju. Photo: lumoplank / Wikimedia Commons, CC0" >}}
 
 > **🔥 Local tip:** Hyeopjae and Geumneung beaches sit next to each other, and Geumneung is the quieter of the two. If Hyeopjae is busy, walk 10 minutes east and you get the same sand with fewer people.
@@ -85,7 +87,7 @@ Two things to know before you go. First, the tea fields are a working farm, so s
 
 [Aewol](https://www.klook.com/en-US/activity/198295-mt-halla-aewol-cafe-street-full-day-unesco-tour/?aid=145455) has more cafes than any other stretch of coast on Jeju, and they split into two kinds. Here is how to pick.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="thinking" >}}
 
 | Cafe type | What it is like | Best for |
 |---|---|---|

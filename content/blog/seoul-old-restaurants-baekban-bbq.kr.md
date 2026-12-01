@@ -73,7 +73,7 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 
 > **🔥 현지 팁:** {{< mk "이문설농탕과 하동관은 서로 다른 아침에 먹고 비교해 보세요." >}} 두 국물은 글로는 비슷해 보이는데 그릇에서는 다른 맛이라서, 서울에서 가장 싼 음식 공부가 돼요. 하동관은 시간에 민감한 곳이니 늦은 점심으로는 잡지 마세요.
 
-{{< sticker kind="pro-tip" >}}
+{{< sticker kind="curious" >}}
 
 {{< figure src="images/photos/seoul-37.webp" alt="뚝배기에 담긴 인삼 닭 수프 삼계탕, 끓는 국물 속 통닭" caption="뚝배기에 담긴 인삼 닭 수프 삼계탕, 끓는 국물 속 통닭이에요. 사진: karendotcom127, CC BY 2.0" >}}
 
@@ -114,7 +114,7 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 | 1일차 | 08:00 이문설농탕 | 종로나 서촌에서 자유 점심 | 명동 왕비집 바비큐 |
 | 2일차 | 정오 전 하동관 곰탕 | 궁궐 옆 토속촌 삼계탕 | 자유 저녁 |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="celebrate" >}}
 
 {{< figure src="images/photos/seoul-commons-gwangjang-gate-01.webp" alt="파란 하늘 아래 광장시장 입구" caption="광장시장 입구예요. 사진: Bgag, CC0, 출처 위키미디어 커먼즈 (commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_01.jpg)" >}}
 

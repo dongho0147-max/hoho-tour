@@ -66,7 +66,7 @@ The hours are the famous part. Monday to Saturday, 07:00 to 16:00, closed Sunday
 
 > **🔥 Local tip:** Hadongkwan is the time-sensitive one: {{< mk "the day ends when the soup runs out" >}}, and on a busy day that can be before 14:00, so do not plan it as a late lunch. Pay at the entrance counter when you arrive, not at the table after eating, and taste the broth before adding salt.
 
-{{< sticker kind="pro-tip" >}}
+{{< sticker kind="curious" >}}
 
 If you want a guided first run through the old food streets instead of going alone, small-group food tours cover this part of town well.
 
@@ -117,7 +117,7 @@ If you want the palace and the food in one guided morning, a half-day tour pairs
 | Day 1 | Imun Seolnongtang at 08:00 | Siu Sikdang pork tray in Seochon | Wangbijib barbecue in Myeongdong |
 | Day 2 | Hadongkwan gomtang before noon | Tosokchon samgyetang by the palace | Free evening, or a second barbecue |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="celebrate" >}}
 
 {{< figure src="images/photos/seoul-commons-gwangjang-gate-01.webp" alt="The entrance gate of Gwangjang Market under a blue sky" caption="The entrance gate of Gwangjang Market. Photo: Bgag, CC0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_01.jpg)" >}}
 

@@ -78,7 +78,7 @@ faq:
 
 {{< sticker kind="pro-tip" >}}
 
-{{< insta url="https://www.instagram.com/p/CqesWuOvomo/" user="rchrkn" >}}
+{{< figure src="images/photos/gyeongju-wolji-ig-night-01.webp" alt="밤에 불이 켜진 동궁과 월지, 물에 비친 황금빛 반사" caption="밤의 동궁과 월지가 연못에 비친 모습이에요. Photo: Instagram @rchrkn (instagram.com/p/CqesWuOvomo/)" >}}
 
 ## 🌉 월정교까지 걷기
 
@@ -149,7 +149,7 @@ faq:
 | 3 | 첨성대 | 동절기는 21:00까지 |
 | 4 | 황리단길 카페와 간식 | 원하는 만큼 |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="checklist" >}}
 
 ## 🛏️ 숙소는 보문단지에
 

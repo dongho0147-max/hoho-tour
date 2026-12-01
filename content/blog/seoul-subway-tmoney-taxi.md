@@ -133,7 +133,7 @@ Jongno is a good example. One station puts you next to **Jogyesa Temple** and it
 
 {{< figure src="images/photos/seoul-gyeongui-sunny-01.webp" alt="Gyeongui Line Forest Trail near Hongdae on a sunny day" caption="Gyeongui Line Forest Trail near Hongdae on a sunny day. Photo: Christian Bolz, CC BY-SA 4.0" >}}
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="map" >}}
 
 Now that you can ride the city, go eat in it: the [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts at Gwangjang Market, and the [Seoul cafe crawl](/blog/seoul-cafes-seongsu-yeonnam-ikseon/) runs three cafe neighborhoods in one day.
 

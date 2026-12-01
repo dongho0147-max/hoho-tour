@@ -63,7 +63,7 @@ Seongsu is the most spacious. Yeonnam is the most relaxed. Ikseon-dong is the pr
 
 > **🔥 Local tip:** {{< mk "Do not try to visit five cafes in each neighborhood." >}} Two good cafes per neighborhood is the right pace. Three is the maximum before everything starts tasting the same and your feet give up.
 
-{{< sticker kind="pro-tip" >}}
+{{< sticker kind="thinking" >}}
 
 ## 🌳 How do you do Yeonnam-dong properly?
 
@@ -101,7 +101,7 @@ You do not need a fixed order, but it helps to have a plan. In Seongsu, order a 
 
 {{< figure src="images/photos/seoul-seongsu-ig-snowman-tart-01.webp" alt="Snowman-shaped cream pastries on a cafe table with candles" caption="Snowman-shaped cream pastries on a cafe table with candles. Photo: Instagram @cheonsang_seongsu (instagram.com/cheonsang_seongsu/p/DgAYLINEkcj/)" >}}
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 If you want a guided food walk to go with the cafe day, the **Gwangjang Market** food walk runs from the market to Cheonggyecheon and **Heunginjimun Gate**, and it is a good way to eat before the cafes. It includes a kimbap, bindaetteok, or tteokbokki tasting, and it pairs well with an afternoon in Ikseon-dong, which is nearby.
 
@@ -110,6 +110,8 @@ If you want a guided food walk to go with the cafe day, the **Gwangjang Market**
 ## 🚫 Skip this if...
 
 Skip the crawl if you only like one kind of cafe, because the whole point is the contrast. If you only want warehouse cafes, spend the whole day in Seongsu. Skip Ikseon-dong on a Saturday evening if you hate queues, because the lanes are at their worst then. And skip the fifth cafe of the day, whatever neighborhood you are in, because by then you are drinking out of habit, not pleasure.
+
+{{< sticker kind="warning" >}}
 
 ## 🕐 Your one-day route, hour by hour
 
@@ -120,7 +122,7 @@ Skip the crawl if you only like one kind of cafe, because the whole point is the
 | Late afternoon | Hongdae edge | Short walk, a bakery stop if you want one |
 | Evening | Ikseon-dong | Hanok lanes, dessert cafe, lanterns after dark |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="checklist" >}}
 
 Still hungry after the crawl? The [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts at Gwangjang Market with bindaetteok and mayak gimbap, and [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/) runs beef soup at dawn, baekban at noon, and barbecue at night.
 

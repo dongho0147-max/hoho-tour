@@ -92,7 +92,7 @@ Free guided tours with a cultural heritage guide leave from the guide offices at
 
 {{< figure src="images/photos/suwon-seosangdae-night-01.webp" alt="Seosangdae pavilion of Hwaseong Fortress lit at night" caption="Seosangdae pavilion of Hwaseong Fortress lit at night. Photo: Jpbarrass, Public domain" >}}
 
-{{< figure src="images/photos/suwon-ig-snow-pavilion-01.webp" alt="Snow-covered roofs and pavilion at Hwaseong Fortress" caption="Snow-covered roofs and a pavilion at Hwaseong Fortress. Photo: Instagram @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/Df_28JLE7t7)" >}}
+{{< collage "images/photos/suwon-ig-snow-pavilion-01.webp|Snow-covered roofs and pavilion at Hwaseong Fortress|Photo: Instagram @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/Df_28JLE7t7)" "images/photos/suwon-ig-sunset-wall-01.webp|The Hwaseong Fortress wall and a pavilion under a red sunset sky|Photo: Instagram @seoul.southkorea (instagram.com/p/Ch1pN0WPzKV/)" >}}
 
 {{< figure src="images/photos/suwon-naver-wall-walk-view-01.webp" alt="The Hwaseong Fortress wall running over green hills above the city" caption="The Hwaseong Fortress wall running over green hills above the city. Photo: Naver blog itski486 (blog.naver.com/itski486/224034112483)" >}}
 
@@ -132,7 +132,7 @@ If beef is not your thing, Suwon has a second classic: the fried chicken street 
 
 > **🔥 Local tip:** The chicken street's claim to fame is Suwon wang-galbi-tongdak: a whole fried chicken brushed with sweet galbi sauce, made famous by a movie. The Suwon Cultural Foundation lists it alongside galbi as the city's two signature foods, and the stalls sit in the Namdaemun market area by Paldalmun. Order one chicken to share if you are two or more, and pair it with the market's sundae town if you are still hungry.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 ## 🎫 Should you take a tour, or go yourself?
 
@@ -150,7 +150,7 @@ If you want the full combo day instead, the Starfield Library and Hwaseong tour 
 
 Skip the full wall loop if it is raining, because the stone steps get slippery and the trolley does not run either. Skip the palace night opening in late November, because the season ended on November 1. And skip the tour bus if you only want the fortress, because the train, the wall, and the palace are all simple on your own, and the tour will spend half your day driving somewhere else.
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="warning" >}}
 
 ## 🗺️ Your one-day route, hour by hour
 

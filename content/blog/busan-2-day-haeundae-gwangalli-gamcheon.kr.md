@@ -65,7 +65,7 @@ faq:
 
 **이 글은 공식 안내 페이지를 바탕으로 2026년 11월에 정리했어요.** 운영 시간과 요금은 바뀔 수 있으니 가기 전에 공식 안내를 한 번 더 확인하세요.
 
-{{< sticker kind="lets-go" >}}
+{{< sticker kind="backpack" >}}
 
 {{< figure src="images/photos/busan-gwangan-night-01.webp" alt="밤에 파란 조명이 켜진 광안대교와 광안리 해변" caption="밤에 파란 조명이 켜진 광안대교와 광안리 해변이에요. 사진: lumoplank, CC0" >}}
 
@@ -93,9 +93,9 @@ faq:
 
 {{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="항구와 도시 스카이라인을 배경으로 대나무 쟁반에 올린 둥근 흰색 디저트" caption="항구와 도시 스카이라인을 배경으로 대나무 쟁반에 올린 둥근 흰색 디저트이에요. 사진: 네이버 블로그 ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
-{{< figure src="images/photos/busan-naver-sky-capsule-01.webp" alt="해운대 바다 옆 레일 위의 노란 스카이캡슐" caption="해운대 바다 옆 레일 위의 노란 스카이캡슐. 사진: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" >}}
+{{< collage "images/photos/busan-naver-sky-capsule-01.webp|해운대 바다 옆 레일 위의 노란 스카이캡슐|사진: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" "images/photos/busan-haeundae-ig-capsule-01.webp|바다 옆 고가 선로를 달리는 노란 해변열차와 뒤편 고층 빌딩|Photo: Instagram @trazy_korea (instagram.com/p/CWaeGPeNXv_/)" >}}
 
-{{< insta url="https://www.instagram.com/p/CWaeGPeNXv_/" user="trazy_korea" >}}
+{{< figure src="images/photos/busan-haeundae-ig-moon-lights-01.webp" alt="땅 위 알록달록한 조명 사이에서 빛나는 달과 우주인 조형 야간 조명" caption="밤에 불을 밝힌 달과 우주인 조명 조형이에요. Photo: Instagram @beoms_pic (instagram.com/p/DRwZjx-kRKT/)" >}}
 
 ## 🌉 첫째 날 저녁: 광안리 해변과 광안대교
 
@@ -137,7 +137,7 @@ faq:
 
 {{< figure src="images/photos/busan-naver-gamcheon-sign-01.webp" alt="A heart-shaped letter sign in front of a colorful hillside town" caption="알록달록한 언덕 마을 앞의 하트 글자 조형물이에요. 사진: 네이버 블로그 dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
 
-{{< insta url="https://www.instagram.com/p/DN8VIdigUoH/" user="Instagram" >}}
+{{< figure src="images/photos/busan-gamcheon-ig-night-01.webp" alt="밤에 불 켜진 감천 언덕 마을을 내려다보는 어린 왕자 조형물" caption="밤의 감천 마을을 내려다보는 어린 왕자 조형물이에요. Photo: Instagram (instagram.com/p/DN8VIdigUoH/)" >}}
 
 ## 🍜 둘째 날 점심: 자갈치시장과 밀면
 
@@ -155,7 +155,7 @@ faq:
 
 {{< figure src="images/photos/busan-naver-jagalchi-fish-01.webp" alt="자갈치시장 쟁반 위의 신선한 조개와 생선" caption="자갈치시장 쟁반 위의 신선한 조개와 생선. 사진: Naver blog uinawe (blog.naver.com/uinawe/221467903771)" >}}
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 ## 🍜 부산에서 먹을 것
 
@@ -189,7 +189,7 @@ faq:
 | 첫째 날 | 해운대 해변, 동백섬 산책 | 스카이캡슐 또는 해변열차 | 광안리 해변, 다리 조명 |
 | 둘째 날 | 감천문화마을 | 자갈치시장, 밀면 | BIFF 광장 길거리 음식 |
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="celebrate" >}}
 
 ## 🍜 부산에서 계속 먹기
 

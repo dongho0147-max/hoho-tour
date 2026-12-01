@@ -104,7 +104,7 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 걷기 편한 신발을 신으세요. 마을은 전부 도보이고 골목은 돌과 벽돌이라 생각보다 많이 걷게 돼요.
 
-{{< sticker kind="photo-spot" >}}
+{{< sticker kind="map" >}}
 
 {{< figure src="images/photos/jeonju1-p13-01.webp" alt="푸른 기와지붕이 이어진 한옥 지붕들" caption="푸른 기와지붕이 이어진 한옥 지붕들이에요. 사진: Pexels" >}}
 
@@ -120,6 +120,8 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 
 {{< figure src="images/photos/jeonju-naver-hanok-lane-01.webp" alt="가을 햇살 아래 분홍빛 길을 따라 이어진 낮은 한옥들" caption="가을 햇살 아래 분홍빛 길을 따라 이어진 낮은 한옥들이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
+
+{{< figure src="images/photos/jeonju-ig-hanok-lane-01.webp" alt="푸른 하늘 아래 한옥 지붕과 초록 나무 사이로 난 포장 골목" caption="전주 한옥마을, 한옥 지붕과 나무 사이로 난 골목이에요. Photo: Instagram @visitjeonju (instagram.com/visitjeonju/p/BiarAfkFxT0/)" >}}
 
 ## 🍚 점심은 무엇을 먹을까요?
 
@@ -137,7 +139,7 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 > **🔥 현지 팁:** 마을의 또 다른 줄은 디저트예요. 풍년제과의 초코파이가 대표적이에요. **남부시장** 쪽에는 먹거리 가게가 모여 있으니 저녁까지 머문다면 들러 보세요.
 
-{{< sticker kind="yum" >}}
+{{< sticker kind="happy" >}}
 
 이동을 남에게 맡기고 싶다면, 서울 출발 가이드 데이투어도 있어요. 상품마다 일정과 복귀 시간이 다르고 교통 체증으로 늦어질 수 있으니 예약 전에 상세 페이지를 확인하세요.
 
@@ -167,7 +169,7 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 시장 가판과 막걸리까지 포함한 이 하루의 밤 버전이 [해 진 뒤의 전주 가이드](/kr/blog/jeonju-night-market-cafes/)예요. 그리고 시장 한 끼로 부족하다면 [서울의 옛 시장을 천천히 걷는 먹거리 산책](/kr/blog/seoul-market-food-walk/)이 서울에서의 같은 아이디어예요. 걷고, 가리키고, 먹고, 반복하세요.
 
-{{< sticker kind="tired-rest" >}}
+{{< sticker kind="thinking" >}}
 
 {{< aff href="https://www.klook.com/en-HK/activity/75845-naejang-mountain-jeonju-hanok-village/?aid=145455" text="클룩에서 내장산·전주 한옥마을 당일투어 보기" >}}
 
@@ -176,6 +178,8 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 **내 속도로 움직이는 게 좋다면 가이드 투어는 건너뛰세요.** KTX와 마을 도보 코스는 단순해요. 유명한 비빔밥집의 줄이 너무 길면 건너뛰세요.
 
 한두 골목 건너의 다른 집도 충분히 맛있어요. 그리고 비가 오면 한복 대여는 건너뛰세요. 젖은 한옥 골목과 빌린 옷은 나쁜 조합이에요.
+
+{{< sticker kind="warning" >}}
 
 ## 🗺️ 시간별 하루 경로
 
