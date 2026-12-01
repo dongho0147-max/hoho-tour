@@ -107,7 +107,7 @@ For dinner, walk to **Gangneung Jungang Market** for dakgangjeong, the sweet and
 
 {{< collage "images/photos/gangneung-donghwagarden-bonjeom-01.webp|Jjamppong sundubu, spicy soft tofu stew, at Donghwa Garden|Photo: Naver blog" "images/photos/gangneung-donghwagarden-bonjeom-02.webp|A bowl of spicy soft tofu stew with rice at Donghwa Garden|Photo: Naver blog" "images/photos/gangneung-donghwagarden-bonjeom-03.webp|A spoonful of soft tofu from the stew at Donghwa Garden|Photo: Naver blog" "images/photos/gangneung-donghwagarden-bonjeom-05.webp|The Donghwa Garden main branch storefront in Chodang|Photo: Naver blog" >}}
 
-{{< sticker kind="happy" >}}
+{{< sticker kind="yum" >}}
 
 ## 🌊 Next morning: Jumunjin and Ojukheon
 

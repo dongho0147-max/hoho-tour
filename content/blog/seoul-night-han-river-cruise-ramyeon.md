@@ -44,7 +44,7 @@ This guide is written from research, not from a single visit. Routes, times, and
 
 ## 🚢 Which cruise should you book?
 
-The boat most people mean is the E-Land cruise from Yeouido. It has run on the Hangang since 1986, and a single Klook listing covers five ticket types, from a 40-minute daytime loop to a 70-minute music cruise. Recent listings rate it 4.4 out of 5 from more than 3,800 reviews, and tickets start from roughly US{{< pr "$8," >}} with prices varying by sailing and date.
+The boat most people mean is the E-Land cruise from Yeouido. It has run on the Hangang since 1986, and a single Klook listing covers five ticket types, from a 40-minute daytime loop to a 70-minute music cruise. Recent listings rate it 4.4 out of 5 from more than 3,800 reviews. As of December 2026, booking listings price the 40-minute Hangang Tour Cruise at {{< pr "19,900 KRW" >}} for an adult and {{< pr "13,900 KRW" >}} for a child aged 3 to 12, with prices varying by sailing and date (booking listing price; the operator is E-Land Cruise).
 
 Here is what the five types actually are. The Tour Cruise is the 40-minute daytime loop from Yeouido to **Seogang Bridge** and back, with weekday departures from 14:00 and weekend departures from 11:00. The Sunset Cruise leaves at 17:00 from November to January. The Moonlight Music Cruise is the 70-minute evening run to **Banpo Bridge**, at 19:00 or 20:30 from April to November, and 19:30 from December to March. The Starlight Cruise is the late 50-minute sailing. The Fireworks Music Cruise runs on designated evenings only.
 
@@ -60,7 +60,7 @@ For a night plan, book the Moonlight Music Cruise. It is the one that goes to Ba
 
 ## 🌈 Will you see the rainbow fountain?
 
-Here is the honest answer, and it matters. The Banpo Bridge Moonlight Rainbow Fountain runs from April to October only, based on the cruise listing. In November, the fountain is off. The Moonlight Cruise still sails to Banpo Bridge in November, and the bridge and the skyline are still lit, but the rainbow water show is a warm-season thing. If the fountain is the reason you are going, go between April and October. If you are going in late November, go for the cruise, the lights, and the river air, and do not expect the fountain.
+Here is the honest answer, and it matters. Seoul's official tourism page lists the Banpo Bridge Moonlight Rainbow Fountain as a seasonal show that runs only from March 15 to October: at 12:00, 19:30, 20:00, 20:30 and 21:00 in the shoulder months (March 15 to May, and October), and at 12:00 plus 19:30 to 21:30 in peak season (June to September), each show 20 minutes, weather permitting. Nothing runs from November to mid-March: a November 2026 check put the year's last show on October 31. The Moonlight Cruise still sails to Banpo Bridge in November, and the bridge and the skyline are still lit, but the rainbow water show is a warm-season thing. If the fountain is the reason you are going, go between April and October. If you are going in late November, go for the cruise, the lights, and the river air, and do not expect the fountain.
 
 {{< figure src="images/photos/seoul-hangang-ig-fountain-night-01.webp" alt="A long arc of lit water streaming from a bridge over the river at night, with a few people sitting on the bank" caption="A long arc of lit water streaming from a bridge over the river at night, with a few people sitting on the bank. Photo: Instagram @zhwan.c (instagram.com/zhwan.c/p/DZE-RQlGS83/)" >}}
 
@@ -93,7 +93,7 @@ The best places for it are **Banpo Hangang Park** and **Ttukseom Hangang Park**,
 
 {{< figure src="images/photos/han-04.webp" alt="A cup of instant ramyeon" caption="A cup of instant ramyeon. Photo: The Pancake of Heaven!, CC BY-SA 4.0" >}}
 
-{{< sticker kind="happy" >}}
+{{< sticker kind="yum" >}}
 
 ## 🚲 What else can you do by the river at night?
 

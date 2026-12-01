@@ -110,7 +110,7 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 본점 근처에는 전용 주차장이 없다는 후기가 많아서, 차로 간다면 주변 주차장을 미리 찾아 두세요. 대중교통으로 가는 편이 속 편해요.
 
-{{< sticker kind="happy" >}}
+{{< sticker kind="yum" >}}
 
 {{< figure src="images/photos/daejeon-p13-02.webp" alt="성심당 진열대에 놓인 여러 종류의 빵" caption="성심당 진열대에 놓인 여러 종류의 빵이에요. 사진: Trainholic, CC BY-SA 4.0" >}}
 

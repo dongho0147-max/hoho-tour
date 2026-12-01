@@ -124,7 +124,7 @@ faq:
 
 {{< aff href="https://www.klook.com/ko/hotels/detail/278013-danyang-tourist-hotel-edelweiss/?aid=145455" text="클룩에서 단양관광호텔 에델바이스 요금 보기" rel="sponsored noopener" >}}
 
-{{< sticker kind="backpack" >}}
+{{< sticker kind="tired-rest" >}}
 
 ## 🏯 1일 차: 도착하자마자 단양의 대표 풍경을 다 볼 수 있을까요?
 

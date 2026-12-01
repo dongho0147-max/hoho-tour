@@ -122,7 +122,7 @@ After bibimbap, try the street food. The village lanes sell choco pies, rice cak
 
 > **🔥 Local tip:** The village's other queue is dessert: PNB Pungnyeon Bakery's choco pie and the baguette burger stall on the main street both draw lines, and the southern market's pajeon and makgeolli alley is the local move for the evening.
 
-{{< sticker kind="happy" >}}
+{{< sticker kind="yum" >}}
 
 If you would rather let someone else handle the transport, a guided day tour from Seoul covers the village with about five hours of free time there, plus a village map. The Klook Jeonju day tour lists 4.7 out of 5 from 695 reviews, and a hanbok and foodie package adds a premium hanbok rental. Plan on a 12.5 to 13.5 hour day, since the operator warns the return can run late in traffic.
 

@@ -83,7 +83,7 @@ The walk between the pond and the bridge is part of the evening. It passes the e
 
 ## 🗼 Cheomseongdae under lights
 
-From the bridge, walk 10 minutes to Cheomseongdae, the old stone observatory. At night it is lit, and it stands alone on the open grass, which makes it feel bigger than it does in the daytime. It is built from the reign of Queen Seondeok (632 to 647), and it is about a 2 minute walk from the Daereungwon main gate. It is free and open all year, 09:00 to 22:00, but only until 21:00 in winter. The lights stay on until 22:00.
+From the bridge, walk 10 minutes to Cheomseongdae, the old stone observatory. At night it is lit, and it stands alone on the open grass, which makes it feel bigger than it does in the daytime. It is built from the reign of Queen Seondeok (632 to 647), and it is about a 2 minute walk from the Daereungwon main gate. It is free and open all year, 09:00 to 22:00, but only until 21:00 in winter. The lights stay on until 22:00. If you pass Daereungwon itself, the park grounds are free and the Cheonmachong tomb interior is {{< pr "3,000 KRW" >}} for an adult, {{< pr "2,000 KRW" >}} for teens and {{< pr "1,000 KRW" >}} for children (Visit Korea, as of December 2026); current hours were not confirmed on the official page when checked, so verify them at the gate.
 
 {{< figure src="images/photos/gyeongju-night-03.webp" alt="Cheomseongdae lit in blue at night" caption="Cheomseongdae lit in blue at night. Photo: Brinacor, CC BY-SA 4.0" >}}
 

@@ -56,7 +56,7 @@ faq:
 
 **1일 차 점심: 석암 생 소금구이(Seokam Saeng Sogeumgui)**, 소금구이 돼지고기집이에요. 구글 평점 5.0, 리뷰 1,256개(Korea on a Plate가 2026년 10월 4일 구글 정보를 확인), 리뷰 1,000개 이상인 성수권 후보 중 평점이 가장 높아요. 매일 12:00~24:00, 아차산로, 성수역에서 약 110m예요. 출처: Korea on a Plate. 영업시간의 공식 페이지는 찾지 못했으니 지도 정보로 확인하세요.
 
-{{< sticker kind="photo-spot" >}}
+{{< sticker kind="yum" >}}
 
 {{< collage "images/photos/seoul-seokam-saeng-sogeumgui-01.webp|석암 생 소금구이 삼겹살과 김치|사진: 네이버 블로그" "images/photos/seoul-seokam-saeng-sogeumgui-02.webp|돌판에 익어가는 석암 소금구이|사진: 네이버 블로그" "images/photos/seoul-seokam-saeng-sogeumgui-03.webp|석암 돌판 볶음밥과 달걀프라이|사진: 네이버 블로그" "images/photos/seoul-seokam-saeng-sogeumgui-04.webp|성수 석암 생 소금구이 돌간판|사진: 네이버 블로그" >}}
 

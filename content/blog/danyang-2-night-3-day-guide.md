@@ -124,7 +124,7 @@ If you want the market and river walk on foot, **Danyang Tourist Hotel Edelweiss
 
 {{< aff href="https://www.klook.com/ko/hotels/detail/278013-danyang-tourist-hotel-edelweiss/?aid=145455" text="See Danyang Tourist Hotel Edelweiss rates on Klook (Korean page)" rel="sponsored noopener" >}}
 
-{{< sticker kind="backpack" >}}
+{{< sticker kind="tired-rest" >}}
 
 ## 🏯 Day 1: Can you see Danyang's famous views the moment you arrive?
 

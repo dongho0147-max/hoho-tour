@@ -56,7 +56,7 @@ faq:
 
 **Lunch pick, day 1: Seokam Saeng Sogeumgui (석암 생 소금구이)**, salt-grilled pork. Google rating 5.0 from 1,256 reviews (Google listing checked 4 October 2026 by Korea on a Plate), the best rating among the Seongsu places with 1,000 or more reviews on its list. Open daily 12:00 to 24:00, on Achasan-ro, about 110 m from Seongsu Station. Source: Korea on a Plate. We found no official page for hours, so check the map listing.
 
-{{< sticker kind="photo-spot" >}}
+{{< sticker kind="yum" >}}
 
 {{< collage "images/photos/seoul-seokam-saeng-sogeumgui-01.webp|Salt-grilled pork belly with kimchi on the stone grill at Seokam|Photo: Naver blog" "images/photos/seoul-seokam-saeng-sogeumgui-02.webp|Pork and kimchi grilling on the stone plate at Seokam|Photo: Naver blog" "images/photos/seoul-seokam-saeng-sogeumgui-03.webp|Fried rice with a fried egg finishing on the stone grill at Seokam|Photo: Naver blog" "images/photos/seoul-seokam-saeng-sogeumgui-04.webp|The stone sign of Seokam Saeng Sogeumgui in Seongsu|Photo: Naver blog" >}}
 

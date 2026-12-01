@@ -240,7 +240,7 @@ Back down from the tower, you are a short walk from Myeongdong's food street. Fo
 
 The old-school version of that dinner, beef soup at dawn and barbecue at night, is mapped out in [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/).
 
-{{< sticker kind="happy" >}}
+{{< sticker kind="yum" >}}
 {{< sticker kind="celebrate" >}}
 
 ## 🗺️ Your 3 days at a glance

@@ -33,7 +33,7 @@ stops:
 
 서울에는 한 사람이 평생 다 가 보기 어려울 만큼 좋은 카페가 많아요. 그러니 영리한 방법은 동네 세 곳을 골라 제대로 걷는 거예요. 큰 창고 카페의 [성수](https://www.klook.com/en-US/activity/217039-seongsu-station-ttukseom-hangang-park-half-day-river-hidden-gems-tour/?aid=145455), 공원 옆 푸른 커피의 연남, 기와지붕 한옥 카페의 익선동. 하루에 세 가지 분위기를 만나고, 모든 걸 다 하려는 곳은 없어요.
 
-이 가이드는 직접 가 본 경험이 아니라 자료 조사를 바탕으로 썼어요. 동네 소개와 영업시간은 서울 공식 관광정보와 서울시 자료에서 가져왔고 2026년 11월에 정리했어요. 서울 카페는 메뉴와 영업시간이 자주 바뀌니, 꼭 가고 싶은 곳은 가기 전에 확인하세요.
+이 가이드는 직접 가 본 경험이 아니라 자료 조사를 바탕으로 썼어요. 동네 소개와 영업시간은 서울 공식 관광정보와 서울시 자료에서 가져왔고 2026년 11월에 정리했어요. 개인 카페에는 공식 가격표가 없어요. 기준점 하나만 적으면, 스타벅스 코리아 톨 사이즈 아메리카노는 2025년 1월 인상 이후 {{< pr "4,700원" >}}이에요(코리아헤럴드). 이 동네 개인 카페 음료는 보통 그 이상으로 잡으면 돼요. 경의선숲길과 익선동 골목은 걷는 데 무료예요. 서울 카페는 메뉴와 영업시간이 자주 바뀌니, 꼭 가고 싶은 곳은 가기 전에 확인하세요.
 
 {{< sticker kind="lets-go" >}}
 
@@ -117,7 +117,7 @@ stops:
 
 {{< figure src="images/photos/seoul-seongsu-ig-snowman-tart-01.webp" alt="캔들이 놓인 카페 테이블 위 눈사람 모양 크림 페이스트리" caption="캔들이 놓인 카페 테이블 위 눈사람 모양 크림 페이스트리이에요. 사진: 인스타그램 @cheonsang_seongsu (instagram.com/cheonsang_seongsu/p/DgAYLINEkcj/)" >}}
 
-{{< sticker kind="happy" >}}
+{{< sticker kind="yum" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="클룩에서 광장시장 먹거리·성곽 워킹투어 보기" >}}
 

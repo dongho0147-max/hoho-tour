@@ -103,7 +103,7 @@ Buy five to ten pieces if you plan to share. A dozen comes to roughly {{< pr "21
 
 Two practical notes. First, the main store has no dedicated parking lot. Nearby paid parking works, and the Woori-deul Park lot is the one local blogs point to, with a receipt discount, based on recent reviews. Second, if your haul is huge, there is a bread storage locker about a minute on foot from the store, called Euneungirang Seongsimirang, where you can stash boxes while you walk around.
 
-{{< sticker kind="happy" >}}
+{{< sticker kind="yum" >}}
 
 ## ☕ Stop 3: Soje-dong cafes, the breather
 

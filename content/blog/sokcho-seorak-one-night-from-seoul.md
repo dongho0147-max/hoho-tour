@@ -97,13 +97,13 @@ A guided day tour from Seoul does the driving for you. The Seoraksan and [Naksan
 
 ## ⛰️ What does the mountain day actually look like?
 
-Start at **Seoraksan National Park**, at the Sogongwon entrance on the Sokcho side. The park is huge, so do not try to see all of it. Pick one route and walk it properly. The most popular first-timer route is the cable car up to **Gwongeumseong Fortress**, a short walk to the viewpoint, and then back down to the valley floor for Sinheungsa Temple.
+Start at **Seoraksan National Park**, at the Sogongwon entrance on the Sokcho side. The park is huge, so do not try to see all of it. Pick one route and walk it properly. The most popular first-timer route is the cable car up to **Gwongeumseong Fortress**, a short walk to the viewpoint, and then back down to the valley floor for Sinheungsa Temple. The Sogongwon entrance area, including Sinheungsa, has no entrance fee; only parking is charged separately.
 
 {{< figure src="images/photos/sokcho-seoraksan-ridge-ed-01.webp" alt="Granite ridge of Seoraksan under a clear blue sky" caption="Granite ridge of Seoraksan under a clear blue sky. Photo: Taewangkorea, CC BY-SA 4.0 (Wikimedia Commons), digitally enhanced" >}}
 
 {{< figure src="images/photos/sokcho-naver-seorak-cablecar-01.webp" alt="The Seoraksan cable car over red autumn maples and rocky peaks" caption="The Seoraksan cable car over red autumn maples and rocky peaks. Photo: Naver blog taesalife (blog.naver.com/taesalife/224440692453)" >}}
 
-The cable car is the part people remember. It lifts you over the valley in a few minutes, and the granite peaks open up below you. Go early if you can, because the queue grows fast on clear weekends, and the car can pause in strong wind. If the cable car is closed for weather, the valley walk to Sinheungsa is still worth your time. The temple sits in a quiet clearing with a large bronze Buddha, and the stream beside the path is the kind of place that slows you down without trying.
+The cable car is the part people remember. It lifts you over the valley in a few minutes, and the granite peaks open up below you. As of December 2026 the official cable car site lists a round trip at {{< pr "16,000 KRW" >}} for adults (middle school and up) and {{< pr "12,000 KRW" >}} for children, with no one-way ticket sold; the day's operating hours are posted on the site the day before, and if wind stops the cars, unused tickets are refunded in full up to 10 minutes before boarding. Go early if you can, because the queue grows fast on clear weekends, and the car can pause in strong wind. If the cable car is closed for weather, the valley walk to Sinheungsa is still worth your time. The temple sits in a quiet clearing with a large bronze Buddha, and the stream beside the path is the kind of place that slows you down without trying.
 
 {{< collage "images/photos/sokcho-03.webp|Sinheungsa Temple in Seoraksan National Park|Photo: De-Shao Liu, CC BY-SA 4.0" "images/photos/sokcho-06.webp|Ulsanbawi Rock seen from the Misiryeong Ridge|Photo: Misiryeong, CC BY-SA 4.0" >}}
 
@@ -147,7 +147,7 @@ Dinner belongs to Daepohang Port. The port is a working harbor with a long row o
 
 Save the morning of day two for the coast. Sokcho Beach is a long, clean stretch of sand with a promenade, and it is at its best in the early morning before the crowds arrive. Walk it, then cross to **Abai Village**, the small neighborhood on the other side of the harbor. **Abai Village** was settled by families who came from the north during the Korean War, and it still feels different from the rest of town: narrow lanes, low houses, and small restaurants serving Abai sundae.
 
-The Gaetbae boat, a small hand-pulled ferry across the harbor channel, is the charming way to get there. If the boat is not running, the road bridge works fine and the walk is short.
+The Gaetbae boat, a small hand-pulled ferry across the harbor channel, is the charming way to get there. It costs {{< pr "500 KRW" >}} one way for an adult and {{< pr "300 KRW" >}} for a child (official Sokcho facilities page, as of December 2026), and it runs 05:00 to 23:00 from May to October and 05:30 to 22:30 from November to April, weather permitting. If the boat is not running, the road bridge works fine and the walk is short.
 
 {{< figure src="images/photos/sokcho-04.webp" alt="Sokcho Beach with sand and the sea" caption="Sokcho Beach with sand and the sea. Photo: Dr. Thomas Liptak, CC BY-SA 4.0" >}}
 

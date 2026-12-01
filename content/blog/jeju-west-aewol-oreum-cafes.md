@@ -63,9 +63,9 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 ## 🌊 Start at Hyeopjae Beach and Hallim Park
 
-Start at **Hyeopjae Beach**, on the northwest coast. It is the pale-sand beach the west is known for, with shallow turquoise water and **Biyangdo Island** sitting offshore. Come in the morning, when the light is soft and the wind is low. Outside that window, treat it as a shore walk, not a swim.
+Start at **Hyeopjae Beach**, on the northwest coast. It is the pale-sand beach the west is known for, with shallow turquoise water and **Biyangdo Island** sitting offshore. The beach is free and open at any hour, but swimming is a summer thing: Jeju's lifeguarded 2026 beach season ran June 24 to September 6. Come in the morning, when the light is soft and the wind is low. Outside that window, treat it as a shore walk, not a swim.
 
-Next door is **Hallim Park**, a garden park built on old lava fields, with palm gardens, a bonsai garden, and two lava caves you walk through underground. Give it 1.5 to 2 hours. Admission is about {{< hl "15,000 KRW" >}} for an adult. From November to February ticket sales stop at 16:30, so do not leave it for late afternoon. The park is the weather-proof part of this day: if the wind picks up on the beach, the palm garden and the caves still work.
+Next door is **Hallim Park**, a garden park built on old lava fields, with palm gardens, a bonsai garden, and two lava caves you walk through underground. Give it 1.5 to 2 hours. Admission is {{< pr "15,000 KRW" >}} for an adult, {{< pr "12,000 KRW" >}} for seniors 65 and over, {{< pr "10,000 KRW" >}} for teens, and {{< pr "9,000 KRW" >}} for children aged 3 to 12 (official Hallim Park page, as of December 2026). Ticket sales run from 09:00 and stop at 16:30 from November to February, 17:30 in March to May and September to October, and 18:00 in June to August, so do not leave it for late afternoon. Parking is free. The park is the weather-proof part of this day: if the wind picks up on the beach, the palm garden and the caves still work.
 
 {{< figure src="images/photos/jeju-hyeopjae-ig-cairn-01.webp" alt="A stacked-stone cairn on black volcanic rock with turquoise sea and a green island beyond" caption="Stacked stones on black volcanic rock above turquoise water. Photo: Instagram @thiagoaround (instagram.com/p/DHOTGRnMosR/)" >}}
 

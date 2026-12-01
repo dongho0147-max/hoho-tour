@@ -154,7 +154,7 @@ faq:
 
 {{< figure src="images/photos/busan-naver-jagalchi-fish-01.webp" alt="자갈치시장 쟁반 위의 신선한 조개와 생선" caption="자갈치시장 쟁반 위의 신선한 조개와 생선. 사진: Naver blog uinawe (blog.naver.com/uinawe/221467903771)" >}}
 
-{{< sticker kind="happy" >}}
+{{< sticker kind="yum" >}}
 
 ## 🍜 부산에서 먹을 것
 

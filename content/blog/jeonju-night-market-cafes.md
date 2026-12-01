@@ -24,7 +24,7 @@ stops:
     short: "Jeondong Cathedral"
     lat: 35.8133263
     lng: 127.1494581
-    note: "Outside view after dark (open 09:00 to 17:00)"
+    note: "Outside view after dark (open 09:00 to 18:00 in winter)"
   - name: "Omokdae"
     lat: 35.8140428
     lng: 127.1541542
@@ -83,7 +83,7 @@ Makgeolli. Jeonju is one of the best cities in Korea for it, and the local style
 
 If you do not drink, the same restaurants serve the food without the makgeolli, and the night market has plenty of non-alcoholic options too. Nobody will mind. Jeonju is a food city first and a drinking city second.
 
-{{< sticker kind="pro-tip" >}}
+{{< sticker kind="yum" >}}
 
 {{< figure src="images/photos/jeonju-night-03.webp" alt="The Jeonju River by Nambu Market with trees and the river" caption="The Jeonju River by Nambu Market with trees and the river. Photo: Shamus7792003, CC BY-SA 4.0" >}}
 
@@ -123,7 +123,7 @@ At 17:00 on Fridays and Saturdays, a 100 m stretch of Pungnammun 2-gil, from Pun
 
 ## ⏰ See these in the daytime
 
-**Gyeonggijeon Shrine** (44 Taejo-ro, +82-63-281-2788) has winter hours of 09:00 to 18:00 (November to February), so it is closed by dusk in winter. Entry is 3,000 KRW for adults, 2,000 KRW for youth and military, and 1,000 KRW for children. It is free on the last Wednesday of each month and 50% off on the 4th Saturday (Hanbok Day). **Jeondong Cathedral** is open 09:00 to 17:00, so after dark you see the outside only. Do both before sunset, then start the night at Omokdae. Omokdae (55 Girin-daero) is listed as open all year. Sources: VISITKOREA, Gyeonggijeon, Jeonju City, Gyeonggijeon fees, Jeonju City, Jeondong Cathedral, VISITKOREA, Omokdae.
+**Gyeonggijeon Shrine** (44 Taejo-ro, +82-63-281-2788) has winter hours of 09:00 to 18:00 (November to February), so it is closed by dusk in winter. Entry is 3,000 KRW for adults, 2,000 KRW for youth and military, and 1,000 KRW for children, and it is free for ages 6 and under and 65 and over. It is free on the last Wednesday of each month and 50% off on the 4th Saturday (Hanbok Day). **Jeondong Cathedral** is open 09:00 to 17:00, so after dark you see the outside only. Do both before sunset, then start the night at Omokdae. Omokdae (55 Girin-daero) is listed as open all year. Sources: VISITKOREA, Gyeonggijeon, Jeonju City, Gyeonggijeon fees, Jeonju City, Jeondong Cathedral, VISITKOREA, Omokdae.
 
 {{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="A brick cathedral with a central bell tower and two domed side towers under a blue sky" caption="A brick cathedral with a central bell tower and two domed side towers under a blue sky. Photo: Naver blog hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
 

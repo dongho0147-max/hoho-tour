@@ -130,7 +130,7 @@ For something lighter, try milmyeon, the Busan wheat noodle in clear broth. It i
 
 {{< figure src="images/photos/busan-naver-jagalchi-fish-01.webp" alt="Fresh shellfish and fish laid out on trays at Jagalchi Market" caption="Fresh shellfish and fish laid out on trays at Jagalchi Market. Photo: Naver blog uinawe (blog.naver.com/uinawe/221467903771)" >}}
 
-{{< sticker kind="happy" >}}
+{{< sticker kind="yum" >}}
 
 ## 🍽️ What should you eat in Busan?
 

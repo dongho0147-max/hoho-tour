@@ -100,11 +100,11 @@ Free guided tours with a cultural heritage guide leave from the guide offices at
 
 ## 🏯 What is inside Hwaseong Haenggung?
 
-Hwaseong Haenggung is the temporary palace inside the fortress, built for King Jeongjo when he visited his father's tomb. It opens 09:00 to 18:00 year-round, with last entry at 17:00. {{< mk "Entry is free" >}} in hanbok, for ages 65 and over with ID, and for children 6 and under, and for everyone on the last Wednesday of the month during daytime hours.
+Hwaseong Haenggung is the temporary palace inside the fortress, built for King Jeongjo when he visited his father's tomb. It opens 09:00 to 18:00 year-round, with last entry at 17:00. Admission is {{< pr "2,000 KRW" >}} for an adult, {{< pr "1,500 KRW" >}} for youth and soldiers, and {{< pr "1,000 KRW" >}} for children, covering the palace and Hwaryeongjeon; a combo ticket for three sites is {{< pr "4,000 KRW" >}} for an adult (official Suwon city page, as of December 2026 - the Cultural Foundation ebook page lists a different {{< pr "3,500 KRW" >}} combo with a museum bundled, so confirm at the gate). {{< mk "Entry is free" >}} in hanbok, for ages 65 and over with ID, and for children 6 and under, and for everyone on the last Wednesday of the month during daytime hours.
 
 The palace is smaller than the palaces in Seoul, and that is its charm. You can see the whole complex in an hour: the main hall, the courtyards, the king's quarters, and the Hwaryeongjeon shrine next door. The martial arts show and the archery experience run on most days, but both stop in rain or snow, and the martial arts show takes Mondays off.
 
-One thing to know about timing: the palace night opening ran on Friday, Saturday, Sunday, and holidays from May 1 to November 1, 2026, from 18:00 to 21:30. That season has ended by late November, so do not plan a night visit to the palace in late November. The walls, on the other hand, stay open after dark all year, and the gates lit up at night are worth the walk on their own.
+One thing to know about timing: the palace night opening ran on Friday, Saturday, Sunday, and holidays from May 1 to November 1, 2026, from 18:00 to 21:30. That season has ended by late November, so do not plan a night visit to the palace in winter; for 2027 dates, check the Suwon Cultural Foundation site. The walls, on the other hand, stay open after dark all year, and the gates lit up at night are worth the walk on their own.
 
 > **🔥 Local tip:** The palace is free on the last Wednesday of the month in the daytime, under the Culture Day program, and the wall walk itself is free every day. If the budget matters, that Wednesday is the day to pick.
 
@@ -131,7 +131,7 @@ If beef is not your thing, Suwon has a second classic: the fried chicken street 
 
 > **🔥 Local tip:** The chicken street's claim to fame is Suwon wang-galbi-tongdak: a whole fried chicken brushed with sweet galbi sauce, made famous by a movie. The Suwon Cultural Foundation lists it alongside galbi as the city's two signature foods, and the stalls sit in the Namdaemun market area by Paldalmun. Order one chicken to share if you are two or more, and pair it with the market's sundae town if you are still hungry.
 
-{{< sticker kind="happy" >}}
+{{< sticker kind="yum" >}}
 
 ## 🎫 Should you take a tour, or go yourself?
 

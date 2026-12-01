@@ -364,7 +364,7 @@ faq:
 
 새벽의 소고기 국물과 밤의 바비큐처럼 옛 방식 그대로의 저녁은 [서울의 노포](/kr/blog/seoul-old-restaurants-baekban-bbq/)에 동선으로 정리해 뒀어요.
 
-{{< sticker kind="happy" >}}
+{{< sticker kind="yum" >}}
 
 {{< sticker kind="celebrate" >}}
 

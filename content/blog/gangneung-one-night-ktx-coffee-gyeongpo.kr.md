@@ -118,7 +118,7 @@ stops:
 
 {{< collage "images/photos/gangneung-donghwagarden-bonjeom-01.webp|동화가든 짬뽕순두부|사진: 네이버 블로그" "images/photos/gangneung-donghwagarden-bonjeom-02.webp|동화가든 짬뽕순두부와 밥|사진: 네이버 블로그" "images/photos/gangneung-donghwagarden-bonjeom-03.webp|동화가든 순두부 한 숟가락|사진: 네이버 블로그" "images/photos/gangneung-donghwagarden-bonjeom-05.webp|초당 동화가든 본점 외관|사진: 네이버 블로그" >}}
 
-{{< sticker kind="happy" >}}
+{{< sticker kind="yum" >}}
 
 ## 🌊 다음 날 아침: 주문진과 오죽헌
 

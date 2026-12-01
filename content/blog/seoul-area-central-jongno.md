@@ -123,7 +123,7 @@ stops:
 
 {{< collage "images/photos/seoul-jongno-gyerim-02.webp|Dakdoritang topped with a mound of minced garlic at Gyerim|Photo: Naver blog" "images/photos/seoul-jongno-gyerim-03.webp|A pot of dakdoritang on the table at Gyerim|Photo: Naver blog" "images/photos/seoul-jongno-gyerim-04.webp|The Gyerim restaurant storefront on a Jongno side street|Photo: Naver blog" >}}
 
-{{< sticker kind="photo-spot" >}}
+{{< sticker kind="yum" >}}
 
 ## 🛏️ Where to sleep (nights 2 and 3)
 

@@ -33,7 +33,7 @@ stops:
 
 Seoul has more good cafes than any one person can visit in a lifetime, so the smart move is to pick three neighborhoods and walk them properly. [Seongsu](https://www.klook.com/en-US/activity/217039-seongsu-station-ttukseom-hangang-park-half-day-river-hidden-gems-tour/?aid=145455) for big warehouse cafes, Yeonnam for leafy park-side coffee, and Ikseon-dong for hanok cafes with tiled roofs. One day, three moods, and no single place trying to be everything.
 
-This guide is written from research, not from a single visit. Routes, times, and prices below come from recent listings and reviews, checked November 2026. Treat prices as ranges, not promises. Cafes in Seoul change menus and hours often, so check the place you care about before you go.
+This guide is written from research, not from a single visit. Routes, times, and prices below come from recent listings and reviews, checked November 2026. Treat prices as ranges, not promises. There is no official price list for independent cafes; the one fixed anchor is a Starbucks Korea tall Americano at {{< pr "4,700 KRW" >}} since the chain's January 2025 price increase (Korea Herald), and drinks at independent cafes in these neighborhoods typically run at or above that. Gyeongui Line Forest Park and the Ikseon-dong lanes are free to walk. Cafes in Seoul change menus and hours often, so check the place you care about before you go.
 
 {{< sticker kind="lets-go" >}}
 
@@ -101,7 +101,7 @@ You do not need a fixed order, but it helps to have a plan. In Seongsu, order a 
 
 {{< figure src="images/photos/seoul-seongsu-ig-snowman-tart-01.webp" alt="Snowman-shaped cream pastries on a cafe table with candles" caption="Snowman-shaped cream pastries on a cafe table with candles. Photo: Instagram @cheonsang_seongsu (instagram.com/cheonsang_seongsu/p/DgAYLINEkcj/)" >}}
 
-{{< sticker kind="happy" >}}
+{{< sticker kind="yum" >}}
 
 If you want a guided food walk to go with the cafe day, the **Gwangjang Market** food walk runs from the market to Cheonggyecheon and **Heunginjimun Gate**, and it is a good way to eat before the cafes. It includes a kimbap, bindaetteok, or tteokbokki tasting, and it pairs well with an afternoon in Ikseon-dong, which is nearby.
 
