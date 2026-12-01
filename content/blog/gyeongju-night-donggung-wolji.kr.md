@@ -154,7 +154,7 @@ faq:
 
 **소노캄 경주**는 보문호 옆 보문단지에 있는 리조트 호텔이에요. 야경 명소가 모인 시내와는 떨어져 있어서, 밤 일정은 이동을 따로 계획하세요.
 
-가격은 제3자 사이트 기준 약 {{< pr "15만원" >}}대~이고, 날짜별로 달라요.
+평일 기준 아고다에서 1박 약 175,700원이었어요(2026년 11월 26일 기준). 날짜별로 달라요.
 
 {{< aff href="https://www.agoda.com/ko-kr/daemyung-resort-gyeongju/hotel/gyeongju-si-kr.html" text="아고다에서 소노캄 경주 확인하기" rel="sponsored noopener" >}}
 

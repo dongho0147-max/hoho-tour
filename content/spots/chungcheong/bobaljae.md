@@ -23,7 +23,6 @@ spot:
   getting_there: "By car or taxi. No bus. About 12 km north-east of Danyang-eup in a straight line, the road is longer, so check the drive time on a Korean map app."
   phone: "043-420-3035 (Danyang tourist information)"
   verified_on: 2026-11-28
-  sources: ["https://tour.chungbuk.go.kr/www/selectTourCntnts.do?key=60&searchMainSe=ATTR&tourNo=685", "https://www.danyanggeopark.org/nonsights/7", "https://koreabeyondseoul.com/bobaljae.html", "https://haruharu-11.tistory.com/61"]
   itineraries: ["danyang-2-night-3-day-guide"]
   nearby: []
 ---

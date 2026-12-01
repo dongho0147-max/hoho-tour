@@ -22,7 +22,6 @@ spot:
   getting_there: "자가용이나 택시로 가요. 버스는 없어요. 단양읍에서 직선거리로 북동쪽 약 12km이고 도로는 더 길어서, 한국 지도 앱으로 이동 시간을 확인하세요."
   phone: "043-420-3035 (단양 관광안내소)"
   verified_on: 2026-11-28
-  sources: ["https://tour.chungbuk.go.kr/www/selectTourCntnts.do?key=60&searchMainSe=ATTR&tourNo=685", "https://www.danyanggeopark.org/nonsights/7", "https://koreabeyondseoul.com/bobaljae.html", "https://haruharu-11.tistory.com/61"]
   itineraries: ["danyang-2-night-3-day-guide"]
   nearby: []
 ---

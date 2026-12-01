@@ -19,8 +19,6 @@ spot:
   address_ko: "단양군 적성면 애곡리 산18-15"
   hours: "09:00 to 23:00 (Danyang geopark page). Can change by season, so check the county site."
   verified_on: "2026-11-28"
-  sources:
-    - "https://www.danyang.go.kr/geopark/1790"
   itineraries:
     - "danyang-2-night-3-day-guide"
   nearby:

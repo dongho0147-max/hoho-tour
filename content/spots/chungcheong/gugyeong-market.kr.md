@@ -15,8 +15,6 @@ spot:
   lat: 36.9828021
   lng: 128.3698925
   verified_on: "2026-11-28"
-  sources:
-    - "https://www.danyang.go.kr/tour/1919"
   itineraries:
     - "danyang-2-night-3-day-guide"
   nearby:

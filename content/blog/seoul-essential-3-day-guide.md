@@ -132,7 +132,7 @@ If you want the express ticket sorted before you land, book it ahead and activat
 
 For a first trip, stay near a subway station in one of these three areas. Myeongdong is the most central for sightseeing, and the best for food and shopping. It is crowded, but you can walk to a lot. Hongdae is younger and cheaper, with the best nightlife and cafes, and the AREX all-stop train goes straight there from the airport. Insadong and Jongno are quiet and traditional, closest to the palaces, and best if you want early mornings at Gyeongbokgung.
 
-If you pick Insadong, Ibis Ambassador Seoul Insadong is about 206,000 won a night for two adults on a winter weekday (Agoda rate via Roomrate, late November 2026, and it varies a lot by date).
+If you pick Insadong, Ibis Ambassador Seoul Insadong is about 206,000 won a night for two adults on a winter weekday (Agoda rate via Roomrate, late November 2026, and it varies a lot by date). In Myeongdong, Lotte City Hotel Myeongdong was about 240,000 won for a twin room with tax in a 14 September 2026 price check, and quiet dates are cheaper.
 
 ## 🏯 Day 1: Can you beat the crowds at the palace?
 

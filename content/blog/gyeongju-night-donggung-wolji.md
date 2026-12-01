@@ -132,6 +132,10 @@ The tomb park is free, but Cheonmachong, the only tomb you can step inside, cost
 
 {{< sticker kind="checklist" >}}
 
+## 🛏️ Where to stay
+
+Sono Calm Gyeongju sits by Bomun Lake, away from the lit sites in town, so plan the ride for your night walk. It was about 175,700 won a night on Agoda for a weekday (26 November 2026 check). Rates change by date.
+
 ## 🚄 Getting back: plan around the last train
 
 The KTX from Seoul Station to Singyeongju Station takes about 2 hours 10 minutes. Down trains run about hourly from 07:37 to 00:07, and up trains to Seoul run about hourly from 05:59 to 22:34, according to Gyeongju City. The lights go off around 22:00, so a day trip from Seoul means taking a train earlier than the 22:34 last one. Singyeongju Station is outside the downtown, so leave time to get back. Sources: Gyeongju City, Directions and VISITKOREA.

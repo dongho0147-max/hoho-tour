@@ -18,8 +18,6 @@ spot:
   address_ko: "단양군 적성면 애곡리 산18-15"
   hours: "09:00~23:00(단양지질공원 안내). 계절에 따라 바뀔 수 있으니 군 사이트에서 확인하세요."
   verified_on: "2026-11-28"
-  sources:
-    - "https://www.danyang.go.kr/geopark/1790"
   itineraries:
     - "danyang-2-night-3-day-guide"
   nearby:
