@@ -17,7 +17,41 @@
 {{ $featuredLabel := i18n "featuredLabel" | default (cond $isKR "새로 올라온 가이드" "Newest guides") }}
 {{ $aboutCta := i18n "aboutBandCta" | default (cond $isKR "HOHO Tour 소개" "About HOHO Tour") }}
 
-<h1 class="sr-only">{{ .Site.Title }} - {{ i18n "heroTitle" | plainify }}</h1>
+{{/* Visible hero band (2026-11-28): the H1 was sr-only so the first screen
+   showed only photos. Render the i18n hero copy as a visible headline +
+   lede + CTAs above the feature pair. */}}
+<section class="hero-band">
+<div class="wrap">
+<p class="eyebrow">{{ i18n "heroEyebrow" | safeHTML }}</p>
+<h1 class="hero-title">{{ i18n "heroTitle" | safeHTML }}</h1>
+<p class="hero-lede">{{ i18n "heroLede" }}</p>
+<div class="cta-row">
+<a class="btn btn-primary" href="{{ "/regions/" | relLangURL }}">{{ i18n "heroCtaPrimary" | safeHTML }}</a>
+<a class="btn btn-secondary" href="{{ "/blog/" | relLangURL }}">{{ i18n "heroCtaSecondary" | safeHTML }}</a>
+</div>
+</div>
+</section>
+
+{{/* Phone/tablet quick nav (2026-11-28): the desktop menu is hidden behind the
+   hamburger under 1080px, so the home page shows the same targets as a visible
+   block: one swipeable category row; Regions opens the region chips below it. Hidden on desktop. */}}
+{{ $qTitle := cond $isKR "한눈에 보기" "Browse at a glance" }}
+<nav class="quick" aria-label="{{ $qTitle }}">
+<ul class="quick__cats">
+<li><button type="button" class="quick__cat is-on" id="quick-reg-btn" aria-expanded="true" aria-controls="quick-regs">{{ i18n "navDestinations" | default (cond $isKR "여행지" "Destinations") }}<span aria-hidden="true"> &#9662;</span></button></li>
+<li><a class="quick__cat" href="{{ "/themes/food-restaurants/" | relLangURL }}">{{ i18n "food" }}</a></li>
+<li><a class="quick__cat" href="{{ "/themes/itineraries/" | relLangURL }}">{{ i18n "navItineraries" | default (cond $isKR "일정" "Itineraries") }}</a></li>
+<li><a class="quick__cat" href="{{ "/themes/transit-tips/" | relLangURL }}">{{ i18n "navTips" | default (cond $isKR "교통·팁" "Transport & Tips") }}</a></li>
+<li><a class="quick__cat" href="{{ "/map/" | relLangURL }}">{{ i18n "navMap" | default (cond $isKR "지도" "Map") }}</a></li>
+<li><a class="quick__cat" href="{{ "/blog/" | relLangURL }}">{{ i18n "navArchive" | default (cond $isKR "전체 글" "Archive") }}</a></li>
+<li><a class="quick__cat" href="{{ "/about/" | relLangURL }}">{{ i18n "about" }}</a></li>
+</ul>
+<ul class="quick__regions" id="quick-regs">
+<li><a href="{{ "/regions/" | relLangURL }}">{{ cond $isKR "전체 지역" "All regions" }}</a></li>
+{{ range site.Data.regions.regions }}{{ if eq .status "active" }}<li><a href="{{ printf "/korea/%s/" .slug | relLangURL }}">{{ cond $isKR .name_ko .name }}</a></li>{{ end }}{{ end }}
+</ul>
+<script>(function(){var b=document.getElementById('quick-reg-btn'),r=document.getElementById('quick-regs');if(!b||!r)return;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));b.classList.toggle('is-on',!o);r.hidden=o;});})();</script>
+</nav>
 
 <section class="destinations" aria-label="{{ i18n "navDestinations" | default (cond $isKR "여행지" "Destinations") }}">
 {{ partial "home-map.html" . }}
