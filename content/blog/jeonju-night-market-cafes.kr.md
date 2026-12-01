@@ -160,6 +160,4 @@ VISITKOREA에는 전주천을 따라 싸전다리부터 매곡교까지 매일 0
 
 - [서울에서 전주 당일치기: 한옥마을, 비빔밥, 객리단길](/kr/blog/jeonju-one-day-hanok-bibimbap-gaekridan/) - 이 저녁과 짝을 이루는 낮 일정이에요.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/en-US/destination/p50001575-jeonju-hanok-village/?aid=145455" text="클룩에서 전주 한옥마을 액티비티 보기" >}}

@@ -54,8 +54,6 @@ stops:
 
 > **🔥 현지 팁:** 버스 시간은 강릉 버스정보시스템(bis.gn.go.kr)에서 미리 확인하세요. 배차 간격은 노선과 요일에 따라 달라요.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="클룩에서 서울 출발 강릉 당일투어 예약하기" >}}
 
 {{< figure src="images/photos/gangneung-naver-station-01.webp" alt="맑은 하늘 아래 파란 표지판이 보이는 흰색 곡선 건물, 강릉역" caption="맑은 하늘 아래 파란 표지판이 보이는 흰색 곡선 건물, 강릉역이에요. 사진: 네이버 블로그 teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}

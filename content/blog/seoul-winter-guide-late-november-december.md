@@ -85,8 +85,6 @@ The tower is another winter place. [N Seoul Tower](https://www.klook.com/en-US/a
 
 If you want the observatory ticket sorted ahead, it is easy to book before you go up the hill.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
 
 {{< figure src="images/photos/seoul-bukchon-snow-01.webp" alt="Snow-covered hanok rooftops on a hillside street at dusk, with N Seoul Tower and city lights beyond" caption="Snow-covered hanok rooftops on a hillside street at dusk, with N Seoul Tower and city lights beyond. Photo: Instagram @bewoom_ (instagram.com/p/DgIHimbGpnJ/)" >}}

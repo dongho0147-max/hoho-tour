@@ -145,8 +145,6 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 
 {{< sticker kind="tired-rest" >}}
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/en-IN/activity/108459-jeju-island-charms-join-in-day-tour/?aid=145455" text="클룩에서 제주 3코스 데이투어(서부 패키지) 예약하기" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/18608-private-car-charter-jeju/?aid=145455" text="클룩에서 제주 기사 포함 프라이빗 차량 예약하기" >}}

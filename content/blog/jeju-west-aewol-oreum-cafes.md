@@ -127,8 +127,6 @@ End the day on the Handam Coastal Trail at Aewol, a flat lava-rock walk along th
 
 If you want the west coast without driving it yourself, the 3-route join-in day tour has a west package that covers O'sulloc, the tea fields, and Aewol Cafe Street in one day, with pickup in Jeju City.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/en-IN/activity/108459-jeju-island-charms-join-in-day-tour/?aid=145455" text="Book the Jeju 3-route day tour with the west package on Klook" >}}
 
 A private car with a driver is the other easy option, and it lets you set your own pace at the oreum and the cafes.

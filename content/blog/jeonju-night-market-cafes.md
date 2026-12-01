@@ -99,8 +99,6 @@ Cafe hours vary by shop, so check the hours on a map app before you plan a late 
 
 If you are staying overnight, a hanok guesthouse in the village is the move. Book ahead on weekends, because the good ones fill up first.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.agoda.com/city/jeonju-si-kr.html" text="Compare hanok stays and hotels in Jeonju on Agoda" >}}
 
 ## 🚫 Skip this if...

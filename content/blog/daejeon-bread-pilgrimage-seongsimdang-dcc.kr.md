@@ -77,8 +77,6 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 **한밭수목원 쪽은 1호선 정부청사역에서 내려 시내버스나 택시로 이어 가세요.** 버스 번호와 시간은 지도 앱에서 확인하는 편이 정확해요.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/en-GB/activity/161041-daejeon-private-taxi-tour/?aid=145455" text="클룩에서 대전 프라이빗 택시 투어 보기 (한밭수목원·엑스포공원 코스)" >}}
 
 ## 🍞 1코스: 먼저 대전역점

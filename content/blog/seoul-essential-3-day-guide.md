@@ -116,8 +116,6 @@ You land at Incheon Airport, about an hour from central Seoul. Pick one of these
 
 If you want the express ticket sorted before you land, book it ahead and activate it in the app after immigration.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="Book the AREX express ticket on Klook" >}}
 
 ### 💳 What should you sort out on day one?

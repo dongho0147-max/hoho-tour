@@ -123,8 +123,6 @@ JR East sells the Welcome Suica at Narita and Haneda airport stations and at JR 
 
 If you plan to ride a lot in one day, look at the passes. The Tokyo Metro 24-hour ticket costs {{< hl "700 yen" >}}, covers all Tokyo Metro lines, and pays for itself from the fourth ride. Visitors can also look at the Tokyo Subway Ticket, which covers Metro and Toei lines, and the Tokyo Free Ticket, which adds JR lines inside the city. Check the current prices on the official pages, because they change.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/activity/1552-subway-ticket-tokyo/?aid=145455" text="See the Tokyo Subway Ticket options on Klook" >}}
 
 > **🔥 Local tip:** An IC card plus the {{< pr "700 yen" >}} Metro day pass covers almost every itinerary in this guide. Only buy a wider pass such as the Tokyo Free Ticket on a day you know you will mix JR and the subway several times.

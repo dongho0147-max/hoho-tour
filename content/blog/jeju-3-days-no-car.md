@@ -60,8 +60,6 @@ Buy a T-money card at a convenience store at the airport and top it up with abou
 
 If a full bus day sounds like too much planning, a small-group [day tour](https://www.klook.com/en-US/activity/189127-jeju-east-west-south-shared-day-tour/?aid=145455) does the same east-coast loop with hotel pickup, and it is the simplest fix for day 2.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/en-US/activity/237266-jeju-udo-east-jeju-full-day-tour-with-tangerine-picking/?aid=145455" text="Book the Udo and East Jeju full-day tour on Klook" >}}
 
 

@@ -141,8 +141,6 @@ faq:
 
 직통열차 표는 **미리 예약**해 두고, 입국심사를 마친 뒤 앱에서 활성화하세요.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/ko/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="클룩에서 AREX 직통열차 표 예약하기" rel="sponsored noopener" >}}
 
 > **📌 이것만은 알고 가기:** 서울역까지 직통열차 43분·13,000원 - 표는 미리 예약하고 입국심사 마친 뒤 앱에서 활성화하세요.

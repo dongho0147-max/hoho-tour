@@ -142,6 +142,4 @@ stops:
 
 서울의 저녁을 이어 가세요. [서울 카페 크롤](/kr/blog/seoul-cafes-seongsu-yeonnam-ikseon/)은 낮엔 창고 카페, 해 진 뒤엔 한옥 골목을 돌고, [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 다음 날 아침 **광장시장**에서 시작해요.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/en-US/activity/6874-eland-han-river-cruise-seoul/?aid=145455" text="한강 이랜드 크루즈 예약하기" >}}

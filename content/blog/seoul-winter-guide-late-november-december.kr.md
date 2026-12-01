@@ -125,8 +125,6 @@ stops:
 
 {{< figure src="images/photos/seoul-myeongdong-naver-light-arch-01.webp" alt="밤의 신세계백화점 명동 입구 크리스마스 조명 아치" caption="밤의 신세계백화점 명동 입구 크리스마스 조명 아치이에요. 사진: 네이버 블로그 sua_0426 (blog.naver.com/sua_0426/224496636594)" >}}
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="클룩에서 N서울타워 전망대 티켓 예약하기" >}}
 
 ## 🔥 온기는 어디에 있을까요? 전략으로 쓰세요

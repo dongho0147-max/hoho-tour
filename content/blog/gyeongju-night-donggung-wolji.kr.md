@@ -157,8 +157,6 @@ faq:
 
 가격은 제3자 사이트 기준 약 {{< pr "15만원" >}}대~이고, 날짜별로 달라요.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.agoda.com/ko-kr/daemyung-resort-gyeongju/hotel/gyeongju-si-kr.html" text="아고다에서 소노캄 경주 확인하기" rel="sponsored noopener" >}}
 
 ## 🚄 오가는 길: 마지막 열차를 기준으로 계획하세요

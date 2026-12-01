@@ -52,8 +52,6 @@ Gyeongju Station sits outside town, about 25 minutes by bus from the center. Bus
 
 If you would rather not plan the buses at all, a guided day tour from Busan covers Bulguksa, the tombs, and the hanok village in one booking, with pickup in Busan.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/en-US/activity/161323-gyeongju-unesco-legacy-1-day-tour-from-busan/?aid=145455" text="Book the Gyeongju UNESCO day tour from Busan on Klook" >}}
 
 ## 🏯 Morning: Bulguksa Temple

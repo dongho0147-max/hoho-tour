@@ -2,7 +2,7 @@
    Usage: {{< sticker kind="lets-go" >}}
    kind: lets-go | yum | pro-tip | must-visit | tired-rest | photo-spot |
          curious | warning | backpack | map | thinking | celebrate |
-         checklist | pointing | happy
+         checklist | happy
    The still PNG is shown instead of the WebP under prefers-reduced-motion
    (see assets/css/style.css).
    Stickers follow the new Semo tuxedo-cat character sheet (user, 2026-12-01):
@@ -25,7 +25,6 @@
   "thinking" "Semo the tuxedo cat rests a paw on its chin, thinking (Which one?)"
   "celebrate" "Semo the tuxedo cat cheers in a party hat with confetti (Celebrate!)"
   "checklist" "Semo the tuxedo cat gives a thumbs-up beside a checked-off clipboard list (Checklist)"
-  "pointing" "Semo the tuxedo cat points to the side with one paw (Check this out)"
   "happy" "Semo the tuxedo cat laughs happily with its eyes closed (Happy!)"
 }}
 {{ $altsKo := dict
@@ -42,7 +41,6 @@
   "thinking" "턱에 앞발을 대고 고민하는 턱시도 고양이 세모 (뭘 고를까?)"
   "celebrate" "파티 모자를 쓰고 색종이 속에서 환호하는 턱시도 고양이 세모 (축하해요!)"
   "checklist" "체크 표시된 클립보드 옆에서 엄지를 든 턱시도 고양이 세모 (체크리스트)"
-  "pointing" "한쪽 앞발로 옆을 가리키는 턱시도 고양이 세모 (여기 보세요)"
   "happy" "눈을 감고 행복하게 웃는 턱시도 고양이 세모 (신나요!)"
 }}
 {{ $dims := dict
@@ -59,7 +57,6 @@
   "thinking" (slice 299 420)
   "celebrate" (slice 382 420)
   "checklist" (slice 420 415)
-  "pointing" (slice 357 420)
   "happy" (slice 321 420)
 }}
 {{ $kind := .Get "kind" }}

@@ -114,8 +114,6 @@ Busan is not only soup. Between meals, the city gives you two views that cost no
 
 If you only have one day in Busan and want the sights handled for you, a guided day tour covers Gamcheon, Haeundae, and the Sky Capsule in one loop.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/?aid=145455" text="Browse the Busan day tour with Sky Capsule and Gamcheon on Klook" >}}
 
 {{< figure src="images/photos/busan-naver-hillside-village-01.webp" alt="A hillside village of colorful low houses under a deep blue sky" caption="A hillside village of colorful low houses under a deep blue sky. Photo: Naver blog marinebong0429 (blog.naver.com/marinebong0429/224462883137)" >}}

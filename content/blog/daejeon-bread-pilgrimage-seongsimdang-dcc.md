@@ -73,8 +73,6 @@ The slower ITX trains take 70 to 90 minutes and cost less, but they eat your mor
 
 Inside Daejeon, Metro **Line 1** does almost everything. Daejeon Station to Jungangno is one stop, about {{< pr "1,550 KRW" >}} on a transport card, and that is your stop for the main store. For the DCC area, ride **Line 1** to Government Complex Daejeon Station, then bus 606, 618, or 911 to Hanbat Arboretum. Kakao T works in Daejeon.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/en-GB/activity/161041-daejeon-private-taxi-tour/?aid=145455" text="See the Daejeon private taxi tour on Klook, with Hanbat Arboretum and Expo Park on the route" >}}
 
 ## 🍞 Stop 1: the station branch first, while the city wakes up

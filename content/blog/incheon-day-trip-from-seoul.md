@@ -56,8 +56,6 @@ The ride itself is part of the pleasure. The train leaves the downtown tunnels, 
 
 If you want someone else to handle the logistics, day-trip options from Seoul are easy to browse ahead of time. A full-day tour bundles Chinatown and Wolmido with the luge, the rail bike, and a seagull-feeding ferry.
 
-{{< sticker kind="pointing" >}}
-
 {{< aff href="https://www.klook.com/en-US/activity/4660-shopping-food-tour-incheon-seoul/?aid=145455" text="Browse Incheon day tours from Seoul on Klook" >}}
 
 Get off, walk out of the station, and turn toward Chinatown. It is a few minutes on foot, uphill, and you will know you are there when the street turns red. Not metaphorically red. The gates are red, the lanterns are red, the signs are red, and the whole neighborhood feels like someone turned the saturation up. Incheon Chinatown is the oldest Chinatown in Korea, founded in the 1880s when the port opened, and it still feels like a working neighborhood rather than a theme park, even though plenty of visitors come through on weekends.
