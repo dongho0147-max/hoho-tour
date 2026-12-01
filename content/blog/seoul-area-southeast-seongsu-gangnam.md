@@ -45,7 +45,7 @@ faq:
 ## 🏭 Day 1: Seongsu street and Seoul Forest
 
 1. **Morning: Seongsu.** Line 2 to Seongsu Station. Yeonmujang-gil is the multi-cultural street where old shoe-factory buildings now hold cafes, galleries, fashion shops and pop-up stores. Source: Visit Seoul. The [Seoul cafe crawl](/blog/seoul-cafes-seongsu-yeonnam-ikseon/) lists the cafes.
-2. **Lunch: Seogam Saengsogeumgui** (below).
+2. **Lunch: Seokam Saeng Sogeumgui** (below).
 3. **Afternoon: Seoul Forest.** About 0.8 km from Seongsu Station in a straight line. It is open 24 hours and free. The Insect and Plant Garden is closed Mondays, and from November to February it runs 10:00 to 16:00 with last admission at 15:30. Seoul Forest Station (Suin-Bundang Line) Exits 3 or 4, or Ttukseom Station (Line 2) Exit 8. Source: Visit Seoul.
 
 {{< figure src="images/photos/seoul-seongsu-brick-cafe-01.webp" alt="A red-brick cafe with a patio umbrella under a blue sky" caption="A red-brick cafe with a patio umbrella under a blue sky. Photo: Naver blog someonell_b (blog.naver.com/someonell_b/224482688229)" >}}
@@ -54,9 +54,11 @@ faq:
 
 {{< figure src="images/photos/seoul-forest-ig-autumn-01.webp" alt="A hand holding a paper coffee cup on a park path covered in yellow ginkgo leaves" caption="A hand holding a paper coffee cup on a park path covered in yellow ginkgo leaves. Photo: Instagram @heyrex.kr (instagram.com/heyrex.kr/p/DfrE92lJw95/)" >}}
 
-**Lunch pick, day 1: Seogam Saengsogeumgui**, salt-grilled pork. Google rating 5.0 from 1,256 reviews (Google listing checked 4 October 2026 by Korea on a Plate), the best rating among the Seongsu places with 1,000 or more reviews on its list. Open daily 12:00 to 24:00, on Achasan-ro, about 110 m from Seongsu Station. Source: Korea on a Plate. We found no official page for hours, so check the map listing.
+**Lunch pick, day 1: Seokam Saeng Sogeumgui (석암 생 소금구이)**, salt-grilled pork. Google rating 5.0 from 1,256 reviews (Google listing checked 4 October 2026 by Korea on a Plate), the best rating among the Seongsu places with 1,000 or more reviews on its list. Open daily 12:00 to 24:00, on Achasan-ro, about 110 m from Seongsu Station. Source: Korea on a Plate. We found no official page for hours, so check the map listing.
 
 {{< sticker kind="photo-spot" >}}
+
+{{< collage "images/photos/seoul-seokam-saeng-sogeumgui-01.webp|Salt-grilled pork belly with kimchi on the stone grill at Seokam|Photo: Naver blog" "images/photos/seoul-seokam-saeng-sogeumgui-02.webp|Pork and kimchi grilling on the stone plate at Seokam|Photo: Naver blog" "images/photos/seoul-seokam-saeng-sogeumgui-03.webp|Fried rice with a fried egg finishing on the stone grill at Seokam|Photo: Naver blog" "images/photos/seoul-seokam-saeng-sogeumgui-04.webp|The stone sign of Seokam Saeng Sogeumgui in Seongsu|Photo: Naver blog" >}}
 
 ## 🏙️ Day 2: Lotte World Tower and a Han River picnic
 

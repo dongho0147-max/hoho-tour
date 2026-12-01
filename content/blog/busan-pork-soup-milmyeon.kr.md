@@ -71,6 +71,8 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 
 일찍 도착한 날의 첫 아침 식사나 늦은 기차 전의 마지막 식사로 좋아요. 점심 시간에는 붐벼도 회전이 빠른 편이에요. 국 한 그릇을 두고 오래 앉아 있는 사람이 없기 때문이에요.
 
+{{< collage "images/photos/busan-songjeong-samdae-gukbap-01.webp|송정삼대국밥 돼지국밥 한상|사진: 네이버 블로그" "images/photos/busan-songjeong-samdae-gukbap-02.webp|부추를 올린 송정삼대 돼지국밥|사진: 네이버 블로그" "images/photos/busan-songjeong-samdae-gukbap-03.webp|송정삼대 국밥과 반찬|사진: 네이버 블로그" "images/photos/busan-songjeong-samdae-gukbap-04.webp|서면 송정삼대국밥 가게 외관|사진: 네이버 블로그" >}}
+
 ## 🥩 해변의 소고기국밥은? 해운대 원조할매국밥
 
 **해운대의 오래된 국밥집은 또 다른 매력이 있어요.** 해운대원조할매국밥은 돼지가 아니라 소고기국밥을 내고, 해운대역에서 걸어서 가까운 골목에 있어요. 근처에 이름이 비슷한 가게가 있으니 출발하기 전에 지도에서 한글 상호가 해운대원조할매국밥으로 나오는지 확인하세요.
@@ -84,6 +86,8 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 영업시간은 출처마다 달라서 하나로 단정하기 어려워요. 24시간에 가깝게 영업하지만 수요일에 쉰다는 정보도 있어요.
 
 가기 전에 지도 앱에서 그날 영업 여부를 확인하세요. 현금만 받았다는 후기도 있으니 지폐를 챙기면 마음이 편해요.
+
+{{< collage "images/photos/busan-haeundae-wonjo-halmae-gukbap-01.webp|해운대원조할매국밥 소고기국밥|사진: 네이버 블로그" "images/photos/busan-haeundae-wonjo-halmae-gukbap-02.webp|해운대원조할매국밥 콩나물국밥|사진: 네이버 블로그" "images/photos/busan-haeundae-wonjo-halmae-gukbap-03.webp|해운대원조할매국밥 본점 간판|사진: 네이버 블로그" >}}
 
 ## 🍜 밀면이란 무엇이고, 쉬운 첫 그릇은 어디일까요?
 

@@ -105,6 +105,8 @@ For dinner, walk to **Gangneung Jungang Market** for dakgangjeong, the sweet and
 
 > **🔥 Local tip:** The dakgangjeong stalls sell mild, spicy, and half-and-half boxes, and the half-and-half is the safe pick for a first try. **Jungang Market** is closed on Sundays and the stalls close around 18:00, so buy your box before dinner and eat it back at your hotel or on the beach. Chodang-dong, near Gyeongpo, is the place for the soft tofu set: the tofu is made with seawater and comes with rice and side dishes, about 8,000 to {{< pr "12,000 KRW" >}}.
 
+{{< collage "images/photos/gangneung-donghwagarden-bonjeom-01.webp|Jjamppong sundubu, spicy soft tofu stew, at Donghwa Garden|Photo: Naver blog" "images/photos/gangneung-donghwagarden-bonjeom-02.webp|A bowl of spicy soft tofu stew with rice at Donghwa Garden|Photo: Naver blog" "images/photos/gangneung-donghwagarden-bonjeom-03.webp|A spoonful of soft tofu from the stew at Donghwa Garden|Photo: Naver blog" "images/photos/gangneung-donghwagarden-bonjeom-05.webp|The Donghwa Garden main branch storefront in Chodang|Photo: Naver blog" >}}
+
 {{< sticker kind="happy" >}}
 
 ## 🌊 Next morning: Jumunjin and Ojukheon

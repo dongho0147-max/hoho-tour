@@ -116,6 +116,8 @@ stops:
 
 > **🔥 현지 팁:** 닭강정은 맛을 섞어서 파는 곳이 많아요. 처음이면 순한 맛과 매운 맛이 섞인 반반을 고르는 편이 안전해요. 사서 호텔이나 해변에서 드세요. 경포 근처 초당동에는 **초당순두부마을**이 있어요. 한국관광공사 안내로는 콩을 갈아 동해 바닷물로 응고시켜 만들어서 부드럽고 고소해요. 두부전골, 모두부, 짬뽕순두부가 대표 메뉴예요.
 
+{{< collage "images/photos/gangneung-donghwagarden-bonjeom-01.webp|동화가든 짬뽕순두부|사진: 네이버 블로그" "images/photos/gangneung-donghwagarden-bonjeom-02.webp|동화가든 짬뽕순두부와 밥|사진: 네이버 블로그" "images/photos/gangneung-donghwagarden-bonjeom-03.webp|동화가든 순두부 한 숟가락|사진: 네이버 블로그" "images/photos/gangneung-donghwagarden-bonjeom-05.webp|초당 동화가든 본점 외관|사진: 네이버 블로그" >}}
+
 {{< sticker kind="happy" >}}
 
 ## 🌊 다음 날 아침: 주문진과 오죽헌

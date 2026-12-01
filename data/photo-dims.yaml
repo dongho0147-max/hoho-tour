@@ -1704,3 +1704,49 @@ seoul-jongno-gyerim-03:
 seoul-jongno-gyerim-04:
   width: 900
   height: 1200
+
+busan-songjeong-samdae-gukbap-01:
+  width: 1400
+  height: 1400
+busan-songjeong-samdae-gukbap-02:
+  width: 1200
+  height: 900
+busan-songjeong-samdae-gukbap-03:
+  width: 1400
+  height: 1051
+busan-songjeong-samdae-gukbap-04:
+  width: 1400
+  height: 788
+busan-haeundae-wonjo-halmae-gukbap-01:
+  width: 1400
+  height: 932
+busan-haeundae-wonjo-halmae-gukbap-02:
+  width: 1050
+  height: 1400
+busan-haeundae-wonjo-halmae-gukbap-03:
+  width: 1400
+  height: 1050
+gangneung-donghwagarden-bonjeom-01:
+  width: 1400
+  height: 1050
+gangneung-donghwagarden-bonjeom-02:
+  width: 1400
+  height: 933
+gangneung-donghwagarden-bonjeom-03:
+  width: 1400
+  height: 1400
+gangneung-donghwagarden-bonjeom-05:
+  width: 1400
+  height: 1050
+seoul-seokam-saeng-sogeumgui-01:
+  width: 1400
+  height: 788
+seoul-seokam-saeng-sogeumgui-02:
+  width: 1400
+  height: 788
+seoul-seokam-saeng-sogeumgui-03:
+  width: 1050
+  height: 1400
+seoul-seokam-saeng-sogeumgui-04:
+  width: 1050
+  height: 1400

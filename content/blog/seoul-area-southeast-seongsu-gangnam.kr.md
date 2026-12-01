@@ -45,7 +45,7 @@ faq:
 ## 🏭 1일 차: 성수 거리와 서울숲
 
 1. **오전: 성수.** 2호선 성수역으로 가세요. 연무장길은 옛 수제화 공장 건물이 카페, 갤러리, 패션 숍, 팝업스토어로 바뀐 거리예요. 출처: 비짓서울. 카페는 [서울 카페 크롤](/kr/blog/seoul-cafes-seongsu-yeonnam-ikseon/)에 있어요.
-2. **점심: Seogam Saengsogeumgui**(아래).
+2. **점심: 석암 생 소금구이**(아래).
 3. **오후: 서울숲.** 성수역에서 직선거리로 약 0.8km예요. 24시간 열려 있고 무료예요. 곤충식물원은 월요일에 쉬고, 11~2월에는 10:00~16:00(입장 마감 15:30)이에요. 수인분당선 서울숲역 3·4번 출구, 또는 2호선 뚝섬역 8번 출구. 출처: 비짓서울.
 
 {{< figure src="images/photos/seoul-seongsu-brick-cafe-01.webp" alt="푸른 하늘 아래 파라솔이 있는 붉은 벽돌 카페" caption="푸른 하늘 아래 파라솔이 있는 붉은 벽돌 카페예요. 사진: 네이버 블로그 someonell_b (blog.naver.com/someonell_b/224482688229)" >}}
@@ -54,9 +54,11 @@ faq:
 
 {{< figure src="images/photos/seoul-forest-ig-autumn-01.webp" alt="노란 은행잎이 깔린 공원길에서 종이컵 커피를 든 손" caption="노란 은행잎이 깔린 공원길에서 종이컵 커피를 든 손이에요. 사진: 인스타그램 @heyrex.kr (instagram.com/heyrex.kr/p/DfrE92lJw95/)" >}}
 
-**1일 차 점심: Seogam Saengsogeumgui**, 소금구이 돼지고기집이에요. 구글 평점 5.0, 리뷰 1,256개(Korea on a Plate가 2026년 10월 4일 구글 정보를 확인), 리뷰 1,000개 이상인 성수권 후보 중 평점이 가장 높아요. 매일 12:00~24:00, 아차산로, 성수역에서 약 110m예요. 출처: Korea on a Plate. 영업시간의 공식 페이지는 찾지 못했으니 지도 정보로 확인하세요.
+**1일 차 점심: 석암 생 소금구이(Seokam Saeng Sogeumgui)**, 소금구이 돼지고기집이에요. 구글 평점 5.0, 리뷰 1,256개(Korea on a Plate가 2026년 10월 4일 구글 정보를 확인), 리뷰 1,000개 이상인 성수권 후보 중 평점이 가장 높아요. 매일 12:00~24:00, 아차산로, 성수역에서 약 110m예요. 출처: Korea on a Plate. 영업시간의 공식 페이지는 찾지 못했으니 지도 정보로 확인하세요.
 
 {{< sticker kind="photo-spot" >}}
+
+{{< collage "images/photos/seoul-seokam-saeng-sogeumgui-01.webp|석암 생 소금구이 삼겹살과 김치|사진: 네이버 블로그" "images/photos/seoul-seokam-saeng-sogeumgui-02.webp|돌판에 익어가는 석암 소금구이|사진: 네이버 블로그" "images/photos/seoul-seokam-saeng-sogeumgui-03.webp|석암 돌판 볶음밥과 달걀프라이|사진: 네이버 블로그" "images/photos/seoul-seokam-saeng-sogeumgui-04.webp|성수 석암 생 소금구이 돌간판|사진: 네이버 블로그" >}}
 
 ## 🏙️ 2일 차: 롯데월드타워와 한강 피크닉
 

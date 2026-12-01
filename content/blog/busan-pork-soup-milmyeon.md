@@ -66,6 +66,8 @@ The broth is what sets it apart. Most gukbap shops boil pork bones. This one boi
 
 The shop takes cards. It never closes, so it works as a first breakfast after an early arrival or a last meal before a late train. The wait at lunch is short even when the room looks full, because nobody lingers over a bowl of soup.
 
+{{< collage "images/photos/busan-songjeong-samdae-gukbap-01.webp|A full dwaeji gukbap table with pork and noodles at Songjeong Samdae|Photo: Naver blog" "images/photos/busan-songjeong-samdae-gukbap-02.webp|Dwaeji gukbap topped with chives at Songjeong Samdae|Photo: Naver blog" "images/photos/busan-songjeong-samdae-gukbap-03.webp|A bubbling bowl of gukbap with side dishes at Songjeong Samdae|Photo: Naver blog" "images/photos/busan-songjeong-samdae-gukbap-04.webp|The Songjeong Samdae Gukbap storefront in Seomyeon|Photo: Naver blog" >}}
+
 ## 🥩 What about beef soup by the beach? Haeundae Wonjo Halmae
 
 Haeundae's old soup house is a different animal. Haeundae Wonjo Halmae Gukbap serves beef gukbap, not pork, and it has been doing it for nearly 50 years near **Haeundae Beach**. The address to use is 33 Gunam-ro 21beon-gil, a short walk from **Haeundae Station** toward the sea. There is a similarly named shop nearby at number 27, so check that your map pin shows number 33 and the Korean name 해운대원조할매국밥 before you set out.
@@ -77,6 +79,8 @@ The soup is clear and mildly spicy, cooked with bean sprouts and radish, and it 
 > **🔥 Local tip:** If the line is long, Haeundae Gaya Milmyeon nearby is the backup bowl: cold wheat noodles from 09:00, about {{< pr "10,000 KRW" >}} a person.
 
 The hours are the one thing that could not be pinned down cleanly. Busan's multilingual menu service lists 08:00 to 21:00 daily, while other listings show near-round-the-clock hours with a Wednesday closure. Treat the hours as unconfirmed and check the map listing before you go. Some visitors have also reported that the shop only took cash, so bring paper money just in case. The food is worth the small fuss. The admin is not.
+
+{{< collage "images/photos/busan-haeundae-wonjo-halmae-gukbap-01.webp|Beef gukbap with scallions at Haeundae Wonjo Halmae|Photo: Naver blog" "images/photos/busan-haeundae-wonjo-halmae-gukbap-02.webp|Bean sprout gukbap at Haeundae Wonjo Halmae|Photo: Naver blog" "images/photos/busan-haeundae-wonjo-halmae-gukbap-03.webp|The red signboard of Haeundae Wonjo Halmae Gukbap main branch|Photo: Naver blog" >}}
 
 ## 🍜 What is milmyeon, and where is the easy first bowl?
 
