@@ -1098,6 +1098,10 @@ body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.
    the open card carries its own disclosure label. Desktop unchanged. */
 @media(max-width:1079px){
   .pw{right:12px;bottom:12px}
+  /* The docked partner pill owns the bottom-right corner of the phone screen;
+     the home map's shelf arrows sit next to the title so the pill never
+     covers them (2026-12-01). */
+  .home-map--first .shelf__bar{justify-content:flex-start;gap:12px;padding-right:0}
   .pw__tab{writing-mode:horizontal-tb;text-orientation:mixed;padding:9px 12px;border:1px solid var(--line);border-radius:8px;letter-spacing:.1em}
   /* Specificity beats the later base .pw__tabad{display:inline} rule. */
   .pw .pw__tabad{display:none}
