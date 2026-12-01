@@ -100,6 +100,7 @@ function render(){
 function sync(slug){
   shapes.forEach(function(s){s.classList.remove("is-hot");s.classList.toggle("is-selected",s.getAttribute("data-region")===slug);}); // exactly one active region
   root.setAttribute("data-active",slug);
+  if(document.documentElement.classList.contains("is-touch")){var ae=document.activeElement;if(ae&&ae.closest&&ae.closest(".korea-map"))ae.blur();}
   shapes.forEach(function(s){if(s.tagName==="g"&&s.classList.contains("is-selected")&&s.parentNode)s.parentNode.appendChild(s);}); // popped label draws above its neighbours
   [].slice.call(root.querySelectorAll(".sdetail")).forEach(function(d){d.hidden=d.getAttribute("data-for")!==slug;});
 }
@@ -151,7 +152,9 @@ root.addEventListener("click",function(e){
 root.addEventListener("keydown",function(e){var s=e.target.closest&&e.target.closest(".korea-map [data-region]");if(s&&(e.key==="Enter"||e.key===" ")){e.preventDefault();goSlug(s.getAttribute("data-region"));}
   if(e.target.closest&&e.target.closest("[data-shelf-stage]")){if(e.key==="ArrowRight")goTo(Math.round(pos)+1);if(e.key==="ArrowLeft")goTo(Math.round(pos)-1);}});
 function hot(slug,on){shapes.forEach(function(x){if(x.getAttribute("data-region")!==slug)return;x.classList.toggle("is-hot",on);if(on&&x.tagName==="path"){x.parentNode.insertBefore(x,root.querySelector(".prov-highlight"));}});}
-["mouseover","focusin"].forEach(function(ev){root.addEventListener(ev,function(e){var n=e.target.closest&&e.target.closest("[data-region]");if(n)hot(n.getAttribute("data-region"),true);},{passive:true});});
+/* touch taps emulate mouseover/focus and leave a stuck hover on the previous region: on touch only the tapped (selected) region is highlighted */
+window.addEventListener("pointerdown",function(e){if(e.pointerType&&e.pointerType!=="mouse"){document.documentElement.classList.add("is-touch");}else if(e.pointerType==="mouse"){document.documentElement.classList.remove("is-touch");}},{passive:true,capture:true});
+["mouseover","focusin"].forEach(function(ev){root.addEventListener(ev,function(e){if(document.documentElement.classList.contains("is-touch"))return;var n=e.target.closest&&e.target.closest("[data-region]");if(n)hot(n.getAttribute("data-region"),true);},{passive:true});});
 ["mouseout","focusout"].forEach(function(ev){root.addEventListener(ev,function(e){var n=e.target.closest&&e.target.closest("[data-region]");if(n)hot(n.getAttribute("data-region"),false);},{passive:true});});
 window.addEventListener("resize",layout);
 window.__shelf={goSlug:goSlug,pos:function(){return pos;}};

@@ -755,23 +755,23 @@ figcaption .cap-credit,.collage-item>.cap-credit{position:absolute;top:6px;right
 .home-map--first .prov--muted{fill:var(--cream-3)}
 .home-map--first .prov--soon{fill:var(--cream-2);stroke-dasharray:none}
 .home-map--first .prov--active{fill:#BFD9CB}
-.home-map--first .prov--active:hover,.home-map--first .prov--active:focus-visible,.home-map--first .prov--active:active,.home-map--first .prov--active.is-hot{fill:#8FC0A8;transform:translateY(-5px) scale(1.035);filter:drop-shadow(0 8px 6px rgba(28,38,33,.22))}
-.home-map--first .prov--active:focus-visible{stroke:var(--green);stroke-width:2.4}
+html:not(.is-touch) .home-map--first .prov--active:hover,html:not(.is-touch) .home-map--first .prov--active:focus-visible,html:not(.is-touch) .home-map--first .prov--active:active,.home-map--first .prov--active.is-hot{fill:#8FC0A8;transform:translateY(-5px) scale(1.035);filter:drop-shadow(0 8px 6px rgba(28,38,33,.22))}
+html:not(.is-touch) .home-map--first .prov--active:focus-visible{stroke:var(--green);stroke-width:2.4}
 .home-map--first .map-pin circle{r:7;fill:var(--coral);stroke:#fff;stroke-width:3;filter:drop-shadow(0 2px 2px rgba(28,38,33,.3));transform-box:fill-box;transform-origin:center;transition:transform .2s var(--ease)}
 .home-map--first .map-pin text{font-weight:700;stroke-width:5px;transition:fill .15s}
-.home-map--first .map-pin[data-href]:hover circle,.home-map--first .map-pin[data-href].is-hot circle{transform:scale(1.35) translateY(-2px)}
-.home-map--first .map-pin[data-href]:hover text,.home-map--first .map-pin[data-href].is-hot text{fill:var(--coral-ink)}
+html:not(.is-touch) .home-map--first .map-pin[data-href]:hover circle,.home-map--first .map-pin[data-href].is-hot circle{transform:scale(1.35) translateY(-2px)}
+html:not(.is-touch) .home-map--first .map-pin[data-href]:hover text,.home-map--first .map-pin[data-href].is-hot text{fill:var(--coral-ink)}
 .home-map--first .map-chip{background:var(--cream);transition:transform .18s var(--ease),box-shadow .18s var(--ease),border-color .18s,color .18s}
-.home-map--first .map-chip:hover,.home-map--first .map-chip:focus-visible,.home-map--first .map-chip.is-hot{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:var(--green);color:var(--green)}
+html:not(.is-touch) .home-map--first .map-chip:hover,html:not(.is-touch) .home-map--first .map-chip:focus-visible,.home-map--first .map-chip.is-hot{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:var(--green);color:var(--green)}
 @media(prefers-reduced-motion:reduce){.home-map--first .prov,.home-map--first .map-pin circle,.home-map--first .map-chip{transition:none}.home-map--first .prov--active:hover{transform:none}}
 /* Map palette: warm coral tints with deep-green pins (matches the logo). */
 .home-map--first .home-map__stage{background:linear-gradient(180deg,#FFFDF9,var(--cream))}
 .home-map--first .prov--muted{fill:#EFE8DC}
 .home-map--first .prov--soon{fill:#F3EEE5}
 .home-map--first .prov--active{fill:#F3C9BA}
-.home-map--first .prov--active:hover,.home-map--first .prov--active:focus-visible,.home-map--first .prov--active:active,.home-map--first .prov--active.is-hot{fill:#E9917A}
+html:not(.is-touch) .home-map--first .prov--active:hover,html:not(.is-touch) .home-map--first .prov--active:focus-visible,html:not(.is-touch) .home-map--first .prov--active:active,.home-map--first .prov--active.is-hot{fill:#E9917A}
 .home-map--first .map-pin circle{fill:var(--green)}
-.home-map--first .map-pin[data-href]:hover text,.home-map--first .map-pin[data-href].is-hot text{fill:var(--coral-ink)}
+html:not(.is-touch) .home-map--first .map-pin[data-href]:hover text,.home-map--first .map-pin[data-href].is-hot text{fill:var(--coral-ink)}
 
 /* Region shelf: 3D cylinder carousel of region "books". Driven by assets in layouts/index.html. */
 .home-map--first .prov--active.is-selected{fill:#E27B62;stroke:var(--coral-ink);stroke-width:2}
@@ -1133,7 +1133,7 @@ html:lang(en) .card .meta,html:lang(en) .post-head .meta{font-size:13.5px}
 /* Selected / hovered region label: bigger font with a pop-up bounce (desktop and mobile).
    Font size grows from the pin outward (text-anchor stays), the label lifts a little. */
 .home-map--first .map-pin text{transition:font-size .32s cubic-bezier(.3,1.5,.5,1),transform .32s cubic-bezier(.3,1.5,.5,1),fill .15s}
-.home-map--first .map-pin[data-href]:hover text,.home-map--first .map-pin[data-href].is-hot text{font-size:1.22em;transform:translateY(-3px)}
+html:not(.is-touch) .home-map--first .map-pin[data-href]:hover text,.home-map--first .map-pin[data-href].is-hot text{font-size:1.22em;transform:translateY(-3px)}
 .home-map--first .map-pin.is-selected text{font-size:1.55em;font-weight:800;fill:var(--coral-ink);transform:translateY(-7px);stroke-width:6px}
 @media(max-width:700px){
   .home-map--first .map-pin.is-selected text{font-size:1.5em;transform:translateY(-6px);stroke-width:5px}
