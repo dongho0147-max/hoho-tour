@@ -65,7 +65,7 @@ Admission is {{< pr "3,000 KRW" >}} for an adult, {{< pr "2,000 KRW" >}} for you
 
 {{< sticker kind="pro-tip" >}}
 
-{{< insta url="https://www.instagram.com/p/CqesWuOvomo/" user="rchrkn" >}}
+{{< figure src="images/photos/gyeongju-wolji-ig-night-01.webp" alt="Donggung Palace and Wolji Pond lit up at night with a golden reflection on the water" caption="Donggung Palace and Wolji Pond at night, reflected in the water. Photo: Instagram @rchrkn (instagram.com/p/CqesWuOvomo/)" >}}
 
 ## 🌉 Walk to Woljeonggyo Bridge
 

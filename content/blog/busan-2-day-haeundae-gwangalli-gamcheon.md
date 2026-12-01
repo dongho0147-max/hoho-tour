@@ -78,8 +78,6 @@ If you want the capsule, the temple, and Gamcheon done for you in one day, the g
 
 {{< figure src="images/photos/busan-naver-sky-capsule-01.webp" alt="A yellow Sky Capsule car on the rail beside the sea at Haeundae" caption="A yellow Sky Capsule car on the rail beside the sea at Haeundae. Photo: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" >}}
 
-{{< insta url="https://www.instagram.com/p/CWaeGPeNXv_/" user="trazy_korea" >}}
-
 ## 🌉 Day 1 evening: Gwangalli Beach and the bridge
 
 Take the subway or a short taxi to **Gwangalli Beach** for the evening. The beach curves around the bay, and the **Gwangan Bridge** lights up over the water after dark. Walk the beachfront, pick a cafe with a second-floor window, and stay for the light show. The bridge puts on a light display on weekend evenings, and the beachfront is at its best then.
@@ -114,7 +112,7 @@ Wear proper shoes. The alleys are steep, the steps are uneven, and the loop up t
 
 {{< figure src="images/photos/busan-naver-gamcheon-sign-01.webp" alt="A heart-shaped letter sign in front of a colorful hillside town" caption="A heart-shaped letter sign in front of a colorful hillside town. Photo: Naver blog dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
 
-{{< insta url="https://www.instagram.com/p/DN8VIdigUoH/" user="Instagram" >}}
+{{< figure src="images/photos/busan-gamcheon-ig-night-01.webp" alt="A Little Prince statue overlooking the lit hillside houses of Gamcheon at night" caption="The Little Prince statue above Gamcheon at night. Photo: Instagram (instagram.com/p/DN8VIdigUoH/)" >}}
 
 ## 🍜 Day 2 lunch: Jagalchi Market and milmyeon
 

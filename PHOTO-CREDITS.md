@@ -787,3 +787,9 @@ Semo stickers: AI-generated (ChatGPT image generation) from the user's new Semo 
 | stickers/semo-must-visit.webp / .png | looking through magnifying glass |
 | stickers/semo-tired-rest.webp / .png | sleeping curled up |
 | stickers/semo-photo-spot.webp / .png | crouching behind a camera |
+
+## Instagram photos (cropped, UI removed, source credited in caption)
+- jeju-seongsan-ig-aerial-01.webp: Instagram @traveling_with_sarah_, instagram.com/p/Dam3csCkhPW/ (digitally edited: Instagram UI removed)
+- jeju-seongsan-ig-aerial-02.webp: Instagram @sofikraus_travelmoments, instagram.com/p/DYY27z2DCQh/ (digitally edited)
+- busan-gamcheon-ig-night-01.webp: Instagram post, account unconfirmed, instagram.com/p/DN8VIdigUoH/ (digitally edited)
+- gyeongju-wolji-ig-night-01.webp: Instagram @rchrkn, instagram.com/p/CqesWuOvomo/ (digitally edited)
