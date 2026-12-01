@@ -167,6 +167,8 @@ faq:
 
 {{< collage "images/photos/danyang-garlic-03.jpg|붉은 끈으로 묶어 쌓아 놓은 단양 마늘 다발|사진: Douglas Perkins, CC BY 4.0" "images/photos/danyang-dakgangjeong-01.jpg|참깨와 다진 견과류를 뿌린 달콤매콤한 닭강정 근접 사진|사진: Ajumeoni, Wikimedia Commons (CC0)" "images/photos/danyang-sundae-crop.jpg|접시에 담긴 단양 마늘순대 근접 사진|사진: 낭만한량 블로그" "images/photos/danyang-garlicbread-crop.jpg|상자에 담긴 마늘빵 근접 사진|사진: 한국관광공사, 우창민, KOGL 제1유형" >}}
 
+{{< collage "images/photos/danyang-chungdoh-sundae-naver-01.webp|순대국밥과 반찬|사진: 네이버 블로그" "images/photos/danyang-chungdoh-sundae-naver-02.webp|순대와 고기가 들어간 순대국밥|사진: 네이버 블로그" "images/photos/danyang-chungdoh-sundae-naver-04.webp|구경시장 골목의 충청도순대 간판|사진: 네이버 블로그" >}}
+
 ### 밤의 단양강 잔도 {.stop data-n="3"}
 
 **잔도는 절벽을 따라 놓인 나무 데크길이에요.** 길이 1.2km 안팎에 무료예요. 단양지질공원 안내 페이지에는 운영 시간이 09:00~23:00로 나와 있어요. 계절에 따라 바뀔 수 있으니 가기 전에 단양군 누리집에서 확인하세요. 평탄해서 1시간 정도 걷기 좋아요.

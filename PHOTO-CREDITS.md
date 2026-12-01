@@ -921,3 +921,8 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - photos/jeju-ollae-guksu-bonjeom-naver-01.webp: Naver blog photo of Ollae Guksu; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 - photos/danyang-jangdari-sikdang-naver-02.webp: Naver blog photo of Jangdari Sikdang; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 - photos/danyang-jangdari-sikdang-naver-01.webp: Naver blog photo of Jangdari Sikdang; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+
+## Restaurant photos (photo PM batch 5, 2026-12-01)
+- photos/danyang-chungdoh-sundae-naver-01.webp: Naver blog photo, Chungcheongdo Sundae at Danyang Gugyeong Market; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/danyang-chungdoh-sundae-naver-02.webp: Naver blog photo, Chungcheongdo Sundae at Danyang Gugyeong Market; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/danyang-chungdoh-sundae-naver-04.webp: Naver blog photo, Chungcheongdo Sundae at Danyang Gugyeong Market; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
