@@ -135,6 +135,8 @@ Songdo Central Park is Korea's first seawater park, built around a 1.8 km canal,
 
 {{< collage "images/photos/incheon-songdo-aerial-01.webp|Songdo Central Park from above, a canal running through the park between tall towers|Photo: Jaehyuk Lee, CC BY-SA 2.0" "images/photos/incheon-songdo-towers-01.webp|Towers beside the Songdo Central Park canal at sunset, with autumn trees along the walkway|Photo: José Carioca, CC BY-SA 4.0" >}}
 
+{{< collage "images/photos/incheon-songdo-ig-night-01.webp|Night view of Songdo Central Park towers lit across the canal|Photo: Instagram @thiziskorea (instagram.com/p/Csx65r9OMlC/)" "images/photos/incheon-songdo-ig-night-02.webp|Songdo night skyline reflected in the water|Photo: Instagram @newtype_chan (instagram.com/p/DRZMgekkmkz/)" >}}
+
 You can ride a water taxi on the canal. The West Boat House runs it, about 20 minutes round trip. As of October 2026 it costs about 7,000 won for adults and 4,000 won for children (travel media citing the operator). Seniors 65 and over get a discount. The older official listing still shows 4,000 won for adults, so expect the new fare. The East Boat House rents self-operated boats and kayaks in 30 minute slots. The two boat houses are a 20 to 30 minute walk apart.
 
 > **🍽️ Where to eat:** 송도국제경양식 (Songdo Gukje Gyeongyangsik), a Western-style diner at 194 Centrol-ro, 2F, The Sharp Central Park 2 building C. The signature dish is the tenderloin steak, and there are pork cutlets too. Closed Sundays. Open 11:30 to 21:00 on weekdays with a 15:00 to 17:00 break, and 11:30 to 20:30 on weekends. Menu prices on Korean listing sites are about 16,000 won for the pork cutlet, 18,000 won for the beef cutlet and 35,000 won for the tenderloin steak (approximate, third-party listing).

@@ -877,3 +877,7 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - photos/seoul-seokam-saeng-sogeumgui-02.webp: Seokam Saeng Sogeumgui (01-03 food, 04 stone sign). Naver blog photo (photo PM pick via Drive 00_사진라이브러리); rights not cleared, user takes responsibility (user, WhatsApp 2026-12-01 09:30). Caption credit: 사진: 네이버 블로그 / Photo: Naver blog. No recognizable faces. Max 1400px webp q80.
 - photos/seoul-seokam-saeng-sogeumgui-03.webp: Seokam Saeng Sogeumgui (01-03 food, 04 stone sign). Naver blog photo (photo PM pick via Drive 00_사진라이브러리); rights not cleared, user takes responsibility (user, WhatsApp 2026-12-01 09:30). Caption credit: 사진: 네이버 블로그 / Photo: Naver blog. No recognizable faces. Max 1400px webp q80.
 - photos/seoul-seokam-saeng-sogeumgui-04.webp: Seokam Saeng Sogeumgui (01-03 food, 04 stone sign). Naver blog photo (photo PM pick via Drive 00_사진라이브러리); rights not cleared, user takes responsibility (user, WhatsApp 2026-12-01 09:30). Caption credit: 사진: 네이버 블로그 / Photo: Naver blog. No recognizable faces. Max 1400px webp q80.
+
+## Instagram candidates (photo PM, 2026-12-01)
+- photos/incheon-songdo-ig-night-01.webp: Instagram @thiziskorea instagram.com/p/Csx65r9OMlC/; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in caption. Clean crop from photo PM Drive folder.
+- photos/incheon-songdo-ig-night-02.webp: Instagram @newtype_chan instagram.com/p/DRZMgekkmkz/; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in caption. Clean crop from photo PM Drive folder.
