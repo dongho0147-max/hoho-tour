@@ -143,6 +143,8 @@ For the water-level view, there is a Dodamsambong cruise. In November and Decemb
 
 {{< figure src="images/photos/danyang-naver-dodam-garden-01.webp" alt="Yellow flower fields with green mountains behind the river at Danyang" caption="Yellow flower fields with green mountains behind the river at Danyang. Photo: Naver blog newoasis21 (blog.naver.com/newoasis21/224297083983)" >}}
 
+{{< figure src="images/photos/danyang-blog-seokmun-01.webp" alt="The Seokmun stone arch framing a green river valley" caption="The Seokmun stone arch framing a green river valley. Photo: Naver blog image (author unconfirmed)" >}}
+
 {{< collage "images/photos/danyang-dodam-06.jpg|Dodamsambong peaks in golden light with their reflection|Korea Tourism Organization" "images/photos/danyang-seokmun-04.jpg|Seokmun rock arch framing the river and a wooden deck|Korea Tourism Organization" >}}
 
 
@@ -212,6 +214,8 @@ You can paraglide from the Yangbangsan and Dusan launch sites. Courses, prices, 
 {{< aff href="https://www.klook.com/en-US/activity/104295-chunggbuk-danyang-paragliding-experience/?aid=145455" text="Book Danyang paragliding on Klook" >}}
 
 {{< figure src="images/photos/danyang-paraglide-04.jpg" alt="A green paraglider at sunset above the river valley" caption="A green paraglider at sunset above the river valley. Photo: Korea Tourism Organization" >}}
+
+{{< figure src="images/photos/danyang-blog-paragliding-01.webp" alt="Paragliders in a clear blue sky above the mountains of Danyang" caption="Paragliders in a clear blue sky above the mountains of Danyang. Photo: Naver blog image (author unconfirmed)" >}}
 
 {{< collage "images/photos/danyang-paragliding-close-01.jpg|Paraglider opening a red wing at takeoff|Danyang County Office" "images/photos/danyang-paraglide-06.jpg|Orange paraglider lifting off a grassy slope|Korea Tourism Organization" "images/photos/danyang-paraglide-05.jpg|Red paraglider beside a domed building at the launch site|Korea Tourism Organization" "images/photos/danyang-paragliding-far-01.jpg|Paraglider above Danyang town and the river, seen from a distance|Seoul Travel Pass" >}}
 

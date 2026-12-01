@@ -70,6 +70,8 @@ stops:
 
 {{< insta url="https://www.instagram.com/p/DYY27z2DCQh/" user="sofikraus_travelmoments" >}}
 
+{{< figure src="images/photos/jeju-blog-seongsan-sunrise-01.webp" alt="멀리 성산일출봉이 보이는 바다 위 일출" caption="멀리 성산일출봉이 보이는 바다 위 일출. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+
 ## ⛴️ 우도행 배를 타세요
 
 **우도행 배는 성산항과 종달항에서 떠나고, 건너는 데 10~15분쯤 걸려요.** 성산항 배는 천진항이나 하우목동항에 닿아요. 표는 예약 없이 터미널 매표소에서 사고, 신분증을 가져가세요.
@@ -85,6 +87,8 @@ stops:
 {{< figure src="images/photos/jeju-east-02.webp" alt="제주 동쪽 해안 앞바다의 우도" caption="제주 동쪽 해안 앞바다의 우도예요. 사진: 제주영상문화산업진흥원, KOGL Type 1" >}}
 
 {{< figure src="images/photos/jeju-naver-udo-ebike-01.webp" alt="우도 해안도로를 달리는 분홍색 전기 스쿠터" caption="우도 해안도로를 달리는 분홍색 전기 스쿠터. 사진: Naver blog goddns1220 (blog.naver.com/goddns1220/222391291095)" >}}
+
+{{< figure src="images/photos/jeju-blog-udo-coast-01.webp" alt="우도의 에메랄드빛 바다와 검은 바위 앞에서 든 커피잔" caption="우도의 에메랄드빛 바다와 검은 바위 앞에서 든 커피잔. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 
 **우도 순환 도로는 해안을 따라 약 17km예요.** 쉬지 않고 걸으면 3~4시간쯤 걸려요.
 

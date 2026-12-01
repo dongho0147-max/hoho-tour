@@ -133,6 +133,8 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 
 {{< figure src="images/photos/jeju-naver-west-coast-aerial-01.webp" alt="야자수가 늘어선 길과 하얀 건물, 선명한 초록 잔디가 보이는 해안선 위에서 본 모습" caption="야자수가 늘어선 길과 하얀 건물, 선명한 초록 잔디가 보이는 해안선 위에서 본 모습이에요. 사진: 네이버 블로그 return-to-farming (blog.naver.com/return-to-farming/2244921417)" >}}
 
+{{< figure src="images/photos/jeju-blog-aewol-cafe-01.webp" alt="야자수와 파라솔이 있는 애월 바닷가 카페 테라스" caption="야자수와 파라솔이 있는 애월 바닷가 카페 테라스. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+
 {{< collage "images/photos/jeju-west-01.webp|협재해수욕장, 하루를 시작하는 밝은 모래사장|Jeong seolah, CC0" "images/photos/jeju-west-07.webp|카페 테이블 위 따뜻한 말차 라테, 이 해안이 마시는 한 잔|Cendy00, CC BY 4.0" >}}
 
 직접 운전하지 않고 서쪽 해안을 보고 싶다면 서부 코스 일일투어를 살펴보세요. 기사가 운전하는 전용 차량도 편한 선택이에요.

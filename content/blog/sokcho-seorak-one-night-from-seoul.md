@@ -113,6 +113,8 @@ Ulsanbawi Rock is the famous hard hike, and you should know what you are signing
 
 {{< figure src="images/photos/sokcho-seoraksan-valley-ed-01.webp" alt="A green valley and rocky peak in Seoraksan National Park" caption="A green valley and rocky peak in Seoraksan National Park. Photo: Raki_Man, CC BY 3.0 (Wikimedia Commons), digitally enhanced" >}}
 
+{{< figure src="images/photos/sokcho-blog-ulsanbawi-01.webp" alt="Autumn-colored Seoraksan ridges and the granite Ulsanbawi" caption="Autumn-colored Seoraksan ridges and the granite Ulsanbawi. Photo: Naver blog image (author unconfirmed)" >}}
+
 {{< sticker kind="tired-rest" >}}
 
 The valley trails near the entrance are the opposite: flat, shaded, and easy for anyone in walking shoes. That is the right call for a short trip. Bring water, wear shoes with grip, and dress in layers. The mountain is noticeably colder and windier than Sokcho town, even on a mild day, and the weather can turn while you are up there.
@@ -139,6 +141,8 @@ Dinner belongs to Daepohang Port. The port is a working harbor with a long row o
 
 {{< figure src="images/photos/sokcho-naver-market-gate-01.webp" alt="A market entrance arch with signs pointing to a fish market and a general market" caption="A market entrance arch with signs pointing to a fish market and a general market. Photo: Naver blog pazluz (blog.naver.com/pazluz/224370141650)" >}}
 
+{{< figure src="images/photos/sokcho-blog-dakgangjeong-01.webp" alt="Sticky glazed Sokcho dakgangjeong fried chicken with sesame seeds" caption="Sticky glazed Sokcho dakgangjeong fried chicken with sesame seeds. Photo: Naver blog image (author unconfirmed)" >}}
+
 ## 🏖️ What about Abai Village and the beach?
 
 Save the morning of day two for the coast. Sokcho Beach is a long, clean stretch of sand with a promenade, and it is at its best in the early morning before the crowds arrive. Walk it, then cross to **Abai Village**, the small neighborhood on the other side of the harbor. **Abai Village** was settled by families who came from the north during the Korean War, and it still feels different from the rest of town: narrow lanes, low houses, and small restaurants serving Abai sundae.
@@ -148,6 +152,10 @@ The Gaetbae boat, a small hand-pulled ferry across the harbor channel, is the ch
 {{< figure src="images/photos/sokcho-04.webp" alt="Sokcho Beach with sand and the sea" caption="Sokcho Beach with sand and the sea. Photo: Dr. Thomas Liptak, CC BY-SA 4.0" >}}
 
 {{< figure src="images/photos/sokcho-naver-beach-swing-01.webp" alt="A wooden bench swing on a sandy beach under a cloudy sky" caption="A wooden bench swing on a sandy beach under a cloudy sky. Photo: Naver blog daonyy22 (blog.naver.com/daonyy22/224437887087)" >}}
+
+{{< figure src="images/photos/sokcho-blog-beach-sunrise-01.webp" alt="An orange sunrise sky over the sea at Sokcho Beach" caption="An orange sunrise sky over the sea at Sokcho Beach. Photo: Naver blog image (author unconfirmed)" >}}
+
+{{< figure src="images/photos/sokcho-blog-gaetbae-01.webp" alt="The Gaetbae ferry at Abai Village with the Sokcho skyline behind" caption="The Gaetbae ferry at Abai Village with the Sokcho skyline behind. Photo: Naver blog image (author unconfirmed)" >}}
 
 ## 🚫 Skip this if...
 

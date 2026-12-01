@@ -74,6 +74,8 @@ stops:
 
 {{< figure src="images/photos/seoul-palace-naver-ginkgo-tall-01.webp" alt="가을빛으로 물든 키 큰 노란 은행나무" caption="가을빛으로 물든 키 큰 노란 은행나무이에요. 사진: 네이버 블로그 3944pooh (blog.naver.com/3944pooh/224472250358)" >}}
 
+{{< figure src="images/photos/seoul-blog-bukchon-alley-01.webp" alt="한옥 담장 사이의 한적한 북촌 골목" caption="한옥 담장 사이의 한적한 북촌 골목. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+
 **1일 차 점심: 토속촌삼계탕.** 구글 평점 4.2, 리뷰 12,148개로 Korea on a Plate 종로 목록에서 리뷰가 가장 많아요(2026년 11월 기준). 매일 10:00~22:00(주문 마감 21:00), 자하문로5길 5, 경복궁역 2번 출구에서 203m예요. 출처: 시간·주소는 [비짓서울](https://korean.visitseoul.net/restaurants/TosokchonSamgyetang/KOPywjsmm), [VisitKorea](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=97919), 평점은 [Korea on a Plate](https://koreaplate.com/best/jongno/).
 
 ## 🍢 2일 차: 인사동, 광장시장, 해 질 녘 남산

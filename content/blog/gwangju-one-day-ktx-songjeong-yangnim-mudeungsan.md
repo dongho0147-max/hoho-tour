@@ -150,6 +150,8 @@ Cross the main road east and the grid turns into Dongmyeong-dong, the cafe quart
 
 Fifteen minutes south on foot from the square (walking route unconfirmed, so check a map app on the day), the Yangnim-dong lanes are Gwangju's missionary quarter, a hillside of old wooden houses, churches, and gardens that feels a world away from downtown.
 
+{{< figure src="images/photos/gwangju-blog-yangnim-alley-01.webp" alt="A narrow Yangnim-dong lane with brightly painted house walls" caption="A narrow Yangnim-dong lane with brightly painted house walls. Photo: Naver blog image (author unconfirmed)" >}}
+
 Start at the **Yangnim Village** Story Center, the tourist information point, open 10:00 to 17:00. Then walk the lanes to the Horace Underwood house, the old missionary homes, and **Penguin Village**, the alley of penguin statues and small shops that locals love for photos.
 
 ## ⛰️ If you have half a day more: Mudeungsan
@@ -175,6 +177,8 @@ The city officially named its seven signature dishes in 2019: Gwangju hanjeongsi
 The one table this guide will send you to by name: the original Songjeong Tteokgalbi branch by the market, about {{< pr "15,000 KRW" >}} a set (unconfirmed).
 
 {{< figure src="images/photos/gwangju-03.webp" alt="A plate of Songjeong tteokgalbi" caption="A plate of Songjeong tteokgalbi. Photo: Minseong Kim, CC BY-SA 4.0" >}}
+
+{{< figure src="images/photos/gwangju-blog-tteokgalbi-01.webp" alt="A tteokgalbi set meal with rice, soup and many side dishes" caption="A tteokgalbi set meal with rice, soup and many side dishes. Photo: Naver blog image (author unconfirmed)" >}}
 
 One seasonal warning: the **Daein Art Market** near the square ran its night market season through October 2026; the 2026 edition has closed, so art travelers should watch for the next one.
 

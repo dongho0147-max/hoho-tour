@@ -81,6 +81,8 @@ The gimbap you see in the market is not the gimbap from a convenience store, and
 
 {{< figure src="images/photos/seoul-gwangjang-tteokbokki-01.webp" alt="A steaming pan of red tteokbokki rice cakes being stirred at a market stall" caption="A steaming pan of red tteokbokki rice cakes being stirred at a market stall. Photo: Instagram @masisdda (instagram.com/p/Cm3swV_ych8/)" >}}
 
+{{< figure src="images/photos/seoul-blog-gwangjang-jeon-01.webp" alt="Stacks of golden mung bean pancakes at Gwangjang Market" caption="Stacks of golden mung bean pancakes at Gwangjang Market. Photo: Naver blog image (author unconfirmed)" >}}
+
 ## 🚶 Where do you go after the market?
 
 By late morning, the market starts to fill with visitors, and that is your cue to leave. The walk from Gwangjang to the old streets around Jongno takes ten minutes, and it feels like stepping from one century into another and then back again. The alleys here are narrow, the buildings are low, and the shops are the kind that have been selling the same thing for forty years: brassware, paper, tea, herbal medicine.

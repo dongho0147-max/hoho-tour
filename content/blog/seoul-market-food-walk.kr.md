@@ -99,6 +99,8 @@ stops:
 
 {{< figure src="images/photos/seoul-gwangjang-tteokbokki-01.webp" alt="시장 노점에서 김이 나는 팬에 담긴 빨간 떡볶이를 젓는 모습" caption="시장 노점에서 김이 나는 팬에 담긴 빨간 떡볶이를 젓는 모습이에요. 사진: 인스타그램 @masisdda (instagram.com/p/Cm3swV_ych8/)" >}}
 
+{{< figure src="images/photos/seoul-blog-gwangjang-jeon-01.webp" alt="광장시장의 노릇하게 쌓인 빈대떡" caption="광장시장의 노릇하게 쌓인 빈대떡. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+
 ## 🚶 시장 다음에는 어디로 갈까요?
 
 **오전 늦게 관광객이 늘기 시작하면 나설 때예요.** 광장시장에서 종로 쪽으로 걸어 나가면 시대를 넘나드는 느낌이 들어요. 골목은 좁고 건물은 낮고, 오래된 가게들이 눈에 띄어요.

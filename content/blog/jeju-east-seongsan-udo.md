@@ -62,6 +62,8 @@ The free part is worth your time too. A coastal path drops to Umutgae Coast, whe
 
 {{< insta url="https://www.instagram.com/p/DYY27z2DCQh/" user="sofikraus_travelmoments" >}}
 
+{{< figure src="images/photos/jeju-blog-seongsan-sunrise-01.webp" alt="Sunrise over the sea with Seongsan Ilchulbong in the distance" caption="Sunrise over the sea with Seongsan Ilchulbong in the distance. Photo: Naver blog image (author unconfirmed)" >}}
+
 ## ⛴️ Take the ferry to Udo Island
 
 From the peak, walk 10 minutes to Seongsan Port. Ferries to Udo leave about every 30 minutes, and the crossing takes about 15 minutes. Bring your passport: you show it when you buy the ticket and when you board. In November, boats from Seongsan run only until about 17:00, and the last boat back leaves Udo around 17:00 as well, so do not cut it close.
@@ -73,6 +75,8 @@ Udo is about 6 square km, home to around 1,800 people, and shaped like a cow lyi
 {{< figure src="images/photos/jeju-east-02.webp" alt="Udo Island off the east coast of Jeju" caption="Udo Island off the east coast of Jeju. Photo: 제주영상문화산업진흥원, KOGL Type 1" >}}
 
 {{< figure src="images/photos/jeju-naver-udo-ebike-01.webp" alt="A rider on a pink electric scooter on the seaside road of Udo" caption="A rider on a pink electric scooter on the seaside road of Udo. Photo: Naver blog goddns1220 (blog.naver.com/goddns1220/222391291095)" >}}
+
+{{< figure src="images/photos/jeju-blog-udo-coast-01.webp" alt="A coffee cup held up against the turquoise sea and black rocks on Udo" caption="A coffee cup held up against the turquoise sea and black rocks on Udo. Photo: Naver blog image (author unconfirmed)" >}}
 
 The loop road is about 17 km around the coast, and it takes about two hours by e-bike at an easy pace, or closer to three or four hours if you stop at every beach and cafe, which is the point. Start at Cheonjin Port, where the ferry lands, and work your way around. **Hagosudong Beach** has white coral sand, **Geommeolle Beach** has dark sand, and Udobong Peak has the lighthouse and the view back to Seongsan.
 

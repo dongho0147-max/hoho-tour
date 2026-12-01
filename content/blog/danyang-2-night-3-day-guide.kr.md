@@ -145,6 +145,8 @@ faq:
 
 {{< figure src="images/photos/danyang-naver-dodam-garden-01.webp" alt="단양 강가 뒤로 푸른 산이 있는 노란 꽃밭" caption="단양 강가 뒤로 푸른 산이 있는 노란 꽃밭. 사진: Naver blog newoasis21 (blog.naver.com/newoasis21/224297083983)" >}}
 
+{{< figure src="images/photos/danyang-blog-seokmun-01.webp" alt="푸른 강 계곡을 담은 석문 바위 아치" caption="푸른 강 계곡을 담은 석문 바위 아치. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+
 {{< collage "images/photos/danyang-dodam-06.jpg|황금빛 햇살을 받은 도담삼봉과 물그림자|사진: 한국관광공사" "images/photos/danyang-seokmun-04.jpg|강과 나무 전망대를 감싼 석문 바위 아치|사진: 한국관광공사" >}}
 
 
@@ -218,6 +220,8 @@ faq:
 {{< aff href="https://www.klook.com/ko/activity/104295-chunggbuk-danyang-paragliding-experience/?aid=145455" text="클룩에서 단양 패러글라이딩 예약하기" rel="sponsored noopener" >}}
 
 {{< figure src="images/photos/danyang-paraglide-04.jpg" alt="강 골짜기 위로 노을 속을 나는 초록 패러글라이더" caption="강 골짜기 위로 노을 속을 나는 초록 패러글라이더예요. 사진: 한국관광공사" >}}
+
+{{< figure src="images/photos/danyang-blog-paragliding-01.webp" alt="단양 산 위 맑고 푸른 하늘의 패러글라이더들" caption="단양 산 위 맑고 푸른 하늘의 패러글라이더들. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 
 {{< collage "images/photos/danyang-paragliding-close-01.jpg|이륙하며 빨간 날개를 펴는 패러글라이더|사진: 단양군청" "images/photos/danyang-paraglide-06.jpg|풀밭 비탈에서 떠오르는 주황 패러글라이더|사진: 한국관광공사" "images/photos/danyang-paraglide-05.jpg|활공장 돔 건물 옆 빨간 패러글라이더|사진: 한국관광공사" "images/photos/danyang-paragliding-far-01.jpg|멀리 단양 시내와 강 위를 나는 패러글라이더|사진: Seoul Travel Pass" >}}
 

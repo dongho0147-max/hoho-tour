@@ -122,6 +122,8 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-seoraksan-valley-ed-01.webp" alt="설악산국립공원의 푸른 계곡과 바위 봉우리" caption="설악산국립공원의 푸른 계곡과 바위 봉우리. 사진: Raki_Man, CC BY 3.0 (Wikimedia Commons), 하늘 보정" >}}
 
+{{< figure src="images/photos/sokcho-blog-ulsanbawi-01.webp" alt="가을빛 설악산 능선과 화강암 울산바위" caption="가을빛 설악산 능선과 화강암 울산바위. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+
 ## 🍽️ 어디에서 자고, 무엇을 먹을까?
 
 **숙소는 공원 입구보다 속초 시내의 해변이나 항구 근처로 잡으세요.** **속초해수욕장** 주변에는 게스트하우스와 호텔이 모여 있어요. 주말에는 바다 가까운 객실부터 차니 미리 비교해 두세요.
@@ -142,6 +144,8 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-naver-market-gate-01.webp" alt="수산시장과 종합시장을 가리키는 표지판이 달린 시장 입구 아치" caption="수산시장과 종합시장을 가리키는 표지판이 달린 시장 입구 아치이에요. 사진: 네이버 블로그 pazluz (blog.naver.com/pazluz/224370141650)" >}}
 
+{{< figure src="images/photos/sokcho-blog-dakgangjeong-01.webp" alt="깨를 뿌린 속초 닭강정" caption="깨를 뿌린 속초 닭강정. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+
 ## 🏖️ 아바이마을과 해변은 언제 가면 좋을까?
 
 **둘째 날 아침은 바닷가에 쓰세요.** 속초해수욕장은 사람이 몰리기 전 이른 아침이 좋아요.
@@ -155,6 +159,10 @@ landmarks:
 {{< figure src="images/photos/sokcho-04.webp" alt="모래사장과 바다가 펼쳐진 속초해수욕장" caption="모래사장과 바다가 펼쳐진 속초해수욕장이에요. 사진: Dr. Thomas Liptak, CC BY-SA 4.0" >}}
 
 {{< figure src="images/photos/sokcho-naver-beach-swing-01.webp" alt="흐린 하늘 아래 모래사장 위 나무 그네 의자" caption="흐린 하늘 아래 모래사장 위 나무 그네 의자이에요. 사진: 네이버 블로그 daonyy22 (blog.naver.com/daonyy22/224437887087)" >}}
+
+{{< figure src="images/photos/sokcho-blog-beach-sunrise-01.webp" alt="속초해수욕장 바다 위 주황빛 일출 하늘" caption="속초해수욕장 바다 위 주황빛 일출 하늘. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+
+{{< figure src="images/photos/sokcho-blog-gaetbae-01.webp" alt="속초 도심을 배경으로 한 아바이마을 갯배" caption="속초 도심을 배경으로 한 아바이마을 갯배. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 
 ## 🚫 이런 경우라면 일정을 바꾸세요
 

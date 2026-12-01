@@ -96,6 +96,8 @@ Free guided tours with a cultural heritage guide leave from the guide offices at
 
 {{< figure src="images/photos/suwon-naver-wall-walk-view-01.webp" alt="The Hwaseong Fortress wall running over green hills above the city" caption="The Hwaseong Fortress wall running over green hills above the city. Photo: Naver blog itski486 (blog.naver.com/itski486/224034112483)" >}}
 
+{{< figure src="images/photos/suwon-blog-wall-night-01.webp" alt="The Hwaseong Fortress wall lit up at dusk above the city" caption="The Hwaseong Fortress wall lit up at dusk above the city. Photo: Naver blog image (author unconfirmed)" >}}
+
 ## 🏯 What is inside Hwaseong Haenggung?
 
 Hwaseong Haenggung is the temporary palace inside the fortress, built for King Jeongjo when he visited his father's tomb. It opens 09:00 to 18:00 year-round, with last entry at 17:00. {{< mk "Entry is free" >}} in hanbok, for ages 65 and over with ID, and for children 6 and under, and for everyone on the last Wednesday of the month during daytime hours.

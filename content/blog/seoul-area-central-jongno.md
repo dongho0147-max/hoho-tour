@@ -74,6 +74,8 @@ stops:
 
 {{< figure src="images/photos/seoul-palace-naver-ginkgo-tall-01.webp" alt="A tall golden ginkgo tree in full autumn color" caption="A tall golden ginkgo tree in full autumn color. Photo: Naver blog 3944pooh (blog.naver.com/3944pooh/224472250358)" >}}
 
+{{< figure src="images/photos/seoul-blog-bukchon-alley-01.webp" alt="A quiet Bukchon lane between traditional hanok walls" caption="A quiet Bukchon lane between traditional hanok walls. Photo: Naver blog image (author unconfirmed)" >}}
+
 **Lunch pick, day 1: Tosokchon Samgyetang** (ginseng chicken soup). Google rating 4.2 from 12,148 reviews, the most of any place on the Korea on a Plate Jongno list (checked November 2026). Open 10:00 to 22:00 (last order 21:00), 5 Jahamun-ro 5-gil, 203 m from Gyeongbokgung Station Exit 2. Sources: [Visit Seoul](https://english.visitseoul.net/restaurants/TosokchonSamgyetang/ENPywjsmm) and [VisitKorea](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=97919) for hours and address, [Korea on a Plate](https://koreaplate.com/best/jongno/) for the rating.
 
 ## 🍢 Day 2: Insadong, Gwangjang, then Namsan at sunset

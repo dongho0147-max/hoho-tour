@@ -64,6 +64,8 @@ Here is the honest answer, and it matters. The Banpo Bridge Moonlight Rainbow Fo
 
 {{< figure src="images/photos/seoul-hangang-ig-fountain-night-01.webp" alt="A long arc of lit water streaming from a bridge over the river at night, with a few people sitting on the bank" caption="A long arc of lit water streaming from a bridge over the river at night, with a few people sitting on the bank. Photo: Instagram @zhwan.c (instagram.com/zhwan.c/p/DZE-RQlGS83/)" >}}
 
+{{< figure src="images/photos/seoul-blog-banpo-fountain-01.webp" alt="The blue Banpo Rainbow Fountain lit up beside the bridge at night" caption="The blue Banpo Rainbow Fountain lit up beside the bridge at night. Photo: Naver blog image (author unconfirmed)" >}}
+
 ## 🌊 What does the cruise feel like?
 
 The boat leaves the Yeouido pier and turns onto the river, and the city changes shape fast. The National Assembly building, the apartment towers, and the bridges all look different from the water, and the onboard music is quiet enough to talk over. The Moonlight run goes east toward Banpo Bridge, and the return leg is the best part: the skyline behind you, the bridge ahead, and the river dark below. It is calm in a way the rest of Seoul rarely is.

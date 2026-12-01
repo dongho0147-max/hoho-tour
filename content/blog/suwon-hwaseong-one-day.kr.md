@@ -96,6 +96,8 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 {{< figure src="images/photos/suwon-naver-wall-walk-view-01.webp" alt="도시 위 푸른 언덕을 따라 이어지는 화성 성곽" caption="도시 위 푸른 언덕을 따라 이어지는 화성 성곽. 사진: Naver blog itski486 (blog.naver.com/itski486/224034112483)" >}}
 
+{{< figure src="images/photos/suwon-blog-wall-night-01.webp" alt="해 질 녘 불을 밝힌 도시 위의 화성 성곽" caption="해 질 녘 불을 밝힌 도시 위의 화성 성곽. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+
 ## 🏯 화성행궁 안에는 무엇이 있나요?
 
 **화성행궁은 정조 임금이 아버지의 능을 찾을 때 머물도록 지은 성곽 안의 임시 궁궐이에요.** **09:00~18:00**에 열고 연중무휴예요. 입장 마감은 관람시간 1시간 전이에요.

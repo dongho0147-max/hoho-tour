@@ -66,6 +66,8 @@ stops:
 
 {{< figure src="images/photos/seoul-hangang-ig-fountain-night-01.webp" alt="밤 강 위 다리에서 길게 쏟아지는 조명 물줄기와 강변에 앉은 몇몇 사람들" caption="밤 강 위 다리에서 길게 쏟아지는 조명 물줄기와 강변에 앉은 몇몇 사람들이에요. 사진: 인스타그램 @zhwan.c (instagram.com/zhwan.c/p/DZE-RQlGS83/)" >}}
 
+{{< figure src="images/photos/seoul-blog-banpo-fountain-01.webp" alt="밤에 불을 밝힌 반포대교 옆 푸른 달빛무지개분수" caption="밤에 불을 밝힌 반포대교 옆 푸른 달빛무지개분수. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+
 ## 🌊 크루즈는 어떤 느낌일까요?
 
 **배가 여의도 선착장을 떠나 강으로 들어서면 도시의 모양이 빠르게 바뀌어요.** 국회의사당, 아파트 단지, 다리들이 물에서 보면 다 다르게 보여요.
