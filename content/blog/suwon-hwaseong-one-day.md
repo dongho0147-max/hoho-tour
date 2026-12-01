@@ -162,6 +162,10 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 - **Yongseong Tongdak**, 15 Jeongjo-ro 800beon-gil, Paldal-gu, on the Suwon chicken street. Open 11:00 to 23:00, closed Tuesdays (Suwon chicken street site). Fried chicken {{< pr "21,000 KRW" >}}, half-and-half {{< pr "22,000 KRW" >}}.
 - **Kabojung**, 282 Jangdari-ro, Paldal-gu, for hanu galbi. Open 11:00 to 21:30, reservations by phone only (1600-3883). This is the expensive option: raw hanu galbi from {{< pr "130,000 KRW" >}} and marinated galbi from {{< pr "79,000 KRW" >}} (marketplace listing; official site kabojung.co.kr).
 
+{{< collage "images/photos/suwon-yongseong-tongdak-naver-01.webp|Yongseong Tongdak, dish 1|Photo: Naver blog" "images/photos/suwon-yongseong-tongdak-naver-03.webp|Yongseong Tongdak, dish 2|Photo: Naver blog" >}}
+
+{{< collage "images/photos/suwon-gabojung-galbi-naver-01.webp|Kabojung, dish 1|Photo: Naver blog" "images/photos/suwon-gabojung-galbi-naver-03.webp|Kabojung, dish 2|Photo: Naver blog" >}}
+
 ## 🗺️ Your one-day route, hour by hour
 
 | When | Where | What to do |

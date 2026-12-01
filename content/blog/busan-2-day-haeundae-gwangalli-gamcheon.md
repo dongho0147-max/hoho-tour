@@ -143,6 +143,8 @@ Here is the short list, with what to expect at each stop.
 | Raw fish | Jagalchi Market | Pick live fish on the ground floor and eat upstairs. Open 05:00 to 22:00 |
 | Street snacks | BIFF Square | Seed hotteok is the classic |
 
+{{< collage "images/photos/busan-haeundae-amso-galbijip-naver-01.webp|Haeundae Amso Galbijip, dish 1|Photo: Naver blog" "images/photos/busan-haeundae-amso-galbijip-naver-05.webp|Haeundae Amso Galbijip, dish 2|Photo: Naver blog" >}}
+
 ## 🚶 Day 2 afternoon: BIFF Square and the old town
 
 Finish at BIFF Square, the street-food square a short walk from Jagalchi. It is where the film festival started, and the handprints of actors are set into the pavement. Eat your way along it: hotteok, fish cakes, and the fried snacks the stalls sell by weight. It is the right last stop because it is small, cheap, and you can leave whenever you are full.

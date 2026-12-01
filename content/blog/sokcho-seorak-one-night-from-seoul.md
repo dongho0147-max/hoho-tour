@@ -143,6 +143,10 @@ Dinner belongs to Daepohang Port. The port is a working harbor with a long row o
 
 {{< figure src="images/photos/sokcho-blog-dakgangjeong-01.webp" alt="Sticky glazed Sokcho dakgangjeong fried chicken with sesame seeds" caption="Sticky glazed Sokcho dakgangjeong fried chicken with sesame seeds. Photo: Naver blog image (author unconfirmed)" >}}
 
+{{< collage "images/photos/sokcho-bongpo-meoguri-jip-naver-01.webp|Bongpo Meoguri-jip, dish 1|Photo: Naver blog" "images/photos/sokcho-bongpo-meoguri-jip-naver-02.webp|Bongpo Meoguri-jip, dish 2|Photo: Naver blog" >}}
+
+{{< collage "images/photos/sokcho-cheongcho-sumulhoe-naver-03.webp|Cheongcho Su Mulhoe, dish 1|Photo: Naver blog" "images/photos/sokcho-cheongcho-sumulhoe-naver-02.webp|Cheongcho Su Mulhoe, dish 2|Photo: Naver blog" >}}
+
 ## 🏖️ What about Abai Village and the beach?
 
 Save the morning of day two for the coast. Sokcho Beach is a long, clean stretch of sand with a promenade, and it is at its best in the early morning before the crowds arrive. Walk it, then cross to **Abai Village**, the small neighborhood on the other side of the harbor. **Abai Village** was settled by families who came from the north during the Korean War, and it still feels different from the rest of town: narrow lanes, low houses, and small restaurants serving Abai sundae.

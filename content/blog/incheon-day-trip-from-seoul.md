@@ -151,6 +151,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 - **Sinpo International Market**, 11-5 Uhyeon-ro 49beon-gil, Jemulpo-gu (tel 032-772-5812), is the place for Sinpo dakgangjeong, crisp sweet fried chicken. Shop hours vary, around 10:00 to 21:30 (Incheon city tourism page). I could not verify a specific stall or price, so compare a few counters.
 
+{{< collage "images/photos/incheon-sinpo-dakgangjeong-naver-01.webp|Sinpo dakgangjeong, dish 1|Photo: Naver blog" "images/photos/incheon-sinpo-dakgangjeong-naver-03.webp|Sinpo dakgangjeong, dish 2|Photo: Naver blog" >}}
+
 ## ✅ Your day at a glance
 
 | Time | Where | What to do |

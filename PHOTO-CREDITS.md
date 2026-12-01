@@ -881,3 +881,29 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 ## Instagram candidates (photo PM, 2026-12-01)
 - photos/incheon-songdo-ig-night-01.webp: Instagram @thiziskorea instagram.com/p/Csx65r9OMlC/; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in caption. Clean crop from photo PM Drive folder.
 - photos/incheon-songdo-ig-night-02.webp: Instagram @newtype_chan instagram.com/p/DRZMgekkmkz/; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in caption. Clean crop from photo PM Drive folder.
+
+## Restaurant photos (photo PM batch 3, 2026-12-01)
+- photos/busan-haeundae-amso-galbijip-naver-01.webp: Naver blog photo of Haeundae Amso Galbijip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/busan-haeundae-amso-galbijip-naver-05.webp: Naver blog photo of Haeundae Amso Galbijip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/daegu-miseongdang-napjakmandu-naver-01.webp: Naver blog photo of Miseongdang napjak mandu; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/daegu-miseongdang-napjakmandu-naver-04.webp: Naver blog photo of Miseongdang napjak mandu; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/daejeon-ohssi-kalguksu-naver-01.webp: Naver blog photo of Oh-ssi Kalguksu; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/daejeon-ohssi-kalguksu-naver-03.webp: Naver blog photo of Oh-ssi Kalguksu; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/sokcho-bongpo-meoguri-jip-naver-01.webp: Naver blog photo of Bongpo Meoguri-jip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/sokcho-bongpo-meoguri-jip-naver-02.webp: Naver blog photo of Bongpo Meoguri-jip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/sokcho-cheongcho-sumulhoe-naver-03.webp: Naver blog photo of Cheongcho Su Mulhoe; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/sokcho-cheongcho-sumulhoe-naver-02.webp: Naver blog photo of Cheongcho Su Mulhoe; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/suwon-yongseong-tongdak-naver-01.webp: Naver blog photo of Yongseong Tongdak; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/suwon-yongseong-tongdak-naver-03.webp: Naver blog photo of Yongseong Tongdak; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/suwon-gabojung-galbi-naver-01.webp: Naver blog photo of Kabojung; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/suwon-gabojung-galbi-naver-03.webp: Naver blog photo of Kabojung; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/incheon-sinpo-dakgangjeong-naver-01.webp: Naver blog photo of Sinpo dakgangjeong; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/incheon-sinpo-dakgangjeong-naver-03.webp: Naver blog photo of Sinpo dakgangjeong; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/jeju-ujin-haejangguk-naver-02.webp: Naver blog photo of Ujin Haejangguk; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/jeju-ujin-haejangguk-naver-01.webp: Naver blog photo of Ujin Haejangguk; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/jeonju-veteran-kalguksu-naver-01.webp: Naver blog photo of Veteran Kalguksa; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/jeonju-veteran-kalguksu-naver-02.webp: Naver blog photo of Veteran Kalguksa; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/jeonju-hangukjip-bibimbap-naver-02.webp: Naver blog photo of Hanguk-jip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/jeonju-hangukjip-bibimbap-naver-01.webp: Naver blog photo of Hanguk-jip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/jeonju-sambaekjip-kongnamul-naver-01.webp: Naver blog photo of Sambaek-jip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/jeonju-sambaekjip-kongnamul-naver-03.webp: Naver blog photo of Sambaek-jip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.

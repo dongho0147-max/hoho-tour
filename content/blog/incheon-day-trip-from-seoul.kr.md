@@ -167,6 +167,8 @@ stops:
 
 - **신포국제시장**(제물포구 우현로49번길 11-5, 032-772-5812)은 신포닭강정으로 유명해요. 가게마다 다르지만 대략 10:00~21:30에 열어요(인천시 관광 안내). 특정 가게나 가격은 확인하지 못했으니 몇 곳을 비교해 보세요.
 
+{{< collage "images/photos/incheon-sinpo-dakgangjeong-naver-01.webp|신포닭강정 음식 사진 1|Photo: Naver blog" "images/photos/incheon-sinpo-dakgangjeong-naver-03.webp|신포닭강정 음식 사진 2|Photo: Naver blog" >}}
+
 ## ✅ 하루 요약
 
 아래는 제안 일정이에요.

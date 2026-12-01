@@ -164,6 +164,12 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 - **Hanguk-jip** (since 1952), 119 Ejin-gil, in a hanok courtyard near Gyeonggijeon, for bibimbap. Open 09:50 to 20:50, last order 20:10 (Visit Korea). I could not confirm a menu price, so check it at the door.
 - **Sambaek-jip, main branch**, 22 Jeonju Gaeksa 2-gil, for kongnamul gukbap (bean sprout rice soup). Open 06:00 to 22:00 all year (Jeonbuk food site), about {{< pr "9,000 KRW" >}} (secondary listings).
 
+{{< collage "images/photos/jeonju-veteran-kalguksu-naver-01.webp|Veteran Kalguksa, dish 1|Photo: Naver blog" "images/photos/jeonju-veteran-kalguksu-naver-02.webp|Veteran Kalguksa, dish 2|Photo: Naver blog" >}}
+
+{{< collage "images/photos/jeonju-hangukjip-bibimbap-naver-02.webp|Hanguk-jip, dish 1|Photo: Naver blog" "images/photos/jeonju-hangukjip-bibimbap-naver-01.webp|Hanguk-jip, dish 2|Photo: Naver blog" >}}
+
+{{< collage "images/photos/jeonju-sambaekjip-kongnamul-naver-01.webp|Sambaek-jip, dish 1|Photo: Naver blog" "images/photos/jeonju-sambaekjip-kongnamul-naver-03.webp|Sambaek-jip, dish 2|Photo: Naver blog" >}}
+
 ## 🗺️ Your one-day route, hour by hour
 
 | When | Where | What to do |

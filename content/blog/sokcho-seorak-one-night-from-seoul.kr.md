@@ -148,6 +148,10 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-blog-dakgangjeong-01.webp" alt="깨를 뿌린 속초 닭강정" caption="깨를 뿌린 속초 닭강정. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 
+{{< collage "images/photos/sokcho-bongpo-meoguri-jip-naver-01.webp|봉포머구리집 음식 사진 1|Photo: Naver blog" "images/photos/sokcho-bongpo-meoguri-jip-naver-02.webp|봉포머구리집 음식 사진 2|Photo: Naver blog" >}}
+
+{{< collage "images/photos/sokcho-cheongcho-sumulhoe-naver-03.webp|청초수물회 음식 사진 1|Photo: Naver blog" "images/photos/sokcho-cheongcho-sumulhoe-naver-02.webp|청초수물회 음식 사진 2|Photo: Naver blog" >}}
+
 ## 🏖️ 아바이마을과 해변은 언제 가면 좋을까?
 
 **둘째 날 아침은 바닷가에 쓰세요.** 속초해수욕장은 사람이 몰리기 전 이른 아침이 좋아요.
