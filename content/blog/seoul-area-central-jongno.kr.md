@@ -121,6 +121,8 @@ stops:
 
 {{< figure src="images/photos/seoul-jongno-gyerim-01.webp" alt="놋냄비에 담긴 다진 마늘을 올린 닭도리탕, 주변에 대파와 감자 등 재료가 놓여 있어요" caption="마늘을 듬뿍 올린 닭도리탕이에요. 사진: 종로계림닭도리탕원조 본점 (네이버 업체 제공)" >}}
 
+{{< collage "images/photos/seoul-jongno-gyerim-02.webp|마늘을 듬뿍 올린 계림 닭도리탕|사진: 네이버 블로그" "images/photos/seoul-jongno-gyerim-03.webp|테이블 위 계림 닭도리탕 냄비|사진: 네이버 블로그" "images/photos/seoul-jongno-gyerim-04.webp|종로 골목의 계림 가게 외관|사진: 네이버 블로그" >}}
+
 {{< sticker kind="photo-spot" >}}
 
 ## 🛏️ 숙소(2·3박)

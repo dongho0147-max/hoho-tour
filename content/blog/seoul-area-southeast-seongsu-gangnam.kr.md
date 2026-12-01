@@ -92,6 +92,8 @@ faq:
 
 {{< sticker kind="happy" >}}
 
+{{< collage "images/photos/seoul-bongpiyang-bangi-01.webp|봉피양 평양냉면|사진: 네이버 블로그" "images/photos/seoul-bongpiyang-bangi-02.webp|봉피양 숯불 돼지갈비|사진: 네이버 블로그" "images/photos/seoul-bongpiyang-bangi-03.webp|봉피양 물냉면|사진: 네이버 블로그" "images/photos/seoul-bongpiyang-bangi-04.webp|봉피양 냉면과 수육|사진: 네이버 블로그" >}}
+
 ## 🧭 가기 전에 알아두면 좋은 점
 
 **성수 연무장길.** 연무장길(성동구 연무장길 1)은 옛 제화 공장 거리가 카페, 갤러리, 편집숍, 브랜드 팝업스토어로 바뀐 골목이에요. 붉은 벽돌 창고를 개조한 대림창고가 중심 문화공간이고, 2호선 성수역 3번 출구에서 533m 거리예요. 영업시간은 매장마다 다르고 팝업이 자주 바뀌어서 Visit Seoul은 방문 전에 팝업 일정을 확인하라고 안내해요. 출처: Visit Seoul.

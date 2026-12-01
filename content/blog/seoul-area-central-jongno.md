@@ -121,6 +121,8 @@ stops:
 
 {{< figure src="images/photos/seoul-jongno-gyerim-01.webp" alt="A brass pot of spicy braised chicken with a mound of minced garlic, rice cakes and scallions, with raw ingredients around it" caption="Dakdoritang, spicy braised chicken with garlic, at Gyerim. Photo: 종로계림닭도리탕원조 본점 (네이버 업체 제공)" >}}
 
+{{< collage "images/photos/seoul-jongno-gyerim-02.webp|Dakdoritang topped with a mound of minced garlic at Gyerim|Photo: Naver blog" "images/photos/seoul-jongno-gyerim-03.webp|A pot of dakdoritang on the table at Gyerim|Photo: Naver blog" "images/photos/seoul-jongno-gyerim-04.webp|The Gyerim restaurant storefront on a Jongno side street|Photo: Naver blog" >}}
+
 {{< sticker kind="photo-spot" >}}
 
 ## 🛏️ Where to sleep (nights 2 and 3)

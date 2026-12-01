@@ -58,6 +58,8 @@ faq:
 
 {{< sticker kind="yum" >}}
 
+{{< collage "images/photos/seoul-eulmildae-naengmyeon-01.webp|Pyongyang naengmyeon with beef and egg at Eulmildae|Photo: Naver blog" "images/photos/seoul-eulmildae-naengmyeon-04.webp|A bowl of naengmyeon from above at Eulmildae|Photo: Naver blog" "images/photos/seoul-eulmildae-naengmyeon-03.webp|A close-up of naengmyeon noodles topped with beef at Eulmildae|Photo: Naver blog" "images/photos/seoul-eulmildae-naengmyeon-05.webp|The modest storefront of Eulmildae|Photo: Naver blog" >}}
+
 ## 🧭 Good to know before you go
 
 **From Incheon Airport.** The AREX all-stop train runs straight to Hongik University Station in about 1 hour, from 4,750 KRW, with no traffic delays. Airport limousine bus 6002 also stops at Hongik University Station. It takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW, which can work for 3 or 4 people with luggage. Source: Visit Seoul, Airport to City (figures as of June 2026, T1).

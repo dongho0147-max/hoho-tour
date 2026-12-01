@@ -92,6 +92,8 @@ faq:
 
 {{< sticker kind="happy" >}}
 
+{{< collage "images/photos/seoul-bongpiyang-bangi-01.webp|Pyongyang naengmyeon in a brass bowl at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-02.webp|Pork galbi grilling over charcoal at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-03.webp|Naengmyeon in cold broth at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-04.webp|Naengmyeon with sliced pork at Bongpiyang|Photo: Naver blog" >}}
+
 ## 🧭 Good to know before you go
 
 **Seongsu Yeonmujang-gil.** The street (1 Yeonmujang-gil, Seongdong-gu) is a row of former shoe factories turned into cafes, galleries, boutiques and brand pop-up stores. The Daelim Warehouse, a red brick warehouse, is the cultural complex at its center, 533 m from Seongsu Station (Line 2, Exit 3). Opening hours vary by store, and Visit Seoul asks visitors to check the current pop-up schedule first, because pop-ups change often. Source: Visit Seoul.

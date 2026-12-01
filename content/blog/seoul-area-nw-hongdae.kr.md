@@ -58,6 +58,8 @@ faq:
 
 {{< sticker kind="yum" >}}
 
+{{< collage "images/photos/seoul-eulmildae-naengmyeon-01.webp|을밀대 평양냉면|사진: 네이버 블로그" "images/photos/seoul-eulmildae-naengmyeon-04.webp|위에서 본 을밀대 냉면|사진: 네이버 블로그" "images/photos/seoul-eulmildae-naengmyeon-03.webp|을밀대 냉면 클로즈업|사진: 네이버 블로그" "images/photos/seoul-eulmildae-naengmyeon-05.webp|을밀대 가게 외관|사진: 네이버 블로그" >}}
+
 ## 🧭 가기 전에 알아두면 좋은 점
 
 **인천공항에서 오는 법.** 공항철도(AREX) 일반열차를 타면 환승 없이 홍대입구역까지 약 1시간, 요금은 4,750원부터이고 교통 체증이 없어요. 공항리무진 6002번도 홍대입구역에 서요. 약 1시간 10분, 16,000~18,000원이고 짐이 많은 3~4명이라면 괜찮은 선택이에요. 출처: Visit Seoul 공항에서 시내로(2026년 6월 기준, 1터미널).

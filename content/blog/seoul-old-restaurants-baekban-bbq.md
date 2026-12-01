@@ -54,6 +54,8 @@ It opens at 08:00. Monday to Saturday it runs to 21:00, Sunday to 20:00, with a 
 
 > **🔥 Local tip:** The room turns over fast, so most visits report no wait, but the weekday lunch peak around 11:30 to 13:30 can draw a short line. Arrive before 11:30 or after 13:30 to walk straight in. And if you came for the mana, remember it is only served from 10:30 onward, so an 08:00 breakfast will not include it.
 
+{{< collage "images/photos/seoul-imun-seolnongtang-01.webp|A bowl of seolleongtang with kimchi at Imun Seolnongtang|Photo: Naver blog" "images/photos/seoul-imun-seolnongtang-03.webp|Seolleongtang in a black pot at Imun Seolnongtang|Photo: Naver blog" "images/photos/seoul-imun-seolnongtang-02.webp|The storefront of Imun Seolnongtang with its red signboard|Photo: Naver blog" >}}
+
 ## 🥣 What makes Hadongkwan different? One soup, three sizes, gone by afternoon
 
 Hadongkwan has served gomtang since 1939, and it has served almost nothing else since. Gomtang is the clearer cousin of seolleongtang, made from brisket and tripe rather than bones, with the rice already in the bowl. You pay at the counter as you come in. The menu is one soup in three sizes, plus a plate of sliced boiled beef if you want it.
@@ -74,6 +76,8 @@ If you want a guided first run through the old food streets instead of going alo
 
 {{< figure src="images/photos/seoul-37.webp" alt="Samgyetang, ginseng chicken soup in a stone pot, whole chicken in bubbling broth" caption="Samgyetang, ginseng chicken soup in a stone pot, whole chicken in bubbling broth. Photo: karendotcom127, CC BY 2.0" >}}
 
+{{< collage "images/photos/seoul-hadongkwan-gomtang-01.webp|A brass bowl of gomtang with kkakdugi at Hadongkwan|Photo: Naver blog" "images/photos/seoul-hadongkwan-gomtang-02.webp|Gomtang with sliced beef on a spoon at Hadongkwan|Photo: Naver blog" "images/photos/seoul-hadongkwan-gomtang-03.webp|Hadongkwan gomtang topped with chopped scallions|Photo: Naver blog" "images/photos/seoul-hadongkwan-gomtang-04.webp|A close-up of Hadongkwan’s clear beef soup|Photo: Naver blog" >}}
+
 ## 🐔 Where is the palace chicken soup? Tosokchon Samgyetang
 
 Tosokchon sits in a cluster of hanok buildings in Seochon, a few minutes from **Gyeongbokgung Station**, **Exit 2**. It has been serving samgyetang, ginseng chicken soup, since 1983. The building does half the work before the food arrives: low tile roofs, dark wood, paper screen doors, a courtyard in the middle. You walk in from a palace visit and the whole day slows down.
@@ -85,6 +89,8 @@ The wait is the catch. At weekends the line runs 20 to 30 minutes, and on bok-na
 > **🔥 Local tip:** The shortest waits are right after the 10:00 opening or in the mid-afternoon between lunch and dinner. The line is long but moves fast because the room is big and the soup comes out quickly. Tosokchon takes no reservations for regular samgyetang, but it runs a remote waitlist on the CatchTable app, so register first and walk around the palace until you are called.
 
 {{< sticker kind="yum" >}}
+
+{{< collage "images/photos/seoul-tosokchon-samgyetang-01.webp|A bowl of samgyetang, ginseng chicken soup, at Tosokchon|Photo: Naver blog" "images/photos/seoul-tosokchon-samgyetang-02.webp|Samgyetang with kimchi side dishes on a wooden table at Tosokchon|Photo: Naver blog" "images/photos/seoul-tosokchon-samgyetang-03.webp|The hanok exterior of Tosokchon with its signboard|Photo: Naver blog" "images/photos/seoul-tosokchon-samgyetang-04.webp|Tosokchon’s lit hanok facade at night|Photo: Naver blog" >}}
 
 ## 🍱 What is a baekban tray? Siu Sikdang in Seochon
 
@@ -109,6 +115,8 @@ If you want the palace and the food in one guided morning, a half-day tour pairs
 {{< aff href="https://www.klook.com/en-US/activity/95245-gyeongbokgung-tour/?aid=145455" text="Browse the Gyeongbokgung palace and food half-day tour on Klook" >}}
 
 {{< figure src="images/photos/seoul-34.webp" alt="Samgyeopsal, grilled pork belly slices and kimchi on a grill" caption="Samgyeopsal, grilled pork belly slices and kimchi on a grill. Photo: moso, CC BY 2.0" >}}
+
+{{< collage "images/photos/seoul-wangbijip-bbq-01.webp|Yukhoe bibimbap with side dishes at Wangbijib|Photo: Naver blog" "images/photos/seoul-wangbijip-bbq-02.webp|A full tray of bibimbap and side dishes at Wangbijib|Photo: Naver blog" "images/photos/seoul-wangbijip-bbq-03.webp|Marinated galbi on a plate at Wangbijib|Photo: Naver blog" "images/photos/seoul-wangbijip-bbq-04.webp|The Wangbijib storefront in Myeongdong|Photo: Naver blog" >}}
 
 ## 🗺️ Your two days at a glance
 

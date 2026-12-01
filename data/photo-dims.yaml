@@ -1625,3 +1625,82 @@ incheon-songdo-towers-01:
 seoul-jongno-gyerim-01:
   width: 1400
   height: 1050
+
+seoul-tosokchon-samgyetang-01:
+  width: 1050
+  height: 1400
+seoul-tosokchon-samgyetang-02:
+  width: 1050
+  height: 1400
+seoul-tosokchon-samgyetang-03:
+  width: 1050
+  height: 1400
+seoul-tosokchon-samgyetang-04:
+  width: 900
+  height: 1200
+seoul-hadongkwan-gomtang-01:
+  width: 1400
+  height: 933
+seoul-hadongkwan-gomtang-02:
+  width: 1400
+  height: 933
+seoul-hadongkwan-gomtang-03:
+  width: 1400
+  height: 1050
+seoul-hadongkwan-gomtang-04:
+  width: 1400
+  height: 1050
+seoul-imun-seolnongtang-01:
+  width: 1400
+  height: 1050
+seoul-imun-seolnongtang-02:
+  width: 1400
+  height: 1400
+seoul-imun-seolnongtang-03:
+  width: 1200
+  height: 840
+seoul-wangbijip-bbq-01:
+  width: 1400
+  height: 1050
+seoul-wangbijip-bbq-02:
+  width: 1400
+  height: 933
+seoul-wangbijip-bbq-03:
+  width: 1050
+  height: 1400
+seoul-wangbijip-bbq-04:
+  width: 1400
+  height: 1050
+seoul-eulmildae-naengmyeon-01:
+  width: 1400
+  height: 647
+seoul-eulmildae-naengmyeon-03:
+  width: 1400
+  height: 1232
+seoul-eulmildae-naengmyeon-04:
+  width: 1050
+  height: 1400
+seoul-eulmildae-naengmyeon-05:
+  width: 1050
+  height: 1400
+seoul-bongpiyang-bangi-01:
+  width: 1400
+  height: 1050
+seoul-bongpiyang-bangi-02:
+  width: 1400
+  height: 1050
+seoul-bongpiyang-bangi-03:
+  width: 1400
+  height: 1050
+seoul-bongpiyang-bangi-04:
+  width: 1400
+  height: 1050
+seoul-jongno-gyerim-02:
+  width: 1400
+  height: 1050
+seoul-jongno-gyerim-03:
+  width: 1400
+  height: 1050
+seoul-jongno-gyerim-04:
+  width: 900
+  height: 1200

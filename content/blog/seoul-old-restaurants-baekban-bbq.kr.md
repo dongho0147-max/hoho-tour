@@ -63,6 +63,8 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 
 > **🔥 현지 팁:** 평일 점심 피크인 **11:30~13:30**에는 줄이 생길 수 있어요. 그 시간을 피하면 편하게 들어가요. 영업시간은 가는 날 지도 앱으로 한 번 더 확인하세요.
 
+{{< collage "images/photos/seoul-imun-seolnongtang-01.webp|이문설농탕의 설렁탕과 김치|사진: 네이버 블로그" "images/photos/seoul-imun-seolnongtang-03.webp|이문설농탕 뚝배기 설렁탕|사진: 네이버 블로그" "images/photos/seoul-imun-seolnongtang-02.webp|이문설농탕 가게 외관|사진: 네이버 블로그" >}}
+
 ## 🥣 하동관은 뭐가 다를까요? 국물 하나, 오후면 끝
 
 **하동관은 1939년부터 곰탕을 내 왔어요.** 서울 공식 관광정보로 곰탕과 수육, 단 두 가지 메뉴만 고집하고 전통 놋그릇에 담아내요. 곰탕은 설렁탕과 가까운 사촌이지만 뼈가 아니라 양지나 사태 같은 살코기로 맛을 내요(미쉐린 가이드). 하동관은 소고기를 여러 부위 넣은 곰탕으로 알려져 있어요.
@@ -76,6 +78,8 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 {{< sticker kind="curious" >}}
 
 {{< figure src="images/photos/seoul-37.webp" alt="뚝배기에 담긴 인삼 닭 수프 삼계탕, 끓는 국물 속 통닭" caption="뚝배기에 담긴 인삼 닭 수프 삼계탕, 끓는 국물 속 통닭이에요. 사진: karendotcom127, CC BY 2.0" >}}
+
+{{< collage "images/photos/seoul-hadongkwan-gomtang-01.webp|하동관 곰탕 놋그릇과 깍두기|사진: 네이버 블로그" "images/photos/seoul-hadongkwan-gomtang-02.webp|하동관 곰탕 수육을 든 숟가락|사진: 네이버 블로그" "images/photos/seoul-hadongkwan-gomtang-03.webp|파를 올린 하동관 곰탕|사진: 네이버 블로그" "images/photos/seoul-hadongkwan-gomtang-04.webp|하동관 맑은 곰탕 국물 클로즈업|사진: 네이버 블로그" >}}
 
 ## 🐔 궁궐 옆 삼계탕집은 어디일까요? 토속촌 삼계탕
 
@@ -93,6 +97,8 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 
 {{< sticker kind="yum" >}}
 
+{{< collage "images/photos/seoul-tosokchon-samgyetang-01.webp|토속촌 삼계탕 한 그릇|사진: 네이버 블로그" "images/photos/seoul-tosokchon-samgyetang-02.webp|토속촌 삼계탕과 김치 반찬 상차림|사진: 네이버 블로그" "images/photos/seoul-tosokchon-samgyetang-03.webp|한옥 외관의 토속촌|사진: 네이버 블로그" "images/photos/seoul-tosokchon-samgyetang-04.webp|밤에 불 켜진 토속촌 한옥 외관|사진: 네이버 블로그" >}}
+
 ## 🔥 처음이라면 바비큐는 어떻게 할까요? 명동 왕비집
 
 **왕비집은 모든 고기를 직원이 구워 주는 곳이에요(한국관광공사). 한우 갈빗살과 양념 갈비 같은 고기에 집중하고, 점심에는 갈비 정식을 먹을 수 있어요.** 본점은 명동에 있고, 직원이 테이블에서 고기를 구워 가위로 잘라 주기 때문에 집게를 잡아 본 적이 없어도 첫 바비큐로 쉬워요.
@@ -106,6 +112,8 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 마무리로 된장찌개를 더하고, 굽는 건 직원에게 맡기세요. 그게 요령의 전부예요.
 
 {{< figure src="images/photos/seoul-34.webp" alt="불판 위 삼겹살 구이 조각과 김치" caption="불판 위 삼겹살 구이 조각과 김치예요. 사진: moso, CC BY 2.0" >}}
+
+{{< collage "images/photos/seoul-wangbijip-bbq-01.webp|왕비집 육회비빔밥 상차림|사진: 네이버 블로그" "images/photos/seoul-wangbijip-bbq-02.webp|왕비집 비빔밥과 반찬 한상|사진: 네이버 블로그" "images/photos/seoul-wangbijip-bbq-03.webp|왕비집 양념갈비|사진: 네이버 블로그" "images/photos/seoul-wangbijip-bbq-04.webp|명동 왕비집 외관|사진: 네이버 블로그" >}}
 
 ## 🗺️ 이틀 일정 한눈에
 
