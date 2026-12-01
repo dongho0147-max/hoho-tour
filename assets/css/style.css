@@ -1129,3 +1129,13 @@ html:lang(en) .card .meta,html:lang(en) .post-head .meta{font-size:13.5px}
   html:lang(en) header.site .site-nav a{min-height:36px;padding:0 11px;font-size:14px}
   html:lang(en) header.site .site-nav a[aria-current="page"]::after{bottom:4px}
 }
+
+/* Selected / hovered region label: bigger font with a pop-up bounce (desktop and mobile).
+   Font size grows from the pin outward (text-anchor stays), the label lifts a little. */
+.home-map--first .map-pin text{transition:font-size .32s cubic-bezier(.3,1.5,.5,1),transform .32s cubic-bezier(.3,1.5,.5,1),fill .15s}
+.home-map--first .map-pin[data-href]:hover text,.home-map--first .map-pin[data-href].is-hot text{font-size:1.22em;transform:translateY(-3px)}
+.home-map--first .map-pin.is-selected text{font-size:1.55em;font-weight:800;fill:var(--coral-ink);transform:translateY(-7px);stroke-width:6px}
+@media(max-width:700px){
+  .home-map--first .map-pin.is-selected text{font-size:1.5em;transform:translateY(-6px);stroke-width:5px}
+}
+@media(prefers-reduced-motion:reduce){.home-map--first .map-pin text{transition:none}.home-map--first .map-pin.is-selected text{transform:none}}

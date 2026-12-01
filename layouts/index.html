@@ -100,6 +100,7 @@ function render(){
 function sync(slug){
   shapes.forEach(function(s){s.classList.remove("is-hot");s.classList.toggle("is-selected",s.getAttribute("data-region")===slug);}); // exactly one active region
   root.setAttribute("data-active",slug);
+  shapes.forEach(function(s){if(s.tagName==="g"&&s.classList.contains("is-selected")&&s.parentNode)s.parentNode.appendChild(s);}); // popped label draws above its neighbours
   [].slice.call(root.querySelectorAll(".sdetail")).forEach(function(d){d.hidden=d.getAttribute("data-for")!==slug;});
 }
 function loop(){

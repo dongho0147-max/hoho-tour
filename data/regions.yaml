@@ -225,6 +225,7 @@ regions:
     country_name_ko: 일본
     status: active
     center: { lat: 35.6762, lng: 139.6503 }
+    map_inset: { px: 372, py: 462 }
     cities: [Tokyo]
     cities_ko: [도쿄]
     subthemes: [itineraries, transit-tips]
