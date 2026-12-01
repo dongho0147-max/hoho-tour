@@ -119,8 +119,6 @@ The floors are the secret weapon. Korean homes, hotels, and many restaurants are
 
 If you are still choosing where to stay, this is the season when location matters most. A hotel or guesthouse within a few minutes of a subway station is worth more in December than in any other month, because every minute of cold walking is a minute you feel. Staying central, near Euljiro or Myeongdong, keeps every trip short. One well-placed option is Lotte Hotel Seoul, right by **Euljiro Station** in the middle of downtown.
 
-{{< aff href="https://www.agoda.com/en-us/lotte-hotel-seoul/hotel/seoul-kr.html" text="Check Lotte Hotel Seoul on Agoda" >}}
-
 And when you are moving around the city, the subway is your heated corridor between neighborhoods, so it is worth knowing how it works before the cold hits. The guide to [the subway, the T-money card, and taxis](/blog/seoul-subway-tmoney-taxi/) covers the card, the transfers, and the last train, which matters more in winter, when a missed last train means a cold taxi ride instead of a warm walk home.
 
 > **🔥 Local tip:** The four palaces and Jongmyo are free to enter on Wednesdays in December: Changdeokgung, Changgyeonggung, Deoksugung, and Jongmyo. Plan your palace morning for a Wednesday and the ticket is the price of a coffee you do not have to buy.

@@ -125,8 +125,6 @@ The valley trails near the entrance are the opposite: flat, shaded, and easy for
 
 Sleep in Sokcho town, near the beach or the port, not up by the park entrance. The town is small, the bus connections are simple, and everything you want in the evening is within a short taxi ride. Guesthouses and small hotels cluster near **Sokcho Beach**, and larger hotels sit along the seafront. If you are staying overnight, it is worth comparing stays before you go, since weekend rooms near the beach sell out first.
 
-{{< aff href="https://www.agoda.com/region/gangwon-province-kr.html" text="Compare stays in Gangwon, including Sokcho, on Agoda" >}}
-
 Dinner belongs to Daepohang Port. The port is a working harbor with a long row of sashimi restaurants and dried-fish stalls, and it stays lively into the evening. Order a sashimi set if you eat raw fish, or go for grilled fish and a hot soup if you do not. If raw fish is not your thing, Sokcho has two local dishes worth trying instead: dakgangjeong, the sweet and crispy fried chicken sold by weight in the market, and squid sundae, a Sokcho specialty stuffed with squid and vegetables.
 
 {{< figure src="images/photos/sokcho-07.webp" alt="A platter of sliced raw fish hoe with banchan on a restaurant table" caption="A platter of sliced raw fish hoe with banchan on a restaurant table. Photo: littlepepper, CC0" >}}

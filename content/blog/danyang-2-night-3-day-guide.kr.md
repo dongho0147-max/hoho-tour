@@ -118,8 +118,6 @@ faq:
 
 시장과 강변 산책로를 걸어서 다니고 싶다면 단양읍 시내의 **단양관광호텔 에델바이스**도 후보예요. 80실 전 객실이 강 전망이에요(호텔 공식 소개).
 
-{{< aff href="https://www.agoda.com/ko-kr/daemyung-resort-danyang/hotel/danyang-gun-kr.html" text="아고다에서 소노벨 단양 확인하기" rel="sponsored noopener" >}}
-
 {{< aff href="https://www.klook.com/ko/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="클룩에서 소노벨 단양 요금 보기" rel="sponsored noopener" >}}
 
 {{< aff href="https://www.klook.com/ko/hotels/detail/278013-danyang-tourist-hotel-edelweiss/?aid=145455" text="클룩에서 단양관광호텔 에델바이스 요금 보기" rel="sponsored noopener" >}}
@@ -147,7 +145,6 @@ faq:
 {{< figure src="images/photos/danyang-blog-seokmun-01.webp" alt="푸른 강 계곡을 담은 석문 바위 아치" caption="푸른 강 계곡을 담은 석문 바위 아치. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 
 {{< collage "images/photos/danyang-dodam-06.jpg|황금빛 햇살을 받은 도담삼봉과 물그림자|사진: 한국관광공사" "images/photos/danyang-seokmun-04.jpg|강과 나무 전망대를 감싼 석문 바위 아치|사진: 한국관광공사" >}}
-
 
 ### 🧄 구경시장, 마늘 시장 {.stop data-n="2" .stop-market}
 

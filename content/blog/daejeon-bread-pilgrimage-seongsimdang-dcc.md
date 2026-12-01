@@ -95,7 +95,6 @@ Now the queue game. Arrive at 07:40 to 08:10, right at opening, and you walk in 
 
 {{< sticker kind="must-visit" >}}
 
-
 ## 🛒 What to order, and what it costs
 
 Start with the classics. Buchu-ppang runs about {{< pr "2,000 KRW" >}}. The chocolate fried soboro is around {{< pr "2,000 KRW" >}}, and the matcha version is about {{< pr "3,000 KRW" >}}. Prices move with ingredient costs, so treat these as a rough guide.
@@ -164,8 +163,6 @@ Skip the main store queue at noon on a weekend if you only want the famous bread
 {{< aff href="https://www.klook.com/activity/105340-daejeon-o-world-cherry-blossom-tulip-jangtaesan-recreational-forest/?aid=145455" text="See the Daejeon Jangtaesan Forest and Jungang Market full-day tour on Klook" >}}
 
 If you stay the night, stay near Daejeon Station or in Dunsan. The station side keeps your morning short, and Dunsan puts you near the arboretum and DCC.
-
-{{< aff href="https://www.agoda.com/city/daejeon-kr.html" text="See Daejeon hotels on Agoda" >}}
 
 One last thing: eat the soboro on the day you buy it. It is fried, it is best warm, and tomorrow it is just a bun. The train home is the right place for the last one.
 

@@ -144,8 +144,6 @@ map_note: "Yongsan Station is the Seoul departure point and stays off the map. H
 
 여수엑스포역 근처에 묵으면 케이블카, 오동도, 역이 가까워요. 포차 거리는 택시로 몇 분 거리예요. 신라스테이 여수 엑스포역은 성인 2명 기준 1박 약 121,000원이에요(약 71,000~190,000원, 아고다 요금을 모은 Roomrate 기준, 2026년 11월 말). 날짜를 넣고 아고다에서 비교해 보세요.
 
-{{< aff href="https://www.agoda.com/city/yeosu-si-kr.html" text="아고다에서 여수 호텔 찾기" >}}
-
 남서쪽 여행이 더 궁금하다면 [광주 당일치기 가이드](/kr/blog/gwangju-one-day-ktx-songjeong-yangnim-mudeungsan/)가 호남선을 따라 올라가는 다음 코스예요. KTX를 여러 번 탈 계획이면 코레일 패스도 알아보세요.
 
 {{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="KTX 당일치기용 코리아 레일 패스 보기" >}}

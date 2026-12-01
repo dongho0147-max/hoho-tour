@@ -99,8 +99,6 @@ Cafe hours vary by shop, so check the hours on a map app before you plan a late 
 
 If you are staying overnight, a hanok guesthouse in the village is the move. Book ahead on weekends, because the good ones fill up first.
 
-{{< aff href="https://www.agoda.com/city/jeonju-si-kr.html" text="Compare hanok stays and hotels in Jeonju on Agoda" >}}
-
 ## 🚫 Skip this if...
 
 Skip the night market if you are in Jeonju on a weekday, because the big night market is a Friday and Saturday thing, and a Tuesday evening in the village is quiet. That is not a bad thing, but it is a different evening: cafes, a walk, and an early night. Skip the makgeolli crawl if you have an early KTX the next morning, because Jeonju makgeolli is stronger than it tastes and the side dishes keep you eating longer than you planned. And skip the late-night bar round if you want the morning light in the village, because you cannot have both.

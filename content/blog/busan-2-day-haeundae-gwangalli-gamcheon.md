@@ -153,8 +153,6 @@ Finish at BIFF Square, the street-food square a short walk from Jagalchi. It is 
 
 Haeundae is the best base for this route. The beach, the Blueline Park, and the subway are all in one place, and the cafes stay open late. Budget rooms near **Haeundae Station** run about 50,000 to {{< pr "80,000 KRW" >}}. Shilla Stay Haeundae, the hotel linked below, is about 100,000 to 210,000 won a night depending on the date (Korean booking blogs, November 2026), with the low end on quiet weekdays.
 
-{{< aff href="https://www.agoda.com/shilla-stay-haeundae/hotel/busan-kr.html" text="Check Shilla Stay Haeundae on Agoda" >}}
-
 If you want the temple and the coast covered without planning the buses, the full-day guided tour with **Haedong Yonggungsa Temple** is the other booking worth making. It runs the eastern coast, the temple, and Gamcheon in one day.
 
 {{< aff href="https://www.klook.com/en-US/activity/13011-skywalk-haedong-yonggungsa-temple-tour-busan/?aid=145455" text="Book the Busan full-day tour with Haedong Yonggungsa Temple on Klook" >}}

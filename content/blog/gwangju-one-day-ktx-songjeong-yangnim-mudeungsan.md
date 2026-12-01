@@ -201,8 +201,6 @@ Spring is azalea season on Mudeungsan: the royal azaleas bloom in early May and 
 
 One day covers the route above, but two things sit outside a day trip. The National May 18 Cemetery in Buk-gu, where the uprising's dead rest, is open 09:00 to 18:00 with last entry at 17:00 and free parking; it is a separate trip from downtown and the public transport route is unconfirmed, so plan it as its own half day. The **National Gwangju Museum** is free and open 10:00 to 18:00 if you have a spare hour. Staying over also lets you start Mudeungsan at dawn, which is the only sane way to fit Seoseokdae and the city into one trip. If you do stay, the practical bases are downtown around Chungjang-ro and the ACC for restaurants and nightlife, or out by Gwangju-Songjeong Station for an early KTX.
 
-{{< aff href="https://www.agoda.com/city/gwangju-si-kr.html" text="Find Gwangju hotels on Agoda" >}}
-
 And if the southwest has you hooked, Jeonju and its hanok village make the natural next stop: the [Jeonju one-day guide](/blog/jeonju-one-day-hanok-bibimbap-gaekridan/) picks up right where this one ends.
 
 {{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="Get a Korea Rail Pass for KTX day trips" >}}

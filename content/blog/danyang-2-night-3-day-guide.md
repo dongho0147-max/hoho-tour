@@ -118,8 +118,6 @@ The market and the river walk are on foot from the town center. For the rest, pl
 
 If you want the market and river walk on foot, **Danyang Tourist Hotel Edelweiss** in town is another option. All 80 rooms face the river (per the hotel's official page).
 
-{{< aff href="https://www.agoda.com/ko-kr/daemyung-resort-danyang/hotel/danyang-gun-kr.html" text="Check Sono Belle Danyang on Agoda" rel="sponsored noopener" >}}
-
 {{< aff href="https://www.klook.com/en-US/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="See Sono Belle Danyang rates on Klook" rel="sponsored noopener" >}}
 
 {{< aff href="https://www.klook.com/ko/hotels/detail/278013-danyang-tourist-hotel-edelweiss/?aid=145455" text="See Danyang Tourist Hotel Edelweiss rates on Klook (Korean page)" rel="sponsored noopener" >}}
@@ -145,7 +143,6 @@ For the water-level view, there is a Dodamsambong cruise. In November and Decemb
 {{< figure src="images/photos/danyang-blog-seokmun-01.webp" alt="The Seokmun stone arch framing a green river valley" caption="The Seokmun stone arch framing a green river valley. Photo: Naver blog image (author unconfirmed)" >}}
 
 {{< collage "images/photos/danyang-dodam-06.jpg|Dodamsambong peaks in golden light with their reflection|Korea Tourism Organization" "images/photos/danyang-seokmun-04.jpg|Seokmun rock arch framing the river and a wooden deck|Korea Tourism Organization" >}}
-
 
 ### 🧄 Gugyeong Market, the garlic market {.stop data-n="2" .stop-market}
 

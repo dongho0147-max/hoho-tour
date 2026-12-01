@@ -144,8 +144,6 @@ It is a long way south of the station, so plan a taxi or a tour. I could not con
 
 Staying near Yeosu-Expo Station keeps the cable car, Odongdo and the station within a short ride. The pocha street is a few minutes away by taxi. Shilla Stay Yeosu Expo Station is about 121,000 won a night for two adults (range about 71,000 to 190,000 won, Agoda rates via Roomrate, late November 2026). Compare your dates on Agoda.
 
-{{< aff href="https://www.agoda.com/city/yeosu-si-kr.html" text="Find Yeosu hotels on Agoda" >}}
-
 If this trip has you looking at the southwest, the [Gwangju one-day guide](/blog/gwangju-one-day-ktx-songjeong-yangnim-mudeungsan/) is the next stop up the Honam line. A Korea Rail Pass can also cover the KTX if you plan more than one trip.
 
 {{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="Get a Korea Rail Pass for KTX day trips" >}}

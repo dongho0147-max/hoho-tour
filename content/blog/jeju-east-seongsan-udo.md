@@ -118,8 +118,6 @@ If you are doing this as a day trip from Jeju City, you do not need to move hote
 
 If you want the sunrise from the peak, stay one night in Seongsan village instead. Staying over also means you catch the first ferry to Udo before the day crowds arrive. In Seongsan, Blue Mountain Hotel is about 56,000 won a night for two adults and Co-op City Hotel Seongsan about 97,000 won (Agoda rates via Roomrate, late November 2026).
 
-{{< aff href="https://www.agoda.com/seongsan-sunrise-hotel/hotel/jeju-island-kr.html" text="Check Sunrise Hotel Seongsan on Agoda" >}}
-
 ## 🚌 East Jeju: bus or tour?
 
 | Option | Cost per person | Best for |

@@ -139,11 +139,7 @@ One night is the sweet spot. Two nights is better if you want the sunrise and a 
 
 Stay near Gyeongpo Beach or Anmok Beach, not near the station. The station area is quiet at night, and the beach area has the cafes and the restaurants.
 
-{{< aff href="https://www.agoda.com/city/gangneung-si-kr.html" text="Compare Gangneung hotels on Agoda" >}}
-
 For a mid-range stay near the beach, Skybay Hotel Gyeongpo is about 224,000 won a night for two adults, within a range of about 80,000 to 258,000 won (Agoda rates via Roomrate, late November 2026). Confirm the walk to the beach on the map, not just the listing.
-
-{{< aff href="https://www.agoda.com/value-hotel-gangneung_2/hotel/gangneung-si-kr.html" text="Check SL Hotel Gangneung on Agoda" >}}
 
 ## 🗓️ Your Gangneung night at a glance
 

@@ -62,7 +62,6 @@ If a full bus day sounds like too much planning, a small-group [day tour](https:
 
 {{< aff href="https://www.klook.com/en-US/activity/237266-jeju-udo-east-jeju-full-day-tour-with-tangerine-picking/?aid=145455" text="Book the Udo and East Jeju full-day tour on Klook" >}}
 
-
 ## 🌅 Day 1: Jeju City on foot and by bus
 
 Land, drop your bags, and stay near the old downtown or the airport area. Both work, but old downtown puts you closer to the market and the evening food streets, while the airport area is quieter. Check the route and bus number on the day, because routes change.
@@ -124,8 +123,6 @@ Option B is an Olle Trail section, and it is the better pick if your legs are ti
 Stay in Jeju City for all three nights. Moving hotels eats half a day on an island where the bus is your transport, and Jeju City has the best bus connections in every direction. Pick a place within a 10-minute walk of a trunk bus stop, and check that before you book, not after.
 
 Prices move a lot with weekends and holidays, so check your dates before you book. As a guide, The Jade Hotel in Jeju City is about 77,000 won a night for two adults (range about 54,000 to 134,000 won), and the budget Daedong Hotel is about 47,000 won (Agoda rates via Roomrate, late November 2026).
-
-{{< aff href="https://www.agoda.com/en-in/city/jeju-kr.html" text="Compare Jeju City hotels on Agoda" >}}
 
 ## 💰 What does it cost?
 
