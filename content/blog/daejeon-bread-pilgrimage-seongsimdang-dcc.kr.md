@@ -169,6 +169,8 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 {{< collage "images/photos/daejeon-ohssi-kalguksu-naver-01.webp|오씨칼국수 음식 사진 1|사진: 네이버 블로그" "images/photos/daejeon-ohssi-kalguksu-naver-03.webp|오씨칼국수 음식 사진 2|사진: 네이버 블로그" >}}
 
+{{< collage "images/photos/daejeon-gwangcheon-sikdang-naver-01.webp|광천식당 음식 사진 1|사진: 네이버 블로그" "images/photos/daejeon-gwangcheon-sikdang-naver-02.webp|광천식당 음식 사진 2|사진: 네이버 블로그" >}}
+
 ## 🗺️ 하루 코스, 시간대별 정리
 
 아래는 제안 일정이에요.

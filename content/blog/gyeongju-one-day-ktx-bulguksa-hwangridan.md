@@ -123,6 +123,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 - **Gyori Gimbap, main branch**, near Oreung. Open weekdays 08:30 to 17:30 and weekends 08:30 to 18:30, closed Wednesdays (secondary listings). Plain gimbap is takeout only; to sit down you order gimbap plus noodles, and the gyori guksu is {{< pr "7,500 KRW" >}}. Check the address on Naver Map.
 
+{{< collage "images/photos/gyeongju-gyori-gimbap-bonjeom-naver-01.webp|Gyori Gimbap, dish 1|Photo: Naver blog" "images/photos/gyeongju-gyori-gimbap-bonjeom-naver-02.webp|Gyori Gimbap, dish 2|Photo: Naver blog" >}}
+
 ## ✅ Your Gyeongju day at a glance
 
 | Time | Stop | How long | How you get there |

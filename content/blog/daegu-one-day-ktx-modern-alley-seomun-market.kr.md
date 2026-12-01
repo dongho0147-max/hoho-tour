@@ -170,6 +170,8 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 
 {{< collage "images/photos/daegu-miseongdang-napjakmandu-naver-01.webp|미성당 납작만두 음식 사진 1|사진: 네이버 블로그" "images/photos/daegu-miseongdang-napjakmandu-naver-04.webp|미성당 납작만두 음식 사진 2|사진: 네이버 블로그" >}}
 
+{{< collage "images/photos/daegu-gukil-ttaro-gukbap-naver-01.webp|국일따로국밥 음식 사진 1|사진: 네이버 블로그" "images/photos/daegu-gukil-ttaro-gukbap-naver-03.webp|국일따로국밥 음식 사진 2|사진: 네이버 블로그" >}}
+
 ## 🎡 하루 더 있으면
 
 **이월드와 83타워는 두류공원에 있는 놀이공원과 전망 타워예요.** 한국관광공사 안내 기준 83타워는 평일 **11:00~21:00**, 주말 **11:00~22:00**에 열어요. 이용권 가격은 이월드 공식 사이트에서 확인하세요.

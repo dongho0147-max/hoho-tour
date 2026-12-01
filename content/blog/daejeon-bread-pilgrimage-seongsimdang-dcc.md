@@ -152,6 +152,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 {{< collage "images/photos/daejeon-ohssi-kalguksu-naver-01.webp|Oh-ssi Kalguksu, dish 1|Photo: Naver blog" "images/photos/daejeon-ohssi-kalguksu-naver-03.webp|Oh-ssi Kalguksu, dish 2|Photo: Naver blog" >}}
 
+{{< collage "images/photos/daejeon-gwangcheon-sikdang-naver-01.webp|Gwangcheon Sikdang, dish 1|Photo: Naver blog" "images/photos/daejeon-gwangcheon-sikdang-naver-02.webp|Gwangcheon Sikdang, dish 2|Photo: Naver blog" >}}
+
 ## 🗺️ Your one-day route, hour by hour
 
 | When | Where | What to do |

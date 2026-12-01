@@ -146,6 +146,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 {{< collage "images/photos/jeju-ujin-haejangguk-naver-02.webp|Ujin Haejangguk, dish 1|Photo: Naver blog" "images/photos/jeju-ujin-haejangguk-naver-01.webp|Ujin Haejangguk, dish 2|Photo: Naver blog" >}}
 
+{{< collage "images/photos/jeju-ollae-guksu-bonjeom-naver-02.webp|Ollae Guksu, dish 1|Photo: Naver blog" "images/photos/jeju-ollae-guksu-bonjeom-naver-01.webp|Ollae Guksu, dish 2|Photo: Naver blog" >}}
+
 ## 🗓️ Your 3 days at a glance
 
 | Day | Morning | Afternoon | Evening | Last bus check |

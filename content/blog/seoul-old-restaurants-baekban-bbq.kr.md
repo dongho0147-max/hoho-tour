@@ -121,6 +121,8 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 
 - **우래옥**(중구 창경궁로 62-29)은 평양냉면집이에요. 한 그릇 {{< pr "18,000원" >}}이에요. 11:30~21:00, 마지막 주문 20:40, 월요일 휴무예요(2차 자료, 2026년 9월). 2026년 10월 후기에 일요일 대기 70분이라는 글이 있으니 평일에 가세요.
 
+{{< collage "images/photos/seoul-uraeok-pyeongyang-naengmyeon-naver-01.webp|우래옥 음식 사진 1|사진: 네이버 블로그" "images/photos/seoul-uraeok-pyeongyang-naengmyeon-naver-04.webp|우래옥 음식 사진 2|사진: 네이버 블로그" >}}
+
 ## 🗺️ 이틀 일정 한눈에
 
 | 일차 | 아침 | 점심 | 저녁 |

@@ -124,6 +124,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 - **Woo Lae Oak**, 62-29 Changgyeonggung-ro, Jung-gu, for Pyongyang naengmyeon, {{< pr "18,000 KRW" >}} a bowl. Open 11:30 to 21:00, last order 20:40, closed Mondays (secondary guides, September 2026). One October 2026 report mentions a 70-minute Sunday wait, so go on a weekday.
 
+{{< collage "images/photos/seoul-uraeok-pyeongyang-naengmyeon-naver-01.webp|Woo Lae Oak, dish 1|Photo: Naver blog" "images/photos/seoul-uraeok-pyeongyang-naengmyeon-naver-04.webp|Woo Lae Oak, dish 2|Photo: Naver blog" >}}
+
 ## 🗺️ Your two days at a glance
 
 | Day | Morning | Noon | Evening |

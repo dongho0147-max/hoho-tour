@@ -285,6 +285,8 @@ faq:
 
 - **장다리식당**은 마늘정식집이에요. 정식이 약 {{< pr "25,000원" >}}부터예요. 10:00~20:00, 15:30~17:30 브레이크타임, 월요일 휴무예요(지역 예약 정보). 주소는 확인하지 못했으니 네이버 지도로 찾으세요.
 
+{{< collage "images/photos/danyang-jangdari-sikdang-naver-02.webp|장다리식당 음식 사진 1|사진: 네이버 블로그" "images/photos/danyang-jangdari-sikdang-naver-01.webp|장다리식당 음식 사진 2|사진: 네이버 블로그" >}}
+
 ## 🗺️ 3일 한눈에 보기
 
 | 일차 | 오전 | 오후 | 저녁 |

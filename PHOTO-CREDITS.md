@@ -907,3 +907,17 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - photos/jeonju-hangukjip-bibimbap-naver-01.webp: Naver blog photo of Hanguk-jip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 - photos/jeonju-sambaekjip-kongnamul-naver-01.webp: Naver blog photo of Sambaek-jip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 - photos/jeonju-sambaekjip-kongnamul-naver-03.webp: Naver blog photo of Sambaek-jip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+
+## Restaurant photos (photo PM batch 4, 2026-12-01)
+- photos/seoul-uraeok-pyeongyang-naengmyeon-naver-01.webp: Naver blog photo of Woo Lae Oak; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/seoul-uraeok-pyeongyang-naengmyeon-naver-04.webp: Naver blog photo of Woo Lae Oak; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/daegu-gukil-ttaro-gukbap-naver-01.webp: Naver blog photo of Gukil Ttaro Gukbap; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/daegu-gukil-ttaro-gukbap-naver-03.webp: Naver blog photo of Gukil Ttaro Gukbap; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/daejeon-gwangcheon-sikdang-naver-01.webp: Naver blog photo of Gwangcheon Sikdang; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/daejeon-gwangcheon-sikdang-naver-02.webp: Naver blog photo of Gwangcheon Sikdang; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/gyeongju-gyori-gimbap-bonjeom-naver-01.webp: Naver blog photo of Gyori Gimbap; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/gyeongju-gyori-gimbap-bonjeom-naver-02.webp: Naver blog photo of Gyori Gimbap; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/jeju-ollae-guksu-bonjeom-naver-02.webp: Naver blog photo of Ollae Guksu; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/jeju-ollae-guksu-bonjeom-naver-01.webp: Naver blog photo of Ollae Guksu; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/danyang-jangdari-sikdang-naver-02.webp: Naver blog photo of Jangdari Sikdang; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/danyang-jangdari-sikdang-naver-01.webp: Naver blog photo of Jangdari Sikdang; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.

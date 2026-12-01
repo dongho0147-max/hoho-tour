@@ -160,6 +160,8 @@ faq:
 
 {{< collage "images/photos/jeju-ujin-haejangguk-naver-02.webp|우진해장국 음식 사진 1|사진: 네이버 블로그" "images/photos/jeju-ujin-haejangguk-naver-01.webp|우진해장국 음식 사진 2|사진: 네이버 블로그" >}}
 
+{{< collage "images/photos/jeju-ollae-guksu-bonjeom-naver-02.webp|올래국수 음식 사진 1|사진: 네이버 블로그" "images/photos/jeju-ollae-guksu-bonjeom-naver-01.webp|올래국수 음식 사진 2|사진: 네이버 블로그" >}}
+
 ## 🗓️ 3일을 한눈에
 
 | 일차 | 오전 | 오후 | 저녁 |

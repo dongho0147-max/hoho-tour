@@ -137,6 +137,8 @@ Approximate prices (Korean listing sites, late November 2026): Dongdongbae is ab
 
 {{< collage "images/photos/daegu-miseongdang-napjakmandu-naver-01.webp|Miseongdang napjak mandu, dish 1|Photo: Naver blog" "images/photos/daegu-miseongdang-napjakmandu-naver-04.webp|Miseongdang napjak mandu, dish 2|Photo: Naver blog" >}}
 
+{{< collage "images/photos/daegu-gukil-ttaro-gukbap-naver-01.webp|Gukil Ttaro Gukbap, dish 1|Photo: Naver blog" "images/photos/daegu-gukil-ttaro-gukbap-naver-03.webp|Gukil Ttaro Gukbap, dish 2|Photo: Naver blog" >}}
+
 ## 🎡 If you have a second day
 
 E-World and its 83 Tower, the 202 m landmark over **Duryu Park**, is the add-on for families and night views. We could not confirm any current ticket prices on the official site (unconfirmed); secondary listings put an unlimited ride pass around {{< pr "49,000 KRW" >}} and the tower observatory around 15,000 to {{< pr "18,000 KRW" >}}, so verify before you go. Suseongmot Lake is the quieter option: a 2 km loop around the water, open 24 hours and free, with a music fountain that runs April to October, so it is off in winter. In spring, the first week of April is cherry blossom season around Duryu Park, Suseongmot, and the Palgongsan ring road; the 2026 bloom opened on March 26.
