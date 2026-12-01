@@ -1,0 +1,13 @@
+{{/* tip.html: one simple local-tip callout (2026-12-01, Top 4).
+   The only tip template for now: a short, decision-useful local note
+   (transport, money, crowds, parking, photo spot), not a generic fact.
+   Do not use it for scores, ratings, or places we have not been.
+   Usage:
+     {{< tip title="Local tip" >}}Take the 9:00 train, not the 10:00 one - the platform queue doubles after 9:30.{{< /tip >}}
+   title defaults to "Local tip" / "현지 팁" by language. */}}
+{{ $isKR := eq .Page.Language.Lang "kr" }}
+{{ $title := .Get "title" | default (cond $isKR "현지 팁" "Local tip") }}
+<aside class="tip">
+<p class="tip__title">{{ $title }}</p>
+<div class="tip__body">{{ .Inner | markdownify }}</div>
+</aside>

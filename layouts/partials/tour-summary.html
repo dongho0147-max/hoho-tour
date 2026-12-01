@@ -57,6 +57,11 @@
 {{ with .Params.stops }}
 {{ $slug := $.File.BaseFileName }}
 {{ $map := printf "images/maps/%s-map.webp" $slug }}
+{{/* Static-map fallback only when the file exists (2026-12-01): 7 pages
+   have no static map (3 seoul-area guides lack EN+KR files, Tokyo lacks
+   the KR one), so their fallback/noscript figures are skipped instead of
+   rendering a broken image. The interactive Leaflet map is unaffected. */}}
+{{ $mapExists := fileExists (printf "static/%s" $map) }}
 {{ $isKr := eq site.Language.Lang "kr" }}
 {{ $stops := . }}
 {{/* KR stop-name/note overrides (data/kr-stops.yaml): the .kr.md front
@@ -94,6 +99,7 @@
 </ul>{{ end }}
 <div class="tour-map-wrap">
 <div id="{{ $mapID }}" class="tour-map" role="application" aria-label="{{ i18n "interactiveMapAria" }}"></div>
+{{ if $mapExists }}
 <figure class="map-figure tour-map__fallback" data-tour-map-fallback hidden>
 <img src="{{ $map | relURL }}" alt="{{ i18n "routeMapAlt" }}"{{ partial "photo-dims.html" $map | safeHTMLAttr }} loading="lazy">
 <figcaption>{{ i18n "staticMapCaption" }}</figcaption>
@@ -104,6 +110,7 @@
 <figcaption>{{ i18n "staticMapCaptionNoScript" }}</figcaption>
 </figure>
 </noscript>
+{{ end }}
 </div>
 <button type="button" class="tour-map__enable" data-tour-map-enable hidden>{{ i18n "tapToExplore" }}</button>
 <p class="tour-summary__caption">{{ i18n "mapCaption" }}</p>

@@ -135,7 +135,7 @@
 <div class="map-noscript">
 <p>{{ i18n "browseByRegion" }}</p>
 <ul>
-{{ range $regions }}{{ $rc := .country | default $country }}<li><a href="{{ (printf "/%s/%s/" $rc .slug) | relLangURL }}">{{ if eq site.Language.Lang "kr" }}{{ .name_ko }}{{ else }}{{ .name }}{{ end }}</a></li>{{ end }}
+{{ range $regions }}{{ $rc := .country | default $country }}{{ $n := len (index $tax .slug | default slice) }}{{ if gt $n 0 }}<li><a href="{{ (printf "/%s/%s/" $rc .slug) | relLangURL }}">{{ if eq site.Language.Lang "kr" }}{{ .name_ko }}{{ else }}{{ .name }}{{ end }}</a></li>{{ end }}{{ end }}
 </ul>
 </div>
 </noscript>

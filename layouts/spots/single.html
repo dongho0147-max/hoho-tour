@@ -85,7 +85,7 @@
 {{ range $themes }}{{ $t := index site.Data.themes .Data.Term }}<a class="chip chip--theme" href="{{ .RelPermalink }}">{{ if and $isKR $t }}{{ $t.name_ko }}{{ else }}{{ .LinkTitle }}{{ end }}</a>{{ end }}
 </p>
 {{ end }}
-<div class="disclosure">{{ i18n "affiliateDisclosure" }}</div>
+<div class="disclosure">{{ partial "aff-disclosure.html" . }}</div>
 </div>
 </article>
 {{ end }}

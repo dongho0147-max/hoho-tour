@@ -3,6 +3,13 @@ title: "HOHO Tour"
 languageCode: "en-US"
 # Dates are Korea time: posts dated today (KST) must appear in a plain build.
 timeZone: "Asia/Seoul"
+# sitemap lastmod (2026-12-01): enableGitInfo feeds .Lastmod from the git
+# author date of each page's last commit. Limitation: a commit that only
+# changes a photo (or another non-Markdown file) does NOT move the page's
+# lastmod, because the Markdown file itself is untouched. When a guide's
+# substance changes, update its front matter `lastmod:` too (see
+# docs/deployment-checklist.md). Never bulk-set lastmod to the build date.
+enableGitInfo: true
 defaultContentLanguage: "en"
 defaultContentLanguageInSubdir: false
 # Multilingual (2026-11-19, 1st min): en (default, no prefix) + kr (/kr/).
@@ -38,6 +45,24 @@ params:
   # Cloudflare Web Analytics token (from Cloudflare dashboard > Web Analytics).
   # Paste the token here to enable the beacon; leave empty to keep it off.
   cfAnalyticsToken: ""
+  # Affiliate tracking (2026-11-28). Klook aid is confirmed (145455).
+  # Agoda cid: program NOT joined yet (Travelpayouts account 804616,
+  # My programs 25 - Agoda absent; catalog lists it at 1-6%, cookie 1 day).
+  # Project re-review submitted 2026-12-01 (Hoho-tour, 599763); Agoda is
+  # pre-approval (up to 2 business days) and the "site 2+ months old"
+  # rule makes rejection likely for a mid-Nov site. Leave agodaCid empty
+  # until a real cid is issued; the shortcode attaches it automatically
+  # when set. NEVER use 599763 or 804616 as a cid (Travelpayouts markers).
+  affiliate:
+    klookAid: "145455"
+    agodaCid: ""
+  # Manual AdSense units (2026-12-01): AdSense account verified, but the
+  # site review for hoho-tour.com is still "in preparation", so NO manual
+  # <ins class="adsbygoogle"> unit is rendered while enabled is false.
+  # The loader in baseof.html (Auto ads / review) is untouched. After
+  # approval, set enabled: true and set params.adsense client/slots.
+  ads:
+    enabled: false
 
 markup:
   goldmark:

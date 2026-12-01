@@ -45,7 +45,7 @@
 <section class="spot-links"><h2>{{ if $isKR }}명소 가이드{{ else }}Spot guides{{ end }}</h2>
 <ul class="related__list">{{ range . }}{{ with site.GetPage (printf "/spots/%s" .) }}{{ partial "related-card.html" . }}{{ end }}{{ end }}</ul></section>
 {{ end }}
-<div class="disclosure">{{ i18n "affiliateDisclosure" }}</div>
+<div class="disclosure">{{ partial "aff-disclosure.html" . }}</div>
 </div>
 </article>
 {{ end }}

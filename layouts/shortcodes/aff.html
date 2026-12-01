@@ -1,1 +1,5 @@
-<div class="affiliate-cta"><p><a href="{{ .Get "href" }}" target="_blank" rel="{{ .Get "rel" | default "sponsored noopener" }}">{{ .Get "text" }}</a></p></div>
+{{ $href := .Get "href" }}
+{{ $text := .Get "text" }}
+{{ $rel := .Get "rel" | default "sponsored noopener" }}
+{{ $final := partial "aff-link.html" (dict "href" $href) }}
+<div class="affiliate-cta"><p><a href="{{ $final }}" target="_blank" rel="{{ $rel }}">{{ $text }}</a></p></div>

@@ -1,0 +1,25 @@
+{{/* aff-link.html: append affiliate tracking to one outbound URL and
+   return the final URL (2026-11-28, refactored 2026-12-01 so the aff
+   shortcode and the affiliate-card shortcode share one rule).
+   - Klook: aid=145455 (confirmed). Skipped when the URL already has aid=.
+   - Agoda: cid from params.affiliate.agodaCid, attached only when set.
+     The cid is empty until the program is joined (re-review submitted
+     2026-12-01); an empty cid means the link stays a plain Agoda URL.
+     NEVER use 599763 or 804616 here (Travelpayouts markers, not cids).
+   Usage: {{ partial "aff-link.html" (dict "href" $href) }} */}}
+{{ $href := .href }}
+{{ $final := $href }}
+{{ if strings.Contains $href "agoda.com" }}
+  {{ $cid := site.Params.affiliate.agodaCid }}
+  {{ if and $cid (not (strings.Contains $href "cid=")) }}
+    {{ $sep := cond (strings.Contains $href "?") "&" "?" }}
+    {{ $final = printf "%s%scid=%s" $href $sep $cid }}
+  {{ end }}
+{{ else if strings.Contains $href "klook.com" }}
+  {{ $aid := site.Params.affiliate.klookAid | default "145455" }}
+  {{ if and $aid (not (strings.Contains $href "aid=")) }}
+    {{ $sep := cond (strings.Contains $href "?") "&" "?" }}
+    {{ $final = printf "%s%said=%s" $href $sep $aid }}
+  {{ end }}
+{{ end }}
+{{ return $final }}

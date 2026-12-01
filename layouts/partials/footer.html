@@ -23,7 +23,7 @@
 </nav>
 </div>
 <div class="foot-bottom">
-<p class="foot-disclosure">{{ i18n "affiliateDisclosure" }}</p>
+<p class="foot-disclosure">{{ partial "aff-disclosure.html" . }}</p>
 {{/* Visitor counter: filled in after page load from /api/visit (POST counts
    one visit per visitor per day). Starts hidden; shown only when the API
    answers with numbers, so a missing KV binding or a failed fetch never

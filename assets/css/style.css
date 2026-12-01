@@ -306,6 +306,23 @@ article th,article td{border-bottom:1px solid var(--line);padding:8px 10px;text-
 .affiliate-cta p{margin:0}
 .affiliate-cta a{font-weight:600}
 .affiliate-cta h2,.affiliate-cta h3{margin-top:0}
+/* Booking card + local-tip callout (2026-12-01, Top 4). One card per guide
+   at most, next to the price / where-to-book moment; tips stay short. */
+.affiliate-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-md);
+  padding:18px 20px;margin:1.8em 0}
+.affiliate-card__partner{margin:0 0 6px;font:700 11px/1.4 var(--font-sans);letter-spacing:.18em;text-transform:uppercase;color:var(--coral-ink)}
+.affiliate-card__title{margin:0 0 6px;font-size:19px;font-weight:700;line-height:1.35}
+.affiliate-card__text{margin:0 0 12px;color:var(--ink-2);font-size:15px;line-height:1.6}
+.affiliate-card__cta{margin:0}
+.affiliate-card__cta a{font-weight:700}
+.tip{background:var(--green-soft);border:1px solid var(--line);border-left:3px solid var(--green);
+  border-radius:var(--r-sm);padding:14px 18px;margin:1.6em 0}
+.tip__title{margin:0 0 6px;font:700 12px/1.4 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+.tip__body p{margin:.3em 0}
+.tip__body p:first-child{margin-top:0}
+.tip__body p:last-child{margin-bottom:0}
+/* Disclosure placed before the first affiliate link in a guide. */
+.disclosure--top{margin:0 0 1.6em}
 .hero-figure{margin:28px auto 44px;max-width:1080px}
 .hero-figure img{width:100%;animation:hoho-settle var(--dur-slow) var(--ease) backwards}
 .hero-figure figcaption{font-size:13px;color:var(--ink-3);text-align:center;margin-top:10px}
@@ -413,6 +430,12 @@ footer.site .foot-disclosure{font-size:13px;margin:0 0 10px;max-width:80ch}
   .map-pin--soon circle{r:4.5}
   .map-pin.is-selected circle{r:8.5}
   .map-chips{flex-wrap:wrap;overflow-x:visible}
+}
+/* Mobile map labels (2026-12-01): the base 22px font made KR labels
+   ("대구 1" over the Gyeongju pin, "전주 2" nearly touching "광주 1")
+   collide at 390px. 16px matches the desktop on-screen size (~12px). */
+@media(max-width:1079px){
+  .map-pins{font-size:16px}
 }
 
 /* ---------- Region hub (partials/term-page.html) ---------- */
@@ -1088,6 +1111,16 @@ body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.
 .pw__sub{display:block;margin-top:4px;font-size:12px;line-height:1.35;color:var(--ink-2)}
 .pw__close{position:absolute;top:2px;right:4px;width:28px;height:28px;border:0;background:none;color:var(--ink-3);font-size:20px;line-height:1;cursor:pointer}
 @media(min-width:1080px){.pw{bottom:28px}.pw__tab{display:none!important}.pw[data-collapsed="true"] .pw__tab{display:block!important}}
+/* Mobile partner tab (2026-12-01): the vertical edge tab sat mid-screen
+   (bottom:84px) and covered the map card and feature photo at 390px.
+   Dock it as a small horizontal pill at the bottom-right corner instead;
+   the open card carries its own disclosure label. Desktop unchanged. */
+@media(max-width:1079px){
+  .pw{right:12px;bottom:12px}
+  .pw__tab{writing-mode:horizontal-tb;text-orientation:mixed;padding:9px 12px;border:1px solid var(--line);border-radius:8px;letter-spacing:.1em}
+  /* Specificity beats the later base .pw__tabad{display:inline} rule. */
+  .pw .pw__tabad{display:none}
+}
 @media(prefers-reduced-motion:no-preference){.pw__card{animation:pwin .25s ease-out}@keyframes pwin{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}}
 .pw__tabad{display:inline;margin:0 0 0 .6em;font-size:11px;font-weight:400;letter-spacing:0;text-transform:none;color:#666}
 @media(min-width:1080px){.pw__tabad{display:inline}}
@@ -1114,6 +1147,20 @@ h3.stop{display:flex;align-items:center;gap:.6em;margin:2.4em 0 .8em;padding-top
 h3.stop::before{content:attr(data-n);flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:1.9em;height:1.9em;border-radius:50%;background:var(--stop-blue);color:#fff;font:800 .8em/1 var(--font-sans);box-shadow:0 0 0 3px #fff,0 0 0 4px var(--stop-blue)}
 h3.stop-market{border-top:3px solid var(--stop-orange);padding-top:1.3em;margin-top:3em}
 h3.stop-market::before{background:var(--stop-orange);box-shadow:0 0 0 3px #fff,0 0 0 4px var(--stop-orange)}
+
+/* ---------- Hero band (2026-11-28, from PR #2 rebase): visible H1 + CTAs above the feature pair.
+   The H1 was sr-only so the first screen showed only photos. ---------- */
+.hero-band{padding:44px 0 8px;text-align:center}
+.hero-band .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.hero-title{font-size:clamp(30px,5.4vw,46px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+.hero-lede{color:var(--ink-2);font-size:clamp(16px,2.4vw,18px);line-height:1.6;margin:0 auto 22px;max-width:58ch}
+.cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:0 0 8px}
+.cta-row .btn{min-height:48px;display:inline-flex;align-items:center;padding:0 20px}
+/* Feature pair: shorten the photos so the first screen shows the headline
+   and the start of the guide list (mobile 16/9 instead of 4/3). */
+@media (max-width:767px){
+  .card--feature .thumb{aspect-ratio:16/9}
+}
 /* English fonts: Manrope + Inter, sentence-case nav/labels (EN only) */
 html:lang(en){--font-sans:"Inter","Pretendard Variable",system-ui,sans-serif;--font-serif:"Manrope","Pretendard Variable",system-ui,sans-serif;--font-display:var(--font-serif)}
 html:lang(en) h1,html:lang(en) h2,html:lang(en) h3,html:lang(en) .card a.title{font-weight:700;letter-spacing:-.02em}
@@ -1122,9 +1169,11 @@ html:lang(en) .site-nav a{font-size:15px;font-weight:600}
 html:lang(en) .masthead__tag{font-size:13px}
 html:lang(en) .eyebrow,html:lang(en) .card__label{font-size:13px}
 html:lang(en) .card .meta,html:lang(en) .post-head .meta{font-size:13.5px}
-/* Mobile English nav: wrap to two rows instead of a clipped scroller; drop the faded edge mask */
+/* Mobile English nav: keep the single-row scroller like KR (2026-12-01).
+   The old rule wrapped it to two rows (~110px header at 390px). The
+   quick-nav block below the hero already covers the same targets. */
 @media(max-width:759px){
-  html:lang(en) header.site .site-nav,html:lang(en) header.site.has-menu .site-nav{flex-wrap:wrap;justify-content:center;overflow:visible;padding:2px 8px;
+  html:lang(en) header.site .site-nav,html:lang(en) header.site.has-menu .site-nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding:2px 8px;
     -webkit-mask-image:none;mask-image:none;scroll-snap-type:none}
   html:lang(en) header.site .site-nav a{min-height:36px;padding:0 11px;font-size:14px}
   html:lang(en) header.site .site-nav a[aria-current="page"]::after{bottom:4px}

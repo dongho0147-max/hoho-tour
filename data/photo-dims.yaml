@@ -206,7 +206,6 @@ jeju-west-03: {width: 1600, height: 900}
 jeju-west-04: {width: 1600, height: 1067}
 jeju-west-05: {width: 1000, height: 750}
 jeju-west-06: {width: 1600, height: 1200}
-jeju-west-07: {width: 1200, height: 1600}
 jeju-west-aewol-oreum-cafes-illust-01: {width: 1600, height: 900}
 
 # stage2 route maps (2026-11-19, rendered by coordinator). 1600x840 each.
@@ -1233,9 +1232,6 @@ jeonju-naver-hanok-roofs-01:
 jeonju-naver-hanok-village-hall-01:
   width: 966
   height: 589
-jeonju-naver-cathedral-01:
-  width: 966
-  height: 725
 jeonju-naver-hanok-lane-01:
   width: 966
   height: 725
