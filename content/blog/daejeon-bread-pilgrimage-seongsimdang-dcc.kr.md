@@ -116,6 +116,8 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 {{< collage "images/photos/daejeon-ssd-display-case-01.webp|가격표가 붙은 빵 진열대|사진: 네이버 블로그 @l_b_v" "images/photos/daejeon-ssd-croissant-trays-01.webp|트레이에 담긴 크루아상과 롤빵|사진: 네이버 블로그 @l_b_v" "images/photos/daejeon-ssd-salt-bread-01.webp|가격표와 함께 놓인 소금빵|사진: 네이버 블로그 @l_b_v" "images/photos/daejeon-ssd-stick-breads-01.webp|길쭉한 빵이 담긴 트레이|사진: 네이버 블로그 @l_b_v" >}}
 
+{{< collage "images/photos/daejeon-ssd-choco-puffs-01.webp|트레이에 담긴 초코 크림퍼프|사진: 네이버 블로그 @sin7u" "images/photos/daejeon-ssd-pastry-cups-01.webp|진열대에 놓인 타르트와 작은 디저트|사진: 픽스넷 블로그 @twostory" "images/photos/daejeon-ssd-roll-breads-01.webp|트레이에 놓인 나선형 롤빵|사진: 네이버 블로그 @sin7u" >}}
+
 {{< sticker kind="yum" >}}
 
 {{< figure src="images/photos/daejeon-p13-02.webp" alt="성심당 진열대에 놓인 여러 종류의 빵" caption="성심당 진열대에 놓인 여러 종류의 빵이에요. 사진: Trainholic, CC BY-SA 4.0" >}}

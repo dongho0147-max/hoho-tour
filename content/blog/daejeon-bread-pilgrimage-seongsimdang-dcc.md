@@ -110,6 +110,8 @@ Two practical notes. First, the main store has no dedicated parking lot. Nearby 
 
 {{< collage "images/photos/daejeon-ssd-display-case-01.webp|A bread display case with price tags|Photo: Naver blog @l_b_v" "images/photos/daejeon-ssd-croissant-trays-01.webp|Golden croissants and bread rolls on trays|Photo: Naver blog @l_b_v" "images/photos/daejeon-ssd-salt-bread-01.webp|Salt bread rolls on a tray with a price sign|Photo: Naver blog @l_b_v" "images/photos/daejeon-ssd-stick-breads-01.webp|A tray of long filled breads|Photo: Naver blog @l_b_v" >}}
 
+{{< collage "images/photos/daejeon-ssd-choco-puffs-01.webp|Chocolate-coated cream puffs on a tray|Photo: Naver blog @sin7u" "images/photos/daejeon-ssd-pastry-cups-01.webp|Tarts and small pastries in cups in a display case|Photo: pixnet blog @twostory" "images/photos/daejeon-ssd-roll-breads-01.webp|Spiral roll breads on a tray|Photo: Naver blog @sin7u" >}}
+
 {{< sticker kind="yum" >}}
 
 {{< aff href="https://www.klook.com/en-GB/activity/161041-daejeon-private-taxi-tour/?aid=145455" text="See the Daejeon private taxi tour on Klook, with Hanbat Arboretum and Expo Park on the route" >}}
