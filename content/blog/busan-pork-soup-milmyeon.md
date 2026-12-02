@@ -94,11 +94,15 @@ A large milmyeon is {{< hl "9,000 KRW" >}}. The bibim version with spicy sauce i
 
 {{< figure src="images/photos/busan-naver-milmyeon-bowl-01.webp" alt="A bowl of milmyeon cold noodles with egg, cucumber and a red sauce topping" caption="A bowl of milmyeon cold noodles with egg, cucumber and a red sauce topping. Photo: Naver blog imonlymine (blog.naver.com/imonlymine/224316971362)" >}}
 
+{{< collage "images/photos/busan-halmae-gaya-milmyeon-naver-01.webp|Halmae Gaya Milmyeon, photo 1|Photo: Naver blog" "images/photos/busan-halmae-gaya-milmyeon-naver-05.webp|Halmae Gaya Milmyeon, photo 2|Photo: Naver blog" >}}
+
 ## 🏛️ Where did milmyeon begin? Naeho Naengmyeon
 
 Naeho Naengmyeon is the bowl with the story. The shop sits in a narrow alley of **Uam Market** in Uam-dong, Nam-gu, at 17 Uambeonyeong-ro 26beon-gil. It opened in 1952, run by a family from Hungnam who had made naengmyeon there since 1919, and it is widely called the birthplace of milmyeon. The Korea Tourism Organization lists its hours as 10:30 to 19:00, last order 18:30, with no closing day.
 
 {{< figure src="images/photos/busan-naver-bibim-milmyeon-01.webp" alt="Spicy mixed milmyeon on a metal plate, with a boiled egg, cucumber and shredded toppings" caption="Spicy mixed milmyeon with a boiled egg and cucumber. Photo: Naver blog ghost365 (blog.naver.com/ghost365/224490401675)" >}}
+
+{{< collage "images/photos/busan-naeho-naengmyeon-bonjeom-naver-02.webp|Naeho Naengmyeon, photo 1|Photo: Naver blog" "images/photos/busan-naeho-naengmyeon-bonjeom-naver-04.webp|Naeho Naengmyeon, photo 2|Photo: Naver blog" >}}
 
 Getting there takes more effort than the other stops on this list. Uam-dong is not on the tourist loop, and the alley is narrow enough that you will doubt the map once or twice. That is part of it. The room is old and small, and the noodles are the point. Mul-naengmyeon is the main bowl, and bibim-milmyeon is the spicy one. Seasoned skate is there for the brave. No official source lists current prices, so no number is printed here. Look at the menu board when you arrive. A bowl of milmyeon in Busan generally runs 7,000 to {{< pr "10,000 KRW" >}}, and this shop sits in that range.
 

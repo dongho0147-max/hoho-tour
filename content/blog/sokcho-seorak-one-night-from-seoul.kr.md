@@ -118,8 +118,6 @@ landmarks:
 
 물을 챙기고, 미끄럽지 않은 신발을 신고, 옷은 여러 겹으로 입으세요. 산은 속초 시내보다 춥고 바람이 강해요.
 
-{{< figure src="images/photos/sokcho-p13-02.webp" alt="구름이 걸린 설악산 화강암 봉우리" caption="구름이 걸린 설악산 화강암 봉우리예요. 사진: Pexels" >}}
-
 {{< figure src="images/photos/sokcho-seoraksan-valley-ed-01.webp" alt="설악산국립공원의 푸른 계곡과 바위 봉우리" caption="설악산국립공원의 푸른 계곡과 바위 봉우리. 사진: Raki_Man, CC BY 3.0 (Wikimedia Commons), 하늘 보정" >}}
 
 {{< figure src="images/photos/sokcho-blog-ulsanbawi-01.webp" alt="가을빛 설악산 능선과 화강암 울산바위" caption="가을빛 설악산 능선과 화강암 울산바위. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}

@@ -77,8 +77,6 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 
 **해운대의 오래된 국밥집은 또 다른 매력이 있어요.** 해운대원조할매국밥은 돼지가 아니라 소고기국밥을 내고, 해운대역에서 걸어서 가까운 골목에 있어요. 근처에 이름이 비슷한 가게가 있으니 출발하기 전에 지도에서 한글 상호가 해운대원조할매국밥으로 나오는지 확인하세요.
 
-{{< figure src="images/photos/busan-01.webp" alt="해운대해수욕장, 넓은 백사장과 해변 산책로" caption="해운대해수욕장, 넓은 백사장과 해변 산책로예요. 사진: Mobius6, CC BY-SA 4.0" >}}
-
 국물은 맑고 약간 매콤하고 콩나물과 무가 들어가서, 서면의 뽀얀 돼지 국물보다 가볍게 느껴져요. 선지국밥도 있어요. 해변을 아침 산책한 뒤 먹기 좋은 한 끼이고, 점심 전에 돼지국밥이 무겁게 느껴진다면 시킬 만한 그릇이에요.
 
 영업시간은 출처마다 달라서 하나로 단정하기 어려워요. 24시간에 가깝게 영업하지만 수요일에 쉰다는 정보도 있어요.
@@ -105,11 +103,15 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 
 {{< figure src="images/photos/busan-naver-milmyeon-bowl-01.webp" alt="달걀과 오이, 양념을 올린 밀면 한 그릇" caption="달걀과 오이, 양념을 올린 밀면 한 그릇. 사진: Naver blog imonlymine (blog.naver.com/imonlymine/224316971362)" >}}
 
+{{< collage "images/photos/busan-halmae-gaya-milmyeon-naver-01.webp|할매가야밀면 사진 1|사진: 네이버 블로그" "images/photos/busan-halmae-gaya-milmyeon-naver-05.webp|할매가야밀면 사진 2|사진: 네이버 블로그" >}}
+
 ## 🏛️ 밀면은 어디서 시작됐을까요? 내호냉면
 
 **내호냉면은 이야기가 있는 그릇이에요.** 가게는 남구 우암동 **우암시장**의 좁은 골목, 우암번영로26번길 17에 있어요. 부산시 자료에 따르면 내호냉면은 부산을 대표하는 향토음식인 밀면의 원조로 꼽혀요.
 
 {{< figure src="images/photos/busan-naver-bibim-milmyeon-01.webp" alt="철판 접시에 담긴 삶은 달걀과 오이, 채 썬 고명을 올린 비빔 밀면" caption="달걀과 오이를 올린 매콤한 비빔 밀면이에요. 사진: 네이버 블로그 ghost365 (blog.naver.com/ghost365/224490401675)" >}}
+
+{{< collage "images/photos/busan-naeho-naengmyeon-bonjeom-naver-02.webp|내호냉면 사진 1|사진: 네이버 블로그" "images/photos/busan-naeho-naengmyeon-bonjeom-naver-04.webp|내호냉면 사진 2|사진: 네이버 블로그" >}}
 
 **1919년 함경남도 흥남에서 부산으로 온 창업자가 북한식 냉면집을 연 것에서 이야기가 시작돼요.** 영업시간은 **10:30~19:00**, 마지막 주문 18:30이에요(부산 남구청 안내).
 

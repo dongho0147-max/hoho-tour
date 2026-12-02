@@ -68,7 +68,6 @@ Guest-drawn with PIL from verified coordinates (OpenStreetMap Nominatim, 2026-11
 
 | File | Subject | Dimensions | Author | License | Source |
 |---|---|---|---|---|---|
-| busan-01.webp | Haeundae Beach, Busan, wide sand beach with promenade and seafront towers | 1600x1067, 156 KB | Mobius6 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Haeundae_Beach_20200522_005.jpg |
 | busan-02.webp | A large crowd gathered at Gwangalli Beach in Busan for a night festival, with the illuminated Gwangan Bridge i | 1600x1600, 207 KB | Jiwoon Kim | CC0 | https://wordpress.org/photos/photo/28468adc01/ |
 | busan-03.webp | Gamcheon Culture Village, Busan, colorful hillside houses at sunset | 1600x1000, 235 KB | Basile Morin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Colorful_houses_in_Gamcheon_Culture_Village_at_sunset_in_Busan_South_Korea.jpg |
 | busan-04.webp | Jagalchi Market 01.jpg | 1600x978, 249 KB | Bernard Gagnon | CC0 | https://commons.wikimedia.org/wiki/File:Jagalchi_Market_01.jpg |
@@ -284,7 +283,6 @@ Six new photos for the Daegu and Gwangju one-day guides. All verified by opening
 | seoul-gyeongui-sunny-01.webp | Gyeonguiseon Forest Trail Park and Ttaeng-ttaeng Street in Seoul (near Hongdae, 1).jpg | 1600 px | Christian Bolz | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gyeonguiseon_Forest_Trail_Park_and_Ttaeng-ttaeng_Street_in_Seoul_(near_Hongdae,_1).jpg |
 | seoul-bosingak-01.webp | Bosingak, Seoul.jpg | 1600 px | Tristan Surtel | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bosingak,_Seoul.jpg |
 | gwangju-mudeung-snow-01.webp | Mt Mudeungsan - panoramio - gary4now.jpg | 1600 px | gary4now | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now.jpg |
-| gwangju-mudeung-ridge-01.webp | Mt Mudeungsan - panoramio.jpg | 1600 px | gary4now | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio.jpg |
 | gwangjang-entrance-01.webp | Gwangjang Market, Seoul 01.jpg | 1600 px | Bgag | CC0 | https://commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_01.jpg |
 | gyeongpo-lake-blue-01.webp | Gyeongpo Lake 20220502 001.jpg | 1600 px | Mobius6 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gyeongpo_Lake_20220502_001.jpg |
 | seorak-cablecar-01.webp | Seoraksan Cable Car 04.jpg | 1600 px | Bernard Gagnon | CC0 | https://commons.wikimedia.org/wiki/File:Seoraksan_Cable_Car_04.jpg |
@@ -808,3 +806,23 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - photos/danyang-chungdoh-sundae-naver-01.webp: Naver blog photo, Chungcheongdo Sundae at Danyang Gugyeong Market; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 - photos/danyang-chungdoh-sundae-naver-02.webp: Naver blog photo, Chungcheongdo Sundae at Danyang Gugyeong Market; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 - photos/danyang-chungdoh-sundae-naver-04.webp: Naver blog photo, Chungcheongdo Sundae at Danyang Gugyeong Market; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+
+## Restaurant photos (photo PM C1/C2 set, 2026-12-02)
+- photos/gangneung-bohemian-park-yichu-coffee-naver-02.webp: Naver blog photo of Bohemian Roasters; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/gangneung-bohemian-park-yichu-coffee-naver-04.webp: Naver blog photo of Bohemian Roasters; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/gangneung-manbokrae-dakgangjeong-naver-01.webp: Naver blog photo of Manbokrae Dakgangjeong; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/gangneung-manbokrae-dakgangjeong-naver-03.webp: Naver blog photo of Manbokrae Dakgangjeong; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/daejeon-seongsimdang-bonjeom-naver-03.webp: Naver blog photo of Seongsimdang main store; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/daejeon-seongsimdang-bonjeom-naver-04.webp: Naver blog photo of Seongsimdang main store; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/daejeon-jinrojip-naver-01.webp: Naver blog photo of Jinrojip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/daejeon-jinrojip-naver-03.webp: Naver blog photo of Jinrojip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/daejeon-pungnyeonjegwa-bonjeom-naver-03.webp: Naver blog photo of Pungnyeon Bakery; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/daejeon-pungnyeonjegwa-bonjeom-naver-04.webp: Naver blog photo of Pungnyeon Bakery; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/busan-halmae-gaya-milmyeon-naver-01.webp: Naver blog photo of Halmae Gaya Milmyeon; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/busan-halmae-gaya-milmyeon-naver-05.webp: Naver blog photo of Halmae Gaya Milmyeon; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/busan-naeho-naengmyeon-bonjeom-naver-02.webp: Naver blog photo of Naeho Naengmyeon; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/busan-naeho-naengmyeon-bonjeom-naver-04.webp: Naver blog photo of Naeho Naengmyeon; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/incheon-gonghwachun-bonjeom-naver-04.webp: Naver blog photo of Gonghwachun; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/incheon-gonghwachun-bonjeom-naver-05.webp: Naver blog photo of Gonghwachun; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/seoul-gyerim-dakdoritang-naver-01.webp: Naver blog photo of Gyerim Dakdoritang; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/seoul-gyerim-dakdoritang-naver-05.webp: Naver blog photo of Gyerim Dakdoritang; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.

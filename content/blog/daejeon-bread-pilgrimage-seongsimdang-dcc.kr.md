@@ -98,6 +98,8 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 {{< figure src="images/photos/daejeon-p13-01.webp" alt="저녁에 불이 켜진 성심당 본점 입구" caption="저녁에 불이 켜진 성심당 본점 입구예요. 사진: Trainholic, CC BY-SA 4.0" >}}
 
+{{< collage "images/photos/daejeon-seongsimdang-bonjeom-naver-03.webp|성심당 본점 사진 1|사진: 네이버 블로그" "images/photos/daejeon-seongsimdang-bonjeom-naver-04.webp|성심당 본점 사진 2|사진: 네이버 블로그" >}}
+
 ## 🛒 무엇을 사면 좋을까요?
 
 **처음이라면 튀김 소보로, 튀소구마, 부추빵 같은 기본 빵부터 담으세요.** 가격은 바뀔 수 있으니 매장 가격표를 보세요. 나눠 먹을 거라면 다섯 개에서 열 개쯤이 적당해요.
@@ -117,6 +119,8 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 좁은 골목을 천천히 걷다가 마음에 드는 카페에 들어가세요. 카페마다 영업시간이 다르니 문 연 곳을 확인하세요.
 
 **점심으로는 중구 중교로 45-5의 진로집이 있어요.** 대전관광공사 안내로 두부두루치기와 수육이 대표 메뉴이고, **11:30~22:00**에 영업해요.
+
+{{< collage "images/photos/daejeon-jinrojip-naver-01.webp|진로집 사진 1|사진: 네이버 블로그" "images/photos/daejeon-jinrojip-naver-03.webp|진로집 사진 2|사진: 네이버 블로그" >}}
 
 **브레이크 타임이 15:00~16:30이니 점심 시간대에 가세요.** 대전시는 두부두루치기를 대전의 맛 3선으로 꼽았어요.
 

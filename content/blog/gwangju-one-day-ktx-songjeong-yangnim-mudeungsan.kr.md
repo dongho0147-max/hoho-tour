@@ -188,8 +188,6 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 
 {{< figure src="images/photos/gwangju-mudeungsan-ed-01.webp" alt="무등산 능선과 바위 사면" caption="무등산 능선과 바위 사면. 사진: gary4now, CC BY 3.0 (Wikimedia Commons), 하늘 보정" >}}
 
-{{< figure src="images/photos/gwangju-mudeung-ridge-01.webp" alt="맑은 하늘 아래 무등산 능선으로 이어진 탐방로" caption="맑은 하늘 아래 무등산 능선으로 이어진 탐방로예요. 사진: gary4now, CC BY 3.0" >}}
-
 {{< figure src="images/photos/gwangju-commons-ridge-enh-01.webp" alt="풀이 덮인 무등산 능선과 너머의 계곡, 호수" caption="풀이 덮인 무등산 능선과 너머의 계곡, 호수예요. 사진: gary4now, CC BY 3.0, 보정 처리, 출처 위키미디어 커먼즈 (commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now_(2).jpg)" >}}
 
 증심사 코스는 입석대와 서석대에 오르는 대표 코스예요. 국립공원공단 안내로 6.8km이고 편도 약 3시간 30분이 걸려요. 반나절 따로 잡으세요.

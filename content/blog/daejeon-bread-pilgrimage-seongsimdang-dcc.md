@@ -91,6 +91,8 @@ Now the queue game. Arrive at 07:40 to 08:10, right at opening, and you walk in 
 
 {{< sticker kind="must-visit" >}}
 
+{{< collage "images/photos/daejeon-seongsimdang-bonjeom-naver-03.webp|Seongsimdang main store, photo 1|Photo: Naver blog" "images/photos/daejeon-seongsimdang-bonjeom-naver-04.webp|Seongsimdang main store, photo 2|Photo: Naver blog" >}}
+
 ## 🛒 What to order, and what it costs
 
 Start with the classics. Buchu-ppang runs about {{< pr "2,000 KRW" >}}. The chocolate fried soboro is around {{< pr "2,000 KRW" >}}, and the matcha version is about {{< pr "3,000 KRW" >}}. Prices move with ingredient costs, so treat these as a rough guide.
@@ -108,6 +110,8 @@ You have queued, you have shopped, and your bag smells like a bakery. Time for c
 Pick any cafe with a free table and sit down. This is the stop where the day stops feeling like a mission. Eat one soboro here if you saved one, drink something cold, and let the sugar settle. Cafe hours vary by shop, so check the door before you settle on one. Nobody queues in Soje-dong, which is exactly the point after stop 2.
 
 If you want a real lunch instead of a second breakfast, the Daejeon Tourism Organization points to Jinrojip at 45-5 Jungyo-ro, near the station area. Hours are Wednesday to Monday 11:30 to 22:00, closed Tuesdays.
+
+{{< collage "images/photos/daejeon-jinrojip-naver-01.webp|Jinrojip, photo 1|Photo: Naver blog" "images/photos/daejeon-jinrojip-naver-03.webp|Jinrojip, photo 2|Photo: Naver blog" >}}
 
 ## 🌳 Stop 4: Hanbat Arboretum, the free walk
 

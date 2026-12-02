@@ -99,6 +99,8 @@ stops:
 
 {{< collage "images/photos/seoul-jongno-gyerim-02.webp|마늘을 듬뿍 올린 계림 닭도리탕|사진: 네이버 블로그" "images/photos/seoul-jongno-gyerim-03.webp|테이블 위 계림 닭도리탕 냄비|사진: 네이버 블로그" >}}
 
+{{< collage "images/photos/seoul-gyerim-dakdoritang-naver-01.webp|계림닭도리탕 사진 1|사진: 네이버 블로그" "images/photos/seoul-gyerim-dakdoritang-naver-05.webp|계림닭도리탕 사진 2|사진: 네이버 블로그" >}}
+
 {{< sticker kind="yum" >}}
 
 ## 🛏️ 숙소(2·3박)

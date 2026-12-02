@@ -105,6 +105,10 @@ For dinner, walk to **Gangneung Jungang Market** for dakgangjeong, the sweet and
 
 {{< collage "images/photos/gangneung-donghwagarden-bonjeom-01.webp|Jjamppong sundubu, spicy soft tofu stew, at Donghwa Garden|Photo: Naver blog" "images/photos/gangneung-donghwagarden-bonjeom-02.webp|A bowl of spicy soft tofu stew with rice at Donghwa Garden|Photo: Naver blog" >}}
 
+{{< collage "images/photos/gangneung-manbokrae-dakgangjeong-naver-01.webp|Manbokrae Dakgangjeong, photo 1|Photo: Naver blog" "images/photos/gangneung-manbokrae-dakgangjeong-naver-03.webp|Manbokrae Dakgangjeong, photo 2|Photo: Naver blog" >}}
+
+{{< collage "images/photos/gangneung-bohemian-park-yichu-coffee-naver-02.webp|Bohemian Roasters, photo 1|Photo: Naver blog" "images/photos/gangneung-bohemian-park-yichu-coffee-naver-04.webp|Bohemian Roasters, photo 2|Photo: Naver blog" >}}
+
 {{< sticker kind="yum" >}}
 
 ## 🌊 Next morning: Jumunjin and Ojukheon

@@ -70,8 +70,6 @@ stops:
 
 두 곳 사이에는 해변을 걸으세요. 안목해변은 강릉에서 가장 남쪽에 있는 해변이고, 위로 올라가면 **강문해변**, **경포해변**이 차례로 나와요. 그래서 안목에서 시작하면 코스를 짜기 편해요.
 
-{{< figure src="images/photos/gangneung-p13-01.webp" alt="바다가 보이는 난간 위에 놓인 아이스커피 두 잔" caption="바다가 보이는 난간 위에 놓인 아이스커피 두 잔이에요. 사진: Pexels" >}}
-
 {{< figure src="images/photos/gangneung-anmok-cup-ed-01.webp" alt="푸른 하늘 아래 안목해변의 커피잔 조형물" caption="푸른 하늘 아래 안목해변의 커피잔 조형물. 사진: Mobius6, CC BY-SA 4.0 (Wikimedia Commons), 하늘 보정" >}}
 
 {{< figure src="images/photos/gangneung-anmok-letterbox-ed-01.webp" alt="안목해변 모래 위의 눈 달린 빨간 우체통" caption="안목해변 모래 위의 눈 달린 빨간 우체통. 사진: Sergiy Galyonkin, CC BY-SA 4.0 (Wikimedia Commons), 하늘 보정" >}}
@@ -115,6 +113,10 @@ stops:
 > **🔥 현지 팁:** 닭강정은 맛을 섞어서 파는 곳이 많아요. 처음이면 순한 맛과 매운 맛이 섞인 반반을 고르는 편이 안전해요. 사서 호텔이나 해변에서 드세요. 경포 근처 초당동에는 **초당순두부마을**이 있어요. 한국관광공사 안내로는 콩을 갈아 동해 바닷물로 응고시켜 만들어서 부드럽고 고소해요. 두부전골, 모두부, 짬뽕순두부가 대표 메뉴예요.
 
 {{< collage "images/photos/gangneung-donghwagarden-bonjeom-01.webp|동화가든 짬뽕순두부|사진: 네이버 블로그" "images/photos/gangneung-donghwagarden-bonjeom-02.webp|동화가든 짬뽕순두부와 밥|사진: 네이버 블로그" >}}
+
+{{< collage "images/photos/gangneung-manbokrae-dakgangjeong-naver-01.webp|만복래닭강정 사진 1|사진: 네이버 블로그" "images/photos/gangneung-manbokrae-dakgangjeong-naver-03.webp|만복래닭강정 사진 2|사진: 네이버 블로그" >}}
+
+{{< collage "images/photos/gangneung-bohemian-park-yichu-coffee-naver-02.webp|보헤미안 박이추커피 사진 1|사진: 네이버 블로그" "images/photos/gangneung-bohemian-park-yichu-coffee-naver-04.webp|보헤미안 박이추커피 사진 2|사진: 네이버 블로그" >}}
 
 {{< sticker kind="yum" >}}
 

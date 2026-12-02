@@ -58,8 +58,6 @@ faq:
 
 {{< figure src="images/photos/jeonju-night-05.webp" alt="한국 길거리 음식 노점" caption="한국 길거리 음식 노점. 사진: teamshaw79, CC BY-SA 2.0" >}}
 
-{{< figure src="images/photos/jeonju2-p13-01.webp" alt="나뭇가지 너머로 내려다본 한옥 지붕들" caption="나뭇가지 너머로 내려다본 한옥 지붕들이에요. 사진: Pexels" >}}
-
 {{< figure src="images/photos/jeonju-naver-rooftops-01.webp" alt="가을 나무와 안개 낀 산자락 아래로 이어진 한옥 지붕들" caption="가을 나무와 안개 낀 산자락 아래로 이어진 한옥 지붕들이에요. 사진: 네이버 블로그 hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
 
 {{< figure src="images/photos/jeonju-naver-overview-01.webp" alt="맑은 하늘 아래 한옥 지붕이 줄지어 펼쳐진 전경" caption="맑은 하늘 아래 한옥 지붕이 줄지어 펼쳐진 전경이에요. 사진: 네이버 블로그 cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
