@@ -144,7 +144,7 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-naver-market-gate-01.webp" alt="수산시장과 종합시장을 가리키는 표지판이 달린 시장 입구 아치" caption="수산시장과 종합시장을 가리키는 표지판이 달린 시장 입구 아치이에요. 사진: 네이버 블로그 pazluz (blog.naver.com/pazluz/224370141650)" >}}
 
-{{< collage "images/photos/sokcho-manseok-dakgangjeong-naver-01.webp|만석닭강정 사진 1|사진: 네이버 블로그" "images/photos/sokcho-manseok-dakgangjeong-naver-03.webp|만석닭강정 사진 2|사진: 네이버 블로그" >}}
+{{< collage "images/photos/sokcho-manseok-dakgangjeong-official-01.webp|만석닭강정 사진 1|사진: 만석닭강정 공식 홈페이지" "images/photos/sokcho-manseok-dakgangjeong-official-02.webp|만석닭강정 사진 2|사진: 만석닭강정 공식 홈페이지" >}}
 
 {{< collage "images/photos/sokcho-bongpo-meoguri-jip-naver-01.webp|봉포머구리집 음식 사진 1|사진: 네이버 블로그" "images/photos/sokcho-bongpo-meoguri-jip-naver-02.webp|봉포머구리집 음식 사진 2|사진: 네이버 블로그" >}}
 

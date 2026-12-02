@@ -118,7 +118,7 @@ After bibimbap, try the street food. The village lanes sell choco pies, rice cak
 
 > **🔥 Local tip:** The village's other queue is dessert: PNB Pungnyeon Bakery's choco pie and the baguette burger stall on the main street both draw lines, and the southern market's pajeon and makgeolli alley is the local move for the evening.
 
-{{< collage "images/photos/daejeon-pungnyeonjegwa-bonjeom-naver-03.webp|Pungnyeon Bakery, photo 1|Photo: Naver blog" "images/photos/daejeon-pungnyeonjegwa-bonjeom-naver-04.webp|Pungnyeon Bakery, photo 2|Photo: Naver blog" >}}
+{{< collage "images/photos/jeonju-pungnyeonjegwa-bonjeom-naver-03.webp|Pungnyeon Bakery, photo 1|Photo: Naver blog" "images/photos/jeonju-pungnyeonjegwa-bonjeom-official-02.webp|Pungnyeon Bakery, photo 2|Photo: Pungnyeon Bakery official website" >}}
 
 {{< sticker kind="yum" >}}
 

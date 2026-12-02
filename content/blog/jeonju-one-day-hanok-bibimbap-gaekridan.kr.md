@@ -134,7 +134,7 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 > **🔥 현지 팁:** 마을의 또 다른 줄은 디저트예요. 풍년제과의 초코파이가 대표적이에요. **남부시장** 쪽에는 먹거리 가게가 모여 있으니 저녁까지 머문다면 들러 보세요.
 
-{{< collage "images/photos/daejeon-pungnyeonjegwa-bonjeom-naver-03.webp|풍년제과 사진 1|사진: 네이버 블로그" "images/photos/daejeon-pungnyeonjegwa-bonjeom-naver-04.webp|풍년제과 사진 2|사진: 네이버 블로그" >}}
+{{< collage "images/photos/jeonju-pungnyeonjegwa-bonjeom-naver-03.webp|풍년제과 사진 1|사진: 네이버 블로그" "images/photos/jeonju-pungnyeonjegwa-bonjeom-official-02.webp|풍년제과 사진 2|사진: 풍년제과 공식 홈페이지" >}}
 
 {{< sticker kind="yum" >}}
 

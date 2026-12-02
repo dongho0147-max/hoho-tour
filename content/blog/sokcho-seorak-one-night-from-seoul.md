@@ -141,7 +141,7 @@ Dinner belongs to Daepohang Port. The port is a working harbor with a long row o
 
 {{< figure src="images/photos/sokcho-naver-market-gate-01.webp" alt="A market entrance arch with signs pointing to a fish market and a general market" caption="A market entrance arch with signs pointing to a fish market and a general market. Photo: Naver blog pazluz (blog.naver.com/pazluz/224370141650)" >}}
 
-{{< collage "images/photos/sokcho-manseok-dakgangjeong-naver-01.webp|Manseok Dakgangjeong, photo 1|Photo: Naver blog" "images/photos/sokcho-manseok-dakgangjeong-naver-03.webp|Manseok Dakgangjeong, photo 2|Photo: Naver blog" >}}
+{{< collage "images/photos/sokcho-manseok-dakgangjeong-official-01.webp|Manseok Dakgangjeong, photo 1|Photo: Mansuk Dakgangjeong official website" "images/photos/sokcho-manseok-dakgangjeong-official-02.webp|Manseok Dakgangjeong, photo 2|Photo: Mansuk Dakgangjeong official website" >}}
 
 {{< collage "images/photos/sokcho-bongpo-meoguri-jip-naver-01.webp|Bongpo Meoguri-jip, dish 1|Photo: Naver blog" "images/photos/sokcho-bongpo-meoguri-jip-naver-02.webp|Bongpo Meoguri-jip, dish 2|Photo: Naver blog" >}}
 

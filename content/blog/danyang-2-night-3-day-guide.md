@@ -161,7 +161,7 @@ For the water-level view, there is a Dodamsambong cruise. In November and Decemb
 
 {{< collage "images/photos/danyang-garlic-03.jpg|Danyang garlic bundles tied with red string and stacked|Douglas Perkins, CC BY 4.0" "images/photos/danyang-dakgangjeong-01.jpg|Close-up of dakgangjeong, sweet-spicy fried chicken with sesame and chopped nuts|Ajumeoni, Wikimedia Commons (CC0)" "images/photos/danyang-sundae-crop.jpg|Close-up of Danyang garlic sundae on a plate|Nangman Hanryang blog" "images/photos/danyang-garlicbread-crop.jpg|Close-up of garlic bread in a gift box|Korea Tourism Organization, Woo Changmin, KOGL Type 1" >}}
 
-{{< collage "images/photos/danyang-chungdoh-sundae-naver-01.webp|Sundae gukbap with side dishes|Photo: Naver blog" "images/photos/danyang-chungdoh-sundae-naver-02.webp|Close-up of sundae gukbap with sundae and pork|Photo: Naver blog" "images/photos/danyang-chungdoh-sundae-naver-04.webp|The Chungcheongdo Sundae sign in the Gugyeong Market alley|Photo: Naver blog" >}}
+{{< collage "images/photos/danyang-chungdoh-sundae-naver-01.webp|Sundae gukbap with side dishes|Photo: Naver blog" "images/photos/danyang-chungdoh-sundae-naver-02.webp|Close-up of sundae gukbap with sundae and pork|Photo: Naver blog" "images/photos/danyang-chungdoh-sundae-official-04.webp|The Chungcheongdo Sundae sign in the Gugyeong Market alley|Photo: Danyang County Office" >}}
 
 ### Danyang River Jando at night {.stop data-n="3"}
 

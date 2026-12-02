@@ -163,7 +163,7 @@ faq:
 
 {{< collage "images/photos/danyang-garlic-03.jpg|붉은 끈으로 묶어 쌓아 놓은 단양 마늘 다발|사진: Douglas Perkins, CC BY 4.0" "images/photos/danyang-dakgangjeong-01.jpg|참깨와 다진 견과류를 뿌린 달콤매콤한 닭강정 근접 사진|사진: Ajumeoni, Wikimedia Commons (CC0)" "images/photos/danyang-sundae-crop.jpg|접시에 담긴 단양 마늘순대 근접 사진|사진: 낭만한량 블로그" "images/photos/danyang-garlicbread-crop.jpg|상자에 담긴 마늘빵 근접 사진|사진: 한국관광공사, 우창민, KOGL 제1유형" >}}
 
-{{< collage "images/photos/danyang-chungdoh-sundae-naver-01.webp|순대국밥과 반찬|사진: 네이버 블로그" "images/photos/danyang-chungdoh-sundae-naver-02.webp|순대와 고기가 들어간 순대국밥|사진: 네이버 블로그" "images/photos/danyang-chungdoh-sundae-naver-04.webp|구경시장 골목의 충청도순대 간판|사진: 네이버 블로그" >}}
+{{< collage "images/photos/danyang-chungdoh-sundae-naver-01.webp|순대국밥과 반찬|사진: 네이버 블로그" "images/photos/danyang-chungdoh-sundae-naver-02.webp|순대와 고기가 들어간 순대국밥|사진: 네이버 블로그" "images/photos/danyang-chungdoh-sundae-official-04.webp|구경시장 골목의 충청도순대 간판|사진: 단양군청" >}}
 
 ### 밤의 단양강 잔도 {.stop data-n="3"}
 

@@ -804,7 +804,6 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 ## Restaurant photos (photo PM batch 5, 2026-12-01)
 - photos/danyang-chungdoh-sundae-naver-01.webp: Naver blog photo, Chungcheongdo Sundae at Danyang Gugyeong Market; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 - photos/danyang-chungdoh-sundae-naver-02.webp: Naver blog photo, Chungcheongdo Sundae at Danyang Gugyeong Market; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
-- photos/danyang-chungdoh-sundae-naver-04.webp: Naver blog photo, Chungcheongdo Sundae at Danyang Gugyeong Market; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 
 ## Restaurant photos (photo PM C1/C2 set, 2026-12-02)
 - photos/gangneung-bohemian-park-yichu-coffee-naver-02.webp: Naver blog photo of Bohemian Roasters; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
@@ -815,8 +814,7 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - photos/daejeon-seongsimdang-bonjeom-naver-04.webp: Naver blog photo of Seongsimdang main store; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 - photos/daejeon-jinrojip-naver-01.webp: Naver blog photo of Jinrojip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 - photos/daejeon-jinrojip-naver-03.webp: Naver blog photo of Jinrojip; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
-- photos/daejeon-pungnyeonjegwa-bonjeom-naver-03.webp: Naver blog photo of Pungnyeon Bakery; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
-- photos/daejeon-pungnyeonjegwa-bonjeom-naver-04.webp: Naver blog photo of Pungnyeon Bakery; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/jeonju-pungnyeonjegwa-bonjeom-naver-03.webp: Naver blog photo of Pungnyeon Bakery; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 - photos/busan-halmae-gaya-milmyeon-naver-01.webp: Naver blog photo of Halmae Gaya Milmyeon; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 - photos/busan-halmae-gaya-milmyeon-naver-05.webp: Naver blog photo of Halmae Gaya Milmyeon; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 - photos/busan-naeho-naengmyeon-bonjeom-naver-02.webp: Naver blog photo of Naeho Naengmyeon; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
@@ -825,5 +823,7 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - photos/incheon-gonghwachun-bonjeom-naver-05.webp: Naver blog photo of Gonghwachun; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 - photos/seoul-gyerim-dakdoritang-naver-01.webp: Naver blog photo of Gyerim Dakdoritang; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
 - photos/seoul-gyerim-dakdoritang-naver-05.webp: Naver blog photo of Gyerim Dakdoritang; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
-- photos/sokcho-manseok-dakgangjeong-naver-01.webp: Naver blog photo of Manseok Dakgangjeong; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
-- photos/sokcho-manseok-dakgangjeong-naver-03.webp: Naver blog photo of Manseok Dakgangjeong; rights not cleared, user takes responsibility (user, 2026-12-01 09:30). Credit in collage.
+- photos/sokcho-manseok-dakgangjeong-official-01.webp: Official photo, mansuk.kr product page (goodsno=1716), business-provided; replaces sokcho-manseok-dakgangjeong-naver-01 (Naver blog). Credit in collage: Photo: Mansuk Dakgangjeong official website.
+- photos/sokcho-manseok-dakgangjeong-official-02.webp: Official photo, mansuk.kr product page (goodsno=1716), business-provided; replaces sokcho-manseok-dakgangjeong-naver-03 (Naver blog). Credit in collage: Photo: Mansuk Dakgangjeong official website.
+- photos/jeonju-pungnyeonjegwa-bonjeom-official-02.webp: Official photo, pnb1951.com, business-provided; replaces jeonju-pungnyeonjegwa-bonjeom-naver-04 (Naver blog). Credit in collage: Photo: Pungnyeon Bakery official website.
+- photos/danyang-chungdoh-sundae-official-04.webp: Official photo, danyang.go.kr Chungcheongdo Sundae intro page, organization-provided; replaces danyang-chungdoh-sundae-naver-04 (Naver blog). Credit in collage: Photo: Danyang County Office.
