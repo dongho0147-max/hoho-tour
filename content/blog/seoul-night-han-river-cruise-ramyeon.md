@@ -33,7 +33,6 @@ stops:
     lng: 127.0681098
     note: "Ramyeon stop"
 ---
-
 The Han River at night is the most relaxing evening in Seoul. You get on a boat, the city slides past in lights, and then you eat instant noodles on the riverbank like everyone else does. It sounds too simple to be a plan. It is the plan, and it works better than most of the complicated ones.
 
 This guide is written from research, not from a single visit. Routes, times, and prices below come from recent listings and reviews, checked November 2026. Treat prices as ranges, not promises, and check the [cruise](https://www.klook.com/en-US/activity/6874-eland-han-river-cruise-seoul/?aid=145455) schedule on the day, since sailings change with weather and river conditions.
@@ -46,8 +45,6 @@ The boat most people mean is the E-Land cruise from Yeouido. It has run on the H
 
 Here is what the five types actually are. The Tour Cruise is the 40-minute daytime loop from Yeouido to **Seogang Bridge** and back, with weekday departures from 14:00 and weekend departures from 11:00. The Sunset Cruise leaves at 17:00 from November to January. The Moonlight Music Cruise is the 70-minute evening run to **Banpo Bridge**, at 19:00 or 20:30 from April to November, and 19:30 from December to March. The Starlight Cruise is the late 50-minute sailing. The Fireworks Music Cruise runs on designated evenings only.
 
-{{< aff href="https://www.klook.com/activity/6874-eland-han-river-cruise-seoul/?aid=145455" text="See the Seoul Yeouido E-Land Hangang River Cruise on Klook" >}}
-
 For a night plan, book the Moonlight Music Cruise. It is the one that goes to Banpo Bridge, it has live music, and it is the right length at 70 minutes. Book the daytime Tour Cruise if you want the cheapest ticket and a first look at the river in daylight.
 
 > **🔥 Local tip:** {{< mk "Arrive at the pier 20 minutes early." >}} An online voucher is not a boarding pass: you swap it for a physical ticket at the E-Land ticket office with your passport or physical ID, and a phone photo of your ID does not count. Take **Line 5** to **Yeouinaru Station**, not Yeouido Station, and use Exit 3. Booking online in advance also locks in a lower fare than the pier walk-up price and holds your seat on busy weekend evenings.
@@ -55,6 +52,8 @@ For a night plan, book the Moonlight Music Cruise. It is the one that goes to Ba
 {{< figure src="images/photos/seoul-hangang-ig-skyline-dusk-01.webp" alt="A cluster of lit high-rise towers across the river at dusk, with green trees on the bank" caption="A cluster of lit high-rise towers across the river at dusk, with green trees on the bank. Photo: Instagram @bigg_jun (instagram.com/bigg_jun/p/DKy91a7yzS0/)" >}}
 
 {{< figure src="images/photos/seoul-cruise-ig-skyline-night-01.webp" alt="A night skyline with red-lit towers seen from a river cruise deck" caption="A night skyline with red-lit towers seen from a river cruise deck. Photo: Instagram @araho_cruise (instagram.com/araho_cruise/p/Cxg7tNjvIEs/)" >}}
+
+{{< aff href="https://www.klook.com/activity/6874-eland-han-river-cruise-seoul/?aid=145455" text="See the Seoul Yeouido E-Land Hangang River Cruise on Klook" >}}
 
 ## 🌈 Will you see the rainbow fountain?
 
@@ -89,6 +88,8 @@ The best places for it are **Banpo Hangang Park** and **Ttukseom Hangang Park**,
 
 {{< sticker kind="yum" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/6874-eland-han-river-cruise-seoul/?aid=145455" text="Book a Han River evening cruise" >}}
+
 ## 🚲 What else can you do by the river at night?
 
 Rent a bike. The riverside path runs for kilometers in both directions, and the public bikes are cheap and easy to find near the parks. A slow ride from Yeouido toward Banpo at dusk is one of the best free things in the city. Walk **Nodeul Island** if you want a quieter stop: the island sits in the middle of the river with a theatre and a garden, and it is much calmer than the main parks after dark.
@@ -107,6 +108,8 @@ Skip the cruise if the forecast is heavy rain or strong wind, because the sailin
 
 {{< sticker kind="warning" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="Join a small-group Korean BBQ night food tour" >}}
+
 ## 🕐 Your evening route, hour by hour
 
 | When | Where | What to do |
@@ -117,5 +120,3 @@ Skip the cruise if the forecast is heavy rain or strong wind, because the sailin
 | Late evening | Banpo or Ttukseom Hangang Park | Han River ramyeon from the convenience store |
 
 Keep the Seoul evening going: the [Seoul cafe crawl](/blog/seoul-cafes-seongsu-yeonnam-ikseon/) runs warehouse cafes by day and hanok lanes after dark, and the [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts the next morning at **Gwangjang Market**.
-
-{{< aff href="https://www.klook.com/en-US/activity/6874-eland-han-river-cruise-seoul/?aid=145455" text="Book a Han River evening cruise" >}}

@@ -46,7 +46,6 @@ faq:
   - q: "서울행 막차가 있나요?"
     a: "경주시 안내로는 신경주역발 서울행 KTX 막차가 22:34예요."
 ---
-
 경주는 해가 지면 다른 도시가 돼요. 고분은 잔디 위의 어두운 언덕이 되고, 궁궐 조명이 연못 위로 켜지고, 목조 다리가 개울 위에서 빛나요.
 
 이곳에서 저녁이 하루뿐이라면 이 산책길을 걸으세요. 티켓 계획도, 차도 필요 없어요.
@@ -111,6 +110,8 @@ faq:
 
 {{< figure src="images/photos/gyeongju-commons-donggung-bluehour-01.webp" alt="푸른 저녁 하늘 아래 연못에 비친 불 켜진 전각" caption="푸른 시간대에 연못에 비친 동궁 전각이에요. 사진: Basile Morin, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/236761-gyeongju-bulguksa-temple-national-museum-full-day-cultural-tour/?aid=145455" text="경주 불국사·박물관 문화 투어 예약하기" >}}
+
 ## 💰 야경 명소: 무엇이 무료이고 무엇이 아닐까
 
 | 장소 | 비용 | 시간 |
@@ -153,5 +154,3 @@ faq:
 ## ☀️ 낮의 경주 보기
 
 **밤 산책은 도시의 절반일 뿐이에요.** 불국사, 낮의 고분, 황리단길 간식 투어는 [KTX로 하루 경주: 불국사, 고분, 황리단길](/kr/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/)에서 읽어 보세요.
-
-{{< aff href="https://www.klook.com/en-US/activity/236761-gyeongju-bulguksa-temple-national-museum-full-day-cultural-tour/?aid=145455" text="경주 불국사·박물관 문화 투어 예약하기" >}}

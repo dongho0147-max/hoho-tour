@@ -54,7 +54,6 @@ landmarks:
     symbol: "🗼"
 map_note: "대전역점은 별도의 지도 등록이 없어 대전역 위치에 표시했어요. 실제 매장은 역사 2층에 있어요. 성심당 DCC점은 DCC 1층에 있어서 따로 표시하지 않고 DCC 섹션에서 다뤄요."
 ---
-
 대전에는 온 도시가 자랑하는 빵집이 하나 있어요. 1956년에 문을 연 성심당이에요. 서울에서 [KTX](https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455)로 1시간쯤 걸려 빵을 사러 오는 사람이 많아서, 이 빵이 먹고 싶다면 대전으로 가야 해요.
 
 이 글은 그 빵 원정을 하루 일정으로 바꿨어요. 대전역점, 본점, 소제동 카페, 한밭수목원, 해 질 녘 엑스포다리까지 이어져요. 운영 시간과 휴무는 성심당 공식 누리집, 대전시, 대전컨벤션센터 안내를 바탕으로 2026년 11월에 정리했어요.
@@ -75,8 +74,6 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 **한밭수목원 쪽은 1호선 정부청사역에서 내려 시내버스나 택시로 이어 가세요.** 버스 번호와 시간은 지도 앱에서 확인하는 편이 정확해요.
 
-{{< aff href="https://www.klook.com/en-GB/activity/161041-daejeon-private-taxi-tour/?aid=145455" text="클룩에서 대전 프라이빗 택시 투어 보기 (한밭수목원·엑스포공원 코스)" >}}
-
 ## 🍞 1코스: 먼저 대전역점
 
 **기차에서 내리면 첫 번째 성심당이 바로 있어요.** 대전역점은 대전역사 2층(동구 중앙로 215)에 있고 매일 **07:00~22:30**에 문을 열어요(성심당 공식). 연중무휴예요.
@@ -85,6 +82,8 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 {{< figure src="images/photos/daejeon-naver-brick-cake-01.webp" alt="푸른 하늘 아래 큼직한 케이크 벽화와 붉은 장식 간판이 있는 벽돌 건물" caption="푸른 하늘 아래 큼직한 케이크 벽화와 붉은 장식 간판이 있는 벽돌 건물이에요. 사진: 네이버 블로그 wcaon (blog.naver.com/wcaon/224456175384)" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="코레일패스(KTX) 구매하기" >}}
+
 ## 🍞 2코스: 본점, 줄 서기 게임
 
 **본점은 중구 대종로480번길 15에 있고 매일 08:00~22:00에 문을 열어요.** 연중무휴예요(성심당 공식). 대전역에서 **1호선**으로 중앙로역까지 가서 걸어가요.
@@ -92,7 +91,6 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 줄이 길 때가 많으니 개점 시간에 맞춰 가는 편이 좋아요. 주말 낮에는 오래 기다릴 수 있다는 후기가 많아요.
 
 > **💡 꿀팁:** 줄에 서기 전에 살 빵을 정해 두세요. 튀김 소보로는 1980년에 나온 성심당의 대표 빵이에요(성심당 공식). 소보로, 앙금빵, 도넛을 한 번에 합친 빵이라고 소개해요. 부추빵도 많이들 사요.
-
 
 {{< figure src="images/photos/daejeon-p13-01.webp" alt="저녁에 불이 켜진 성심당 본점 입구" caption="저녁에 불이 켜진 성심당 본점 입구예요. 사진: Trainholic, CC BY-SA 4.0" >}}
 
@@ -109,6 +107,8 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 {{< sticker kind="yum" >}}
 
 {{< figure src="images/photos/daejeon-p13-02.webp" alt="성심당 진열대에 놓인 여러 종류의 빵" caption="성심당 진열대에 놓인 여러 종류의 빵이에요. 사진: Trainholic, CC BY-SA 4.0" >}}
+
+{{< aff href="https://www.klook.com/en-GB/activity/161041-daejeon-private-taxi-tour/?aid=145455" text="클룩에서 대전 프라이빗 택시 투어 보기 (한밭수목원·엑스포공원 코스)" >}}
 
 ## ☕ 3코스: 소제동 카페, 숨 고르기
 
@@ -152,6 +152,8 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 {{< figure src="images/photos/daejeon-naver-lit-tower-01.webp" alt="짙푸른 황혼 하늘 아래 둥근 분수 광장 위로 불이 켜진 탑이 솟은 모습" caption="짙푸른 황혼 하늘 아래 둥근 분수 광장 위로 불이 켜진 탑이 솟은 모습이에요. 사진: 네이버 블로그 yunsthinks79 (blog.naver.com/yunsthinks79/224436129347)" >}}
 
+{{< aff href="https://www.klook.com/activity/105340-daejeon-o-world-cherry-blossom-tulip-jangtaesan-recreational-forest/?aid=145455" text="클룩에서 대전 장태산숲·중앙시장 종일 투어 보기" >}}
+
 ## 🛏️ 어디에 묵을까요?
 
 대부분 당일치기로 다녀와요. 묵는다면 대흥로지호텔이 성인 2명 기준 1박 약 67,000원부터(약 45,000~140,000원, 2026년 11월 29일)이고, 대전아이호텔은 약 76,000원이에요(아고다 요금을 모은 Roomrate 기준). 날짜에 따라 요금이 바뀌어요.
@@ -191,7 +193,3 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 숙박한다면 대전역 근처나 둔산에 묵으세요. 역 쪽은 아침 동선이 짧고, 둔산은 수목원과 DCC에 가까워요.
 
 마지막으로 하나. 튀김 소보로는 산 날에 드세요. 튀긴 빵이라 따뜻할 때가 제일 맛있어요. 돌아가는 기차가 마지막 하나를 먹기에 딱 좋은 자리예요.
-
-{{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="코레일패스(KTX) 구매하기" >}}
-
-{{< aff href="https://www.klook.com/activity/105340-daejeon-o-world-cherry-blossom-tulip-jangtaesan-recreational-forest/?aid=145455" text="클룩에서 대전 장태산숲·중앙시장 종일 투어 보기" >}}

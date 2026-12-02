@@ -40,7 +40,6 @@ faq:
   - q: "Is there a late train back to Seoul?"
     a: "The last KTX from Singyeongju to Seoul leaves around 22:34, according to the city."
 ---
-
 Gyeongju is a different city after dark. The tombs turn into dark hills on the grass, the palace lights come on over the pond, and the wooden bridge glows over the stream. If you only have one evening here, this walk is the one to take. It needs no ticket planning, no car, and about three hours.
 
 This guide was put together from recent listings, reviews, and official pages, checked November 2026. Light-up times shift with the sunset, so arrive before dusk and let the lights come to you.
@@ -87,6 +86,8 @@ End the night on Hwangridan-gil, the cafe and snack street. It is livelier after
 
 {{< figure src="images/photos/gyeongju-commons-donggung-bluehour-01.webp" alt="A lit palace pavilion reflected in a still pond under a deep blue evening sky" caption="Donggung Palace reflected in Wolji Pond at blue hour. Photo: Basile Morin, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/236761-gyeongju-bulguksa-temple-national-museum-full-day-cultural-tour/?aid=145455" text="Book a Gyeongju Bulguksa and museum day tour" >}}
+
 ## 💰 Night views: hours, cost and lights
 
 | Stop | Hours | Cost | Lights |
@@ -129,5 +130,3 @@ The KTX from Seoul Station to Singyeongju Station takes about 2 hours 10 minutes
 ## ☀️ See Gyeongju by day
 
 The night walk is only half the city. For **Bulguksa Temple**, the tombs in daylight, and the Hwangridan-gil snack crawl, read [Gyeongju in One Day by KTX: Bulguksa, Tombs, and Hwangridan-gil](/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/).
-
-{{< aff href="https://www.klook.com/en-US/activity/236761-gyeongju-bulguksa-temple-national-museum-full-day-cultural-tour/?aid=145455" text="Book a Gyeongju Bulguksa and museum day tour" >}}

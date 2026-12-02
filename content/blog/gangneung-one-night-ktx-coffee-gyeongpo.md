@@ -33,7 +33,6 @@ stops:
     lng: 128.87778
     note: "Historic house and museum in town."
 ---
-
 Gangneung is the easiest overnight trip from Seoul. The [KTX](https://www.klook.com/en-US/activity/127057-seoul-gangneung-ktx-train-ticket/?aid=145455) takes about 2 hours, the beach and the coffee street sit next to each other, and one night is enough to do both properly. You arrive by lunch, spend the afternoon on coffee and sand, and go home the next day after a slow morning.
 
 This guide was put together from recent listings, reviews, and official pages, checked November 2026. Train times and cafe hours change, so check them the day before you travel.
@@ -52,8 +51,6 @@ Take the KTX from **Seoul Station** or **Cheongnyangni Station** to Gangneung St
 
 If you would rather not plan the transport at all, a day tour from Seoul covers the Gangneung highlights and brings you back the same evening. It is a good option if you cannot stay the night.
 
-{{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="Book the Gangneung day tour from Seoul on Klook" >}}
-
 {{< figure src="images/photos/gangneung-naver-station-01.webp" alt="Gangneung Station, a white curved building with a blue sign, under a clear sky" caption="Gangneung Station, a white curved building with a blue sign, under a clear sky. Photo: Naver blog teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}
 
 ## ☕ Afternoon: Anmok Coffee Street
@@ -69,6 +66,8 @@ Start at Anmok Beach Coffee Street, the row of cafes along Anmok Beach. Gangneun
 > **🔥 Local tip:** The window seats on the sea side fill fast on weekends, so go to your first cafe straight off the train instead of browsing the whole street first. The cafes open early, and the morning light on the water is the quietest hour on the street.
 
 Do not try to do five cafes in one afternoon. Pick two at most: one for the coffee, one for the view. The street is short, and the point is the slow afternoon, not the count. Walk the beach between them. Anmok Beach is a wide sand beach, and the walk from one end of the coffee street to the other takes about 20 minutes.
+
+{{< aff href="https://www.klook.com/en-US/activity/127057-seoul-gangneung-ktx-train-ticket/?aid=145455" text="Book Seoul to Gangneung KTX tickets" >}}
 
 ## 🌅 Sunset: Gyeongpo Beach and Gyeongpo Lake
 
@@ -109,6 +108,8 @@ For dinner, walk to **Gangneung Jungang Market** for dakgangjeong, the sweet and
 
 {{< sticker kind="yum" >}}
 
+{{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="Book the Gangneung day tour from Seoul on Klook" >}}
+
 ## 🌊 Next morning: Jumunjin and Ojukheon
 
 Start the second day at **Jumunjin Beach**, about 20 minutes north by bus or taxi. The beach is known for two things: the BTS bus stop, the simple bus shelter from the album photos that fans visit, and the breakwater, a long concrete pier that is good for a walk. The bus stop draws a line on weekends, so go early if you want a photo without a queue.
@@ -131,13 +132,13 @@ End the morning at Ojukheon, the historic house in town where the scholar Yulgok
 
 One night is the sweet spot. Two nights is better if you want the sunrise and a slow morning, and the 2-day starlight tour from Seoul is the packaged version of exactly that, with an overnight stay and a night-sky stop included.
 
-{{< aff href="https://www.klook.com/en-HK/activity/177365-gangneung-starlight-tour-from-seoul/?aid=145455" text="Book the 2-day Gangneung starlight tour from Seoul on Klook" >}}
-
 ## 🏨 Where to stay
 
 Stay near Gyeongpo Beach or Anmok Beach, not near the station. The station area is quiet at night, and the beach area has the cafes and the restaurants.
 
 For a mid-range stay near the beach, Skybay Hotel Gyeongpo is about 224,000 won a night for two adults, within a range of about 80,000 to 258,000 won (Agoda rates via Roomrate, late November 2026). Confirm the walk to the beach on the map, not just the listing.
+
+{{< aff href="https://www.klook.com/en-HK/activity/177365-gangneung-starlight-tour-from-seoul/?aid=145455" text="Book the 2-day Gangneung starlight tour from Seoul on Klook" >}}
 
 ## 🗓️ Your Gangneung night at a glance
 
@@ -156,5 +157,3 @@ For a mid-range stay near the beach, Skybay Hotel Gyeongpo is about 224,000 won 
 ## 🍽️ Keep eating around Gangneung
 
 - [Sokcho and Seoraksan in one night from Seoul](/blog/sokcho-seorak-one-night-from-seoul/) - the next stop up the east coast, with the mountain, the beach, and the same overnight rhythm.
-
-{{< aff href="https://www.klook.com/en-US/activity/127057-seoul-gangneung-ktx-train-ticket/?aid=145455" text="Book Seoul to Gangneung KTX tickets" >}}

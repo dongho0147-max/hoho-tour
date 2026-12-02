@@ -61,7 +61,6 @@ landmarks:
     symbol: "🏛️"
 map_note: "Gaekridan-gil is not on the map: no verified coordinates were found for it, so it was left out rather than guessed."
 ---
-
 Jeonju is the easiest food city to reach from Seoul, and one day is enough to understand why people love it. You take the KTX in the morning, you walk through the largest hanok village in Korea before lunch, you eat the bibimbap the city is famous for, and you end the afternoon in a cafe on Gaekridan-gil. Then you are back in Seoul for dinner, or you stay the night and see the village lit up. Either way, the day works.
 
 {{< sticker kind="lets-go" >}}
@@ -85,6 +84,8 @@ Start at Gyeonggijeon, the shrine that holds the royal portrait of King Taejo, t
 Entry is 3,000 KRW per adult, and free on the last Wednesday of each month. Free guided walks run daily from inside the main gate and last about an hour. The 11:00 and 14:00 departures list English, and there are Korean-only ones at 10:00, 15:00 and 16:00. If you arrive early, walk the village streets first and join the later tour.
 
 {{< collage "images/photos/jeonju-02.webp|Gyeonggijeon shrine from another angle|Photo: Mobius6, CC BY-SA 4.0" "images/photos/jeonju-03.webp|A street in Jeonju Hanok Village|Photo: ecodallaluna, CC BY-SA 2.0" >}}
+
+{{< aff href="https://www.klook.com/activity/86815-jeonju-day-tour/?aid=145455" text="See the Jeonju Hanok Village day tour from Seoul on Klook" >}}
 
 ## 🏘️ How do you walk the village without getting lost in the crowds?
 
@@ -120,7 +121,7 @@ After bibimbap, try the street food. The village lanes sell choco pies, rice cak
 
 If you would rather let someone else handle the transport, a guided day tour from Seoul covers the village with about five hours of free time there, plus a village map. The Klook Jeonju day tour lists 4.7 out of 5 from 695 reviews, and a hanbok and foodie package adds a premium hanbok rental. Plan on a 12.5 to 13.5 hour day, since the operator warns the return can run late in traffic.
 
-{{< aff href="https://www.klook.com/activity/86815-jeonju-day-tour/?aid=145455" text="See the Jeonju Hanok Village day tour from Seoul on Klook" >}}
+{{< aff href="https://www.klook.com/en-HK/activity/75845-naejang-mountain-jeonju-hanok-village/?aid=145455" text="See the Naejangsan and Jeonju Hanok Village day tour on Klook" >}}
 
 ## ☕️ What is Gaekridan-gil, and why end the day there?
 
@@ -136,7 +137,7 @@ The night version of this day, market stalls and makgeolli included, is the [Jeo
 
 If you are doing Jeonju as part of a longer autumn trip, one more option exists: a combined Naejangsan and Jeonju Hanok Village day tour from Seoul, which pairs the mountain foliage with the village in a single 14 to 15 hour day. It is a long day, so only pick it if you actually want both stops.
 
-{{< aff href="https://www.klook.com/en-HK/activity/75845-naejang-mountain-jeonju-hanok-village/?aid=145455" text="See the Naejangsan and Jeonju Hanok Village day tour on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/2999-jeonju-hanok-village-tour-seoul/?aid=145455" text="Book a Jeonju Hanok Village day tour from Seoul" >}}
 
 ## 🚫 Skip this if...
 
@@ -168,5 +169,3 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 | Afternoon | Jeondong Cathedral and Omokdae | Cathedral front, then the viewpoint over the rooftops |
 | Late afternoon | Gaekridan-gil | Coffee and a slow hour in a cafe |
 | Evening | Jeonju Station | KTX back to Seoul, or stay the night in a hanok guesthouse |
-
-{{< aff href="https://www.klook.com/en-US/activity/2999-jeonju-hanok-village-tour-seoul/?aid=145455" text="Book a Jeonju Hanok Village day tour from Seoul" >}}

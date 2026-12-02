@@ -33,7 +33,6 @@ stops:
     lng: 128.87778
     note: "Historic house and museum in town."
 ---
-
 **강릉은 서울에서 비교적 쉽게 다녀올 수 있는 1박 여행지예요.** [KTX](https://www.klook.com/en-US/activity/127057-seoul-gangneung-ktx-train-ticket/?aid=145455)로 2시간 안팎이고, 해변과 커피거리가 가까이 붙어 있어서 하룻밤이면 둘 다 즐길 수 있어요. 점심때 도착해서 오후는 커피와 모래사장에서 보내고, 다음 날 느긋한 아침을 보낸 뒤 돌아가면 돼요.
 
 **이 글은 강릉시 관광 안내와 한국관광공사 자료를 바탕으로 2026년 11월에 정리했어요.** 열차 시간과 카페 영업시간은 바뀌니 여행 전날 확인하세요.
@@ -54,9 +53,9 @@ stops:
 
 > **🔥 현지 팁:** 버스 시간은 강릉 버스정보시스템(bis.gn.go.kr)에서 미리 확인하세요. 배차 간격은 노선과 요일에 따라 달라요.
 
-{{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="클룩에서 서울 출발 강릉 당일투어 예약하기" >}}
-
 {{< figure src="images/photos/gangneung-naver-station-01.webp" alt="맑은 하늘 아래 파란 표지판이 보이는 흰색 곡선 건물, 강릉역" caption="맑은 하늘 아래 파란 표지판이 보이는 흰색 곡선 건물, 강릉역이에요. 사진: 네이버 블로그 teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/127057-seoul-gangneung-ktx-train-ticket/?aid=145455" text="서울-강릉 KTX 티켓 예약하기" >}}
 
 ## ☕ 오후: 안목 커피거리
 
@@ -75,6 +74,8 @@ stops:
 {{< figure src="images/photos/gangneung-anmok-letterbox-ed-01.webp" alt="안목해변 모래 위의 눈 달린 빨간 우체통" caption="안목해변 모래 위의 눈 달린 빨간 우체통. 사진: Sergiy Galyonkin, CC BY-SA 4.0 (Wikimedia Commons), 하늘 보정" >}}
 
 {{< figure src="images/photos/gangneung-naver-anmok-cafe-view-01.webp" alt="소나무와 바다가 보이는 통창 카페" caption="소나무와 바다가 보이는 통창 카페. 사진: Naver blog sn98143 (blog.naver.com/sn98143/224454924063)" >}}
+
+{{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="클룩에서 서울 출발 강릉 당일투어 예약하기" >}}
 
 ## 🌅 일몰: 경포해변과 경포호
 
@@ -118,6 +119,8 @@ stops:
 
 {{< sticker kind="yum" >}}
 
+{{< aff href="https://www.klook.com/en-HK/activity/177365-gangneung-starlight-tour-from-seoul/?aid=145455" text="클룩에서 서울 출발 강릉 별빛 2일 투어 예약하기" >}}
+
 ## 🌊 다음 날 아침: 주문진과 오죽헌
 
 **둘째 날은 북쪽의 주문진 쪽으로 가서 시작하세요.** BTS 버스정류장은 주문진읍 향호리 **향호해변**에 있어요(강릉시 관광포털). 방탄소년단 앨범 재킷에 나온 바닷가 버스정류장을 포토존으로 다시 만든 곳이에요.
@@ -133,26 +136,6 @@ stops:
 오전은 시내의 고택 오죽헌에서 마무리하세요. 율곡 이이가 태어난 집으로 알려진 곳이고, **시립박물관**이 함께 있어요. 강릉시 안내로 관람 시간은 **09:00~18:00**이고 입장은 17:00까지예요.
 
 **입장료는 어른 {{< pr "3,000원" >}}이고 만 65세 이상은 무료예요.** 정월 초하루와 설날, 추석 당일에는 실내 전시실이 쉬어요.
-
-## 🛏️ 1박일까요, 2박일까요?
-
-| 숙박 | 얻는 것 |
-| --- | --- |
-| 1박 | 커피거리, 두 해변, 호수, 주문진, 오죽헌 |
-| 2박 | 위의 모든 것에 느긋한 둘째 날과 정동진 일출 |
-| 당일치기 | 커피거리와 해변 하나. 호수 산책은 빠져요 |
-
-1박이 딱 좋아요. 일출과 느긋한 아침을 원한다면 2박이 더 좋아요.
-
-{{< figure src="images/photos/gangneung-p13-03.webp" alt="파도치는 해변 옆 테이블 위의 커피잔과 책" caption="파도치는 해변 옆 테이블 위의 커피잔과 책이에요. 사진: Pexels" >}}
-
-{{< aff href="https://www.klook.com/en-HK/activity/177365-gangneung-starlight-tour-from-seoul/?aid=145455" text="클룩에서 서울 출발 강릉 별빛 2일 투어 예약하기" >}}
-
-## 🏨 어디에 묵을까요?
-
-**역 근처보다 경포해변이나 안목해변 근처에 묵으세요.** 해변 쪽에 카페와 식당이 모여 있어요. 경포 스카이베이 호텔은 성인 2명 기준 1박 약 224,000원이고 범위는 약 80,000~258,000원이에요(아고다 요금을 모은 Roomrate 기준, 2026년 11월 말).
-
-예약 전에 목록이 아니라 지도에서 해변까지의 거리를 확인하세요. 가격은 날짜마다 크게 달라지니 실시간으로 비교하세요.
 
 ## 🗓️ 강릉 1박을 한눈에
 
@@ -170,8 +153,24 @@ stops:
 | 다음 날 늦은 오전 | 오죽헌 |
 | 다음 날 오후 | 서울행 KTX |
 
+## 🛏️ 1박일까요, 2박일까요?
+
+| 숙박 | 얻는 것 |
+| --- | --- |
+| 1박 | 커피거리, 두 해변, 호수, 주문진, 오죽헌 |
+| 2박 | 위의 모든 것에 느긋한 둘째 날과 정동진 일출 |
+| 당일치기 | 커피거리와 해변 하나. 호수 산책은 빠져요 |
+
+1박이 딱 좋아요. 일출과 느긋한 아침을 원한다면 2박이 더 좋아요.
+
+{{< figure src="images/photos/gangneung-p13-03.webp" alt="파도치는 해변 옆 테이블 위의 커피잔과 책" caption="파도치는 해변 옆 테이블 위의 커피잔과 책이에요. 사진: Pexels" >}}
+
+## 🏨 어디에 묵을까요?
+
+**역 근처보다 경포해변이나 안목해변 근처에 묵으세요.** 해변 쪽에 카페와 식당이 모여 있어요. 경포 스카이베이 호텔은 성인 2명 기준 1박 약 224,000원이고 범위는 약 80,000~258,000원이에요(아고다 요금을 모은 Roomrate 기준, 2026년 11월 말).
+
+예약 전에 목록이 아니라 지도에서 해변까지의 거리를 확인하세요. 가격은 날짜마다 크게 달라지니 실시간으로 비교하세요.
+
 ## 🍽️ 강릉을 계속 먹어보세요
 
 - [서울에서 1박 속초·설악산](/kr/blog/sokcho-seorak-one-night-from-seoul/) - 동해안을 따라 올라가는 다음 정거장으로, 산, 해변, 같은 1박 리듬이에요.
-
-{{< aff href="https://www.klook.com/en-US/activity/127057-seoul-gangneung-ktx-train-ticket/?aid=145455" text="서울-강릉 KTX 티켓 예약하기" >}}

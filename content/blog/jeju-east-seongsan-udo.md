@@ -33,7 +33,6 @@ stops:
     lng: 126.84164
     note: "Lava-tube cave and gardens near Seongsan village."
 ---
-
 East Jeju is the one day trip on the island that works as a single loop. You climb a volcanic cone in the morning, take a 15-minute ferry to a small island for the afternoon, and end the day on a cliff coast with the cone behind you. Start at 08:00 and you are back in Seongsan village for dinner.
 
 This guide was put together from recent listings, reviews, and official pages, checked November 2026. Ferry times shift by season and stop in bad weather, so confirm the first and last boats on the day itself.
@@ -62,6 +61,8 @@ The free part is worth your time too. A coastal path drops to Umutgae Coast, whe
 
 {{< figure src="images/photos/jeju-seongsan-sunrise-commons-01.webp" alt="Sunrise sky over the sea with Seongsan Ilchulbong on the horizon" caption="Sunrise sky over the sea with Seongsan Ilchulbong on the horizon. Photo: Sukkim1996, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/237266-jeju-udo-east-jeju-full-day-tour-with-tangerine-picking/?aid=145455" text="Book the Udo and East Jeju full-day tour on Klook" >}}
+
 ## ⛴️ Take the ferry to Udo Island
 
 From the peak, walk 10 minutes to Seongsan Port. Ferries to Udo leave about every 30 minutes, and the crossing takes about 15 minutes. Bring your passport: you show it when you buy the ticket and when you board. In November, boats from Seongsan run only until about 17:00, and the last boat back leaves Udo around 17:00 as well, so do not cut it close.
@@ -82,11 +83,7 @@ Eat peanut ice cream while you are there. Udo is known for its peanuts, and the 
 
 If you would rather not plan the ferry, the bus, and the bike rental yourself, a guided day tour covers Seongsan, Udo, and Seopjikoji in one booking with hotel pickup.
 
-{{< aff href="https://www.klook.com/en-US/activity/237266-jeju-udo-east-jeju-full-day-tour-with-tangerine-picking/?aid=145455" text="Book the Udo and East Jeju full-day tour on Klook" >}}
-
 There is also a private version of the same loop, which suits a group that wants its own pace and a driver who waits at each stop.
-
-{{< aff href="https://www.klook.com/en-HK/activity/141274-jeju-udo-island-seongsan-ilchulbong-seopjikoji-day-tour/?aid=145455" text="Book the private Udo, Seongsan, and Seopjikoji day tour on Klook" >}}
 
 ## 🌅 Finish at Seopjikoji and Gwangchigi Beach
 
@@ -100,12 +97,13 @@ Come back on the ferry by mid-afternoon and walk or take a short taxi ride to Se
 
 Then end at **Gwangchigi Beach**, the black-sand beach that faces Seongsan Ilchulbong across the water. It is the classic photo of the east coast: dark sand in front, the cone behind. It is not a swimming beach for most of the year, so treat it as a viewpoint and a walk, not a place to lay out a towel.
 
-
 ## 🛏️ Where to stay in the east
 
 If you are doing this as a day trip from Jeju City, you do not need to move hotels. The trunk bus from Jeju City reaches Seongsan in about 90 minutes, and the first bus leaves early enough to make the 08:00 start work.
 
 If you want the sunrise from the peak, stay one night in Seongsan village instead. Staying over also means you catch the first ferry to Udo before the day crowds arrive. In Seongsan, Blue Mountain Hotel is about 56,000 won a night for two adults and Co-op City Hotel Seongsan about 97,000 won (Agoda rates via Roomrate, late November 2026).
+
+{{< aff href="https://www.klook.com/en-HK/activity/141274-jeju-udo-island-seongsan-ilchulbong-seopjikoji-day-tour/?aid=145455" text="Book the private Udo, Seongsan, and Seopjikoji day tour on Klook" >}}
 
 ## 🚌 East Jeju: bus or tour?
 
@@ -130,9 +128,9 @@ The bus option works, but it has one weak point: the last bus from Seongsan to J
 | 16:00 | Seopjikoji cliffs | 1 hour | Walk or short taxi |
 | 17:00 | Gwangchigi Beach | 30 minutes | Walk from Seopjikoji |
 
+{{< aff href="https://www.klook.com/en-US/activity/141274-jeju-udo-island-seongsan-ilchulbong-seopjikoji-day-tour/?aid=145455" text="Book a Jeju east course (Udo, Seongsan) day tour" >}}
+
 ## 🍽️ Keep eating around Jeju
 
 - [Jeju in 3 days without a rental car](/blog/jeju-3-days-no-car/) - the no-car base plan for this east-coast day, with bus numbers and fares.
 - [Jeju west coast: Aewol, oreum, and cafes](/blog/jeju-west-aewol-oreum-cafes/) - the other side of the island, for the cafe streets and the sunset oreum walk.
-
-{{< aff href="https://www.klook.com/en-US/activity/141274-jeju-udo-island-seongsan-ilchulbong-seopjikoji-day-tour/?aid=145455" text="Book a Jeju east course (Udo, Seongsan) day tour" >}}

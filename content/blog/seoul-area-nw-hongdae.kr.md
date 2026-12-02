@@ -32,7 +32,6 @@ faq:
   - q: "공항에서 어떻게 가나요?"
     a: "공항철도 일반열차로 홍대입구역까지 약 1시간, 4,750원부터예요."
 ---
-
 **일정: 1일, 1박.** 서울은 한 번에 짜기엔 커서 세 구역으로 나눴어요. 이 글이 첫 번째예요. 공항철도로 오면 홍대입구역에 내리기 때문에 서북권에서 시작하는 게 가장 쉬워요. 전체는 5일 코스예요. 이 구역에서 1일(1박), [중앙 종로](/kr/blog/seoul-area-central-jongno/)에서 2일, [남동권](/kr/blog/seoul-area-southeast-seongsu-gangnam/)에서 2일을 보내요.
 
 {{< sticker kind="lets-go" >}}
@@ -50,6 +49,8 @@ faq:
 
 {{< figure src="images/photos/seoul-yeonnam-blue-cafe-01.webp" alt="파란 물결무늬 벽화와 연남(Yeon-Nam) 간판이 있는 카페" caption="파란 물결무늬 벽화와 연남(Yeon-Nam) 간판이 있는 카페이에요. 사진: 네이버 블로그 motion_amilie (blog.naver.com/motion_amilie/224491724307)" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="소규모 한식 BBQ 나이트 푸드투어 예약하기" >}}
+
 ## 🍽️ 점심 한 곳
 
 **을밀대**, 평양냉면집이에요. 구글 평점 4.2, 리뷰 4,482개로 Korea on a Plate의 홍대권 목록에서 리뷰가 가장 많아요(2026년 11월 25일 기준이고 숫자는 계속 바뀌어요). 매일 11:00~22:00, 마포구 숭문길 24, 6호선 대흥역 2번 출구에서 408m예요. 비짓서울은 반죽에 전분이 많이 들어가 호불호가 갈린다고 안내해요. 출처: 시간·주소는 비짓서울, 평점은 Korea on a Plate.
@@ -57,6 +58,14 @@ faq:
 {{< sticker kind="yum" >}}
 
 {{< collage "images/photos/seoul-eulmildae-naengmyeon-01.webp|을밀대 평양냉면|사진: 네이버 블로그" "images/photos/seoul-eulmildae-naengmyeon-04.webp|위에서 본 을밀대 냉면|사진: 네이버 블로그" "images/photos/seoul-eulmildae-naengmyeon-03.webp|을밀대 냉면 클로즈업|사진: 네이버 블로그" "images/photos/seoul-eulmildae-naengmyeon-05.webp|을밀대 가게 외관|사진: 네이버 블로그" >}}
+
+## 🛏️ 숙소(1박)
+
+**L7 홍대 바이 롯데**, 마포구 양화로 141의 340실 호텔이고 옥상 수영장이 있어요. 호텔 공식 사이트에서 확인했어요: lottehotel.com/hongdae-l7. 객실은 비수기 기준 1박 약 190,000~240,000원이고(2026년 6~10월 예약 사이트 집계 기준), 붐비는 주말에는 더 올라요. 공항철도 일반열차가 홍대입구역까지 바로 가요.
+
+다음: [중앙 종로, 2일](/kr/blog/seoul-area-central-jongno/).
+
+{{< sticker kind="tired-rest" >}}
 
 ## 🧭 가기 전에 알아두면 좋은 점
 
@@ -71,11 +80,3 @@ faq:
 **경의선숲길.** 6.3km 길이로 옛 철길을 따라 연남동 가좌역에서 효창공원앞역을 지나 원효1동 주민센터까지 이어져요. 경의선 책거리와 가장 긴 구간인 연트럴파크가 포함되고, 연트럴파크에서는 현지인들이 돗자리를 펴고 쉬어요. 일부 구간에는 옛 철로와 건널목을 재현해 뒀어요. 책거리부터 걸으려면 홍대입구역 6번 출구로 나와 옛 철길을 따라 역 쪽으로 되돌아가면 돼요. 출처: Visit Seoul, VISITKOREA.
 
 **한 시간 여유가 있다면 망원시장.** 40년 넘게 이어 온 전통시장이고 저렴한 길거리 음식으로 알려져 있어요. 비짓서울은 닭강정 가게 Q's Dakgangjeong과 매운 크로켓·도넛으로 유명한 황인호 크로켓을 꼽아요. 🚇 6호선 망원역 2번 출구예요. 영업시간은 공식 안내에서 확인하지 못했으니 가기 전에 확인하세요. 출처: 비짓서울(2026년 12월 기준).
-
-## 🛏️ 숙소(1박)
-
-**L7 홍대 바이 롯데**, 마포구 양화로 141의 340실 호텔이고 옥상 수영장이 있어요. 호텔 공식 사이트에서 확인했어요: lottehotel.com/hongdae-l7. 객실은 비수기 기준 1박 약 190,000~240,000원이고(2026년 6~10월 예약 사이트 집계 기준), 붐비는 주말에는 더 올라요. 공항철도 일반열차가 홍대입구역까지 바로 가요.
-
-다음: [중앙 종로, 2일](/kr/blog/seoul-area-central-jongno/).
-
-{{< sticker kind="tired-rest" >}}

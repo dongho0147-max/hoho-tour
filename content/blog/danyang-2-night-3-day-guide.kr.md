@@ -76,7 +76,6 @@ faq:
   - q: "언제 가는 게 좋아요?"
     a: "4~5월과 10~11월이 가장 무난해요. 겨울은 조용하지만 해가 짧아요."
 ---
-
 [단양](https://www.klook.com/en-US/activity/157939-dynamic-danyang-tour-from-seoul/?aid=145455) 2박 3일은 가는 순서만 맞추면 알차고, 틀리면 하루가 통째로 날아가요. 스카이워크는 화요일에 쉬고, 빛터널은 오후 2시에야 열고, 서울행 막차는 요일에 따라 아예 없어요.
 
 이 글은 서울에서 출발하는 11월~3월 기준이에요. 동선은 한 번에 끝나게 짜고, 바뀌기 쉬운 요금과 시간은 공식 안내로 확인했어요.
@@ -91,6 +90,8 @@ faq:
 > **💡 꿀팁:** 2일 차는 고수동굴(오전) → 스카이워크(이른 오후) → 빛터널(저녁) 순서로 가세요. 스카이워크와 빛터널은 지도상 2km 남짓이라 이동이 짧고, 빛터널이 열 시간에 딱 맞아요.
 
 {{< sticker kind="warning" >}}
+
+{{< aff href="https://www.klook.com/ko/activity/104295-chunggbuk-danyang-paragliding-experience/?aid=145455" text="클룩에서 단양 패러글라이딩 예약하기" rel="sponsored noopener" >}}
 
 ## 🧳 출발 전 체크: 단양은 어떻게 갈까요?
 
@@ -118,9 +119,7 @@ faq:
 
 시장과 강변 산책로를 걸어서 다니고 싶다면 단양읍 시내의 **단양관광호텔 에델바이스**도 후보예요. 80실 전 객실이 강 전망이에요(호텔 공식 소개).
 
-{{< aff href="https://www.klook.com/ko/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="클룩에서 소노벨 단양 요금 보기" rel="sponsored noopener" >}}
-
-{{< aff href="https://www.klook.com/ko/hotels/detail/278013-danyang-tourist-hotel-edelweiss/?aid=145455" text="클룩에서 단양관광호텔 에델바이스 요금 보기" rel="sponsored noopener" >}}
+{{< aff href="https://www.klook.com/ko/activity/231975-seoul-danyang-full-day-experience-with-mancheonha-skywalk-local-food/?aid=145455" text="서울 출발 단양 당일 투어, 스카이워크와 현지 음식" rel="sponsored noopener" >}}
 
 ## 🏯 1일 차: 도착하자마자 단양의 대표 풍경을 다 볼 수 있을까요?
 
@@ -177,6 +176,8 @@ faq:
 
 {{< figure src="images/photos/danyang-naver-jando-day-01.webp" alt="잔잔한 강 위 바위 절벽을 따라 놓인 단양강 잔도" caption="잔잔한 강 위 바위 절벽을 따라 놓인 단양강 잔도. 사진: Naver blog smc0863 (blog.naver.com/smc0863/224295758547)" >}}
 
+{{< aff href="https://www.klook.com/ko/activity/72759-mancheonha-skywalk-dodamsambong-peaks-cruise/?aid=145455" text="만천하스카이워크, 소백산, 도담삼봉 유람선" rel="sponsored noopener" >}}
+
 ## ⛰️ 2일 차: 동굴, 스카이워크, 빛터널을 순서대로 다 볼 수 있을까요?
 
 **순서가 전부예요.** 동굴 → 스카이워크 → 빛터널로 가면 빛터널이 열 시간에 맞고, 스카이워크 발권 마감도 지나지 않아요.
@@ -209,8 +210,6 @@ faq:
 
 > **💡 꿀팁:** 패러글라이딩 날짜를 먼저 잡고 나머지를 맞추세요. 못 뜨면 그 시간에 스카이워크를 앞당기면 돼요.
 
-{{< aff href="https://www.klook.com/ko/activity/104295-chunggbuk-danyang-paragliding-experience/?aid=145455" text="클룩에서 단양 패러글라이딩 예약하기" rel="sponsored noopener" >}}
-
 {{< figure src="images/photos/danyang-paraglide-04.jpg" alt="강 골짜기 위로 노을 속을 나는 초록 패러글라이더" caption="강 골짜기 위로 노을 속을 나는 초록 패러글라이더예요. 사진: 한국관광공사" >}}
 
 {{< figure src="images/photos/danyang-paragliding-commons-01.webp" alt="단양의 산과 강 위를 나는 패러글라이더" caption="단양의 산과 강 위를 나는 패러글라이더. 사진: Douglas Perkins, CC BY 4.0 (위키미디어 커먼즈)" >}}
@@ -226,6 +225,8 @@ faq:
 {{< figure src="images/photos/danyang-tunnel-rainbow-01.jpg" alt="무지개빛 조명이 이어지는 터널 입구" caption="무지개빛 조명이 이어진 터널이에요. 사진: 수양개빛터널 공식, 여행을 말하다" >}}
 
 {{< collage "images/photos/danyang-tunnel-media-01.jpg|벽과 천장이 영상으로 채워진 미디어 아트 복도|사진: 단양 공식 블로그, 여행을 말하다" "images/photos/danyang-blog-07-tunnel.jpg|수양개빛터널 LED 정원의 밤 풍경|사진: 수양개빛터널 공식 사이트" >}}
+
+{{< aff href="https://www.klook.com/ko/activity/158780-danyang-private-taxi-tour/?aid=145455" text="단양 프라이빗 택시 투어" rel="sponsored noopener" >}}
 
 ## 🍲 3일 차: 단양의 마지막 한 끼는 뭘로 할까요?
 
@@ -273,6 +274,8 @@ faq:
 
 {{< figure src="images/photos/danyang-jangdari-sikdang-naver-02.webp" alt="장다리식당 음식 사진 1" caption="장다리식당 음식 사진 1. 사진: 네이버 블로그" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/157939-dynamic-danyang-tour-from-seoul/?aid=145455" text="단양 당일투어 예약하기" >}}
+
 ## 🗺️ 3일 한눈에 보기
 
 | 일차 | 오전 | 오후 | 저녁 |
@@ -281,6 +284,8 @@ faq:
 | 2일 차 | 고수동굴 | 스카이워크, 선택: 패러글라이딩 | 수양개빛터널 |
 | 3일 차 | 강변 산책, 차량은 보발재와 구인사 | 쏘가리 매운탕, 귀가 | |
 
+{{< aff href="https://www.klook.com/ko/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="클룩에서 소노벨 단양 요금 보기" rel="sponsored noopener" >}}
+
 ## 💡 시간을 아껴주는 팁
 
 - **스카이워크와 빛터널은 화요일에 잡지 마세요.** 둘 다 매주 화요일에 쉬어요.
@@ -288,16 +293,10 @@ faq:
 - **패러글라이딩 날짜를 먼저 잡고** 나머지를 맞추세요.
 - **돌아오는 차편을 먼저 확인하세요.** 단양발 버스는 요일에 따라 운행하지 않는 편이 있어요.
 
+{{< aff href="https://www.klook.com/ko/hotels/detail/278013-danyang-tourist-hotel-edelweiss/?aid=145455" text="클룩에서 단양관광호텔 에델바이스 요금 보기" rel="sponsored noopener" >}}
+
 ## 🎟️ 클룩에서 예약할 수 있는 단양 투어
 
 차 없이 가거나 이동이 부담스럽다면 아래 상품이 있어요. 보발재는 입장권이 없는 무료 도로라 따로 예약할 상품은 없어요.
 
-{{< aff href="https://www.klook.com/ko/activity/231975-seoul-danyang-full-day-experience-with-mancheonha-skywalk-local-food/?aid=145455" text="서울 출발 단양 당일 투어, 스카이워크와 현지 음식" rel="sponsored noopener" >}}
-
-{{< aff href="https://www.klook.com/ko/activity/72759-mancheonha-skywalk-dodamsambong-peaks-cruise/?aid=145455" text="만천하스카이워크, 소백산, 도담삼봉 유람선" rel="sponsored noopener" >}}
-
-{{< aff href="https://www.klook.com/ko/activity/158780-danyang-private-taxi-tour/?aid=145455" text="단양 프라이빗 택시 투어" rel="sponsored noopener" >}}
-
 _사실 확인 출처(2026년 11월 28일 확인): **고수동굴**(gosucave.co.kr), 만천하스카이워크(danyang.go.kr/tour/1926, dytc.or.kr/mancheonha), 수양개빛터널(ledtunnel.co.kr), 도담삼봉 유람선(danyangcruise.co.kr), 단양강 잔도(danyang.go.kr/geopark/1790), 단양관광호텔 에델바이스(danyang.go.kr), 단양군 교통정보(danyang.go.kr/tour/1919), 소노벨 단양 공지(sonohotelsresorts.com/belle_dy/notice), 보발재(충북나드리 tour.chungbuk.go.kr, Korea Beyond Seoul koreabeyondseoul.com, 하루하루 여행 블로그 haruharu-11.tistory.com)._
-
-{{< aff href="https://www.klook.com/en-US/activity/157939-dynamic-danyang-tour-from-seoul/?aid=145455" text="단양 당일투어 예약하기" >}}

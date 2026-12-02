@@ -33,7 +33,6 @@ stops:
 image: "images/photos/busan-naver-milmyeon-bowl-01.webp"
 image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 ---
-
 부산은 서울과 먹는 방식이 달라요. 이곳의 대표 식사는 고기구이도 아니고 궁궐 근처 국밥집의 탕도 아니에요. 아침 여덟 시에, 혹은 긴 밤을 보낸 자정에, 교대 근무자와 어부로 가득한 가게에서 아무도 서두르지 않고 먹는 돼지국밥 한 그릇이에요.
 
 어느 시간에 먹어도 맛은 같아요. 그게 이 국밥의 핵심이에요.
@@ -55,7 +54,6 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 먼저 맛을 보고, 조금 넣고, 또 조금 더 넣으세요. 내 그릇이니 내 입맛에 맞추면 돼요. 옆 테이블에서는 아무도 신경 쓰지 않아요.
 
 {{< sticker kind="lets-go" >}}
-
 
 ## 🍲 어디서 시작할까요? 서면의 송정삼대
 
@@ -84,6 +82,8 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 가기 전에 지도 앱에서 그날 영업 여부를 확인하세요. 현금만 받았다는 후기도 있으니 지폐를 챙기면 마음이 편해요.
 
 {{< collage "images/photos/busan-haeundae-wonjo-halmae-gukbap-01.webp|해운대원조할매국밥 소고기국밥|사진: 네이버 블로그" "images/photos/busan-haeundae-wonjo-halmae-gukbap-02.webp|해운대원조할매국밥 콩나물국밥|사진: 네이버 블로그" "images/photos/busan-haeundae-wonjo-halmae-gukbap-03.webp|해운대원조할매국밥 본점 간판|사진: 네이버 블로그" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/?aid=145455" text="클룩에서 부산 일일 투어(스카이캡슐·감천) 둘러보기" >}}
 
 ## 🍜 밀면이란 무엇이고, 쉬운 첫 그릇은 어디일까요?
 
@@ -121,6 +121,8 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 
 남포동 일대에서 하루를 보낸다면 할매가야밀면에서 먼저 시작하세요. 내호는 여유 있게 돌아다닐 수 있는 날을 위해 남겨 두세요. 역사는 진짜지만, 차가운 면 한 그릇 때문에 오후를 서두르며 망칠 가치는 없어요.
 
+{{< aff href="https://www.klook.com/en-US/activity/175722-busan-gukje-market-biff-square-half-day-local-food-experience/?aid=145455" text="부산 시장 먹거리 투어 예약하기" >}}
+
 ## 🌇 그릇과 그릇 사이에는 무엇을 볼까요?
 
 **부산은 국밥만 있는 도시가 아니에요.** 식사 사이에 돈이 들지 않는 풍경이 둘 있어요. 항구 위 언덕의 알록달록한 집들이 있는 **감천문화마을**과, 해운대 해변이에요.
@@ -130,8 +132,6 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 {{< figure src="images/photos/busan-04.webp" alt="부산 자갈치시장 풍경" caption="부산 자갈치시장 풍경이에요. 사진: Bernard Gagnon, CC0" >}}
 
 부산에서 하루뿐이라면 이동 시간을 먼저 계산해 보세요. 식당들이 서로 떨어져 있어서 하루에 다 가려면 욕심을 줄이는 편이 좋아요.
-
-{{< aff href="https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/?aid=145455" text="클룩에서 부산 일일 투어(스카이캡슐·감천) 둘러보기" >}}
 
 ## ✅ 2일 일정 한눈에 보기
 
@@ -143,5 +143,3 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 ## 🗺️ 2일 코스로 그릇 따라가기
 
 **국밥은 여행의 절반일 뿐이에요.** 이 식당들 주변의 해변, 스카이캡슐, 감천, 시장은 [부산 2일 코스: 해운대, 광안리, 감천](/kr/blog/busan-2-day-haeundae-gwangalli-gamcheon/)에서 읽어 보세요.
-
-{{< aff href="https://www.klook.com/en-US/activity/175722-busan-gukje-market-biff-square-half-day-local-food-experience/?aid=145455" text="부산 시장 먹거리 투어 예약하기" >}}

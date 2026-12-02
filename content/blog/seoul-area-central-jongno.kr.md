@@ -33,7 +33,6 @@ stops:
     lng: 126.9870892
     note: "2일 차 일몰"
 ---
-
 **일정: 2일, 2박.** 중앙권은 서울의 옛 도심이고, 궁궐, 한옥 골목, 찻집 거리, 시장이 가까이 모여 있어요. 5일 코스의 가운데예요. [서북권](/kr/blog/seoul-area-nw-hongdae/) 다음, [남동권](/kr/blog/seoul-area-southeast-seongsu-gangnam/) 앞이에요.
 
 ## 🏯 1일 차: 한복 입고 궁궐, 그다음 북촌
@@ -45,8 +44,6 @@ stops:
 5. **오후: 북촌.** 경복궁에서 직선거리로 약 0.9km예요. 중심 골목(북촌로11길 일대, 레드존)은 관광객이 10:00~17:00에만 방문할 수 있어요. 그 밖의 시간에 방문하면 과태료 10만 원이 붙을 수 있어요. 사람이 사는 동네니 조용히 걸으세요. 출처: 서울시.
 
 > **🔥 현지 팁: 경복궁이 쉬는 화요일엔 창덕궁으로.** 창덕궁은 월요일에 쉬고, 경복궁은 화요일에 쉬어요. 일정이 월·화에 걸리면 순서를 바꾸세요. 창덕궁은 11~1월 09:00~17:30(입장 마감 16:30)이고 일반 입장료는 3,000원이에요. 🚇 3호선 안국역 3번 출구예요. 후원(비원)은 가이드 투어로만 들어가요. 한국어 투어는 11~2월 10:00~15:00 매시 정각, 영어 투어는 12~2월 10:30, 11:30, 14:30에 있어요. 회차마다 최대 100명(온라인 50명, 현장 50명)이고 성인 5,000원이에요. 후원 표와 별개로 창덕궁 입장권도 따로 사야 해요. 출처: 비짓서울 창덕궁·후원 안내(2026년 12월 기준).
-
-{{< aff href="https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="클룩에서 경복궁 근처 한복 대여 예약하기" >}}
 
 {{< figure src="images/photos/seoul-bukchon-golden-01.webp" alt="황금빛 석양 속 기와지붕 골목 끝으로 도시와 N서울타워가 보이는 풍경" caption="황금빛 석양 속 기와지붕 골목 끝으로 도시와 N서울타워가 보이는 풍경이에요. 사진: 인스타그램 @seoul_korea (instagram.com/p/DTxgUPfEXoD/)" >}}
 
@@ -72,6 +69,8 @@ stops:
 
 {{< sticker kind="must-visit" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="클룩에서 경복궁 근처 한복 대여 예약하기" >}}
+
 ## 🍢 2일 차: 인사동, 광장시장, 해 질 녘 남산
 
 1. **오전: 인사동.** 북촌 남쪽의 전통 공예·찻집 거리예요. 인사동길에서 광장시장까지는 직선거리로 약 1.4km라서 거리를 걷다 시장에서 마무리할 수 있어요.
@@ -80,8 +79,6 @@ stops:
 4. **일몰: N서울타워.** 남산케이블카는 비짓서울 기준 4호선 명동역 4번 출구에서 571m예요. 매일 10:00~23:00 운행하고 날씨가 나쁘면 멈출 수 있어요. 왕복 성인 15,000원이에요. 전망대는 성인 29,000원, 평일 10:00~22:30, 주말·공휴일 10:00~23:00에 열어요. 야외 테라스는 무료예요. 출처: N서울타워, 남산케이블카, 비짓서울.
 
 {{< figure src="images/photos/seoul-insadong-naver-teahouse-01.webp" alt="Hanok teahouse entrance with flower beds under a blue sky" caption="한옥 찻집 입구와 꽃밭, 파란 하늘이에요. 사진: 네이버 블로그 haemandalman (blog.naver.com/haemandalman/224209494584)" >}}
-
-{{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="클룩에서 N서울타워 전망대 티켓 예약하기" >}}
 
 {{< figure src="images/photos/seoul-namsan-ig-autumn-01.webp" alt="푸른 하늘 아래 N서울타워가 보이는 붉은 단풍과 억새 언덕길" caption="푸른 하늘 아래 N서울타워가 보이는 붉은 단풍과 억새 언덕길이에요. 사진: 인스타그램 @yoonss_17 (instagram.com/p/DerCaQMIEAu/)" >}}
 
@@ -104,6 +101,8 @@ stops:
 {{< sticker kind="yum" >}}
 
 **2일 차 저녁, 청계천과 조계사.** 청계천은 연중 무휴, 무료로 걸을 수 있어요. 🚇 1·2호선 시청역 4번 출구가 가까워요. 조계사는 24시간 열려 있고 입장이 무료예요(한국관광공사 안내). 올해 서울빛초롱축제는 2026년 12월 11일부터 2027년 1월 31일까지 청계천(청계광장~삼일교)에서 열리고 입장은 무료예요. 점등 시간은 공식 안내에서 확인하고 가세요. 출처: 비짓서울, 한국관광공사(2026년 12월 기준).
+
+{{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="클룩에서 N서울타워 전망대 티켓 예약하기" >}}
 
 ## 🛏️ 숙소(2·3박)
 

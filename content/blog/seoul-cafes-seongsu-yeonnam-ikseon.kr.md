@@ -30,7 +30,6 @@ stops:
     lng: 126.9897757
     note: "Hanok lanes"
 ---
-
 서울에는 한 사람이 평생 다 가 보기 어려울 만큼 좋은 카페가 많아요. 그러니 영리한 방법은 동네 세 곳을 골라 제대로 걷는 거예요. 큰 창고 카페의 [성수](https://www.klook.com/en-US/activity/217039-seongsu-station-ttukseom-hangang-park-half-day-river-hidden-gems-tour/?aid=145455), 공원 옆 푸른 커피의 연남, 기와지붕 한옥 카페의 익선동. 하루에 세 가지 분위기를 만나고, 모든 걸 다 하려는 곳은 없어요.
 
 이 가이드는 직접 가 본 경험이 아니라 자료 조사를 바탕으로 썼어요. 동네 소개와 영업시간은 서울 공식 관광정보와 서울시 자료에서 가져왔고 2026년 11월에 정리했어요. 개인 카페에는 공식 가격표가 없어요. 기준점 하나만 적으면, 스타벅스 코리아 톨 사이즈 아메리카노는 2025년 1월 인상 이후 {{< pr "4,700원" >}}이에요(코리아헤럴드). 이 동네 개인 카페 음료는 보통 그 이상으로 잡으면 돼요. 경의선숲길과 익선동 골목은 걷는 데 무료예요. 서울 카페는 메뉴와 영업시간이 자주 바뀌니, 꼭 가고 싶은 곳은 가기 전에 확인하세요.
@@ -66,6 +65,8 @@ stops:
 성수가 가장 넓고, 연남이 가장 느긋하고, 익선동은 골목에 등이 켜지는 해 진 뒤가 가장 예뻐요. 세 곳을 똑같이 좋아할 필요는 없어요. 그날 기분에 맞는 곳을 골라 거기서 더 오래 머무세요.
 
 > **🔥 현지 팁:** {{< mk "동네마다 카페를 다섯 곳씩 가려 하지 마세요." >}} 동네당 좋은 카페 두 곳이 적당한 속도예요. 세 곳이 한계고, 그 이상이면 다 같은 맛이 나고 발이 항복해요.
+
+{{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="클룩에서 광장시장 먹거리·성곽 워킹투어 보기" >}}
 
 ## 🌳 연남동은 어떻게 제대로 즐길까요?
 
@@ -113,7 +114,7 @@ stops:
 
 {{< sticker kind="yum" >}}
 
-{{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="클룩에서 광장시장 먹거리·성곽 워킹투어 보기" >}}
+{{< aff href="https://www.klook.com/en-US/activity/217039-seongsu-station-ttukseom-hangang-park-half-day-river-hidden-gems-tour/?aid=145455" text="성수·뚝섬 한강공원 반일 투어 예약하기" >}}
 
 ## 🚫 이럴 땐 건너뛰세요
 
@@ -133,5 +134,3 @@ stops:
 | 저녁 | 익선동 | 한옥 골목, 디저트 카페, 해 진 뒤 등불 |
 
 카페 크롤 후에도 배가 고픈가요? [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 **광장시장**에서 빈대떡과 마약김밥으로 시작하고, [서울의 오래된 식당](/kr/blog/seoul-old-restaurants-baekban-bbq/)은 새벽 소고기 국물, 낮 삼계탕, 밤 바비큐로 이어져요.
-
-{{< aff href="https://www.klook.com/en-US/activity/217039-seongsu-station-ttukseom-hangang-park-half-day-river-hidden-gems-tour/?aid=145455" text="성수·뚝섬 한강공원 반일 투어 예약하기" >}}

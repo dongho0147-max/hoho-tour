@@ -20,7 +20,6 @@ stops:
     lng: 126.9897757
     note: "Coffee in a hanok lane"
 ---
-
 There is a way to eat in Seoul that has nothing to do with restaurants. No reservation, no menu, no table. You walk into a market in the morning, hungry, with cash in your pocket, and you let the smell decide. It is the best food morning in the city, and it is also the most forgiving. You cannot order wrong in a market. You point, you eat, you keep walking.
 
 The walk in this guide starts at **Gwangjang Market**, winds through the old streets around Jongno, and ends wherever your feet give out, usually in a narrow hanok alley with a coffee in your hand. It takes a morning, it costs less than a single restaurant dinner, and it shows you a Seoul that the shopping districts never will. If you want the full first-trip version of the city, the palaces and the river and the tower, the [Seoul Essential 3-Day Guide](/blog/seoul-essential-3-day-guide/) is the place to start. This walk is what you do on the morning after, when you already know your way around and you want to eat like someone who lives here.
@@ -81,6 +80,8 @@ The gimbap you see in the market is not the gimbap from a convenience store, and
 
 {{< figure src="images/photos/seoul-gwangjang-jeon-commons-01.webp" alt="Trays of pan-fried pancakes and jeon at Gwangjang Market" caption="Trays of pan-fried pancakes and jeon at Gwangjang Market. Photo: Pfc. Bo Park, 2ID PAO, US Army, public domain (Wikimedia Commons)" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="Book a Gwangjang Market food walk" >}}
+
 ## 🚶 Where do you go after the market?
 
 By late morning, the market starts to fill with visitors, and that is your cue to leave. The walk from Gwangjang to the old streets around Jongno takes ten minutes, and it feels like stepping from one century into another and then back again. The alleys here are narrow, the buildings are low, and the shops are the kind that have been selling the same thing for forty years: brassware, paper, tea, herbal medicine.
@@ -90,7 +91,6 @@ You will pass a tea house, then a shop selling nothing but scissors, then a tiny
 {{< figure src="images/photos/seoul-bosingak-01.webp" alt="Bosingak Pavilion in Jongno" caption="Bosingak Pavilion in Jongno. Tristan Surtel, CC BY-SA 4.0" >}}
 
 This is where the walk stops being a food tour and becomes a wander, and that is the point. Do not plan this part. Turn down whatever alley looks interesting, stop when something smells good, and keep a coffee in your hand for the last stretch. Ikseon-dong, the hanok alley neighborhood a short walk west, is a good place to end up. The old wooden houses there have become cafes and small restaurants, and the lanes are so narrow that two people can barely pass, which is exactly why they are lovely. Sit down, order something warm, and let your feet rest. You have earned it.
-
 
 A few practical things worth knowing before you go. Eat a small breakfast before you come, not a big one, because you want to be hungry enough to try things but not so hungry that you fill up at the first stall. Wear shoes you can stand in for three hours, because there is almost nowhere to sit in a market and you will be on your feet the whole time.
 
@@ -106,5 +106,3 @@ A few practical things worth knowing before you go. Eat a small breakfast before
 {{< sticker kind="checklist" >}}
 
 Still hungry after the market? [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/) runs beef soup at dawn, baekban at noon, and barbecue at night, and the [Seoul cafe crawl](/blog/seoul-cafes-seongsu-yeonnam-ikseon/) ends the day in the hanok lanes of Ikseon-dong.
-
-{{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="Book a Gwangjang Market food walk" >}}

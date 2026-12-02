@@ -62,7 +62,6 @@ landmarks:
     symbol: "🌳"
 map_note: "Yangnyeongsi herbal medicine market is not on the map: no verified coordinates were found for it, so it stays as a text mention only. The alley walk passes its neighbourhood on foot."
 ---
-
 Daegu is the easiest big-city day trip in Korea that most travelers skip. The KTX from Seoul takes under two hours, the subway costs a flat {{< hl "1,500 KRW" >}} a ride, and the center packs a century of modern history, one of the country's oldest markets, and a mountain view into a single walkable day. Come hungry: Daegu has its own list of ten official local dishes, and several of them are things you cannot get done properly anywhere else.
 
 This guide is written from research, not from a single visit. Times and prices below come from official city and operator pages, checked November 19, 2026. Anything we could not confirm against an official page is marked (unconfirmed), so treat those lines as leads, not promises.
@@ -81,10 +80,6 @@ Dongdaegu Station sits on subway **Line 1**, and the station building connects s
 
 If you would rather have the day organized for you, the Daegu city tour bus leaves from the square in front of Dongdaegu Station. The downtown loop costs {{< hl "10,000 KRW" >}} for adults and {{< pr "8,000 KRW" >}} for teens, with a discount to {{< pr "8,000 KRW" >}} if you hold a same-day train, bus, or plane ticket. It runs Tuesday to Sunday and rests on Mondays, and the operator currently advertises a 30 percent Wednesday discount on its own page. Departure times are hourly from 09:30 to 15:30 in secondary sources, but we could not confirm the timetable on the official page (unconfirmed).
 
-{{< aff href="https://www.klook.com/activity/111728-daegu-hop-on-hop-off-bus-tour-open-top/?aid=145455" text="Book the Daegu Hop-On Hop-Off Bus Tour on Klook" >}}
-
-{{< aff href="https://www.klook.com/en-US/activity/194467-daegu-one-day-tour-palgongsan-cable-car-e-world-night-view/?aid=145455" text="Book the Daegu one-day tour with Palgongsan Cable Car and E-World night view on Klook" >}}
-
 {{< sticker kind="lets-go" >}}
 
 ## 🚶 Morning: the Modern Alley walk
@@ -92,6 +87,8 @@ If you would rather have the day organized for you, the Daegu city tour bus leav
 Start at Cheongna Hill and walk the Modern Alley course 2, Daegu's signature history walk. The whole loop is 1.64 km and takes about two hours on foot, and it is free and open at all hours. The route strings together the old missionaries' houses on the hill, the March 1st Independence Movement road, **Gyesan Cathedral**, the former homes of the poets Lee Sang-hwa and Seo Sang-don, and Jin-golmok, the old herbal medicine lane. Free guided tours run on Saturdays at 10:00 and 14:00 from the tourist information center, though the center's own opening hours differ between sources (unconfirmed), so arrive a few minutes early and ask in person.
 
 Gyesan Cathedral is the visual anchor of the walk, a red-brick church from the early 1900s that still holds Mass. The parish office is open 09:00 to 20:00 Tuesday to Friday, 09:00 to 20:30 on Saturdays, and 07:00 to 22:30 on Sundays, with a lunch break from 12:30 to 14:00; it is closed Mondays. The interior viewing hours for visitors are (unconfirmed); only the office hours are officially posted, and access can be limited during Mass, so keep quiet inside and check at the door.
+
+{{< aff href="https://www.klook.com/activity/111728-daegu-hop-on-hop-off-bus-tour-open-top/?aid=145455" text="Book the Daegu Hop-On Hop-Off Bus Tour on Klook" >}}
 
 ## 🥟 Lunch and afternoon: Seomun Market
 
@@ -119,6 +116,8 @@ Daegu has two cable cars, and one of them fits the end of this day. Apsan Cable 
 
 Palgongsan Cable Car is the mountain one, an hour northeast at 820 m, and it pairs with the temples on Palgongsan rather than the downtown route. The round trip is {{< pr "14,000 KRW" >}} for adults per the city tourism page, and the November hours are 09:30 to 17:10, with seasonal weekend extensions. The operator posts fares and the timetable as images, which we could not read, so both numbers are worth re-checking on the operator's site (unconfirmed) before you build a day around them.
 
+{{< aff href="https://www.klook.com/en-US/activity/194467-daegu-one-day-tour-palgongsan-cable-car-e-world-night-view/?aid=145455" text="Book the Daegu one-day tour with Palgongsan Cable Car and E-World night view on Klook" >}}
+
 ## 🍽️ What to eat: Daegu's official ten
 
 Daegu keeps an official list of ten local dishes, and three of them make a good dinner shortlist for first-timers. Ttaro-gukbap is the city's signature soup, served with the rice and broth in separate bowls, and the city says the chili oil is made by melting beef tallow rather than steeping flakes in vegetable oil, which gives it a deeper, rounder heat. Makchang, grilled beef or pork intestine, is the famous one, and Daegu's tourism office lists dedicated restaurants for it, including Dongdongbae near Namsan-ro and Palgong Makchang off Dongseong-ro. Dongin-dong jjimgalbi is the sleeper pick: a whole alley of spicy braised short rib places on Dongdeok-ro 36-gil, with Wolseong and Dongwon among the listed names.
@@ -142,6 +141,8 @@ E-World and its 83 Tower, the 202 m landmark over **Duryu Park**, is the add-on 
 Skip the night market plan if you are in Daegu Monday to Thursday, because the night market simply does not open on those days and the day market closes at 18:00. Skip Palgongsan on this itinerary if you also want the alley walk and the market, because the mountain eats half a day and deserves its own. And skip Apsan's late car if the forecast is wet, because the summit view is the whole point.
 
 {{< sticker kind="warning" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/111728-daegu-hop-on-hop-off-bus-tour-open-top/?aid=145455" text="Book the Daegu hop-on hop-off bus tour" >}}
 
 ## 🛏️ Where to stay
 
@@ -169,5 +170,3 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 ## 🧭 Keep going from Daegu
 
 Daegu sits on the same KTX line as two of our other favorite trips. North toward Seoul, [Gyeongju in One Day by KTX](/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/) pairs **Bulguksa Temple** with the tomb park an hour away. South, [Busan in Two Bowls](/blog/busan-pork-soup-milmyeon/) keeps the food theme going with pork soup and milmyeon at the end of the line.
-
-{{< aff href="https://www.klook.com/en-US/activity/111728-daegu-hop-on-hop-off-bus-tour-open-top/?aid=145455" text="Book the Daegu hop-on hop-off bus tour" >}}

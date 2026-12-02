@@ -62,7 +62,6 @@ landmarks:
     symbol: "🌳"
 map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌표가 없어 본문 언급만 남겼습니다. 골목 산책길이 그 근처를 지나갑니다."
 ---
-
 대구는 여행자들이 자주 건너뛰는, 가장 쉬운 대도시 당일치기 코스예요. 서울에서 KTX로 2시간이 채 안 걸리고, 도심에 근대 골목과 오래된 시장, 산 전망이 하루에 다 들어와요.
 
 배고프게 오세요. 대구에는 다른 곳에서는 제대로 맛보기 어려운 향토음식이 많아요.
@@ -93,8 +92,6 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 **동대구역은 지하철 1호선과 바로 이어져요.** 대구 지하철은 전 구간 균일 요금이라 교통카드로 {{< pr "1,500원" >}}, 1회권은 {{< pr "1,700원" >}}이에요. **1호선**과 **2호선**은 반월당에서 갈아타고, 3호선은 모노레일로 도심을 돌아요.
 
 정리된 하루를 원하면 대구시티투어버스도 있어요. 화요일부터 일요일까지 운행하고 월요일은 쉬어요. 노선과 시간표는 대구시티투어 공식 사이트에서 확인하세요.
-
-{{< aff href="https://www.klook.com/en-US/activity/194467-daegu-one-day-tour-palgongsan-cable-car-e-world-night-view/?aid=145455" text="클룩에서 대구 하루 투어(팔공산 케이블카·이월드 야경) 예약하기" >}}
 
 {{< sticker kind="lets-go" >}}
 
@@ -129,6 +126,8 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 {{< figure src="images/photos/daegu-naver-seomun-street-food-01.webp" alt="서문시장 철판 위에서 토치로 굽는 길거리 음식" caption="서문시장 철판 위에서 토치로 굽는 길거리 음식. 사진: Naver blog pama13 (blog.naver.com/pama13/221633705216)" >}}
 
 {{< sticker kind="yum" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/194467-daegu-one-day-tour-palgongsan-cable-car-e-world-night-view/?aid=145455" text="클룩에서 대구 하루 투어(팔공산 케이블카·이월드 야경) 예약하기" >}}
 
 ## 🎸 오후 늦게: 김광석길
 
@@ -180,6 +179,8 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 
 {{< sticker kind="warning" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/111728-daegu-hop-on-hop-off-bus-tour-open-top/?aid=145455" text="대구 시티투어 버스 예약하기" >}}
+
 ## 🛏️ 어디에 묵을까요?
 
 당일치기로 충분해요. 묵는다면 토요코인 대구 동성로가 12월 2~3일 기준 세금 포함 1박 약 88,500원이에요(익스피디아 코리아 목록). 날짜에 따라 요금이 바뀌어요.
@@ -212,5 +213,3 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 대구는 같은 KTX 노선에 있는 두 여행과 이어져요.
 
 서울 쪽으로는 [경주 당일치기](/kr/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/)가 가까워요. 불국사와 **고분공원**을 묶어요. 남쪽으로는 [부산 돼지국밥·밀면](/kr/blog/busan-pork-soup-milmyeon/)이 먹거리 테마를 이어가요.
-
-{{< aff href="https://www.klook.com/en-US/activity/111728-daegu-hop-on-hop-off-bus-tour-open-top/?aid=145455" text="대구 시티투어 버스 예약하기" >}}

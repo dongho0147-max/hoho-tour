@@ -47,7 +47,6 @@ landmarks:
     symbol: "🏛️"
 map_note: "Banghwasuryujeong is not on the map: no verified coordinates were found for it, so it was left out rather than guessed."
 ---
-
 수원은 서울에서 가장 쉽게 다녀오는 역사 당일치기 여행지예요. 성곽 길이는 약 5.7km이고, 성곽을 따라 둘레길이 이어져요. 네 개의 성문과 그 한가운데의 [화성](https://www.klook.com/en-US/activity/29707-suwon-hwaseong-fortress-folk-village-tour/?aid=145455)행궁을 한 번의 산책에 담을 수 있어요.
 
 {{< sticker kind="lets-go" >}}
@@ -96,6 +95,8 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 {{< figure src="images/photos/suwon-wall-night-commons-01.webp" alt="밤에 불을 밝힌 화성 성곽과 누각" caption="밤에 불을 밝힌 화성 성곽과 누각. 사진: Rtflakfizer, CC BY-SA 4.0 (위키미디어 커먼즈)" >}}
 
+{{< aff href="https://www.klook.com/en-CA/activity/202678-suwon-starfield-library-hwaseong-fortress-day-tour-with-night-view/?aid=145455" text="클룩에서 수원 화성·별마당도서관 야경 투어 보기" >}}
+
 ## 🏯 화성행궁 안에는 무엇이 있나요?
 
 **화성행궁은 정조 임금이 아버지의 능을 찾을 때 머물도록 지은 성곽 안의 임시 궁궐이에요.** **09:00~18:00**에 열고 연중무휴예요. 입장 마감은 관람시간 1시간 전이에요.
@@ -128,12 +129,13 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 어차는 성곽을 도로 쪽에서 보여 주고, 걷기는 성벽 위에서 보여 줘요. 시간이 있다면 걸으세요.
 
+{{< aff href="https://www.klook.com/en-HK/activity/107202-starfield-library-tour-suwon/?aid=145455" text="클룩에서 별마당도서관·화성 가이드 투어 보기" >}}
+
 ## 🍖 저녁에 무엇을 주문할까요
 
 **수원 갈비예요.** 이 도시는 테이블에서 구워 먹는 양념 소갈비로 유명해요. 팔달문과 수원역 근처에 갈비 식당이 많아요.
 
 가격과 영업 시간은 가게마다 달라요. 직원이 구워 주겠다고 하면 맡기세요.
-
 
 소고기가 취향이 아니라면 팔달문 근처 통닭 거리도 있어요. 갈비보다 가볍고 빨라서 타야 할 기차가 있다면 알맞은 저녁이에요.
 
@@ -145,13 +147,11 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 투어는 수원을 다른 곳과 묶고 싶을 때만 의미가 있어요. 투어는 상품마다 포함 내용과 시간이 다르니 예약 전에 상세 페이지를 읽어 보세요.
 
-{{< aff href="https://www.klook.com/en-CA/activity/202678-suwon-starfield-library-hwaseong-fortress-day-tour-with-night-view/?aid=145455" text="클룩에서 수원 화성·별마당도서관 야경 투어 보기" >}}
-
-{{< aff href="https://www.klook.com/en-HK/activity/107202-starfield-library-tour-suwon/?aid=145455" text="클룩에서 별마당도서관·화성 가이드 투어 보기" >}}
-
 ## 🚫 이런 경우엔 건너뛰세요
 
 **비가 오면 돌계단이 미끄럽고 어차도 운행하지 않을 수 있으니 성곽 전체 한 바퀴는 건너뛰세요.** 11월 말에는 궁궐 야간 개장이 끝났으니 건너뛰세요.
+
+{{< aff href="https://www.klook.com/en-US/activity/29707-suwon-hwaseong-fortress-folk-village-tour/?aid=145455" text="수원 화성 당일투어 예약하기" >}}
 
 ## 🛏️ 어디에 묵을까요?
 
@@ -181,5 +181,3 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 | 저녁 | 팔달문 일대 | 수원 갈비 저녁, 이후 귀가 |
 
 성곽 하나를 끝냈으니 역사 하루를 더 해볼까요? [경주 당일 가이드](/kr/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/)는 KTX로 가서 고분과 사찰로 같은 매력을 보여 줘요. 갈비가 바비큐 공부를 더 하고 싶게 만든다면, [서울 노포](/kr/blog/seoul-old-restaurants-baekban-bbq/)도 읽어 보세요.
-
-{{< aff href="https://www.klook.com/en-US/activity/29707-suwon-hwaseong-fortress-folk-village-tour/?aid=145455" text="수원 화성 당일투어 예약하기" >}}

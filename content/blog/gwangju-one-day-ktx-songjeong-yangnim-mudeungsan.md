@@ -91,7 +91,6 @@ landmarks:
     symbol: "🕊️"
 map_note: "Yongsan Station is the Seoul departure point and stays off the map; the map covers the eight Gwangju stops and landmarks (9 with the departure point included in the frontmatter). Walking between the square and Yangnim is unconfirmed: a map app check is advised before publishing the 15-minute estimate."
 ---
-
 Gwangju is the easiest big city in the southwest to reach from Seoul, and one day is enough for its history, its food, and its art. The [KTX](https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455) from Yongsan takes under two hours, and the city center is compact enough to walk between its main sights.
 
 One naming note before you book anything: since July 1, 2026, Gwangju and the old South Jeolla Province have merged into the Jeonnam-Gwangju Special Metropolitan City. The merger changed the administration, not the map: the five districts are unchanged, and Gwangju-Songjeong is still the KTX station. Some official pages have not caught up with the new name or address yet, so both names refer to the same place.
@@ -118,6 +117,8 @@ Walk on into the alley behind the market and you are on Songjeong Tteokgalbi Str
 
 {{< sticker kind="yum" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="Get a Korea Rail Pass for KTX day trips" >}}
+
 ## 🚇 Into town on Line 1
 
 Gwangju has exactly one subway line, which makes it impossible to get lost. **Line 1** runs from Gwangju-Songjeong through the city center to Sotae, and the ride to Munhwa-jeondang Station, the stop for the square, takes 23 minutes. The fare is {{< pr "1,250 KRW" >}} with a transit card and {{< pr "1,400 KRW" >}} for a single ticket, and a T-money card works here too, though you cannot recharge it in Gwangju (unconfirmed).
@@ -138,8 +139,6 @@ Next to the square, the Asia Culture Center is a vast cultural complex built int
 
 If you want the downtown story told properly, with the square, the old office, and the old town alleys, the Gwangju Soul Walk runs a 6.5-hour English tour that covers them in one afternoon.
 
-{{< aff href="https://www.klook.com/en-US/activity/160778-gwangju-soul-walk-human-acts-5-18-democracy-old-town-tour/?aid=145455" text="Book the Gwangju Soul Walk English tour on Klook" >}}
-
 Cross the main road east and the grid turns into Dongmyeong-dong, the cafe quarter locals call Dongmyeong-dong, a grid of low houses, book cafes, and roasteries that is at its best in the late afternoon.
 
 ## 🐧 Late afternoon: the Yangnim-dong lanes
@@ -149,6 +148,8 @@ Fifteen minutes south on foot from the square (walking route unconfirmed, so che
 {{< figure src="images/photos/gwangju-yangnim-church-commons-01.webp" alt="Yangnim Church, a red-brick church tower in Yangnim-dong" caption="Yangnim Church, a red-brick church tower in Yangnim-dong. Photo: Bernard Gagnon, CC0 (Wikimedia Commons)" >}}
 
 Start at the **Yangnim Village** Story Center, the tourist information point, open 10:00 to 17:00. Then walk the lanes to the Horace Underwood house, the old missionary homes, and **Penguin Village**, the alley of penguin statues and small shops that locals love for photos.
+
+{{< aff href="https://www.klook.com/en-US/activity/160778-gwangju-soul-walk-human-acts-5-18-democracy-old-town-tour/?aid=145455" text="Book the Gwangju Soul Walk English tour on Klook" >}}
 
 ## ⛰️ If you have half a day more: Mudeungsan
 
@@ -161,8 +162,6 @@ Mudeungsan is the mountain that stands over every Gwangju skyline, a national pa
 Cheonwangbong, the 1,187-meter summit, sits inside a military zone and is not a casual add-on, so plan it as a separate half day, not as an evening after the square.
 
 If you would rather not deal with buses at all, or you want to fold in Damyang's bamboo forest or another southwest stop, the private taxi tour from Gwangju covers Damyang, Gochang, Suncheon, and Yeosu in a day.
-
-{{< aff href="https://www.klook.com/en-US/activity/190223-gwangju-damyang-gochang-suncheon-yeosu-private-taxi-tour-from-gwangju/?aid=145455" text="Book the private taxi tour from Gwangju on Klook" >}}
 
 ## 🍚 What Gwangju tastes like
 
@@ -177,6 +176,8 @@ One seasonal warning: the **Daein Art Market** near the square ran its night mar
 ## 🌸 When to come
 
 Spring is azalea season on Mudeungsan: the royal azaleas bloom in early May and peak mid-month along the ridge. Autumn is the best walking season downtown. The Gwangju Biennale ran through November; the 2026 edition has closed, so art travelers should watch for the next one.
+
+{{< aff href="https://www.klook.com/en-US/activity/190223-gwangju-damyang-gochang-suncheon-yeosu-private-taxi-tour-from-gwangju/?aid=145455" text="Book the private taxi tour from Gwangju on Klook" >}}
 
 ## ✅ Your Gwangju day at a glance
 
@@ -196,5 +197,3 @@ Spring is azalea season on Mudeungsan: the royal azaleas bloom in early May and 
 One day covers the route above, but two things sit outside a day trip. The National May 18 Cemetery in Buk-gu, where the uprising's dead rest, is open 09:00 to 18:00 with last entry at 17:00 and free parking; it is a separate trip from downtown and the public transport route is unconfirmed, so plan it as its own half day. The **National Gwangju Museum** is free and open 10:00 to 18:00 if you have a spare hour. Staying over also lets you start Mudeungsan at dawn, which is the only sane way to fit Seoseokdae and the city into one trip. If you do stay, the practical bases are downtown around Chungjang-ro and the ACC for restaurants and nightlife, or out by Gwangju-Songjeong Station for an early KTX.
 
 And if the southwest has you hooked, Jeonju and its hanok village make the natural next stop: the [Jeonju one-day guide](/blog/jeonju-one-day-hanok-bibimbap-gaekridan/) picks up right where this one ends.
-
-{{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="Get a Korea Rail Pass for KTX day trips" >}}

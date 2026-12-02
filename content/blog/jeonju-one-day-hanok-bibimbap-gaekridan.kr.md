@@ -61,7 +61,6 @@ landmarks:
     symbol: "🏛️"
 map_note: "Gaekridan-gil is not on the map: no verified coordinates were found for it, so it was left out rather than guessed."
 ---
-
 전주는 서울에서 가기 가장 쉬운 먹거리 도시이고, 하루면 사람들이 왜 이 도시를 좋아하는지 알기에 충분해요. 아침에 KTX를 타고, 점심 전에 한국에서 가장 큰 [한옥마을](https://www.klook.com/en-US/activity/2999-jeonju-hanok-village-tour-seoul/?aid=145455)을 걷고, 도시의 명물인 비빔밥을 먹고, 오후는 객리단길의 카페에서 마무리해요. 저녁에는 서울로 돌아오거나, 하룻밤 묵으며 불 켜진 마을을 보세요.
 
 {{< sticker kind="lets-go" >}}
@@ -92,6 +91,8 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 {{< collage "images/photos/jeonju-02.webp|다른 각도에서 본 경기전|사진: Mobius6, CC BY-SA 4.0" "images/photos/jeonju-03.webp|전주 한옥마을의 거리|사진: ecodallaluna, CC BY-SA 2.0" >}}
 
+{{< aff href="https://www.klook.com/activity/86815-jeonju-day-tour/?aid=145455" text="클룩에서 서울 출발 전주 한옥마을 당일투어 보기" >}}
+
 ## 🏘️ 인파 속에서 길 잃지 않고 마을을 걸으려면?
 
 **전주 한옥마을은 전주시 안내로 한옥 700여 채가 모여 있는 국내 최대 규모의 한옥촌이에요.** 한낮에는 특히 주말에 중심 거리가 붐벼요. 요령은 가장자리를 걷는 거예요.
@@ -112,7 +113,6 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 {{< figure src="images/photos/jeonju-naver-hanok-village-hall-01.webp" alt="푸른 하늘 아래 전주한옥마을 표석 옆의 한옥 건물" caption="푸른 하늘 아래 전주한옥마을 표석 옆의 한옥 건물이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
-
 {{< figure src="images/photos/jeonju-ig-hanok-lane-01.webp" alt="푸른 하늘 아래 한옥 지붕과 초록 나무 사이로 난 포장 골목" caption="전주 한옥마을, 한옥 지붕과 나무 사이로 난 골목이에요. Photo: Instagram @visitjeonju (instagram.com/visitjeonju/p/BiarAfkFxT0/)" >}}
 
 ## 🍚 점심은 무엇을 먹을까요?
@@ -120,7 +120,6 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 **비빔밥은 전주를 대표하는 음식이고, 전주가 2012년 유네스코 음식 창의도시로 지정된 것도 주로 이 덕분이에요.** 전주 비빔밥은 놋그릇에 밥과 여러 가지 고명, 날 쇠고기, 달걀노른자가 담겨 나와요. 유명한 집은 점심에 줄이 서니 일찍 가거나 시간을 살짝 피해서 가세요.
 
 줄이 길면 한두 골목 건너로 가세요. 마을에는 좋은 부엌이 가득하고, 현지 분들이 먹는 곳에서 먹는 게 가장 안전해요.
-
 
 > **🔥 현지 팁:** 이름난 비빔밥집은 주말 점심에 줄이 길어요. 11시 정각이나 14시 이후에 가면 덜 기다려요. 가격과 브레이크타임은 가게마다 다르니 방문 전에 확인하세요.
 
@@ -140,7 +139,7 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 {{< figure src="images/photos/jeonju-naver-bibimbap-01.webp" alt="놋그릇에 담긴 육회 비빔밥과 알록달록한 고명" caption="놋그릇에 담긴 육회 비빔밥과 알록달록한 고명. 사진: Naver blog sasunnyg1 (blog.naver.com/sasunnyg1/223078702263)" >}}
 
-{{< aff href="https://www.klook.com/activity/86815-jeonju-day-tour/?aid=145455" text="클룩에서 서울 출발 전주 한옥마을 당일투어 보기" >}}
+{{< aff href="https://www.klook.com/en-HK/activity/75845-naejang-mountain-jeonju-hanok-village/?aid=145455" text="클룩에서 내장산·전주 한옥마을 당일투어 보기" >}}
 
 ## ☕ 객리단길은 무엇이고, 왜 하루를 거기서 끝낼까요?
 
@@ -158,7 +157,7 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 시장 가판과 막걸리까지 포함한 이 하루의 밤 버전이 [해 진 뒤의 전주 가이드](/kr/blog/jeonju-night-market-cafes/)예요. 그리고 시장 한 끼로 부족하다면 [서울의 옛 시장을 천천히 걷는 먹거리 산책](/kr/blog/seoul-market-food-walk/)이 서울에서의 같은 아이디어예요. 걷고, 가리키고, 먹고, 반복하세요.
 
-{{< aff href="https://www.klook.com/en-HK/activity/75845-naejang-mountain-jeonju-hanok-village/?aid=145455" text="클룩에서 내장산·전주 한옥마을 당일투어 보기" >}}
+{{< aff href="https://www.klook.com/en-US/activity/2999-jeonju-hanok-village-tour-seoul/?aid=145455" text="전주 한옥마을 당일투어 예약하기" >}}
 
 ## 🚫 이럴 땐 건너뛰세요
 
@@ -194,5 +193,3 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 | 오후 | 전동성당과 오목대 | 성당(17:00까지), 그다음 전망 |
 | 늦은 오후 | 객리단길 | 커피와 카페에서의 느린 한 시간 |
 | 저녁 | 전주역 | 서울행 KTX, 또는 한옥 게스트하우스에서 1박 |
-
-{{< aff href="https://www.klook.com/en-US/activity/2999-jeonju-hanok-village-tour-seoul/?aid=145455" text="전주 한옥마을 당일투어 예약하기" >}}

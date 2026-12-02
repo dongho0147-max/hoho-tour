@@ -24,7 +24,6 @@ stops:
 image: "images/photos/seoul-wangbijip-bbq-02.webp"
 image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 ---
-
 서울 최고의 식사는 전망이나 코스 요리와 함께 오지 않아요. 아침 일곱 시의 놋그릇에 담겨 오거나, 뜨거운 뚝배기로 나오거나, 숯불 앞에서 직원이 구워 줘요.
 
 아래 식당들은 수십 년째 문을 열어 왔어요. 그중 몇 곳은 그 동네에 지하철이 닿기보다 먼저 생겼어요.
@@ -47,7 +46,6 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 국물집은 솥이 비면 문을 닫기도 해서 표기된 마감 시간보다 일찍 끝날 수 있어요. 일찍 가고, 가는 날 아침에 지도 앱으로 영업시간을 확인하세요.
 
 {{< sticker kind="lets-go" >}}
-
 
 ## 🍜 서울에서 가장 오래된 식당 중 하나, 이문설농탕에서 시작하는 이유는?
 
@@ -78,6 +76,8 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 {{< figure src="images/photos/seoul-37.webp" alt="뚝배기에 담긴 인삼 닭 수프 삼계탕, 끓는 국물 속 통닭" caption="뚝배기에 담긴 인삼 닭 수프 삼계탕, 끓는 국물 속 통닭이에요. 사진: karendotcom127, CC BY 2.0" >}}
 
 {{< collage "images/photos/seoul-hadongkwan-gomtang-01.webp|하동관 곰탕 놋그릇과 깍두기|사진: 네이버 블로그" "images/photos/seoul-hadongkwan-gomtang-02.webp|하동관 곰탕 수육을 든 숟가락|사진: 네이버 블로그" "images/photos/seoul-hadongkwan-gomtang-03.webp|파를 올린 하동관 곰탕|사진: 네이버 블로그" "images/photos/seoul-hadongkwan-gomtang-04.webp|하동관 맑은 곰탕 국물 클로즈업|사진: 네이버 블로그" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="소규모 한식 BBQ 나이트 푸드투어 예약하기" >}}
 
 ## 🐔 궁궐 옆 삼계탕집은 어디일까요? 토속촌 삼계탕
 
@@ -129,5 +129,3 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 {{< figure src="images/photos/seoul-commons-gwangjang-gate-01.webp" alt="파란 하늘 아래 광장시장 입구" caption="광장시장 입구예요. 사진: Bgag, CC0, 출처 위키미디어 커먼즈 (commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_01.jpg)" >}}
 
 이 먹거리 하루의 시장 버전이 궁금하세요? [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 **광장시장**에서 빈대떡, 마약김밥, 생선 가게로 시작해요.
-
-{{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="소규모 한식 BBQ 나이트 푸드투어 예약하기" >}}

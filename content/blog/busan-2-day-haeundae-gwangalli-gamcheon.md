@@ -45,7 +45,6 @@ faq:
   - q: "Is there a show at Gwangalli Beach at night?"
     a: "Visit Busan lists the Gwangalli M Drone Light Show on Saturdays in November 2026. Rain, strong wind or a typhoon can cancel or delay it. Source: Visit Busan."
 ---
-
 Two days is enough for Busan if you split it by coast, not by checklist. Day 1 is Haeundae and the eastern beaches, ending with the lit bridge at Gwangalli. Day 2 is the old town: Gamcheon in the morning, Jagalchi for lunch, and BIFF Square for street food. That is the whole trip, and it works on foot, by subway, and by one short taxi ride.
 
 This guide was put together from recent listings, reviews, and official pages, checked November 2026. Prices and hours change, so treat the numbers below as ranges.
@@ -64,11 +63,7 @@ Book the capsule at least a week ahead. Sunset slots sell out 2 to 4 weeks ahead
 
 > **🔥 Local tip:** The official site releases each date every Tuesday at 07:00 Korea time, 4 weeks ahead, and sunset and weekend slots go in minutes. If Mipo to Cheongsapo is sold out, try the reverse direction, Cheongsapo to Mipo: it is less in demand, and the sunset light over Haeundae is just as good from that side.
 
-{{< aff href="https://www.klook.com/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455" text="Book the Haeundae Sky Capsule and Beach Train voucher on Klook" >}}
-
 If you want the capsule, the temple, and Gamcheon done for you in one day, the guided day tour covers all three with pickup, and it is the simplest way to fit the Sky Capsule into a short trip.
-
-{{< aff href="https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/?aid=145455" text="Book the Busan day tour with Sky Capsule and Gamcheon on Klook" >}}
 
 {{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="A round white dessert on a bamboo tray held up against a harbor and city skyline" caption="A round white dessert on a bamboo tray held up against a harbor and city skyline. Photo: Naver blog ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
@@ -91,6 +86,8 @@ Take the subway or a short taxi to **Gwangalli Beach** for the evening. The beac
 {{< sticker kind="photo-spot" >}}
 
 Dinner here is easy: raw fish restaurants line the beach road, and the cafes stay open late. If that is more than you want to spend, the cafes and the fried chicken places on the beach road do the same view for less.
+
+{{< aff href="https://www.klook.com/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455" text="Book the Haeundae Sky Capsule and Beach Train voucher on Klook" >}}
 
 ## 🏘️ Day 2: Gamcheon Culture Village in the morning
 
@@ -122,6 +119,8 @@ For something lighter, try milmyeon, the Busan wheat noodle in clear broth. It i
 
 {{< sticker kind="yum" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/?aid=145455" text="Book the Busan day tour with Sky Capsule and Gamcheon on Klook" >}}
+
 ## 🍽️ What should you eat in Busan?
 
 Here is the short list, with what to expect at each stop.
@@ -141,13 +140,13 @@ Finish at BIFF Square, the street-food square a short walk from Jagalchi. It is 
 
 > **🔥 Local tip:** Stay in Haeundae for night 1 and move to Nampo or Seomyeon for night 2, or just stay in Haeundae for both nights and take the subway south on day 2. On the subway, go from Haeundae to Seomyeon on Line 2 and change to Line 1.
 
+{{< aff href="https://www.klook.com/en-US/activity/13011-skywalk-haedong-yonggungsa-temple-tour-busan/?aid=145455" text="Book the Busan full-day tour with Haedong Yonggungsa Temple on Klook" >}}
+
 ## 🛏️ Where to stay
 
 Haeundae is the best base for this route. The beach, the Blueline Park, and the subway are all in one place, and the cafes stay open late. Budget rooms near **Haeundae Station** run about 50,000 to {{< pr "80,000 KRW" >}}. Shilla Stay Haeundae, the hotel linked below, is about 100,000 to 210,000 won a night depending on the date (Korean booking blogs, November 2026), with the low end on quiet weekdays.
 
 If you want the temple and the coast covered without planning the buses, the full-day guided tour with **Haedong Yonggungsa Temple** is the other booking worth making. It runs the eastern coast, the temple, and Gamcheon in one day.
-
-{{< aff href="https://www.klook.com/en-US/activity/13011-skywalk-haedong-yonggungsa-temple-tour-busan/?aid=145455" text="Book the Busan full-day tour with Haedong Yonggungsa Temple on Klook" >}}
 
 ## 🍽️ More places worth a table
 
@@ -162,8 +161,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 | Day 1 | Haeundae Beach, Dongbaekseom walk | Sky Capsule or Beach Train | Gwangalli Beach, bridge lights |
 | Day 2 | Gamcheon Culture Village | Jagalchi Market, milmyeon | BIFF Square street food |
 
+{{< aff href="https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455" text="Get Haeundae Sky Capsule and Beach Train tickets" >}}
+
 ## 🍜 Keep eating in Busan
 
 Two days of beach walks work up an appetite. For the full bowl-by-bowl version of this trip, read [Busan in Two Bowls: Dwaeji Gukbap and Milmyeon](/blog/busan-pork-soup-milmyeon/): the 24-hour soup alley in Seomyeon, beef soup by Haeundae Beach, and the birthplace of milmyeon in Uam-dong.
-
-{{< aff href="https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455" text="Get Haeundae Sky Capsule and Beach Train tickets" >}}

@@ -90,7 +90,6 @@ faq:
   - q: "Can I buy single pieces at Dongdaemun?"
     a: "Visit Seoul warns that some Dongdaemun fashion buildings work as wholesale markets, where vendors may ask for bulk purchases. Several large malls stay open until midnight or later. Source: Visit Seoul, Seoul After Dark."
 ---
-
 Three days is the sweet spot for a first trip to Seoul. One day is a blur. Five days lets you add Busan or Jeju. Three days covers the palace and the old streets, with time left over for the food alleys and the river, and you still get an evening to yourself. That is the promise of this guide, and the plan below is built to keep it.
 
 {{< sticker kind="backpack" >}}
@@ -116,8 +115,6 @@ You land at Incheon Airport, about an hour from central Seoul. Pick one of these
 
 If you want the express ticket sorted before you land, book it ahead and activate it in the app after immigration.
 
-{{< aff href="https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="Book the AREX express ticket on Klook" >}}
-
 ### 💳 What should you sort out on day one?
 
 - **Get a T-money card** at any convenience store at the airport (about {{< pr "5,000 KRW" >}} for the card, then top up). It works on the subway, buses, and even at convenience stores. Tap in, tap out.
@@ -134,6 +131,8 @@ For a first trip, stay near a subway station in one of these three areas. Myeong
 
 If you pick Insadong, Ibis Ambassador Seoul Insadong is about 206,000 won a night for two adults on a winter weekday (Agoda rate via Roomrate, late November 2026, and it varies a lot by date). In Myeongdong, Lotte City Hotel Myeongdong was about 240,000 won for a twin room with tax in a 14 September 2026 price check, and quiet dates are cheaper.
 
+{{< aff href="https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="Book the AREX express ticket on Klook" >}}
+
 ## 🏯 Day 1: Can you beat the crowds at the palace?
 
 Start early. The palaces are best before the tour buses arrive.
@@ -145,8 +144,6 @@ Seoul's main royal palace was built in 1395. Come for the 10:00 or 14:00 Royal G
 Admission is {{< pr "3,000 KRW" >}} for adults aged 19 to 64. Wear a hanbok and {{< mk "entry is free" >}}. Your photos will look far better for it. Give the palace 2 hours. Do not rush the throne hall and the back gardens.
 
 The honest downside: the courtyard gets packed by 11, and the ceremony draws a crowd three deep. Come at 10 and you get the good light and the space. The palace is closed every Tuesday, and in winter (November to February) it is open 09:00 to 17:00 with last entry at 16:00. If your trip includes a Tuesday, swap Day 1 and Day 2. Subway: **Gyeongbokgung Station**, **Line 3**, Exit 5.
-
-{{< aff href="https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="Book a hanbok rental near Gyeongbokgung on Klook" >}}
 
 {{< figure src="images/photos/seoul-gwanghwamun-01.webp" alt="Gwanghwamun Square and Gwanghwamun Gate with Bukhansan behind" caption="Gwanghwamun Square and Gwanghwamun Gate with Bukhansan behind. Photo: Richard Mortel, CC BY 2.0" >}}
 
@@ -174,6 +171,8 @@ Insadong sits just south of Bukchon. It is the traditional craft and tea street,
 
 Walk the restored stream that runs through downtown, starting at its west end, Cheonggye Plaza. It is a 20-minute evening stroll, lit up at night, and free. It is the calmest place in central Seoul after a long day.
 
+{{< aff href="https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="Book a hanbok rental near Gyeongbokgung on Klook" >}}
+
 ## 🎨 Day 2: What does Seoul feel like outside the palace walls?
 
 ### Spend the morning in Hongdae
@@ -189,6 +188,8 @@ If Hongdae cafes are your thing, the [Seoul cafe crawl](/blog/seoul-cafes-seongs
 Take the subway to **Yeouido Hangang Park**. It is the nearest big river park to Hongdae, about 2.9 km in a straight line (Banpo is about 7.6 km and across the river, so we skip it on this plan). Rent a bike for about {{< hl "3,000 KRW" >}} per hour, or just walk the riverside path. Banpo Bridge runs a rainbow fountain show from mid-March to October only. The 2026 season ended on October 31, so skip it in winter.
 
 Buy instant noodles and a boiled egg at the park convenience store and eat them on the riverbank. It is a small ritual for Seoulites, and it costs less than {{< pr "5,000 KRW" >}}. The full night version, cruise and all, lives in the [Han River night guide](/blog/seoul-night-han-river-cruise-ramyeon/).
+
+{{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
 
 ## 🍜 Day 3: How much can you eat in one day?
 
@@ -224,8 +225,6 @@ Take the cable car up from Myeongdong (the line is part of the walk: do your sho
 
 One warning: the cable car line at sunset can eat 40 minutes. The plaza view is almost as good as the paid observatory, and it costs nothing.
 
-{{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
-
 {{< figure src="images/photos/seoul-namsan-ig-locks-tower-01.webp" alt="N Seoul Tower at night seen past a fence covered in love-lock padlocks" caption="N Seoul Tower at night beyond a fence of love locks. Photo: Instagram @asyem.t (instagram.com/p/Db8O-TOk1O-/)" >}}
 
 ### End with a farewell dinner
@@ -236,6 +235,8 @@ The old-school version of that dinner, beef soup at dawn and barbecue at night, 
 
 {{< sticker kind="yum" >}}
 
+{{< aff href="https://www.klook.com/en-US/destination/c13-seoul/?aid=145455" text="Explore Seoul tours and tickets on Klook" >}}
+
 ## 🗺️ Your 3 days at a glance
 
 | Day | Morning | Afternoon | Evening |
@@ -243,5 +244,3 @@ The old-school version of that dinner, beef soup at dawn and barbecue at night, 
 | Day 1 | Gyeongbokgung, 10:00 ceremony | Tongin Market lunch, Bukchon, Insadong | Cheonggyecheon Stream |
 | Day 2 | Hongdae cafes and shops | Yeouido Han River bikes or walk | Riverside at dusk |
 | Day 3 | Gwangjang Market breakfast, Dongdaemun Design Plaza | Myeongdong food street and shopping | N Seoul Tower at sunset, then dinner |
-
-{{< aff href="https://www.klook.com/en-US/destination/c13-seoul/?aid=145455" text="Explore Seoul tours and tickets on Klook" >}}

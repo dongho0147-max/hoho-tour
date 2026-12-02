@@ -33,7 +33,6 @@ stops:
     lng: 126.9870892
     note: "Day 2 sunset on Namsan"
 ---
-
 **How long: 2 days, 2 nights.** Central Seoul is the old city, and the palace, hanok lanes, tea streets and markets sit close together. This is the middle of the 5-day plan: after the [northwest](/blog/seoul-area-nw-hongdae/), before the [southeast](/blog/seoul-area-southeast-seongsu-gangnam/).
 
 ## 🏯 Day 1: Palace in hanbok, then Bukchon
@@ -45,8 +44,6 @@ stops:
 5. **Afternoon: Bukchon.** About 0.9 km from the palace in a straight line. The core lane area (Bukchon-ro 11-gil, the "red zone") only allows tourists from 10:00 to 17:00. Visiting outside those hours can bring a 100,000 KRW fine. People live there, so keep quiet. Source: Seoul Metropolitan Government.
 
 > **🔥 Local tip: Changdeokgung is your Tuesday plan B.** Changdeokgung closes on Mondays and Gyeongbokgung closes on Tuesdays, so swap the order if your days fall on Monday or Tuesday. Changdeokgung is open 09:00 to 17:30 from November to January (last entry 16:30), and general admission is 3,000 KRW for adults. Take Line 3 to Anguk Station, Exit 3. The Secret Garden (Huwon) is guided-tour only. Korean tours run hourly from 10:00 to 15:00 from November to February, and English tours run at 10:30, 11:30 and 14:30 from December to February. Each tour is capped at 100 people (50 online, 50 on site), the garden ticket is 5,000 KRW for adults, and you need a separate palace ticket too. Source: Visit Seoul pages on Changdeokgung and the Secret Garden, as of December 2026.
-
-{{< aff href="https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="Book a hanbok rental near Gyeongbokgung on Klook" >}}
 
 {{< figure src="images/photos/seoul-bukchon-golden-01.webp" alt="A hanok lane at golden hour with tiled roofs and the city and N Seoul Tower in the distance" caption="A hanok lane at golden hour with tiled roofs and the city and N Seoul Tower in the distance. Photo: Instagram @seoul_korea (instagram.com/p/DTxgUPfEXoD/)" >}}
 
@@ -72,6 +69,8 @@ stops:
 
 {{< sticker kind="must-visit" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="Book a hanbok rental near Gyeongbokgung on Klook" >}}
+
 ## 🍢 Day 2: Insadong, Gwangjang, then Namsan at sunset
 
 1. **Morning: Insadong.** The traditional craft and tea street, south of Bukchon. Insadong-gil is about 1.4 km from Gwangjang Market in a straight line, so you can end the street walk at the market.
@@ -80,8 +79,6 @@ stops:
 4. **Sunset: N Seoul Tower.** Take the Namsan cable car; Visit Seoul lists it 571 m from Myeongdong Station (Line 4) Exit 4. It runs 10:00 to 23:00 daily and can stop in bad weather. Round trip is 15,000 KRW for adults. The tower observatory is 29,000 KRW for adults, open 10:00 to 22:30 on weekdays and 10:00 to 23:00 on weekends and holidays. The outdoor terrace is free. Sources: N Seoul Tower, Namsan Cable Car, Visit Seoul.
 
 {{< figure src="images/photos/seoul-insadong-naver-teahouse-01.webp" alt="Hanok teahouse entrance with flower beds under a blue sky" caption="A hanok-style teahouse entrance with flower beds under a blue sky. Photo: Naver blog haemandalman (blog.naver.com/haemandalman/224209494584)" >}}
-
-{{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
 
 {{< figure src="images/photos/seoul-namsan-ig-autumn-01.webp" alt="Autumn grass and red foliage on a hillside path, with N Seoul Tower against a clear blue sky" caption="Autumn grass and red foliage on a hillside path, with N Seoul Tower against a clear blue sky. Photo: Instagram @yoonss_17 (instagram.com/p/DerCaQMIEAu/)" >}}
 
@@ -104,6 +101,8 @@ stops:
 {{< sticker kind="yum" >}}
 
 **Day 2 evening: Cheonggyecheon and Jogyesa.** Cheonggyecheon Stream is open daily and free to walk. The nearest station is City Hall (Lines 1 and 2), Exit 4. Jogyesa Temple is open 24 hours and free to enter (Korea Tourism Organization). This winter's Seoul Lantern Festival runs from December 11, 2026 to January 31, 2027 along Cheonggyecheon (Cheonggye Plaza to Samilgyo Bridge) and is free. Check the official page for lighting hours before you go. Source: Visit Seoul and Korea Tourism Organization, as of December 2026.
+
+{{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
 
 ## 🛏️ Where to sleep (nights 2 and 3)
 

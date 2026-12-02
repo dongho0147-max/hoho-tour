@@ -54,7 +54,6 @@ landmarks:
     symbol: "🗼"
 map_note: "The Daejeon Station branch has no separate map listing, so it is plotted at Daejeon Station itself; the branch sits on the 2nd floor inside the station. The Seongsimdang DCC branch (36.3753357, 127.3922164) sits beside DCC and is covered in the DCC section rather than plotted as a sixth stop."
 ---
-
 Daejeon has one honest claim to fame, and the whole city knows it. People ride the [KTX](https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455) for 50 minutes from Seoul, buy bread, and ride home. The bakery is Seongsimdang, open since 1956, and it has never opened a branch in Seoul. If you want the bread, you go to Daejeon.
 
 This guide turns that bread run into a full day: **Daejeon Station**, both Seongsimdang branches that matter, a cafe break in Soje-dong, a free arboretum walk, and the DCC Expo area as the bridge lights up. Five stops, one metro line, and a bag of bread for the train home.
@@ -71,8 +70,6 @@ The slower ITX trains take 70 to 90 minutes and cost less, but they eat your mor
 
 Inside Daejeon, Metro **Line 1** does almost everything. Daejeon Station to Jungangno is one stop, about {{< pr "1,550 KRW" >}} on a transport card, and that is your stop for the main store. For the DCC area, ride **Line 1** to Government Complex Daejeon Station, then bus 606, 618, or 911 to Hanbat Arboretum. Kakao T works in Daejeon.
 
-{{< aff href="https://www.klook.com/en-GB/activity/161041-daejeon-private-taxi-tour/?aid=145455" text="See the Daejeon private taxi tour on Klook, with Hanbat Arboretum and Expo Park on the route" >}}
-
 ## 🍞 Stop 1: the station branch first, while the city wakes up
 
 Your train pulls into Daejeon Station, and the first Seongsimdang is right there. The Daejeon Station branch sits on the 2nd floor inside the station, open every day 07:00 to 22:30. It sells the popular gift breads but no cakes, and the range is smaller than the main store.
@@ -80,6 +77,8 @@ Your train pulls into Daejeon Station, and the first Seongsimdang is right there
 Here is the move: buy one fried soboro now and eat it while it is still warm. Then buy nothing else. The full shop is 15 minutes away, and you do not want to carry a gift box through the morning. Around 08:00 this branch is quiet, based on recent reviews. Around 18:00 it is packed with commuters buying bread for the train home.
 
 {{< figure src="images/photos/daejeon-naver-brick-cake-01.webp" alt="A brick building with a large cake mural and red holiday signage under a blue sky" caption="A brick building with a large cake mural and red holiday signage under a blue sky. Photo: Naver blog wcaon (blog.naver.com/wcaon/224456175384)" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="Get a Korea Rail Pass for KTX day trips" >}}
 
 ## 🍞 Stop 2: the main store, and the queue game
 
@@ -100,6 +99,8 @@ Buy five to ten pieces if you plan to share. A dozen comes to roughly {{< pr "21
 Two practical notes. First, the main store has no dedicated parking lot. Nearby paid parking works, and the Woori-deul Park lot is the one local blogs point to, with a receipt discount, based on recent reviews. Second, if your haul is huge, there is a bread storage locker about a minute on foot from the store, called Euneungirang Seongsimirang, where you can stash boxes while you walk around.
 
 {{< sticker kind="yum" >}}
+
+{{< aff href="https://www.klook.com/en-GB/activity/161041-daejeon-private-taxi-tour/?aid=145455" text="See the Daejeon private taxi tour on Klook, with Hanbat Arboretum and Expo Park on the route" >}}
 
 ## ☕ Stop 3: Soje-dong cafes, the breather
 
@@ -135,6 +136,8 @@ Before the bridge, finish the bread run properly. The Seongsimdang DCC branch si
 
 {{< figure src="images/photos/daejeon-naver-lit-tower-01.webp" alt="A lit tower rising from a round fountain plaza at dusk under a deep blue sky" caption="A lit tower rising from a round fountain plaza at dusk under a deep blue sky. Photo: Naver blog yunsthinks79 (blog.naver.com/yunsthinks79/224436129347)" >}}
 
+{{< aff href="https://www.klook.com/activity/105340-daejeon-o-world-cherry-blossom-tulip-jangtaesan-recreational-forest/?aid=145455" text="See the Daejeon Jangtaesan Forest and Jungang Market full-day tour on Klook" >}}
+
 ## 🛏️ Where to stay
 
 Most people do this as a day trip. If you want to stay, Daeheung Rosy Hotel is from about 67,000 won a night for two adults (range about 45,000 to 140,000 won, 29 November 2026), and Daejeon I Hotel is about 76,000 won (Agoda rates via Roomrate). Rates change by date.
@@ -167,10 +170,6 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 Skip the main store queue at noon on a weekend if you only want the famous bread. Go to the station branch or the DCC branch instead, or come back at 08:00 the next day. Skip the arboretum on its closing day for the side you want: east garden and glasshouse shut Mondays, west garden shuts Tuesdays. And skip the full day if you only have a morning. The honest half-day is the station branch plus the main store plus Soje-dong, and the train home by lunch. A second day could be Jangtaesan Forest and **Jungang Market**, trees instead of bread.
 
-{{< aff href="https://www.klook.com/activity/105340-daejeon-o-world-cherry-blossom-tulip-jangtaesan-recreational-forest/?aid=145455" text="See the Daejeon Jangtaesan Forest and Jungang Market full-day tour on Klook" >}}
-
 If you stay the night, stay near Daejeon Station or in Dunsan. The station side keeps your morning short, and Dunsan puts you near the arboretum and DCC.
 
 One last thing: eat the soboro on the day you buy it. It is fried, it is best warm, and tomorrow it is just a bun. The train home is the right place for the last one.
-
-{{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="Get a Korea Rail Pass for KTX day trips" >}}

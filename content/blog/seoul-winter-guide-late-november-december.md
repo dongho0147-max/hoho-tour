@@ -29,7 +29,6 @@ stops:
     lng: 127.009899
     note: "Evening: late shopping"
 ---
-
 Late November and December are one of the best times to visit Seoul, if you dress for them. The autumn crowds are gone, the air is clear enough to see the mountains from downtown, the Christmas lights go up, and the city takes on a crisp, bright quality that summer never has. But winter here asks something of you. It asks you to dress properly, to plan your days around warmth, and to respect the dark, because the sun sets around five in the afternoon and the city belongs to the night for a long time after that.
 
 This guide is everything a first-time winter visitor needs: what the cold actually feels like, the layers that work, how to plan a short winter day, and the places that are better in December than in any other month. Temperatures and prices are ranges, last checked November 2026.
@@ -71,6 +70,8 @@ The small things matter more than you would think. Hand warmers, the little pack
 
 > **🔥 Local tip:** Buy the long padded coat in Seoul instead of packing one from home. It costs roughly {{< pr "50,000-150,000 KRW" >}} in a regular shop, and it is the single purchase that changes a winter trip the most. The Seoul Plaza ice rink opens from 18 December 2026, about {{< pr "1,000 KRW" >}} an hour including skates and a helmet, so bring a {{< pr "1,000 KRW" >}} note if you plan to skate.
 
+{{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
+
 ## 🗓️ How does a winter day work?
 
 Winter changes how you use the city, and once you accept that, the season becomes a pleasure. The days are short, so start early and use the daylight for the things that need it: the palaces, the old neighborhoods, the viewpoints. By late afternoon, move indoors or to the places that are built for the dark. This is the season when the city shows you its evening side, and the evening side is spectacular.
@@ -80,8 +81,6 @@ Take the river at night. In summer, the Han River is for picnics and bicycles. I
 The tower is another winter place. [N Seoul Tower](https://www.klook.com/en-US/activity/17323-n-seoul-tower-ticket-combos-seoul/?aid=145455) on its hill is cold and windy at dusk, and that is exactly when you should go, because the city lights come on while you are standing there, and the whole basin turns gold below you. Go for the sunset, stay for the first hour of dark, then head down for dinner. The observatory ticket runs about {{< pr "29,000 KRW" >}} for adults at the counter, or around {{< pr "24,100 KRW" >}} booked ahead on Klook (checked November 2026), but the outdoor terrace and the plaza are free, and on a clear winter night the free view is nearly as good as the paid one.
 
 If you want the observatory ticket sorted ahead, it is easy to book before you go up the hill.
-
-{{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
 
 {{< figure src="images/photos/seoul-bukchon-snow-01.webp" alt="Snow-covered hanok rooftops on a hillside street at dusk, with N Seoul Tower and city lights beyond" caption="Snow-covered hanok rooftops on a hillside street at dusk, with N Seoul Tower and city lights beyond. Photo: Instagram @bewoom_ (instagram.com/p/DgIHimbGpnJ/)" >}}
 
@@ -127,6 +126,8 @@ Three things that work in December.
 
 {{< sticker kind="yum" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/17323-n-seoul-tower-ticket-combos-seoul/?aid=145455" text="Get N Seoul Tower tickets" >}}
+
 ## ⏰ A winter day at a glance
 
 | Time | What to do | Why now |
@@ -145,5 +146,3 @@ Three things that work in December.
 - [Seoul market food walk: Gwangjang and the old markets](/blog/seoul-market-food-walk/) - the hot bowls that finish a cold market morning.
 - [Han River at night: cruise and ramyeon](/blog/seoul-night-han-river-cruise-ramyeon/) - the river after dark, when the lights double on black water.
 - [Seoul in 3 days: the essential route](/blog/seoul-essential-3-day-guide/) - the full Seoul base plan, if this winter guide is one stop on a longer trip.
-
-{{< aff href="https://www.klook.com/en-US/activity/17323-n-seoul-tower-ticket-combos-seoul/?aid=145455" text="Get N Seoul Tower tickets" >}}

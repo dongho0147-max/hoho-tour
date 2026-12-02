@@ -50,7 +50,6 @@ landmarks:
     symbol: "⛰️"
 map_note: "Handam Coastal Trail is not on the map: no verified coordinates were found for it, so it was left out rather than guessed."
 ---
-
 West Jeju is the slow side of the island. The beaches are paler, the hills are lower, and the day is built around three things: a beach in the morning, tea fields after lunch, and a cafe on the coast at sunset. This route does all three in one day, and it works best if you stop rushing between stops.
 
 {{< sticker kind="lets-go" >}}
@@ -71,6 +70,8 @@ Next door is **Hallim Park**, a garden park built on old lava fields, with palm 
 
 > **🔥 Local tip:** Hyeopjae and Geumneung beaches sit next to each other, and Geumneung is the quieter of the two. If Hyeopjae is busy, walk 10 minutes east and you get the same sand with fewer people.
 
+{{< aff href="https://www.klook.com/en-IN/activity/108459-jeju-island-charms-join-in-day-tour/?aid=145455" text="Book the Jeju 3-route day tour with the west package on Klook" >}}
+
 ## 🍵 After lunch: tea fields at O'sulloc
 
 Drive or take the bus inland to **O'sulloc Tea Museum**, about 30 to 40 minutes from Hyeopjae. The museum sits beside wide rows of green tea, and the building itself is worth a slow lap even if you skip the exhibits.
@@ -78,6 +79,8 @@ Drive or take the bus inland to **O'sulloc Tea Museum**, about 30 to 40 minutes 
 Two things to know before you go. First, the tea fields are a working farm, so stay on the paths and do not walk into the rows for photos. Second, the museum runs booked tea programs that sell out, so if you want one, book ahead and do not count on a walk-in spot.
 
 > **🔥 Local tip:** O'sulloc is {{< mk "free to enter" >}} and open 09:00 to 18:00 every day, but the crowd peaks hard between 11:00 and 15:00, when tour buses roll in. Go right at opening or after 16:00 and the whole place breathes again. At the cafe, grab a seat first and order second: one person holds the table while the other queues, or check the mobile order option if the counter line is long.
+
+{{< aff href="https://www.klook.com/en-US/activity/18608-private-car-charter-jeju/?aid=145455" text="Book a private car charter with a driver in Jeju on Klook" >}}
 
 ## ☕️ Which cafe stop is right for you?
 
@@ -105,6 +108,8 @@ Time it so you reach the top about 30 minutes before sunset. Bring a layer: the 
 
 {{< sticker kind="photo-spot" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/198295-mt-halla-aewol-cafe-street-full-day-unesco-tour/?aid=145455" text="Book a Mt. Halla and Aewol cafe street day tour" >}}
+
 ## 🌙 Finish on the Aewol cafe street
 
 End the day on the Handam Coastal Trail at Aewol, a flat lava-rock walk along the water lined with cafes. Walk for 30 to 40 minutes, pick a cafe, and sit. This is the part of the day to stop planning. The trail is the destination, and the sunset, the seat, and the light are never guaranteed, so enjoy whichever version you get.
@@ -119,11 +124,7 @@ End the day on the Handam Coastal Trail at Aewol, a flat lava-rock walk along th
 
 If you want the west coast without driving it yourself, the 3-route join-in day tour has a west package that covers O'sulloc, the tea fields, and Aewol Cafe Street in one day, with pickup in Jeju City.
 
-{{< aff href="https://www.klook.com/en-IN/activity/108459-jeju-island-charms-join-in-day-tour/?aid=145455" text="Book the Jeju 3-route day tour with the west package on Klook" >}}
-
 A private car with a driver is the other easy option, and it lets you set your own pace at the oreum and the cafes.
-
-{{< aff href="https://www.klook.com/en-US/activity/18608-private-car-charter-jeju/?aid=145455" text="Book a private car charter with a driver in Jeju on Klook" >}}
 
 {{< sticker kind="tired-rest" >}}
 
@@ -139,5 +140,3 @@ A private car with a driver is the other easy option, and it lets you set your o
 | 18:30 | Handam Coastal Trail | 40 minutes | Flat walk, cafe to finish |
 
 Want more Jeju after this? The [East Jeju one-day route](/blog/jeju-east-seongsan-udo/) covers Seongsan, **Udo Island**, and Seopjikoji on the other coast, and the [Jeju 3-day guide without a rental car](/blog/jeju-3-days-no-car/) strings the whole island together by bus.
-
-{{< aff href="https://www.klook.com/en-US/activity/198295-mt-halla-aewol-cafe-street-full-day-unesco-tour/?aid=145455" text="Book a Mt. Halla and Aewol cafe street day tour" >}}

@@ -33,8 +33,6 @@ stops:
 image: "images/photos/busan-naver-milmyeon-bowl-01.webp"
 image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 ---
-
-
 Busan eats differently from Seoul. The signature meal here is not barbecue or a palace-district soup. It is a bowl of pork and rice soup eaten at eight in the morning, or at midnight after a long night, in a room full of shift workers and fishermen and nobody in a hurry. The bowl tastes the same at both hours. That is the point of it.
 
 This guide covers two dishes and four restaurants. Dwaeji gukbap is pork-bone soup ladled over rice with slices of boiled pork. Milmyeon is Busan's own cold noodle, chewy wheat-and-starch noodles in an icy broth, born when wartime refugees could not get buckwheat and cooked with wheat flour instead. Both are cheap. Both are eaten all year. And both are the fastest way to understand what Busan tastes like. Prices and addresses below were checked against recent listings in November 2026.
@@ -80,6 +78,8 @@ The hours are the one thing that could not be pinned down cleanly. Busan's multi
 
 {{< collage "images/photos/busan-haeundae-wonjo-halmae-gukbap-01.webp|Beef gukbap with scallions at Haeundae Wonjo Halmae|Photo: Naver blog" "images/photos/busan-haeundae-wonjo-halmae-gukbap-02.webp|Bean sprout gukbap at Haeundae Wonjo Halmae|Photo: Naver blog" "images/photos/busan-haeundae-wonjo-halmae-gukbap-03.webp|The red signboard of Haeundae Wonjo Halmae Gukbap main branch|Photo: Naver blog" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/?aid=145455" text="Browse the Busan day tour with Sky Capsule and Gamcheon on Klook" >}}
+
 ## 🍜 What is milmyeon, and where is the easy first bowl?
 
 Milmyeon needs a different kind of attention from soup. The noodles are wheat and starch, yellowish and chewy, served in a chilled clear broth under a sheet of ice. It is Busan's summer dish, but the shops serve it all year, and on a cold day the contrast of icy noodles and a warm room is half the pleasure.
@@ -108,13 +108,13 @@ Getting there takes more effort than the other stops on this list. Uam-dong is n
 
 The honest trade-off is the trip itself. If you are spending the day around Nampo-dong, start at Halmae Gaya instead. Save Naeho for a day when you have time to wander, and go before 18:30 so you are not turned away at the door. The history is real, but a bowl of cold noodles is not worth a ruined afternoon of rushing across town.
 
+{{< aff href="https://www.klook.com/en-US/activity/175722-busan-gukje-market-biff-square-half-day-local-food-experience/?aid=145455" text="Join a Busan market food tour" >}}
+
 ## 🌇 What do you see between bowls?
 
 Busan is not only soup. Between meals, the city gives you two views that cost nothing: **Gamcheon Culture Village**, the hillside of colorful houses above the harbor, and Haeundae Beach, the wide sand curve with its promenade and seafront towers. Both are easy to reach by subway or bus from the restaurant areas, and both are worth an hour when your stomach needs a break.
 
 If you only have one day in Busan and want the sights handled for you, a guided day tour covers Gamcheon, Haeundae, and the Sky Capsule in one loop.
-
-{{< aff href="https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/?aid=145455" text="Browse the Busan day tour with Sky Capsule and Gamcheon on Klook" >}}
 
 ## ✅ Your two days at a glance
 
@@ -126,5 +126,3 @@ If you only have one day in Busan and want the sights handled for you, a guided 
 ## 🗺️ See the bowls on a 2-day route
 
 Soup is only half the trip. For the beaches, the Sky Capsule, Gamcheon, and the markets around these restaurants, read [Busan in 2 Days: Haeundae, Gwangalli, and Gamcheon](/blog/busan-2-day-haeundae-gwangalli-gamcheon/).
-
-{{< aff href="https://www.klook.com/en-US/activity/175722-busan-gukje-market-biff-square-half-day-local-food-experience/?aid=145455" text="Join a Busan market food tour" >}}

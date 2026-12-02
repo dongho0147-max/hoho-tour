@@ -39,7 +39,6 @@ faq:
   - q: "Do Seongsu shops open on a set schedule?"
     a: "No. Hours vary by store and pop-ups change, so check each store before you go."
 ---
-
 **How long: 2 days, 1 night here (night 4), then your flight home or a spare night.** The southeast closes the 5-day plan, after the [northwest](/blog/seoul-area-nw-hongdae/) and [central Jongno](/blog/seoul-area-central-jongno/). Seongsu and Jamsil are both on Line 2.
 
 ## 🏭 Day 1: Seongsu street and Seoul Forest
@@ -60,13 +59,14 @@ faq:
 
 {{< collage "images/photos/seoul-seokam-saeng-sogeumgui-01.webp|Salt-grilled pork belly with kimchi on the stone grill at Seokam|Photo: Naver blog" "images/photos/seoul-seokam-saeng-sogeumgui-02.webp|Pork and kimchi grilling on the stone plate at Seokam|Photo: Naver blog" "images/photos/seoul-seokam-saeng-sogeumgui-03.webp|Fried rice with a fried egg finishing on the stone grill at Seokam|Photo: Naver blog" "images/photos/seoul-seokam-saeng-sogeumgui-04.webp|The stone sign of Seokam Saeng Sogeumgui in Seongsu|Photo: Naver blog" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/217039-seongsu-station-ttukseom-hangang-park-half-day-river-hidden-gems-tour/?aid=145455" text="Join a Seongsu and Hangang hidden gems tour" >}}
+
 ## 🏙️ Day 2: Lotte World Tower and a Han River picnic
 
 1. **Afternoon: Seoul Sky.** The observatory is at 500 m in Lotte World Tower, 300 Olympic-ro, Songpa-gu. It opens at 10:30 and the official hours page shows a 22:00 deadline, with ticket sales and admission closing one hour before the end of business hours. Check the official hours calendar for your date. Adult ticket 33,000 KRW, youth 29,000 KRW. Sources: Seoul Sky official and Visit Seoul.
 2. **Lunch: Bongpiyang, Bangi branch** (below), before Seoul Sky.
 3. **Evening: Han River picnic at Jamsil Hangang Park.** About 1.1 km from Lotte World Tower in a straight line. Seoul's city site calls it the perfect spot for family picnics. VisitKorea says rental shops lend tents, mats, tables and speakers, convenience stores in the park sell picnic essentials, and the usual picnic food is instant ramyeon cooked in the park and fried chicken with beer. Late November to February is cold, and we did not verify whether rental shops operate in winter. Sources: Seoul Metropolitan Government, VisitKorea.
 4. **Optional if you stay near Samseong:** Starfield Library in COEX Mall, free, open daily 10:30 to 22:00. Source: Visit Seoul.
-
 
 {{< figure src="images/photos/seoul-hangang-picnic-tent-01.webp" alt="A pop-up tent, mat and low table set up on a park lawn" caption="A pop-up tent, mat and low table set up on a park lawn. Photo: Naver blog hye__nning (blog.naver.com/hye__nning/224458437699)" >}}
 
@@ -92,6 +92,12 @@ faq:
 
 {{< collage "images/photos/seoul-bongpiyang-bangi-01.webp|Pyongyang naengmyeon in a brass bowl at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-02.webp|Pork galbi grilling over charcoal at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-03.webp|Naengmyeon in cold broth at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-04.webp|Naengmyeon with sliced pork at Bongpiyang|Photo: Naver blog" >}}
 
+## 🛏️ Where to sleep (night 4)
+
+**GLAD Gangnam COEX Center**, 610 Teheran-ro, right outside Samseong Station (Line 2) Exit 1, with a 24-hour gym. Visit Seoul says COEX is a 10-minute walk away. Source: Visit Seoul. Rooms start at about 160,000 won a night (booking-data roundup, June 2026), and sale prices vary a lot by date.
+
+{{< sticker kind="tired-rest" >}}
+
 ## 🧭 Good to know before you go
 
 **Seongsu Yeonmujang-gil.** The street (1 Yeonmujang-gil, Seongdong-gu) is a row of former shoe factories turned into cafes, galleries, boutiques and brand pop-up stores. The Daelim Warehouse, a red brick warehouse, is the cultural complex at its center, 533 m from Seongsu Station (Line 2, Exit 3). Opening hours vary by store, and Visit Seoul asks visitors to check the current pop-up schedule first, because pop-ups change often. Source: Visit Seoul.
@@ -103,9 +109,3 @@ faq:
 **Starfield Library at COEX.** It sits in the center of COEX Mall (513 Yeongdong-daero, Gangnam-gu), free for everyone, open daily 10:30 to 22:00. From Line 2 use Samseong Station Exit 5 (353 m), or from Line 9 Bongeunsa Station Exit 7 (328 m). Phone +82-2-6002-3031. Source: Visit Seoul.
 
 **Jamsil Hangang Park.** The official facility page lists a basketball court, a multi-purpose field, an in-line skating area, five fitness areas, a lawn bowling green, three Han River convenience stores (listed as partly operating when checked), 12 public restrooms, drinking fountains, areas where shade tents are allowed, a food delivery drop zone, and a separate bicycle rental shop. Bring picnic food, or order to the delivery zone, and buy drinks before you arrive. Source: Seoul Han River Parks.
-
-## 🛏️ Where to sleep (night 4)
-
-**GLAD Gangnam COEX Center**, 610 Teheran-ro, right outside Samseong Station (Line 2) Exit 1, with a 24-hour gym. Visit Seoul says COEX is a 10-minute walk away. Source: Visit Seoul. Rooms start at about 160,000 won a night (booking-data roundup, June 2026), and sale prices vary a lot by date.
-
-{{< sticker kind="tired-rest" >}}

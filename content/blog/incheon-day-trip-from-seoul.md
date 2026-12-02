@@ -29,7 +29,6 @@ stops:
     lng: 126.6028277
     note: "Sea Train or promenade"
 ---
-
 Incheon is the easiest day trip from Seoul, and that is the whole point of it. There is no high-speed train to book, no tour to join, and no early alarm unless you want one. You get on the subway, you ride it to the end of the line, and you step out into a different century. If you only have three days in Seoul, the [Seoul Essential 3-Day Guide](/blog/seoul-essential-3-day-guide/) is the better use of your time. But if you have a fourth day, or a fifth, Incheon is where to send people who want to see the Korea that exists outside the palace walls and the shopping streets.
 
 The draw is simple: noodles invented in Chinatown, an old port with real history in the brick and the hills, and the sea an hour away. This guide covers the day by subway, with prices and hours checked November 2026.
@@ -53,8 +52,6 @@ The ride itself is part of the pleasure. The train leaves the downtown tunnels, 
 > **🔥 Local tip:** Do not plan this trip for a Monday. The Wolmi Sea Train, the **Jjajangmyeon Museum**, and the Jemulpo Club all close on Mondays, so go Tuesday to Sunday.
 
 If you want someone else to handle the logistics, day-trip options from Seoul are easy to browse ahead of time. A full-day tour bundles Chinatown and Wolmido with the luge, the rail bike, and a seagull-feeding ferry.
-
-{{< aff href="https://www.klook.com/en-US/activity/4660-shopping-food-tour-incheon-seoul/?aid=145455" text="Browse Incheon day tours from Seoul on Klook" >}}
 
 Get off, walk out of the station, and turn toward Chinatown. It is a few minutes on foot, uphill, and you will know you are there when the street turns red. Not metaphorically red. The gates are red, the lanterns are red, the signs are red, and the whole neighborhood feels like someone turned the saturation up. Incheon Chinatown is the oldest Chinatown in Korea, founded in the 1880s when the port opened, and it still feels like a working neighborhood rather than a theme park, even though plenty of visitors come through on weekends.
 
@@ -82,6 +79,8 @@ There is no single restaurant to send you to, and that is deliberate. The famous
 
 After lunch, walk it off. The main street is short, and the pleasure is in the edges: the small shops selling Chinese snacks and tea, the stairways that lead up to viewpoints over the rooftops, and the quiet lanes behind the restaurants where the neighborhood stops performing and goes back to being a neighborhood. Give Chinatown an hour, maybe two if you are a slow wanderer. It is compact, and that is part of its charm.
 
+{{< aff href="https://www.klook.com/en-US/activity/4660-shopping-food-tour-incheon-seoul/?aid=145455" text="Browse Incheon day tours from Seoul on Klook" >}}
+
 ## 🌊 What is the view from the park above the port?
 
 From Chinatown, walk up to **Jayu Park**, the **Freedom Park** on the hill above the old port. The climb is gentle but real, and it earns you the best view in Incheon: the harbor below, the cranes, the water stretching out toward the islands, and on a clear day the sense that you are standing at the edge of Korea looking outward.
@@ -94,8 +93,6 @@ Right next to the park, down a small slope, is **Songwoldong Fairy Tale Village*
 
 A guided walk helps here if you want the port history without reading plaques all afternoon. One option pairs Chinatown and the **Fairy Tale Village** with a rail bike ride and a seagull-feeding cruise.
 
-{{< aff href="https://www.klook.com/en-US/activity/101959-west-korea-tour/?aid=145455" text="Browse the Chinatown and Fairy Tale Village day tour on Klook" >}}
-
 ## 🌅 Should you go down to the sea?
 
 If you still have energy after the village, go down to the water. The old port area around **Wolmi Island** is a short bus or taxi ride from Chinatown, and it is where Incheon feels most like a seaside city: a promenade, a few seafood restaurants, the smell of salt, and the slow turning of the harbor. In summer it is lively, almost crowded. In late November and December, when the wind comes off the Yellow Sea, it is empty and cold and beautiful in a completely different way.
@@ -106,7 +103,6 @@ If you still have energy after the village, go down to the water. The old port a
 
 {{< figure src="images/photos/incheon-naver-ferris-below-01.webp" alt="Looking up at a red ferris wheel and a swing ride against blue sky and clouds" caption="Looking up at a red ferris wheel and a swing ride against blue sky and clouds. Photo: Naver blog onvely8417 (blog.naver.com/onvely8417/223972727622)" >}}
 
-
 The Wolmi Sea Train loops the island on an elevated track, about 6 km, and it is the easiest way to see the waterfront without walking the whole promenade.
 
 > **🔥 Local tip:** Dress for the sea wind. A winter coat, a scarf, gloves. The wind off the water cuts through a light jacket in minutes, and there is nowhere to hide on a promenade.
@@ -114,6 +110,8 @@ The Wolmi Sea Train loops the island on an elevated track, about 6 km, and it is
 > **🔥 Local tip:** In November the last full Sea Train loop leaves around 17:10 to 17:15, and weekend tickets sell out early, so book ahead and arrive before 17:00. The last train back to Seoul leaves Incheon Station around 23:42 on weekdays.
 
 That winter emptiness is the real reason to do this trip in the cold months. Seoul in winter is warm indoors and sharp outdoors, and Incheon doubles the effect: the sea air, the quiet streets, the steam from a noodle shop window. If your trip falls in late November or December, the [Seoul winter guide](/blog/seoul-winter-guide-late-november-december/) has the full version of how to dress for this weather, because the difference between a miserable day and a great one is usually one extra layer and a pair of proper gloves.
+
+{{< aff href="https://www.klook.com/en-US/activity/101959-west-korea-tour/?aid=145455" text="Browse the Chinatown and Fairy Tale Village day tour on Klook" >}}
 
 ## 🌃 Got extra time? Add Songdo Central Park
 
@@ -141,6 +139,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 {{< figure src="images/photos/incheon-sinpo-dakgangjeong-naver-01.webp" alt="Sinpo dakgangjeong, dish 1" caption="Sinpo dakgangjeong, dish 1. Photo: Naver blog" >}}
 
+{{< aff href="https://www.klook.com/en-US/destination/c158-incheon/?aid=145455" text="Explore Incheon tours and tickets on Klook" >}}
+
 ## ✅ Your day at a glance
 
 | Time | Where | What to do |
@@ -154,5 +154,3 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 ## 🍜 Keep eating back in Seoul
 
 One day of noodles and sea wind works up an appetite for the next one. Back in the city, walk the stalls with [Seoul Market Food Walk](/blog/seoul-market-food-walk/), sit down to the old restaurants in [Seoul Old Restaurants: Baekban and BBQ](/blog/seoul-old-restaurants-baekban-bbq/), or slow down in the cafes of [Seoul Cafe Crawl: Seongsu, Yeonnam, Ikseon](/blog/seoul-cafes-seongsu-yeonnam-ikseon/).
-
-{{< aff href="https://www.klook.com/en-US/destination/c158-incheon/?aid=145455" text="Explore Incheon tours and tickets on Klook" >}}

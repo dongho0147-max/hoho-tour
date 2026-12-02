@@ -47,7 +47,6 @@ landmarks:
     symbol: "🏛️"
 map_note: "Banghwasuryujeong is not on the map: no verified coordinates were found for it, so it was left out rather than guessed."
 ---
-
 Suwon is the easiest history day trip from Seoul, and it is the only one where you can walk a complete fortress wall. The wall is 5.7 km long, it loops around the old city, and you can walk the whole thing in about three hours, past four gates, two command posts, and a palace in the middle. No other day trip from Seoul gives you that much history in one walk.
 
 {{< sticker kind="lets-go" >}}
@@ -96,6 +95,8 @@ Free guided tours with a cultural heritage guide leave from the guide offices at
 
 {{< figure src="images/photos/suwon-wall-night-commons-01.webp" alt="Hwaseong Fortress wall and pavilion lit up at night" caption="Hwaseong Fortress wall and pavilion lit up at night. Photo: Rtflakfizer, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
+{{< aff href="https://www.klook.com/en-CA/activity/202678-suwon-starfield-library-hwaseong-fortress-day-tour-with-night-view/?aid=145455" text="See the Suwon Hwaseong Fortress and Starfield Library night-view tour on Klook" >}}
+
 ## 🏯 What is inside Hwaseong Haenggung?
 
 Hwaseong Haenggung is the temporary palace inside the fortress, built for King Jeongjo when he visited his father's tomb. It opens 09:00 to 18:00 year-round, with last entry at 17:00. Admission is {{< pr "2,000 KRW" >}} for an adult, {{< pr "1,500 KRW" >}} for youth and soldiers, and {{< pr "1,000 KRW" >}} for children, covering the palace and Hwaryeongjeon; a combo ticket for three sites is {{< pr "4,000 KRW" >}} for an adult (official Suwon city page, as of December 2026 - the Cultural Foundation ebook page lists a different {{< pr "3,500 KRW" >}} combo with a museum bundled, so confirm at the gate). {{< mk "Entry is free" >}} in hanbok, for ages 65 and over with ID, and for children 6 and under, and for everyone on the last Wednesday of the month during daytime hours.
@@ -120,10 +121,11 @@ The trolley is a ride, not a substitute for walking. It shows you the fortress f
 
 > **🔥 Local tip:** The trolley has just 36 seats per run, and weekends sell out online. Book the day before on the Suwon City culture and tourism site, and get to the Yeonmudae office early to swap the booking for a paper ticket.
 
+{{< aff href="https://www.klook.com/en-HK/activity/107202-starfield-library-tour-suwon/?aid=145455" text="See the Starfield Library and Hwaseong Fortress guided tour on Klook" >}}
+
 ## 🍖 What to order for dinner
 
 Suwon galbi. The city is famous for its marinated beef short ribs, grilled at the table, and the restaurants near Paldalmun and the station have been serving them for decades. Order the galbi, a pot of rice, and a stew to share, and let the staff grill the meat if they offer to.
-
 
 If beef is not your thing, Suwon has a second classic: the fried chicken street near Paldalmun, where whole chickens are fried and served with a cold beer. It is cheaper than galbi, it is faster, and it is the right dinner if you have a train to catch.
 
@@ -137,15 +139,13 @@ Go yourself. The train is simple, the fortress is free to walk, and the palace c
 
 One tour worth knowing about is the night-view version, which covers [Hwaseong Fortress](https://www.klook.com/en-US/activity/29707-suwon-hwaseong-fortress-folk-village-tour/?aid=145455), the Starfield Library, and the palace in the evening, running 10:50 to 22:20. Recent listings show it rated 5.0 out of 5, and note availability from November 23, 2026, so check the calendar if you are going right after this guide is published.
 
-{{< aff href="https://www.klook.com/en-CA/activity/202678-suwon-starfield-library-hwaseong-fortress-day-tour-with-night-view/?aid=145455" text="See the Suwon Hwaseong Fortress and Starfield Library night-view tour on Klook" >}}
-
 If you want the full combo day instead, the Starfield Library and Hwaseong tour is the shorter version, and it pairs the fortress with the famous library in the morning and the wall in the afternoon.
-
-{{< aff href="https://www.klook.com/en-HK/activity/107202-starfield-library-tour-suwon/?aid=145455" text="See the Starfield Library and Hwaseong Fortress guided tour on Klook" >}}
 
 ## 🚫 Skip this if...
 
 Skip the full wall loop if it is raining, because the stone steps get slippery and the trolley does not run either. Skip the palace night opening in late November, because the season ended on November 1. And skip the tour bus if you only want the fortress, because the train, the wall, and the palace are all simple on your own, and the tour will spend half your day driving somewhere else.
+
+{{< aff href="https://www.klook.com/en-US/activity/29707-suwon-hwaseong-fortress-folk-village-tour/?aid=145455" text="Book a Suwon Hwaseong day tour from Seoul" >}}
 
 ## 🛏️ Where to stay
 
@@ -173,5 +173,3 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 | Evening | Paldalmun area | Suwon galbi dinner, then the train back |
 
 One fortress down, one more history day to go? The [Gyeongju one-day guide](/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/) does the same trick with tombs and temples by KTX. And if tonight's galbi leaves you wanting the full barbecue education, [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/) runs beef soup at dawn, baekban at noon, and barbecue at night.
-
-{{< aff href="https://www.klook.com/en-US/activity/29707-suwon-hwaseong-fortress-folk-village-tour/?aid=145455" text="Book a Suwon Hwaseong day tour from Seoul" >}}

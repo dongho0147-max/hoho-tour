@@ -58,7 +58,6 @@ stops:
     note: "Sunrise temple at the southern tip of Dolsan island."
 map_note: "Yongsan Station is the Seoul departure point and stays off the map. Hyangiram is far south of the other stops, so the first map view leaves it out; zoom out to see it."
 ---
-
 Yeosu is a port city on the south coast, and it is a long way from Seoul for a short trip. The [KTX](https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455) from Yongsan takes under three hours, so one night is the sensible minimum. The payoff is a small, walkable stretch of harbor with a free island, a cable car over the sea, and a street of food stalls under a lit bridge.
 
 A naming note: official pages now list Yeosu under the Jeonnam-Gwangju Special Metropolitan City, which took over from South Jeolla Province. The city itself and its station names did not change.
@@ -87,6 +86,8 @@ Walk the loop on the island's rocky coast. The shore has sea cliffs and odd rock
 
 {{< collage "images/photos/yeosu-odongdo-lighthouse-01.webp|A wooded headland with a lighthouse above rocks and surf|Photo: Mobius6, CC BY-SA 4.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Yeosu_Odongdo_20180929_002.jpg)" "images/photos/yeosu-odongdo-cliff-01.webp|A rocky sea cliff with a cave and breaking waves|Photo: Mobius6, CC BY-SA 4.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Yeosu_Odongdo_20180929_003.jpg)" "images/photos/yeosu-odongdo-fog-01.webp|Odongdo island under a band of sea fog, with the breakwater road and the harbor|Photo: Yeosu City (KOGL Type 1)" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="Get a Korea Rail Pass for KTX day trips" >}}
+
 ## 🚠 The Maritime Cable Car
 
 The Yeosu Maritime Cable Car runs 1.5 kilometers over the water between Jasan on the mainland and Dolsan Park on Dolsan island. It was the first sea cable car in Korea. The ride takes 13 minutes one way and 25 minutes round trip with no stop.
@@ -97,8 +98,6 @@ It runs 09:30 to 21:30, and the last ticket is sold at 21:00. A standard cabin (
 
 Go in the late afternoon and you can see the harbor in daylight and then in evening light. Weather and maintenance can stop service. The operator's notice for December 2026 says the cable car starts at 14:00 on December 2 and December 16 for safety checks, so look at its page for your date.
 
-{{< aff href="https://www.klook.com/en-US/activity/166245-hyangiram-hermitage-yeosu-cable-car-dolsan-station-one-day-city-highlights-sightseeing-tour/?aid=145455" text="See the Yeosu city highlights private tour on Klook" >}}
-
 ## 🌙 Night Sea: Nangman Pocha Street
 
 Yeosu calls its evening waterfront the "night sea". Nangman Pocha Street is part of it, in the plaza under Geobukseon Bridge. It has 18 food stalls, open 18:00 to 01:00 all year, and card payment is the standard.
@@ -106,6 +105,8 @@ Yeosu calls its evening waterfront the "night sea". Nangman Pocha Street is part
 It closes on the first Wednesday of each month (not in April to June or August to October, and not when that day falls in a holiday period) and on days with severe weather. Seasonal busking, the Romantic Busking shows, runs on Fridays and Saturdays from May to October, 19:30 to 21:30, so a winter visit will not have it.
 
 {{< collage "images/photos/yeosu-bridge-night-01.webp|Yeosu harbor and city lights at dusk with a bridge in the distance|Photo: Yeosu City (KOGL Type 1)" "images/photos/yeosu-bridge-night-02.webp|Yi Sun-sin Bridge lit across the dark sea at night|Photo: Yeosu City (KOGL Type 1)" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/166245-hyangiram-hermitage-yeosu-cable-car-dolsan-station-one-day-city-highlights-sightseeing-tour/?aid=145455" text="See the Yeosu city highlights private tour on Klook" >}}
 
 ## 🦀 What Yeosu tastes like
 
@@ -141,5 +142,3 @@ It is a long way south of the station, so plan a taxi or a tour. I could not con
 Staying near Yeosu-Expo Station keeps the cable car, Odongdo and the station within a short ride. The pocha street is a few minutes away by taxi. Shilla Stay Yeosu Expo Station is about 121,000 won a night for two adults (range about 71,000 to 190,000 won, Agoda rates via Roomrate, late November 2026). Compare your dates on Agoda.
 
 If this trip has you looking at the southwest, the [Gwangju one-day guide](/blog/gwangju-one-day-ktx-songjeong-yangnim-mudeungsan/) is the next stop up the Honam line. A Korea Rail Pass can also cover the KTX if you plan more than one trip.
-
-{{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="Get a Korea Rail Pass for KTX day trips" >}}

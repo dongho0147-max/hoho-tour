@@ -28,7 +28,6 @@ stops:
     lng: 126.98802
     note: "Food street by the gates"
 ---
-
 The Seoul subway looks intimidating for about one day, and then it becomes the easiest part of your trip. You need one card, one app, and the willingness to get off at the wrong station once. The fix is always the same: cross the platform, wait a few minutes, and ride back the way you came.
 
 Nobody on the train will stop you or glare at you for looking lost. The system is built for people who already know where they are going, and it is forgiving once you learn its three or four basic habits. This guide covers the card, the stations, rush hour, the app that works, and the nights when a taxi is the right call. Fares and times below are ranges, last checked November 2026.
@@ -53,8 +52,6 @@ If you lose the card, it is gone, and so is whatever balance was on it. Treat it
 
 If you want the airport leg handled before you land, a booked pickup means a driver is waiting when you walk out.
 
-{{< aff href="https://www.klook.com/en-US/activity/76596-private-incheon-airport-taxi-transfers-seoul/?aid=145455" text="Book an Incheon airport pickup on Klook" >}}
-
 ## 🚇 How do you read a station?
 
 A Seoul subway station is a small underground neighborhood, and the signs are doing more work than they first appear to do. Every line has a color and a number, and every station has a number of its own, so you can navigate by numbers alone even if you cannot read a word of Korean. **Line 2** is green and runs in a big circle around the city.
@@ -66,6 +63,8 @@ The transfer halls are the part that worries people, and they should not. Follow
 > **🔥 Local tip:** Check the direction before you step onto the platform, not after. Every platform sign shows the terminal station in that direction. If you are heading toward Hongik University on **Line 2**, you want the train going toward Hongdae, not the one going toward **City Hall**.
 
 {{< figure src="images/photos/seoul-commons-line2-guro-01.webp" alt="A Seoul Metro Line 2 train arriving at Guro Digital Complex Station" caption="A Seoul Metro Line 2 train arriving at Guro Digital Complex Station. Photo: Mtattrain, CC BY-SA 4.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Seoul_Metro_Line_2_train_arriving_at_Guro_Digital_Complex_(2-14_new).jpg)" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/76596-private-incheon-airport-taxi-transfers-seoul/?aid=145455" text="Book an Incheon airport pickup on Klook" >}}
 
 ## 🪑 What is it like inside the car?
 
@@ -90,6 +89,8 @@ Late at night, the rhythm flips. The last trains leave the terminal stations aro
 Everyone will tell you to install Naver Map, and everyone is right. Google Maps works poorly for walking and transit directions in Korea, and the gap is not small. Naver Map gives you the platform, the direction, the transfer walking time, and the exact exit number, in English, and it recalculates the moment you miss a turn. It is the single most useful thing you can put on your phone before you land. KakaoMap is the other good option, and either one beats guessing.
 
 What Naver Map will not do is hold your hand through a taxi ride, and that is where Kakao T comes in. It is the taxi app most Koreans use, it has an English setting, and it lets you call a car, see the fare estimate, and pay by card without negotiating with the driver. Download it and set it up while you are still at home, because setting up payment in a taxi at 1 a.m. is nobody's idea of fun.
+
+{{< aff href="https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="Book AREX airport express tickets" >}}
 
 ## 🚕 Subway or taxi: which one wins?
 
@@ -132,5 +133,3 @@ Jongno is a good example. One station puts you next to **Jogyesa Temple** and it
 {{< sticker kind="map" >}}
 
 Now that you can ride the city, go eat in it: the [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts at Gwangjang Market, and the [Seoul cafe crawl](/blog/seoul-cafes-seongsu-yeonnam-ikseon/) runs three cafe neighborhoods in one day.
-
-{{< aff href="https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="Book AREX airport express tickets" >}}

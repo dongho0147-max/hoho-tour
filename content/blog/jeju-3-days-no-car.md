@@ -41,7 +41,6 @@ faq:
   - q: "How do Jeju buses work?"
     a: "Red express buses (100s) link the airport with key stops and sights. Visit Jeju lists a base fare of 2,000 KRW, up to 3,000 KRW by distance, in an article older than the 2026 fares, so treat it as a ballpark. Blue buses (200, 300, 500) are city and intercity, green buses (400, 600, 700) are village buses with longer waits, and yellow buses (810, 820) cover sightseeing areas. Visit Jeju recommends a rechargeable transportation card from an airport convenience store. A free real-time bus app from the Jeju provincial government works in Korean, English, Chinese and Japanese, and KakaoMap has a real-time bus layer. Sources: Visit Jeju, bus system, Visit Jeju, public transportation."
 ---
-
 You can do Jeju in three days without renting a car, and you can enjoy it. The trick is to stop trying to cover the whole island and instead base yourself in Jeju City, use the bus for the east coast, and spend your last day on one walk instead of three rushed stops.
 
 This guide was put together from recent listings, reviews, and official transport pages, checked November 2026. Bus numbers and fares change, so treat the numbers below as ranges and check the day before you travel. This route is built for a first-time visitor who would rather ride the bus than argue with a rental desk.
@@ -60,8 +59,6 @@ Buy a T-money card at a convenience store at the airport and top it up with abou
 
 If a full bus day sounds like too much planning, a small-group [day tour](https://www.klook.com/en-US/activity/189127-jeju-east-west-south-shared-day-tour/?aid=145455) does the same east-coast loop with hotel pickup, and it is the simplest fix for day 2.
 
-{{< aff href="https://www.klook.com/en-US/activity/237266-jeju-udo-east-jeju-full-day-tour-with-tangerine-picking/?aid=145455" text="Book the Udo and East Jeju full-day tour on Klook" >}}
-
 ## 🌅 Day 1: Jeju City on foot and by bus
 
 Land, drop your bags, and stay near the old downtown or the airport area. Both work, but old downtown puts you closer to the market and the evening food streets, while the airport area is quieter. Check the route and bus number on the day, because routes change.
@@ -75,6 +72,8 @@ Spend the afternoon walking. Start at **Dongmun Traditional Market**, which is t
 After the market, walk to Yongduam Rock on the coast, about 30 minutes on foot or one short bus ride away. It is a small dragon-shaped rock in the sea, and the point is the walk there along the water, not the rock itself. Come back through the black-pork streets near the old city for dinner. Black pork barbecue runs about 15,000 to {{< pr "25,000 KRW" >}} per person, and most places have picture menus.
 
 > **🔥 Local tip:** The Nohyeong black-pork street near the airport has plenty of walk-in spots, but the popular ones fill up for the 19:00 to 21:00 dinner rush. Book ahead through Naver or Catchtable if you have your heart set on one place.
+
+{{< aff href="https://www.klook.com/en-US/activity/237266-jeju-udo-east-jeju-full-day-tour-with-tangerine-picking/?aid=145455" text="Book the Udo and East Jeju full-day tour on Klook" >}}
 
 ## 🏖️ Day 2: the east coast by bus
 
@@ -92,8 +91,6 @@ End the day at Seongsan Ilchulbong, the tuff cone on the eastern tip. The stair 
 
 {{< sticker kind="photo-spot" >}}
 
-{{< aff href="https://www.klook.com/en-US/activity/18608-private-car-charter-jeju/?aid=145455" text="Book a private car charter with a driver in Jeju on Klook" >}}
-
 ## ⛰️ Day 3: one mountain, or one coastal walk
 
 Day 3 is a choice, and you should pick one. Option A is Hallasan, the mountain in the middle of the island. Bus 240 runs from the Jeju bus terminal to the Eorimok trail entrance in under an hour, and the stop is a 10-15 minute walk from the trail. In winter (October to March) the Eorimok trail entrance closes to new hikers at 12:00 and you must start down from Witseoreum by 15:00, so take an early bus. The Eorimok trail is a steady uphill walk of about 5 km each way, and most people take 4 to 5 hours return. It does not reach the summit, but it gives you the forest and the high meadow, which is the point for most walkers.
@@ -105,6 +102,8 @@ Option B is an Olle Trail section, and it is the better pick if your legs are ti
 {{< figure src="images/photos/jeju-naver-oreum-path-01.webp" alt="A paved path between pink fences leading toward green oreum hills" caption="A paved path between pink fences leading toward green oreum hills. Photo: Naver blog miya__225 (blog.naver.com/miya__225/224483365707)" >}}
 
 {{< figure src="images/photos/jeju-naver-turbine-coast-01.webp" alt="A turquoise lagoon, black lava rocks and a wind turbine on the Jeju coast" caption="A turquoise lagoon, black lava rocks and a wind turbine on the Jeju coast. Photo: Naver blog jmoqo5 (blog.naver.com/jmoqo5/224409171180)" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/18608-private-car-charter-jeju/?aid=145455" text="Book a private car charter with a driver in Jeju on Klook" >}}
 
 ## 🛏️ Where should you stay?
 
@@ -136,6 +135,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 {{< collage "images/photos/jeju-ollae-guksu-bonjeom-naver-02.webp|Ollae Guksu, dish 1|Photo: Naver blog" "images/photos/jeju-ollae-guksu-bonjeom-naver-01.webp|Ollae Guksu, dish 2|Photo: Naver blog" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/189127-jeju-east-west-south-shared-day-tour/?aid=145455" text="Book Jeju east and south-west shared day tours" >}}
+
 ## 🗓️ Your 3 days at a glance
 
 | Day | Morning | Afternoon | Evening | Last bus check |
@@ -148,5 +149,3 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 - [East Jeju in one day: Seongsan, Udo, and Seopjikoji](/blog/jeju-east-seongsan-udo/) - the full east-coast loop from this guide, with the Udo ferry and the last-boat times.
 - [Jeju west coast: Aewol, oreum, and cafes](/blog/jeju-west-aewol-oreum-cafes/) - the other side of the island, for the cafe streets and the sunset oreum walk.
-
-{{< aff href="https://www.klook.com/en-US/activity/189127-jeju-east-west-south-shared-day-tour/?aid=145455" text="Book Jeju east and south-west shared day tours" >}}

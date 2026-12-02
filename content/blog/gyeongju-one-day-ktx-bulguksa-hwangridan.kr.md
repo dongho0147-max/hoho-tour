@@ -33,7 +33,6 @@ stops:
     lng: 129.21492
     note: "Hanok village and the old Choi family house."
 ---
-
 경주는 한국에서 가장 좋은 당일 역사 여행지이고, [KTX](https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455) 덕분에 가능해요. 아침에 신경주역에 도착해 버스로 불국사에 가고, 오후에는 시내 중심의 왕릉 사이를 걷고, 황리단길을 따라 먹으며 하루를 마치면 돼요. 하루, 차 없이, 서두르지 않고 다녀올 수 있어요.
 
 **이 글은 공식 안내 페이지를 바탕으로 2026년 11월에 정리했어요.** 열차 시간과 버스 노선은 바뀔 수 있으니 출발 전날 확인하세요.
@@ -56,7 +55,7 @@ stops:
 
 버스 계획을 아예 하고 싶지 않다면, 부산 출발 가이드 데이투어가 불국사, 고분군, **한옥마을**을 부산 픽업과 함께 한 번의 예약으로 묶어 돌아요. 상품마다 포함 내용과 취소 조건이 다르니 예약 전에 상세 페이지를 읽어 보세요.
 
-{{< aff href="https://www.klook.com/ko/activity/161323-gyeongju-unesco-legacy-1-day-tour-from-busan/?aid=145455" text="클룩에서 경주 유네스코 1일 투어 예약하기" rel="sponsored noopener" >}}
+{{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="코레일패스(KTX) 구매하기" >}}
 
 ## 🏯 오전: 불국사
 
@@ -114,17 +113,19 @@ stops:
 
 저녁으로는 경주 향토 음식인 쌈밥(잎채소에 싸 먹는 밥)과 지역 한우 식당이 있어요. 저녁 열차를 타야 한다면 일찍 드세요. 인기 있는 가게는 저녁 시간에 붐벼요.
 
+{{< aff href="https://www.klook.com/ko/activity/161323-gyeongju-unesco-legacy-1-day-tour-from-busan/?aid=145455" text="클룩에서 경주 유네스코 1일 투어 예약하기" rel="sponsored noopener" >}}
+
 ## ⚖️ 투어로 갈까, 혼자 갈까?
 
 **서울에서 간다면 혼자 가는 길이 쉬워요.** KTX에 버스만 잘 확인하면 돼요. 투어는 부산에서 갈 때 더 말이 돼요.
 
 기차가 짧고, 투어 버스가 현지 버스 환승을 덜어 주기 때문이에요. 투어는 상품마다 가격과 포함 내용이 크게 다르니 날짜를 넣고 직접 비교하세요.
 
-{{< aff href="https://www.klook.com/en-US/activity/194604-gyeongju-vip-small-group-heritage-nature-day-tour/?aid=145455" text="클룩에서 부산 출발 경주 소그룹 문화유산 투어 예약하기" >}}
-
 ## 🛏️ 어디에 묵을까요?
 
 황리단길의 경주라인호텔은 성인 2명 기준 1박 약 104,000원부터(약 64,000~175,000원)이고, 시효호텔은 약 94,000~154,000원이에요(아고다 요금을 모은 Roomrate 기준, 2026년 11월 말). 날짜에 따라 요금이 바뀌어요.
+
+{{< aff href="https://www.klook.com/en-US/activity/194604-gyeongju-vip-small-group-heritage-nature-day-tour/?aid=145455" text="클룩에서 부산 출발 경주 소그룹 문화유산 투어 예약하기" >}}
 
 ## 🍽️ 한 끼 더 챙길 만한 곳
 
@@ -152,5 +153,3 @@ stops:
 ## 🌙 해가 진 뒤에도 계속
 
 **하루면 볼거리는 충분하지만, 경주는 해가 지면 달라져요.** 연못 조명, 불 켜진 목조 다리, 늦게까지 여는 간식 거리는 [경주의 밤: 동궁, 월지, 월정교](/kr/blog/gyeongju-night-donggung-wolji/)에서 읽어 보세요.
-
-{{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="코레일패스(KTX) 구매하기" >}}

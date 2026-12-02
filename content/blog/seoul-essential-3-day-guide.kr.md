@@ -139,8 +139,6 @@ faq:
 
 직통열차 표는 **미리 예약**해 두고, 입국심사를 마친 뒤 앱에서 활성화하세요.
 
-{{< aff href="https://www.klook.com/ko/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="클룩에서 AREX 직통열차 표 예약하기" rel="sponsored noopener" >}}
-
 > **📌 이것만은 알고 가기:** 서울역까지 직통열차 43분·13,000원 - 표는 미리 예약하고 입국심사 마친 뒤 앱에서 활성화하세요.
 
 ### 💳 첫날 미리 챙겨 둘 것
@@ -170,6 +168,8 @@ faq:
 
 인사동에 묵는다면 이비스 앰배서더 서울 인사동이 겨울 평일 기준 성인 2명 1박 약 206,000원이에요(아고다 요금을 모은 Roomrate 기준, 2026년 11월 말이고 날짜에 따라 차이가 커요).
 
+{{< aff href="https://www.klook.com/ko/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="클룩에서 AREX 직통열차 표 예약하기" rel="sponsored noopener" >}}
+
 ## 🏯 첫째 날: 궁궐은 사람이 몰리기 전에
 
 **일찍 나서세요.** 단체 관광버스가 오기 전이 궁궐을 둘러보기 가장 좋은 시간이에요.
@@ -197,8 +197,6 @@ faq:
 - 매주 화요일은 쉬어요. 화요일이 공휴일이면 열고, 그다음 첫 평일에 쉬어요.
 - 성인 입장료는 약 {{< pr "3,000원" >}}이고, **{{< mk "한복을 입으면 무료" >}}**예요.
 - 궁궐 주변 대여점에서 한복을 빌릴 수 있고, 사진도 잘 나와요. 대여 요금은 가게와 시간에 따라 달라요.
-
-{{< aff href="https://www.klook.com/ko/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="클룩에서 경복궁 근처 한복 대여 예약하기" rel="sponsored noopener" >}}
 
 > **⚠️ 단점도 있어요:** 11시쯤이면 마당이 붐비고 교대의식 주변에 사람이 여러 겹으로 늘어서요. **10시에 맞춰 오면** 빛도 좋고 공간도 여유로워요.
 
@@ -247,6 +245,8 @@ faq:
 
 긴 하루 끝에 서울 한복판에서 차분히 쉬어 가기 좋은 곳이에요.
 
+{{< aff href="https://www.klook.com/ko/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="클룩에서 경복궁 근처 한복 대여 예약하기" rel="sponsored noopener" >}}
+
 ## 🎨 둘째 날: 궁궐 밖, 지금의 서울
 
 | 시간 | 일정 |
@@ -275,6 +275,8 @@ faq:
 - 겨울에는 세빛섬 조명과 강변 야경으로 저녁을 채우세요.
 
 공원 편의점에서 라면과 삶은 달걀을 사서 강변에서 먹어 보세요. 서울 사람들이 즐기는 소소한 한강 나들이를 부담 없이 해 볼 수 있어요. 크루즈까지 넣은 밤 버전은 [한강의 밤 가이드](/kr/blog/seoul-night-han-river-cruise-ramyeon/)에 정리해 뒀어요.
+
+{{< aff href="https://www.klook.com/en-US/destination/c13-seoul/?aid=145455" text="클룩에서 서울 투어·티켓 둘러보기" >}}
 
 ## 🍜 셋째 날: 하루 종일 먹는 날
 
@@ -371,5 +373,3 @@ faq:
 | 1일 차 | 경복궁, 10시 수문장 교대의식(화요일 휴궁) | 통인시장 점심, 북촌, 인사동 | 청계천 |
 | 2일 차 | 홍대 카페와 상점 | 여의도한강공원 자전거 또는 산책 | 강변 노을과 야경 |
 | 3일 차 | 광장시장 아침 식사, 동대문디자인플라자 | 명동 길거리 음식과 쇼핑 | 일몰 무렵 N서울타워, 내려와서 저녁 |
-
-{{< aff href="https://www.klook.com/en-US/destination/c13-seoul/?aid=145455" text="클룩에서 서울 투어·티켓 둘러보기" >}}

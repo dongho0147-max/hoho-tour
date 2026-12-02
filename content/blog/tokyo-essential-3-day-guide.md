@@ -96,7 +96,6 @@ faq:
   - q: "Where can I buy a Welcome Suica?"
     a: "JR East sells it at Narita Airport Terminal 1, Terminals 2 and 3 and Haneda Terminal 3 (Tokyo Monorail) stations, at JR EAST Travel Service Centers (including Tokyo, Shibuya, Shinjuku, Ikebukuro, Ueno and Yokohama stations), at JAPAN RAIL CAFE TOKYO, and at the TAKANAWA GATEWAY Travel Service Center. In principle only one is sold to each person. Source: JR East."
 ---
-
 [Tokyo](https://www.klook.com/en-US/city/28-tokyo-things-to-do/?aid=145455) is the easiest big trip from Seoul, and three days is enough to see the two cities it contains. One is the old east side, temples and market streets around Asakusa and Ueno. The other is the new west side, the Shibuya and Shinjuku you already know from photos. The trick is to do one side per day and let the Yamanote loop line do the work.
 
 This guide is written from research, not from a single visit. Routes, times, and prices below come from official pages and recent listings, checked November 2026. Treat prices as reference points, not promises, and double-check the big tickets before you fly.
@@ -123,9 +122,9 @@ JR East sells the Welcome Suica at Narita and Haneda airport stations and at JR 
 
 If you plan to ride a lot in one day, look at the passes. The Tokyo Metro 24-hour ticket costs {{< hl "700 yen" >}}, covers all Tokyo Metro lines, and pays for itself from the fourth ride. Visitors can also look at the Tokyo Subway Ticket, which covers Metro and Toei lines, and the Tokyo Free Ticket, which adds JR lines inside the city. Check the current prices on the official pages, because they change.
 
-{{< aff href="https://www.klook.com/activity/1552-subway-ticket-tokyo/?aid=145455" text="See the Tokyo Subway Ticket options on Klook" >}}
-
 > **🔥 Local tip:** An IC card plus the {{< pr "700 yen" >}} Metro day pass covers almost every itinerary in this guide. Only buy a wider pass such as the Tokyo Free Ticket on a day you know you will mix JR and the subway several times.
+
+{{< aff href="https://www.klook.com/activity/1552-subway-ticket-tokyo/?aid=145455" text="See the Tokyo Subway Ticket options on Klook" >}}
 
 ## 🗼 Day 1: Senso-ji, Ueno, and the Skytree
 
@@ -149,13 +148,13 @@ At night, the west side takes over. Omoide Yokocho by **Shinjuku Station** is a 
 
 {{< sticker kind="yum" >}}
 
+{{< aff href="https://www.klook.com/activity/70672-shibuya-sky-tokyo/?aid=145455" text="Book SHIBUYA SKY tickets on Klook" >}}
+
 ## 🌃 Day 2: Meiji Jingu, Harajuku, and Shibuya at sunset
 
 Start at Meiji Jingu, the forest shrine a minute from **Harajuku Station**, free and quietest before nine. Then walk back through Takeshita Street, the teenage fashion lane famous for crepes, and continue up Omotesando's tree-lined avenue toward Shibuya. The whole walk is about thirty minutes without stops, which is not how anyone actually does it.
 
 Time Shibuya for late afternoon. Watch the scramble crossing from the station, then go up SHIBUYA SKY, the open-air rooftop on top of Shibuya Scramble Square. GO TOKYO lists adult tickets at {{< pr "3,000 yen" >}} before 3 PM and {{< pr "3,700 yen" >}} from 3 PM (updated April 2026, subject to availability). It is open 10:00 to 22:30, last admission 21:20, and sunset slots sell out days ahead, so book when your dates are fixed. Tickets open two weeks in advance at midnight Japan time. One new rule to know: since November 19, 2026, overseas buyers must show an original passport at entry, and the name has to match the booking.
-
-{{< aff href="https://www.klook.com/activity/70672-shibuya-sky-tokyo/?aid=145455" text="Book SHIBUYA SKY tickets on Klook" >}}
 
 The Klook listing shows 4.7 out of 5 from over 47,000 reviews, which matches the crowds. If the sunset slot is gone, the free alternative is the observation floor of the Tokyo Metropolitan Government Building in Shinjuku, which the next day covers anyway.
 
@@ -173,9 +172,9 @@ For the evening, stay on the west side. Kabukicho and Omoide Yokocho are both a 
 
 Two add-ons earn their time. teamLab Planets in Toyosu is the immersive digital art museum where you wade barefoot through knee-deep water. Check the current price on the official teamLab Planets site. Tickets are sold online only for a fixed date and time slot, there are no sales at the door, and weekend slots go early, so book it the week before, not the day before.
 
-{{< aff href="https://www.klook.com/activity/25300-teamlab-planets-toyosu-tokyo-ticket/?aid=145455" text="Book teamLab Planets tickets on Klook" >}}
-
 The other is **Toyosu Market** itself, where the tuna auctions moved from Tsukiji in 2018. Watching the market from the visitor decks is free, and it pairs naturally with teamLab ten minutes away. The old Tsukiji site, remember, still lives on as the outer market from Day 1's breakfast.
+
+{{< aff href="https://www.klook.com/activity/25300-teamlab-planets-toyosu-tokyo-ticket/?aid=145455" text="Book teamLab Planets tickets on Klook" >}}
 
 ## 🛍️ Shopping: the tax-free rules changed on November 1, 2026
 
@@ -197,6 +196,8 @@ Cherry blossom season is the famous window, and the official averages say flower
 
 The other strong windows are late November for autumn leaves and winter for clear skies and illuminations. Summer is festival season, the Sumida River fireworks ran on July 25 in 2026, but it is hot and humid enough that you will plan your days around air conditioning.
 
+{{< aff href="https://www.klook.com/en-US/city/28-tokyo-things-to-do/?aid=145455" text="Explore Tokyo tours and tickets on Klook" >}}
+
 ## 🚫 Skip this if...
 
 Skip the Skytree on a cloudy day, because the whole point is the view and the window surcharge is real money. Skip teamLab if you hate timed tickets, because the whole visit runs on a slot you booked a week ago. And skip Golden Gai with a big group, because the bars seat six people and the table charge punishes a crowd.
@@ -214,5 +215,3 @@ Skip the Skytree on a cloudy day, because the whole point is the view and the wi
 | Extra day | Toyosu | teamLab Planets on a pre-booked slot, market decks |
 
 Before you book anything, do the one piece of math this guide keeps coming back to: count your rides. If a day has four or more subway trips, the {{< pr "700 yen" >}} Metro pass wins. If it has two, an IC card wins. Tokyo rewards the five minutes you spend on this more than any other planning.
-
-{{< aff href="https://www.klook.com/en-US/city/28-tokyo-things-to-do/?aid=145455" text="Explore Tokyo tours and tickets on Klook" >}}

@@ -50,7 +50,6 @@ landmarks:
     symbol: "⛰️"
 map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추정으로 표시하지 않고 지도에서 제외했습니다."
 ---
-
 제주 서쪽에서는 속도를 조금 늦춰도 좋아요. 밝은 모래사장과 낮은 오름 사이로, 아침에는 해변을 걷고 점심 뒤에는 차밭을 보고 해 질 무렵에는 바닷가에 앉는 하루가 흘러요. 장소 사이를 서둘러 옮기지 않을수록 더 좋아요.
 
 {{< sticker kind="lets-go" >}}
@@ -77,6 +76,8 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 
 {{< figure src="images/photos/jejuw-p13-01.webp" alt="푸른 바다와 작은 섬, 풍력발전기가 보이는 제주 해안" caption="푸른 바다와 작은 섬, 풍력발전기가 보이는 제주 해안이에요. 사진: Pexels" >}}
 
+{{< aff href="https://www.klook.com/en-IN/activity/108459-jeju-island-charms-join-in-day-tour/?aid=145455" text="클룩에서 제주 3코스 데이투어(서부 패키지) 예약하기" >}}
+
 ## 🍵 점심 후: 오설록 차밭
 
 **차나 버스로 내륙의 오설록 티뮤지엄으로 이동해요.** 지도 앱으로 당일 이동 시간을 확인하세요. 차나무가 줄지어 선 차밭 곁에 뮤지엄이 있어요.
@@ -88,6 +89,8 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 방문 전 한 가지만 기억하세요. 차밭은 실제로 차를 재배하는 농장이므로 길을 벗어나 차나무 사이로 들어가면 안 돼요. 예약제 프로그램은 미리 예약하세요.
 
 > **🔥 현지 팁:** {{< mk "관광객이 몰리는 낮 시간대를 피하려면 문을 열 때 바로 가거나 늦은 오후에 가세요." >}} 카페에서는 자리부터 잡고 주문하세요.
+
+{{< aff href="https://www.klook.com/en-US/activity/18608-private-car-charter-jeju/?aid=145455" text="클룩에서 제주 기사 포함 프라이빗 차량 예약하기" >}}
 
 ## ☕️ 어떤 카페가 취향에 맞을까?
 
@@ -115,6 +118,8 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 
 {{< sticker kind="photo-spot" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/198295-mt-halla-aewol-cafe-street-full-day-unesco-tour/?aid=145455" text="한라산·애월 카페거리 당일투어 예약하기" >}}
+
 ## 🌙 애월 한담해안산책로에서 마무리하기
 
 **하루의 끝은 한담해안산책로예요.** 애월항에서 **곽지해수욕장**까지 해안을 따라 이어지는 길로, 총길이는 약 1.2km이고 30분이면 둘러볼 수 있어요. 용암이 굳어 만들어진 검은 바위 해안을 따라 비교적 평탄한 길이 이어져요.
@@ -135,10 +140,6 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 
 {{< sticker kind="tired-rest" >}}
 
-{{< aff href="https://www.klook.com/en-IN/activity/108459-jeju-island-charms-join-in-day-tour/?aid=145455" text="클룩에서 제주 3코스 데이투어(서부 패키지) 예약하기" >}}
-
-{{< aff href="https://www.klook.com/en-US/activity/18608-private-car-charter-jeju/?aid=145455" text="클룩에서 제주 기사 포함 프라이빗 차량 예약하기" >}}
-
 ## 🗺️ 제주 서쪽 하루 일정 한눈에 보기
 
 **아래는 제안 일정이에요.** 이동 시간은 지도 앱으로 확인하세요.
@@ -153,5 +154,3 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 | 6 | 한담해안산책로 | 30분 | 평탄한 길 산책 후 카페 |
 
 이 뒤에 제주를 더 보고 싶다면 [제주 동쪽 하루 코스](/kr/blog/jeju-east-seongsan-udo/)가 반대쪽 해안의 성산과 우도, 섭지코지를 다루고, [렌터카 없이 제주 3일](/kr/blog/jeju-3-days-no-car/)이 버스로 섬 전체를 잇는 일정을 보여 줘요.
-
-{{< aff href="https://www.klook.com/en-US/activity/198295-mt-halla-aewol-cafe-street-full-day-unesco-tour/?aid=145455" text="한라산·애월 카페거리 당일투어 예약하기" >}}

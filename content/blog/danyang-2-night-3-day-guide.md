@@ -76,7 +76,6 @@ faq:
   - q: "When is the best time to go?"
     a: "April to May and October to November are the easiest. Winter is quiet, but the days are short."
 ---
-
 A 2-night [Danyang](https://www.klook.com/en-US/activity/157939-dynamic-danyang-tour-from-seoul/?aid=145455) trip works if you get the order right, and the wrong order costs you a whole day. The skywalk is closed on Tuesdays, the light tunnel does not open until 2 pm, and some days the last bus to Seoul does not run at all.
 
 This guide is built for November to March from Seoul. The route is planned to flow without backtracking, and the fares and hours were checked against official pages.
@@ -91,6 +90,8 @@ This guide is built for November to March from Seoul. The route is planned to fl
 > **💡 Insider tip:** On day 2, go Gosu Cave (morning), then the skywalk (early afternoon), then the light tunnel (evening). The skywalk and the tunnel are a little over 2 km apart on the map, so the transfer is short, and the tunnel opens just as you arrive.
 
 {{< sticker kind="warning" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/104295-chunggbuk-danyang-paragliding-experience/?aid=145455" text="Book Danyang paragliding on Klook" >}}
 
 ## 🧳 Before you go: how do you get to Danyang?
 
@@ -118,9 +119,7 @@ The market and the river walk are on foot from the town center. For the rest, pl
 
 If you want the market and river walk on foot, **Danyang Tourist Hotel Edelweiss** in town is another option. All 80 rooms face the river (per the hotel's official page).
 
-{{< aff href="https://www.klook.com/en-US/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="See Sono Belle Danyang rates on Klook" rel="sponsored noopener" >}}
-
-{{< aff href="https://www.klook.com/ko/hotels/detail/278013-danyang-tourist-hotel-edelweiss/?aid=145455" text="See Danyang Tourist Hotel Edelweiss rates on Klook (Korean page)" rel="sponsored noopener" >}}
+{{< aff href="https://www.klook.com/en-US/activity/231975-seoul-danyang-full-day-experience-with-mancheonha-skywalk-local-food/?aid=145455" text="Seoul to Danyang full-day tour with Mancheonha Skywalk and local food" rel="sponsored noopener" >}}
 
 ## 🏯 Day 1: Can you see Danyang's famous views the moment you arrive?
 
@@ -175,6 +174,8 @@ Jando is the cliffside wooden walkway along the river, about 1.2 km and free. Th
 
 {{< figure src="images/photos/danyang-naver-jando-day-01.webp" alt="The Danyang River Jando walkway along the rock face above calm water" caption="The Danyang River Jando walkway along the rock face above calm water. Photo: Naver blog smc0863 (blog.naver.com/smc0863/224295758547)" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/72759-mancheonha-skywalk-dodamsambong-peaks-cruise/?aid=145455" text="Mancheonha Skywalk, Sobaeksan, Dodamsambong and cruise" rel="sponsored noopener" >}}
+
 ## ⛰️ Day 2: How do you fit the cave, the skywalk, and the lights into one day, in order?
 
 **The order is everything.** Cave, skywalk, light tunnel: the tunnel opens when you arrive, and you beat the skywalk ticket cutoff.
@@ -203,8 +204,6 @@ You can paraglide from the Yangbangsan and Dusan launch sites. Courses, prices, 
 
 > **💡 Insider tip:** Lock in the paragliding date first and fit everything else around it. If you cannot fly, move the skywalk earlier into that slot.
 
-{{< aff href="https://www.klook.com/en-US/activity/104295-chunggbuk-danyang-paragliding-experience/?aid=145455" text="Book Danyang paragliding on Klook" >}}
-
 {{< figure src="images/photos/danyang-paraglide-04.jpg" alt="A green paraglider at sunset above the river valley" caption="A green paraglider at sunset above the river valley. Photo: Korea Tourism Organization" >}}
 
 {{< figure src="images/photos/danyang-paragliding-commons-01.webp" alt="Paragliders over the mountains and river valley at Danyang" caption="Paragliders over the mountains and river valley at Danyang. Photo: Douglas Perkins, CC BY 4.0 (Wikimedia Commons)" >}}
@@ -218,6 +217,8 @@ An old railway tunnel turned into a light show, with an LED garden outside. In w
 {{< figure src="images/photos/danyang-tunnel-rainbow-01.jpg" alt="Rainbow-lit tunnel entrance" caption="A tunnel lit in rainbow colors. Photo: Suyanggae Light Tunnel official, via Telltrip" >}}
 
 {{< collage "images/photos/danyang-tunnel-media-01.jpg|Media-art corridor with video on the walls and ceiling|Danyang official blog, via Telltrip" "images/photos/danyang-blog-07-tunnel.jpg|Suyanggae Light Tunnel LED garden at night|Suyanggae Light Tunnel official site" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/158780-danyang-private-taxi-tour/?aid=145455" text="Danyang private taxi tour" rel="sponsored noopener" >}}
 
 ## 🍲 Day 3: What is the last meal in Danyang?
 
@@ -265,6 +266,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 {{< figure src="images/photos/danyang-jangdari-sikdang-naver-02.webp" alt="Jangdari Sikdang, dish 1" caption="Jangdari Sikdang, dish 1. Photo: Naver blog" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/157939-dynamic-danyang-tour-from-seoul/?aid=145455" text="Book a Danyang day tour" >}}
+
 ## 🗺️ The 3 days at a glance
 
 | Day | Morning | Afternoon | Evening |
@@ -273,6 +276,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 | Day 2 | Gosu Cave | Skywalk, optional paragliding | Suyanggae Light Tunnel |
 | Day 3 | River walk, or Bobaljae and Guinsa by car | Sogari maeuntang, head home | |
 
+{{< aff href="https://www.klook.com/en-US/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="See Sono Belle Danyang rates on Klook" rel="sponsored noopener" >}}
+
 ## 💡 Tips that save time
 
 - **Do not schedule the skywalk or the light tunnel on a Tuesday.** Both close every Tuesday.
@@ -280,16 +285,10 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 - **Lock in the paragliding date first** and fit the rest around it.
 - **Check your return bus first.** Some Danyang departures do not run on certain weekdays.
 
+{{< aff href="https://www.klook.com/ko/hotels/detail/278013-danyang-tourist-hotel-edelweiss/?aid=145455" text="See Danyang Tourist Hotel Edelweiss rates on Klook (Korean page)" rel="sponsored noopener" >}}
+
 ## 🎟️ Danyang tours you can book on Klook
 
 If you do not have a car, these save you the transfers. Bobaljae is a free open road with no ticket, so there is nothing to book for it.
 
-{{< aff href="https://www.klook.com/en-US/activity/231975-seoul-danyang-full-day-experience-with-mancheonha-skywalk-local-food/?aid=145455" text="Seoul to Danyang full-day tour with Mancheonha Skywalk and local food" rel="sponsored noopener" >}}
-
-{{< aff href="https://www.klook.com/en-US/activity/72759-mancheonha-skywalk-dodamsambong-peaks-cruise/?aid=145455" text="Mancheonha Skywalk, Sobaeksan, Dodamsambong and cruise" rel="sponsored noopener" >}}
-
-{{< aff href="https://www.klook.com/en-US/activity/158780-danyang-private-taxi-tour/?aid=145455" text="Danyang private taxi tour" rel="sponsored noopener" >}}
-
 _Fact sources (checked November 28, 2026): **Gosu Cave** (gosucave.co.kr), Mancheonha Skywalk (danyang.go.kr/tour/1926, dytc.or.kr/mancheonha), Suyanggae Light Tunnel (ledtunnel.co.kr), Dodamsambong cruise (danyangcruise.co.kr), Danyang River Jando (danyang.go.kr/geopark/1790), Danyang Tourist Hotel Edelweiss (danyang.go.kr), Danyang County transport info (danyang.go.kr/tour/1919), Sono Belle Danyang notice (sonohotelsresorts.com/belle_dy/notice), Bobaljae Pass (Chungbuk Nadeuri tour.chungbuk.go.kr, Korea Beyond Seoul koreabeyondseoul.com, Haruharu travel blog haruharu-11.tistory.com)._
-
-{{< aff href="https://www.klook.com/en-US/activity/157939-dynamic-danyang-tour-from-seoul/?aid=145455" text="Book a Danyang day tour" >}}

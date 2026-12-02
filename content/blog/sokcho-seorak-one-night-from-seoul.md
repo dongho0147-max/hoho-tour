@@ -70,7 +70,6 @@ landmarks:
     symbol: "🛍️"
 
 ---
-
 Sokcho is the best one-night escape from Seoul if you want a mountain, a beach, and a working fishing port in a single trip. You leave Seoul in the morning, you are on a cable car above Seoraksan by the afternoon, and you eat dinner next to fishing boats while the sun goes down over the East Sea. One night is enough. Two would be better, but one works, and this plan shows you how.
 
 {{< sticker kind="backpack" >}}
@@ -84,8 +83,6 @@ This guide is written from research, not from a single visit. Routes, times, and
 Here is the honest answer: the bus is cheaper and more flexible, and the tour is easier. Express buses run regularly from Seoul Express Bus Terminal to Sokcho, and the ride takes about two and a half hours each way. You pick your own pace, you stay for sunset, and you sleep in Sokcho instead of rushing back. The trade-off is that you handle every connection yourself, including the local bus from Sokcho to the national park.
 
 A guided day tour from Seoul does the driving for you. The Seoraksan and [Naksansa](https://www.klook.com/en-US/activity/2529-mount-seorak-naksansa-temple-gangwon-do/?aid=145455) Temple full-day tour on Klook runs about 12.5 hours, from 07:20 to 19:50, with an English and Chinese speaking guide, and recent listings rate it 4.7 out of 5 from more than 1,100 reviews. Read the fine print before you book: on that listing the cable car is not included, so budget for it separately if you want the ride up.
-
-{{< aff href="https://www.klook.com/activity/2529-mount-seorak-naksansa-temple-gangwon-do/?aid=145455" text="See the Seoraksan and Naksansa Temple full-day tour from Seoul on Klook" >}}
 
 | Option | Time | Freedom | Best for |
 |---|---|---|---|
@@ -106,6 +103,8 @@ Start at **Seoraksan National Park**, at the Sogongwon entrance on the Sokcho si
 The cable car is the part people remember. It lifts you over the valley in a few minutes, and the granite peaks open up below you. As of December 2026 the official cable car site lists a round trip at {{< pr "16,000 KRW" >}} for adults (middle school and up) and {{< pr "12,000 KRW" >}} for children, with no one-way ticket sold; the day's operating hours are posted on the site the day before, and if wind stops the cars, unused tickets are refunded in full up to 10 minutes before boarding. Go early if you can, because the queue grows fast on clear weekends, and the car can pause in strong wind. If the cable car is closed for weather, the valley walk to Sinheungsa is still worth your time. The temple sits in a quiet clearing with a large bronze Buddha, and the stream beside the path is the kind of place that slows you down without trying.
 
 {{< figure src="images/photos/sokcho-03.webp" alt="Sinheungsa Temple in Seoraksan National Park" caption="Sinheungsa Temple in Seoraksan National Park. Photo: De-Shao Liu, CC BY-SA 4.0" >}}
+
+{{< aff href="https://www.klook.com/activity/2529-mount-seorak-naksansa-temple-gangwon-do/?aid=145455" text="See the Seoraksan and Naksansa Temple full-day tour from Seoul on Klook" >}}
 
 ## 🥾 How hard is the hiking, really?
 
@@ -155,6 +154,8 @@ The Gaetbae boat, a small hand-pulled ferry across the harbor channel, is the ch
 
 {{< figure src="images/photos/sokcho-gaetbae-commons-01.webp" alt="The Gaetbae hand-pulled ferry crossing the channel at Abai Village" caption="The Gaetbae hand-pulled ferry crossing the channel at Abai Village. Photo: Mobius6, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/2529-mount-seorak-naksansa-temple-gangwon-do/?aid=145455" text="Book a Mt. Seorak and Naksansa Temple day tour from Seoul" >}}
+
 ## 🍽️ More places worth a table
 
 Prices and hours are as of December 2026 from the sources named; check Naver Map before you go.
@@ -179,5 +180,3 @@ Skip the overnight plan if you only want the mountain and nothing else. A day to
 | Day 2 midday | Sokcho Express Bus Terminal | Bus back to Seoul |
 
 If the east coast has you hooked, keep going south: the [Gangneung one-night guide](/blog/gangneung-one-night-ktx-coffee-gyeongpo/) pairs coffee street with **Gyeongpo Beach** an hour down the coast. And if this trip turned you into a regional food hunter, [Busan in two bowls](/blog/busan-pork-soup-milmyeon/) is the same idea further south: one city, two signature dishes.
-
-{{< aff href="https://www.klook.com/en-US/activity/2529-mount-seorak-naksansa-temple-gangwon-do/?aid=145455" text="Book a Mt. Seorak and Naksansa Temple day tour from Seoul" >}}

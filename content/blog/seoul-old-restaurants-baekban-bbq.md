@@ -24,8 +24,6 @@ stops:
 image: "images/photos/seoul-wangbijip-bbq-02.webp"
 image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 ---
-
-
 The best meals in Seoul do not come with a view or a tasting menu. They come in a brass bowl at seven in the morning, or on a tray with small side dishes at noon, and they cost less than a movie ticket. The restaurants below have been open for decades. Some of them predate the subway lines that take you there.
 
 This guide picks five. Two soup houses that open before most cafes. One chicken soup house by the palace. One small baekban diner, and one [barbecue](https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455) room for the evening. You could eat at all five in two days without rushing. Prices below are in Korean won, checked November 2026.
@@ -56,6 +54,8 @@ It opens at 08:00. Monday to Saturday it runs to 21:00, Sunday to 20:00, with a 
 
 {{< collage "images/photos/seoul-imun-seolnongtang-01.webp|A bowl of seolleongtang with kimchi at Imun Seolnongtang|Photo: Naver blog" "images/photos/seoul-imun-seolnongtang-03.webp|Seolleongtang in a black pot at Imun Seolnongtang|Photo: Naver blog" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/87680-seoul-food-tour/?aid=145455" text="Browse small-group Seoul food tours on Klook" >}}
+
 ## 🥣 What makes Hadongkwan different? One soup, three sizes, gone by afternoon
 
 Hadongkwan has served gomtang since 1939, and it has served almost nothing else since. Gomtang is the clearer cousin of seolleongtang, made from brisket and tripe rather than bones, with the rice already in the bowl. You pay at the counter as you come in. The menu is one soup in three sizes, plus a plate of sliced boiled beef if you want it.
@@ -69,8 +69,6 @@ The hours are the famous part. Monday to Saturday, 07:00 to 16:00, closed Sunday
 > **🔥 Local tip:** Hadongkwan is the time-sensitive one: {{< mk "the day ends when the soup runs out" >}}, and on a busy day that can be before 14:00, so do not plan it as a late lunch. Pay at the entrance counter when you arrive, not at the table after eating, and taste the broth before adding salt.
 
 If you want a guided first run through the old food streets instead of going alone, small-group food tours cover this part of town well.
-
-{{< aff href="https://www.klook.com/en-US/activity/87680-seoul-food-tour/?aid=145455" text="Browse small-group Seoul food tours on Klook" >}}
 
 {{< figure src="images/photos/seoul-37.webp" alt="Samgyetang, ginseng chicken soup in a stone pot, whole chicken in bubbling broth" caption="Samgyetang, ginseng chicken soup in a stone pot, whole chicken in bubbling broth. Photo: karendotcom127, CC BY 2.0" >}}
 
@@ -89,6 +87,8 @@ The wait is the catch. At weekends the line runs 20 to 30 minutes, and on bok-na
 {{< sticker kind="yum" >}}
 
 {{< collage "images/photos/seoul-tosokchon-samgyetang-01.webp|A bowl of samgyetang, ginseng chicken soup, at Tosokchon|Photo: Naver blog" "images/photos/seoul-tosokchon-samgyetang-02.webp|Samgyetang with kimchi side dishes on a wooden table at Tosokchon|Photo: Naver blog" "images/photos/seoul-tosokchon-samgyetang-03.webp|The hanok exterior of Tosokchon with its signboard|Photo: Naver blog" "images/photos/seoul-tosokchon-samgyetang-04.webp|Tosokchon’s lit hanok facade at night|Photo: Naver blog" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/95245-gyeongbokgung-tour/?aid=145455" text="Browse the Gyeongbokgung palace and food half-day tour on Klook" >}}
 
 ## 🍱 What is a baekban tray? Siu Sikdang in Seochon
 
@@ -110,11 +110,11 @@ Dinner for two with drinks lands around 50,000 to {{< pr "70,000 KRW" >}}, so it
 
 If you want the palace and the food in one guided morning, a half-day tour pairs Gyeongbokgung with Seochon and a **Tongin Market** tasting.
 
-{{< aff href="https://www.klook.com/en-US/activity/95245-gyeongbokgung-tour/?aid=145455" text="Browse the Gyeongbokgung palace and food half-day tour on Klook" >}}
-
 {{< figure src="images/photos/seoul-34.webp" alt="Samgyeopsal, grilled pork belly slices and kimchi on a grill" caption="Samgyeopsal, grilled pork belly slices and kimchi on a grill. Photo: moso, CC BY 2.0" >}}
 
 {{< collage "images/photos/seoul-wangbijip-bbq-01.webp|Yukhoe bibimbap with side dishes at Wangbijib|Photo: Naver blog" "images/photos/seoul-wangbijip-bbq-02.webp|A full tray of bibimbap and side dishes at Wangbijib|Photo: Naver blog" "images/photos/seoul-wangbijip-bbq-03.webp|Marinated galbi on a plate at Wangbijib|Photo: Naver blog" "images/photos/seoul-wangbijip-bbq-04.webp|The Wangbijib storefront in Myeongdong|Photo: Naver blog" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="Join a small-group Korean BBQ night food tour" >}}
 
 ## 🍽️ More places worth a table
 
@@ -134,5 +134,3 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 {{< figure src="images/photos/seoul-commons-gwangjang-gate-01.webp" alt="The entrance gate of Gwangjang Market under a blue sky" caption="The entrance gate of Gwangjang Market. Photo: Bgag, CC0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_01.jpg)" >}}
 
 Want the market version of this food day? The [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts at **Gwangjang Market** with bindaetteok, mayak gimbap, and the fish stalls.
-
-{{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="Join a small-group Korean BBQ night food tour" >}}

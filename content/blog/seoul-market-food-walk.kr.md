@@ -20,7 +20,6 @@ stops:
     lng: 126.9897757
     note: "한옥 골목에서 커피 한 잔"
 ---
-
 서울에는 식당 예약도, 메뉴판도, 제대로 된 식탁도 필요 없는 식도락이 있어요. 아침에 배를 비우고 현금을 챙겨 시장에 들어가 냄새를 따라가는 거예요. 서울에서 가장 즐겁게 먹을 수 있는 오전이고, 부담도 적어요.
 
 시장에서는 주문을 잘못할 걱정이 없어요. 가리키고, 먹고, 다시 걸으면 돼요.
@@ -99,6 +98,8 @@ stops:
 
 {{< figure src="images/photos/seoul-gwangjang-jeon-commons-01.webp" alt="광장시장의 전과 부침 모둠" caption="광장시장의 전과 부침 모둠. 사진: Pfc. Bo Park, 2ID PAO, US Army, 퍼블릭 도메인 (위키미디어 커먼즈)" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="광장시장 먹거리 워킹투어 예약하기" >}}
+
 ## 🚶 시장 다음에는 어디로 갈까요?
 
 **오전 늦게 관광객이 늘기 시작하면 나설 때예요.** 광장시장에서 종로 쪽으로 걸어 나가면 시대를 넘나드는 느낌이 들어요. 골목은 좁고 건물은 낮고, 오래된 가게들이 눈에 띄어요.
@@ -112,7 +113,6 @@ stops:
 재미있어 보이는 골목으로 들어가고, 맛있는 냄새가 나면 멈추고, 마지막 구간은 커피 한 잔을 들고 걸으면 돼요. 조금 걸어가면 나오는 한옥 골목 익선동이 마무리 장소로 좋아요. 서울 공식 관광 안내로 익선동은 1920년대 한옥이 보존된 골목 사이에 카페와 식당, 작은 가게가 어우러진 동네예요.
 
 앉아서 따뜻한 것을 주문하고 발을 쉬게 해 주세요. 충분히 걸었어요.
-
 
 출발 전 알아 둘 팁도 있어요. 아침은 거르기보다 가볍게 드세요. 여러 음식을 맛볼 만큼 배가 고프되, 첫 노점에서 급하게 배를 채울 정도는 아닌 편이 좋아요.
 
@@ -130,5 +130,3 @@ stops:
 {{< sticker kind="checklist" >}}
 
 시장을 나와도 배가 고프다면 [서울의 노포](/kr/blog/seoul-old-restaurants-baekban-bbq/)가 이어지고, [서울 카페 크롤](/kr/blog/seoul-cafes-seongsu-yeonnam-ikseon/)은 익선동 한옥 골목에서 하루를 마무리해요.
-
-{{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="광장시장 먹거리 워킹투어 예약하기" >}}

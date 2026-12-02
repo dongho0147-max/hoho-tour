@@ -33,7 +33,6 @@ stops:
     lng: 127.0681098
     note: "Ramyeon stop"
 ---
-
 밤의 한강은 서울에서 가장 느긋한 저녁이에요. 배를 타면 도시가 불빛으로 미끄러져 지나가고, 그다음엔 다들 그러듯 강둑에서 라면을 먹어요.
 
 계획이라고 하기엔 너무 단순하게 들려요. 그런데 이게 계획이고, 복잡한 계획 대부분보다 잘 통해요.
@@ -65,6 +64,8 @@ stops:
 {{< figure src="images/photos/seoul-hangang-ig-fountain-night-01.webp" alt="밤 강 위 다리에서 길게 쏟아지는 조명 물줄기와 강변에 앉은 몇몇 사람들" caption="밤 강 위 다리에서 길게 쏟아지는 조명 물줄기와 강변에 앉은 몇몇 사람들이에요. 사진: 인스타그램 @zhwan.c (instagram.com/zhwan.c/p/DZE-RQlGS83/)" >}}
 
 {{< figure src="images/photos/seoul-banpo-fountain-commons-01.webp" alt="밤에 불을 밝힌 반포대교의 달빛무지개분수" caption="밤에 불을 밝힌 반포대교의 달빛무지개분수. 사진: Wvdp, CC0 (위키미디어 커먼즈)" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/6874-eland-han-river-cruise-seoul/?aid=145455" text="한강 이랜드 크루즈 예약하기" >}}
 
 ## 🌊 크루즈는 어떤 느낌일까요?
 
@@ -113,6 +114,8 @@ stops:
 
 라면 대신 제대로 된 저녁을 원한다면 여의도와 반포 주변에 식당이 많아요. 하지만 기억에 남는 건 라면이에요. 제대로 된 저녁은 다른 날 밤으로 남겨 두세요.
 
+{{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="소규모 한식 BBQ 나이트 푸드투어 예약하기" >}}
+
 ## 🚫 이럴 땐 건너뛰세요
 
 **예보가 폭우나 강풍이라면 크루즈는 건너뛰세요.** 운항이 취소될 수 있고, 폭풍우 속 강은 즐겁지 않아요. 분수만 보고 싶은데 11월이라면 분수는 쉬고 있어요.
@@ -133,5 +136,3 @@ stops:
 | 늦은 저녁 | 반포 또는 뚝섬한강공원 | 편의점 한강 라면 |
 
 서울의 저녁을 이어 가세요. [서울 카페 크롤](/kr/blog/seoul-cafes-seongsu-yeonnam-ikseon/)은 낮엔 창고 카페, 해 진 뒤엔 한옥 골목을 돌고, [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 다음 날 아침 **광장시장**에서 시작해요.
-
-{{< aff href="https://www.klook.com/en-US/activity/6874-eland-han-river-cruise-seoul/?aid=145455" text="한강 이랜드 크루즈 예약하기" >}}

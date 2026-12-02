@@ -32,7 +32,6 @@ faq:
   - q: "How do I get from the airport?"
     a: "AREX all-stop to Hongik University Station, about 1 hour, from 4,750 KRW."
 ---
-
 **How long: 1 day, 1 night.** Seoul is too big for one trip plan, so we split it into three areas. This is the first. You land by AREX at Hongik University Station, so the northwest is the easiest place to start. The full plan is 5 days: this area for 1 day and night, then [central Jongno](/blog/seoul-area-central-jongno/) for 2 days, then the [southeast](/blog/seoul-area-southeast-seongsu-gangnam/) for 2 days.
 
 {{< sticker kind="lets-go" >}}
@@ -50,6 +49,8 @@ faq:
 
 {{< figure src="images/photos/seoul-yeonnam-blue-cafe-01.webp" alt="A cafe with a blue swirl mural wall and a sign reading Yeon-Nam" caption="A cafe with a blue swirl mural wall and a sign reading Yeon-Nam. Photo: Naver blog motion_amilie (blog.naver.com/motion_amilie/224491724307)" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="Join a small-group Korean BBQ night food tour" >}}
+
 ## 🍽️ The one lunch pick
 
 **Eulmildae**, Pyongyang-style cold buckwheat noodles. Google rating 4.2 from 4,482 reviews, the most reviews of any Hongdae-area place on the Korea on a Plate list (checked 25 November 2026; counts keep changing). Open daily 11:00 to 22:00, 24 Sungmun-gil, Mapo-gu, 408 m from Daeheung Station (Line 6) Exit 2. Visit Seoul says the noodles use a lot of starch and may not suit everyone. Sources: Visit Seoul for hours and address, Korea on a Plate for the rating.
@@ -57,6 +58,14 @@ faq:
 {{< sticker kind="yum" >}}
 
 {{< collage "images/photos/seoul-eulmildae-naengmyeon-01.webp|Pyongyang naengmyeon with beef and egg at Eulmildae|Photo: Naver blog" "images/photos/seoul-eulmildae-naengmyeon-04.webp|A bowl of naengmyeon from above at Eulmildae|Photo: Naver blog" "images/photos/seoul-eulmildae-naengmyeon-03.webp|A close-up of naengmyeon noodles topped with beef at Eulmildae|Photo: Naver blog" "images/photos/seoul-eulmildae-naengmyeon-05.webp|The modest storefront of Eulmildae|Photo: Naver blog" >}}
+
+## 🛏️ Where to sleep (night 1)
+
+**L7 Hongdae by Lotte**, 340 rooms at 141 Yanghwa-ro, Mapo-gu, with a rooftop pool. It is the hotel we checked on its own site: lottehotel.com/hongdae-l7. Rooms run about 190,000 to 240,000 won a night off-season (Korean booking-data roundups, June to October 2026), and more on busy weekends. The AREX all-stop train from the airport goes straight to Hongik University Station.
+
+Next: [central Jongno, 2 days](/blog/seoul-area-central-jongno/).
+
+{{< sticker kind="tired-rest" >}}
 
 ## 🧭 Good to know before you go
 
@@ -71,11 +80,3 @@ faq:
 **Gyeongui Line Forest Park.** The 6.3 km park follows a former rail line from Gajwa Station in Yeonnam-dong, past Hyochang Park Station, to the Wonhyo 1-dong Community Service Center. It includes Gyeongui Line Book Street and Yeontral Park, the longest stretch, where locals lay down mats on the grass. Some sections keep recreated rails and crossings. To start at the book street, leave Hongik University Station by Exit 6 and walk along the old tracks back toward the station. Sources: Visit Seoul, VISITKOREA.
 
 **Mangwon Market, if you have an hour.** It is a traditional market that has run for over 40 years, known for cheap street food. Visit Seoul names Q's Dakgangjeong (sweet fried chicken) and Hwanginho Croquette (spicy croquettes and donuts). Take Line 6 to Mangwon Station, Exit 2. I could not confirm opening hours, so check on the day. Source: Visit Seoul, as of December 2026.
-
-## 🛏️ Where to sleep (night 1)
-
-**L7 Hongdae by Lotte**, 340 rooms at 141 Yanghwa-ro, Mapo-gu, with a rooftop pool. It is the hotel we checked on its own site: lottehotel.com/hongdae-l7. Rooms run about 190,000 to 240,000 won a night off-season (Korean booking-data roundups, June to October 2026), and more on busy weekends. The AREX all-stop train from the airport goes straight to Hongik University Station.
-
-Next: [central Jongno, 2 days](/blog/seoul-area-central-jongno/).
-
-{{< sticker kind="tired-rest" >}}

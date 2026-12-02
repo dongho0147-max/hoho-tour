@@ -58,7 +58,6 @@ stops:
     note: "Sunrise temple at the southern tip of Dolsan island."
 map_note: "Yongsan Station is the Seoul departure point and stays off the map. Hyangiram is far south of the other stops, so the first map view leaves it out; zoom out to see it."
 ---
-
 여수는 남해안의 항구 도시라서 서울에서 짧게 다녀오기엔 먼 편이에요. 용산에서 [KTX](https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455)로 3시간이 안 걸리니 1박은 잡는 게 좋아요. 걸어서 돌아볼 수 있는 항구 주변에 무료로 갈 수 있는 섬, 바다 위를 건너는 케이블카, 불이 켜진 다리 밑 포차 거리가 모여 있어요.
 
 이름 이야기를 하나 할게요. 공식 페이지에는 이제 여수가 전남광주통합특별시 소속으로 나와요. 전라남도를 이어받은 이름이고, 도시와 역 이름은 그대로예요.
@@ -87,6 +86,8 @@ map_note: "Yongsan Station is the Seoul departure point and stays off the map. H
 
 섬의 바위 해안을 한 바퀴 걸어 보세요. 소라바위, 코끼리바위, 용굴 같은 이름이 붙은 기암괴석이 있고, 섬 남쪽 끝에는 등대가 서 있어요. 등대는 따로 들러야 해요. 한 안내에는 09:00~18:00에 월요일 휴무라고 나와 있지만 미확인이니 올라가기 전에 확인하세요.
 
+{{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="KTX 당일치기용 코리아 레일 패스 보기" >}}
+
 ## 🚠 해상케이블카
 
 여수 해상케이블카는 육지의 자산공원과 돌산도의 돌산공원 사이 바다 위 1.5km를 오가요. 우리나라 첫 해상케이블카예요. 편도 13분, 왕복 25분쯤 걸려요(중간에 내리지 않고 탄 시간).
@@ -97,8 +98,6 @@ map_note: "Yongsan Station is the Seoul departure point and stays off the map. H
 
 늦은 오후에 타면 낮의 항구와 저녁빛의 항구를 모두 볼 수 있어요. 날씨나 점검 때문에 운행이 멈출 수 있어요. 운영사의 2026년 12월 안내에 따르면 12월 2일과 16일은 안전점검으로 14:00부터 운행해요. 가는 날짜의 공지를 꼭 확인하세요.
 
-{{< aff href="https://www.klook.com/en-US/activity/166245-hyangiram-hermitage-yeosu-cable-car-dolsan-station-one-day-city-highlights-sightseeing-tour/?aid=145455" text="Klook에서 여수 시티 하이라이트 프라이빗 투어 보기" >}}
-
 ## 🌙 여수 밤바다: 낭만포차거리
 
 여수는 저녁 바닷가를 '밤바다'라고 불러요. 거북선대교 아래 광장에 있는 낭만포차거리도 그 일부예요. 포장마차 18곳이 연중 18:00부터 다음 날 01:00까지 열고, 결제는 카드가 기본이에요.
@@ -106,6 +105,8 @@ map_note: "Yongsan Station is the Seoul departure point and stays off the map. H
 매월 첫째 수요일은 쉬어요(4~6월, 8~10월과 연휴 기간에 걸리면 제외). 태풍이나 큰비 같은 악천후 때도 닫아요. 낭만버스킹은 5월부터 10월까지 금요일과 토요일 19:30~21:30에 열려서 겨울에는 볼 수 없어요.
 
 {{< collage "images/photos/yeosu-bridge-night-01.webp|해 질 녘 여수 항구와 도시 불빛, 멀리 보이는 다리|Photo: 여수시청 (공공누리 제1유형)" "images/photos/yeosu-bridge-night-02.webp|밤바다 위로 불이 켜진 이순신대교|Photo: 여수시청 (공공누리 제1유형)" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/166245-hyangiram-hermitage-yeosu-cable-car-dolsan-station-one-day-city-highlights-sightseeing-tour/?aid=145455" text="Klook에서 여수 시티 하이라이트 프라이빗 투어 보기" >}}
 
 ## 🦀 여수의 맛
 
@@ -141,5 +142,3 @@ map_note: "Yongsan Station is the Seoul departure point and stays off the map. H
 여수엑스포역 근처에 묵으면 케이블카, 오동도, 역이 가까워요. 포차 거리는 택시로 몇 분 거리예요. 신라스테이 여수 엑스포역은 성인 2명 기준 1박 약 121,000원이에요(약 71,000~190,000원, 아고다 요금을 모은 Roomrate 기준, 2026년 11월 말). 날짜를 넣고 아고다에서 비교해 보세요.
 
 남서쪽 여행이 더 궁금하다면 [광주 당일치기 가이드](/kr/blog/gwangju-one-day-ktx-songjeong-yangnim-mudeungsan/)가 호남선을 따라 올라가는 다음 코스예요. KTX를 여러 번 탈 계획이면 코레일 패스도 알아보세요.
-
-{{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="KTX 당일치기용 코리아 레일 패스 보기" >}}

@@ -28,7 +28,6 @@ stops:
     lng: 126.98802
     note: "Food street by the gates"
 ---
-
 서울 지하철은 딱 하루만 무서워요. 그다음부터는 여행에서 제일 쉬운 부분이 돼요. 필요한 것은 카드 한 장, 앱 하나, 그리고 한 번쯤 엉뚱한 역에서 내려 볼 용기뿐이에요.
 
 해결법은 늘 같아요. 승강장을 건너 몇 분 기다렸다가 온 길로 되돌아가면 돼요.
@@ -55,8 +54,6 @@ stops:
 
 > **🔥 현지 팁:** 여행 막바지에는 충전을 멈추고 잔액을 소진하세요. 남은 잔액은 환불받을 수 있지만 카드값은 돌려받지 못하고, 환불 수수료가 {{< pr "500원" >}} 붙어요. 편의점마다 환불할 수 있는 잔액 한도가 달라서, 한도를 넘으면 지하철역 고객안내센터나 티머니 서비스 창구로 가야 해요. 환불 규정은 티머니 공식 안내를 확인하세요.
 
-{{< aff href="https://www.klook.com/en-US/activity/76596-private-incheon-airport-taxi-transfers-seoul/?aid=145455" text="클룩에서 인천공항 픽업 예약하기" >}}
-
 ## 🚇 역은 어떻게 읽을까요?
 
 **서울 지하철역은 하나하나가 작은 마을이에요. 안내 표지판은 생각보다 훨씬 많은 걸 알려 줘요.** 모든 노선에는 색깔과 번호가 있고 모든 역에도 고유 번호가 있어서, 한글을 한 글자도 못 읽어도 숫자만으로 길을 찾을 수 있어요. **2호선**은 초록색이고 도시를 크게 한 바퀴 도는 순환선이에요.
@@ -72,6 +69,8 @@ stops:
 > **🔥 현지 팁:** 승강장에 내려가기 전에 방향부터 확인하세요. 모든 승강장 표지판에는 그 방향의 종착역이 적혀 있어요. **2호선**에서 홍대입구 쪽으로 가려면 시청 방향이 아니라 홍대 방향 열차를 타야 해요.
 
 {{< figure src="images/photos/seoul-commons-line2-guro-01.webp" alt="구로디지털단지역에 들어오는 서울 지하철 2호선 열차" caption="구로디지털단지역에 들어오는 서울 지하철 2호선 열차예요. 사진: Mtattrain, CC BY-SA 4.0, 출처 위키미디어 커먼즈 (commons.wikimedia.org/wiki/File:Seoul_Metro_Line_2_train_arriving_at_Guro_Digital_Complex_(2-14_new).jpg)" >}}
+
+{{< aff href="https://www.klook.com/en-US/activity/76596-private-incheon-airport-taxi-transfers-seoul/?aid=145455" text="클룩에서 인천공항 픽업 예약하기" >}}
 
 ## 🪑 객차 안은 어떨까요?
 
@@ -104,6 +103,8 @@ stops:
 네이버 지도가 택시 호출까지 해 주지는 않아요. 그때 필요한 게 카카오 T예요. 한국인들이 가장 많이 쓰는 택시 앱이고, 영어, 일본어, 중국어로 이용할 수 있어요.
 
 외국인 전용 k.ride 앱도 있어요. 카드 등록 없이 기사님께 직접 결제하는 방법도 있지만, 새벽에 택시 안에서 설정하느라 애쓰는 일이 없도록 집에 있을 때 미리 내려받아 설정해 두세요.
+
+{{< aff href="https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="AREX 공항직통열차 티켓 예약하기" >}}
 
 ## 🚕 지하철 vs 택시, 어느 쪽이 이길까요?
 
@@ -148,5 +149,3 @@ stops:
 {{< sticker kind="map" >}}
 
 이제 도시를 탈 줄 알게 되었으니, 먹으러 가 보세요. [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 광장시장에서 시작하고, [서울 카페 크롤](/kr/blog/seoul-cafes-seongsu-yeonnam-ikseon/)은 하루에 카페 동네 세 곳을 돌아요.
-
-{{< aff href="https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="AREX 공항직통열차 티켓 예약하기" >}}

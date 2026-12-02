@@ -44,7 +44,6 @@ faq:
   - q: "Is anything open early in the morning?"
     a: "The dawn market along the stream, daily 04:00 to 09:00."
 ---
-
 Jeonju by day is a history walk. Jeonju by night is a food crawl. The day-trippers leave, the market stalls fire up their grills, and the village turns into the kind of place where you eat something every twenty minutes without planning to. If you only see Jeonju in daylight, you have seen half of it.
 
 This guide is written from research, not from a single visit. Routes, times, and prices below come from recent listings and reviews, checked November 2026. Treat prices as ranges, not promises, and check the night market schedule before you go, since it runs on specific evenings.
@@ -89,6 +88,8 @@ Walk to the river. The Jeonju River runs past Nambu Market, and the riverside pa
 
 The second round is Gaekridan-gil. The cafe street near the old Gaeksa stays open later than the village, and the bars there are small and friendly. Pick one, order one drink, and stop. The evening works best when it ends before midnight, because the morning in the village is worth waking up for.
 
+{{< aff href="https://www.klook.com/en-US/destination/p50001575-jeonju-hanok-village/?aid=145455" text="Plan Jeonju Hanok Village activities on Klook" >}}
+
 ## ☕ What about cafes at night?
 
 Cafe hours vary by shop, so check the hours on a map app before you plan a late coffee. Gaekridan-gil tends to have more places open late than the village itself. If you want a nightcap, go to Gaekridan-gil. If you want a quiet tea before bed, buy it earlier in the day and drink it at your guesthouse.
@@ -123,6 +124,8 @@ At 17:00 on Fridays and Saturdays, a 100 m stretch of Pungnammun 2-gil, from Pun
 
 {{< figure src="images/photos/jeonju-gyeonggijeon-ed-01.webp" alt="Gyeonggijeon Shrine in Jeonju on a clear day" caption="Gyeonggijeon Shrine in Jeonju on a clear day. Photo: Bernard Gagnon, CC0 (Wikimedia Commons), digitally enhanced" >}}
 
+{{< aff href="https://www.klook.com/en-US/activity/2999-jeonju-hanok-village-tour-seoul/?aid=145455" text="Book a Jeonju Hanok Village day tour from Seoul" >}}
+
 ## 🌅 If you wake up early
 
 VISITKOREA lists a dawn market every day from 04:00 to 09:00 along the Jeonju Stream, from Ssajeon Bridge to Maegokgyo Bridge. Special events such as a Youth Mall at Nambu Market or a rooftop movie night change, so check the schedule first. Source: VISITKOREA.
@@ -134,5 +137,3 @@ KTX from Yongsan Station to Jeonju Station takes about 1 hour 40 minutes. The ex
 ## 🍽️ Keep eating around Jeonju
 
 - [Jeonju in one day: hanok, bibimbap, and Gaekridan](/blog/jeonju-one-day-hanok-bibimbap-gaekridan/) - the daytime plan that pairs with this evening, with the bibimbap spots and the daytime market walk.
-
-{{< aff href="https://www.klook.com/en-US/destination/p50001575-jeonju-hanok-village/?aid=145455" text="Plan Jeonju Hanok Village activities on Klook" >}}

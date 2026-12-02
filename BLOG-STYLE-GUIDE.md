@@ -154,3 +154,15 @@ edits, before the zip.
    `~/workspace/homepage-redesign/`. Never push to main or deploy live
    from this workspace - the parent uploads to Drive and the PM merges
    and deploys.
+
+## Guide frame and affiliate placement (2026-12-02)
+
+Every guide follows one frame:
+1. Intro: hook, "checked" date line, one sticker, hero photo.
+2. Early CTA (about 15-30% in): the getting-there item (rail pass, airport train) or the main tour for the place.
+3. Body: stop-by-stop sections in route or time order, photos shown once.
+4. Mid CTA (about 50%): a tour or ticket tied to the stops around it.
+5. Late CTA (about 75-90%): a food/night/day tour; never stacked, never the last line of the file.
+6. Tail in fixed order: At a glance, Where to stay (hotel link sits here if one exists), Keep going / related guides.
+
+Rules: only links already on the site (klook.com, aid=145455); Agoda stays plain until a cid exists; no two CTAs in the same gap; use {{< aff >}} on its own line so a script can place it.
