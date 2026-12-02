@@ -44,6 +44,8 @@ stops:
 4. **Lunch: Tosokchon** (below).
 5. **Afternoon: Bukchon.** About 0.9 km from the palace in a straight line. The core lane area (Bukchon-ro 11-gil, the "red zone") only allows tourists from 10:00 to 17:00. Visiting outside those hours can bring a 100,000 KRW fine. People live there, so keep quiet. Source: Seoul Metropolitan Government.
 
+> **🔥 Local tip: Changdeokgung is your Tuesday plan B.** Changdeokgung closes on Mondays and Gyeongbokgung closes on Tuesdays, so swap the order if your days fall on Monday or Tuesday. Changdeokgung is open 09:00 to 17:30 from November to January (last entry 16:30), and general admission is 3,000 KRW for adults. Take Line 3 to Anguk Station, Exit 3. The Secret Garden (Huwon) is guided-tour only. Korean tours run hourly from 10:00 to 15:00 from November to February, and English tours run at 10:30, 11:30 and 14:30 from December to February. Each tour is capped at 100 people (50 online, 50 on site), the garden ticket is 5,000 KRW for adults, and you need a separate palace ticket too. Source: Visit Seoul pages on Changdeokgung and the Secret Garden, as of December 2026.
+
 {{< aff href="https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="Book a hanbok rental near Gyeongbokgung on Klook" >}}
 
 {{< figure src="images/photos/seoul-bukchon-golden-01.webp" alt="A hanok lane at golden hour with tiled roofs and the city and N Seoul Tower in the distance" caption="A hanok lane at golden hour with tiled roofs and the city and N Seoul Tower in the distance. Photo: Instagram @seoul_korea (instagram.com/p/DTxgUPfEXoD/)" >}}
@@ -100,6 +102,8 @@ stops:
 {{< collage "images/photos/seoul-gyerim-dakdoritang-naver-01.webp|Gyerim Dakdoritang, photo 1|Photo: Naver blog" "images/photos/seoul-gyerim-dakdoritang-naver-05.webp|Gyerim Dakdoritang, photo 2|Photo: Naver blog" >}}
 
 {{< sticker kind="yum" >}}
+
+**Day 2 evening: Cheonggyecheon and Jogyesa.** Cheonggyecheon Stream is open daily and free to walk. The nearest station is City Hall (Lines 1 and 2), Exit 4. Jogyesa Temple is open 24 hours and free to enter (Korea Tourism Organization). This winter's Seoul Lantern Festival runs from December 11, 2026 to January 31, 2027 along Cheonggyecheon (Cheonggye Plaza to Samilgyo Bridge) and is free. Check the official page for lighting hours before you go. Source: Visit Seoul and Korea Tourism Organization, as of December 2026.
 
 ## 🛏️ Where to sleep (nights 2 and 3)
 
