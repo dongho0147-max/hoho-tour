@@ -2,7 +2,7 @@
 title: "Gwangju in One Day from Seoul: Songjeong Market, Yangnim Lanes, and Mudeungsan"
 description: "A one-day Gwangju trip by KTX from Yongsan: Songjeong Market and tteokgalbi alley, May 18 Democracy Square, the ACC, Yangnim lanes, and Mudeungsan."
 date: 2026-11-19
-image: "images/photos/gwangju-mudeungsan-01.webp"
+image: "images/photos/gwangju-mudeungsan-ed-01.webp"
 image_alt: "Frost-covered rock cliffs on Mudeungsan under a blue sky"
 regions: ["gwangju"]
 themes: ["itineraries", "food-restaurants", "day-trips"]
@@ -98,8 +98,6 @@ One naming note before you book anything: since July 1, 2026, Gwangju and the ol
 
 This guide was put together from official city, park, and rail pages plus recent listings, checked November 2026. Where sources disagreed or a value could not be confirmed, it is marked (unconfirmed), so treat those lines as "check before you go."
 
-{{< figure src="images/photos/gwangju-01.webp" alt="Mudeungsan behind Gwangju in winter" caption="Mudeungsan behind Gwangju in winter. Photo: Kgw1226, CC BY-SA 4.0" >}}
-
 ## 🚄 How do you get to Gwangju?
 
 Take the KTX from **Yongsan Station** to Gwangju-**Songjeong Station**. The fastest trains do it in 1 hour 43 minutes, and a standard one-way ticket runs 41,500 to {{< pr "42,000 KRW" >}} depending on the train, under the integrated KTX-SRT fare table that took effect on September 1, 2026. After the merger, about 96 trains a day call at Gwangju-Songjeong, and roughly 100 a day run across the Honam high-speed line, with booking unified on the Korail website and the Korail+ app. Trains from Seoul Station exist too, but there are fewer of them and the ride varies a lot by train (unconfirmed), so search from Yongsan first.
@@ -114,8 +112,6 @@ Book the round trip as soon as your dates are fixed. Weekend morning trains down
 
 The day starts two minutes from the KTX gates. The 1913 **Songjeong Station Market** has traded next to the station since 1913, and its market alley still feels like a country market that grew up around the rails. It is open 08:00 to 20:00, seven days a week (unconfirmed; the market's own hours vary by stall), and it costs nothing to wander. Come for the tteokgalbi smoke first, then the dried fish and the rice cakes.
 
-{{< figure src="images/photos/gwangju-02.webp" alt="Gwangju-Songjeong Station building" caption="Gwangju-Songjeong Station building. Photo: Saigen Jiro, CC0" >}}
-
 {{< figure src="images/photos/gwangju-naver-songjeong-market-night-01.webp" alt="The lit alley and clock tower of 1913 Songjeong Station Market at night" caption="The lit alley and clock tower of 1913 Songjeong Station Market at night. Photo: Naver blog jbcafe (blog.naver.com/jbcafe/223672451392)" >}}
 
 Walk on into the alley behind the market and you are on Songjeong Tteokgalbi Street: roughly ten tteokgalbi restaurants in a single 350-meter alley, all grilling the same dish, all with their own queue. The original branch, the one this guide recommends, is the first shop on the left as you enter from the market, and a set runs about {{< pr "15,000 KRW" >}} per person (unconfirmed). Eat it with the rice and the kimchi that come with it, and do not order the second helping until you have finished the first.
@@ -127,10 +123,6 @@ Walk on into the alley behind the market and you are on Songjeong Tteokgalbi Str
 Gwangju has exactly one subway line, which makes it impossible to get lost. **Line 1** runs from Gwangju-Songjeong through the city center to Sotae, and the ride to Munhwa-jeondang Station, the stop for the square, takes 23 minutes. The fare is {{< pr "1,250 KRW" >}} with a transit card and {{< pr "1,400 KRW" >}} for a single ticket, and a T-money card works here too, though you cannot recharge it in Gwangju (unconfirmed).
 
 Two practical notes. The last **Line 1** train toward downtown leaves Gwangju-Songjeong at 23:31 on weekdays; weekend and holiday first and last trains are unconfirmed, so if you arrive on a late KTX, check the board before you linger over dinner. And **Line 2** does not exist yet: its first phase is targeted for December 2028 after repeated delays, so any guide that routes you onto a Line 2 transfer is out of date.
-
-{{< figure src="images/photos/gwangju-naver-stream-weir-01.webp" alt="A small stepped weir on a calm urban stream with autumn trees and city buildings beyond" caption="A small stepped weir on a calm urban stream with autumn trees and city buildings beyond. Photo: Naver blog pojooho (blog.naver.com/pojooho/222732425155)" >}}
-
-{{< figure src="images/photos/gwangju-naver-dome-hall-01.webp" alt="A low domed building with glass walls and a wide plaza under a clear blue sky" caption="A low domed building with glass walls and a wide plaza under a clear blue sky. Photo: Naver blog lillyy72 (blog.naver.com/lillyy72/223517142077)" >}}
 
 ## 🕊️ Downtown: May 18 Democracy Square and the old provincial office
 
@@ -164,8 +156,6 @@ Start at the **Yangnim Village** Story Center, the tourist information point, op
 
 Mudeungsan is the mountain that stands over every Gwangju skyline, a national park since 2013 and a UNESCO Global Geopark. The Jeungsimsa course from the temple of the same name is the classic route to Seoseokdae, the columnar rock ridge, and it takes about three hours up and two down (unconfirmed in part).
 
-{{< figure src="images/photos/gwangju-commons-paragliders-01.webp" alt="Paragliders over a green ridge, seen from Mudeungsan" caption="Paragliders over a green ridge, seen from Mudeungsan. Photo: VaneTrz20, CC BY-SA 4.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:View_from_Mudeungsan.jpg)" >}}
-
 {{< figure src="images/photos/gwangju-mudeungsan-ed-01.webp" alt="Mudeungsan ridgeline and rocky slopes" caption="Mudeungsan ridgeline and rocky slopes. Photo: gary4now, CC BY 3.0 (Wikimedia Commons), digitally enhanced" >}}
 
 {{< figure src="images/photos/gwangju-commons-ridge-enh-01.webp" alt="Grassy Mudeungsan ridge with a valley and lake beyond" caption="Grassy Mudeungsan ridge with a valley and lake beyond. Photo: gary4now, CC BY 3.0, digitally enhanced, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now_(2).jpg)" >}}
@@ -183,8 +173,6 @@ The city officially named its seven signature dishes in 2019: Gwangju hanjeongsi
 The one table this guide will send you to by name: the original Songjeong Tteokgalbi branch by the market, about {{< pr "18,000 KRW" >}} for a 200 g tteokgalbi set (Korean listing sites, late 2026). The hanwoo version is about 27,000 won and the duck version about 19,000 won.
 
 {{< figure src="images/photos/gwangju-03.webp" alt="A plate of Songjeong tteokgalbi" caption="A plate of Songjeong tteokgalbi. Photo: Minseong Kim, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/gwangju-blog-tteokgalbi-01.webp" alt="A tteokgalbi set meal with rice, soup and many side dishes" caption="A tteokgalbi set meal with rice, soup and many side dishes. Photo: Naver blog image (author unconfirmed)" >}}
 
 One seasonal warning: the **Daein Art Market** near the square ran its night market season through October 2026; the 2026 edition has closed, so art travelers should watch for the next one.
 

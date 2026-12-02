@@ -46,23 +46,15 @@ stops:
 
 {{< aff href="https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="클룩에서 경복궁 근처 한복 대여 예약하기" >}}
 
-{{< figure src="images/photos/seoul-hanbok-pond-backs-01.webp" alt="연못 건너 궁궐 전각을 바라보는 파스텔 한복 차림 두 사람의 뒷모습" caption="연못 건너 궁궐 전각을 바라보는 파스텔 한복 차림 두 사람의 뒷모습이에요. 사진: 인스타그램 @nayehanbok (instagram.com/p/DFRvqbuRDLQ/)" >}}
-
-{{< figure src="images/photos/seoul-hanbok-gate-back-01.webp" alt="흰 저고리와 청록색 치마 한복 차림으로 궁궐 문을 지나는 뒷모습" caption="흰 저고리와 청록색 치마 한복 차림으로 궁궐 문을 지나는 뒷모습이에요. 사진: 인스타그램 @hann_foto (instagram.com/p/Dbet6a4Ejcu/)" >}}
-
 {{< figure src="images/photos/seoul-bukchon-golden-01.webp" alt="황금빛 석양 속 기와지붕 골목 끝으로 도시와 N서울타워가 보이는 풍경" caption="황금빛 석양 속 기와지붕 골목 끝으로 도시와 N서울타워가 보이는 풍경이에요. 사진: 인스타그램 @seoul_korea (instagram.com/p/DTxgUPfEXoD/)" >}}
 
 {{< figure src="images/photos/seoul-bukchon-rooftops-01.webp" alt="맑은 날 한옥 기와지붕과 초록 나무 너머로 N서울타워가 보이는 풍경" caption="맑은 날 한옥 기와지붕과 초록 나무 너머로 N서울타워가 보이는 풍경이에요. 사진: 인스타그램 @seoul_korea (instagram.com/p/Db2-9H9pGY9/)" >}}
 
 {{< figure src="images/photos/seoul-bukchon-naver-lane-01.webp" alt="푸른 하늘 아래 한옥 골목" caption="한옥 골목과 푸른 하늘이에요. 사진: 네이버 블로그 flowsbekickin (blog.naver.com/flowsbekickin/224493022668)" >}}
 
-{{< figure src="images/photos/seoul-bukchon-naver-courtyard-01.webp" alt="돌 징검다리가 놓인 한옥 마당" caption="징검돌이 놓인 한옥 마당이에요. 사진: 네이버 블로그 flowsbekickin (blog.naver.com/flowsbekickin/224493022668)" >}}
-
 {{< figure src="images/photos/seoul-gwanghwamun-ig-gate-01.webp" alt="단풍이 든 광화문과 궁궐 지붕 너머로 바위산이 솟고 앞으로 큰길이 지나는 모습" caption="단풍이 든 광화문과 궁궐 지붕 너머로 바위산이 솟고 앞으로 큰길이 지나는 모습이에요. 사진: 인스타그램 @seoul_official (instagram.com/seoul_official/p/Df9bg6mk_4R/)" >}}
 
 {{< figure src="images/photos/seoul-palace-ig-ginkgo-01.webp" alt="맑은 하늘 아래 궁궐 문 담장 옆의 노란 은행나무" caption="맑은 하늘 아래 궁궐 문 담장 옆의 노란 은행나무이에요. 사진: 인스타그램 @gyeongbokgung_palace_official (instagram.com/gyeongbokgung_palace_official/reel/DfjERlKPUh_/)" >}}
-
-{{< figure src="images/photos/seoul-palace-ig-pond-01.webp" alt="가을 나뭇가지 사이로 잔잔한 연못에 비친 정자" caption="가을 나뭇가지 사이로 잔잔한 연못에 비친 정자이에요. 사진: 인스타그램 @gyeongbokgung_palace_official (instagram.com/gyeongbokgung_palace_official/reel/DfVwqxcP0ne/)" >}}
 
 {{< figure src="images/photos/seoul-palace-ig-geunjeongjeon-dusk-01.webp" alt="짙푸른 하늘 아래 저녁 조명이 켜진 근정전과 마당의 멀리 있는 방문객들" caption="짙푸른 하늘 아래 저녁 조명이 켜진 근정전과 마당의 멀리 있는 방문객들이에요. 사진: 인스타그램 @gyeongbokgung_palace_official (instagram.com/gyeongbokgung_palace_official/p/DgIEFn_ySxt/)" >}}
 
@@ -73,8 +65,6 @@ stops:
 {{< figure src="images/photos/seoul-palace-naver-red-maple-hall-01.webp" alt="짙푸른 하늘 아래 기와 건물 옆의 붉은 단풍나무" caption="짙푸른 하늘 아래 기와 건물 옆의 붉은 단풍나무이에요. 사진: 네이버 블로그 filly81 (blog.naver.com/filly81/224486593141)" >}}
 
 {{< figure src="images/photos/seoul-palace-naver-ginkgo-tall-01.webp" alt="가을빛으로 물든 키 큰 노란 은행나무" caption="가을빛으로 물든 키 큰 노란 은행나무이에요. 사진: 네이버 블로그 3944pooh (blog.naver.com/3944pooh/224472250358)" >}}
-
-{{< figure src="images/photos/seoul-blog-bukchon-alley-01.webp" alt="한옥 담장 사이의 한적한 북촌 골목" caption="한옥 담장 사이의 한적한 북촌 골목. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 
 **1일 차 점심: 토속촌삼계탕.** 구글 평점 4.2, 리뷰 12,148개로 Korea on a Plate 종로 목록에서 리뷰가 가장 많아요(2026년 11월 기준). 매일 10:00~22:00(주문 마감 21:00), 자하문로5길 5, 경복궁역 2번 출구에서 203m예요. 출처: 시간·주소는 비짓서울, VisitKorea, 평점은 Korea on a Plate.
 
@@ -87,13 +77,7 @@ stops:
 3. **오후: 광장시장.** 🚇 1호선 종로5가역 8번 출구. 먹자골목은 매일 09:00~23:00에 열지만 노점마다 시간이 달라요. 빈대떡과 마약김밥을 간식으로 드세요.
 4. **일몰: N서울타워.** 남산케이블카는 비짓서울 기준 4호선 명동역 4번 출구에서 571m예요. 매일 10:00~23:00 운행하고 날씨가 나쁘면 멈출 수 있어요. 왕복 성인 15,000원이에요. 전망대는 성인 29,000원, 평일 10:00~22:30, 주말·공휴일 10:00~23:00에 열어요. 야외 테라스는 무료예요. 출처: N서울타워, 남산케이블카, 비짓서울.
 
-{{< figure src="images/photos/seoul-insadong-trees-01.webp" alt="나무 그늘이 드리운 가게 거리와 멀리 보이는 몇몇 보행자" caption="나무 그늘이 드리운 가게 거리와 멀리 보이는 몇몇 보행자이에요. 사진: 인스타그램 @sonykorea (instagram.com/p/DNvFUyA3sYO/)" >}}
-
-{{< figure src="images/photos/seoul-insadong-brick-house-01.webp" alt="조용한 거리의 아치형 창과 출입구가 있는 오래된 벽돌 건물" caption="조용한 거리의 아치형 창과 출입구가 있는 오래된 벽돌 건물이에요. 사진: 인스타그램 @teahouse.ilji (instagram.com/p/DRa_IrCExOM/)" >}}
-
 {{< figure src="images/photos/seoul-insadong-naver-teahouse-01.webp" alt="Hanok teahouse entrance with flower beds under a blue sky" caption="한옥 찻집 입구와 꽃밭, 파란 하늘이에요. 사진: 네이버 블로그 haemandalman (blog.naver.com/haemandalman/224209494584)" >}}
-
-{{< figure src="images/photos/seoul-insadong-naver-alley-01.webp" alt="A narrow alley with a wooden hanok-style storefront and green plants" caption="나무 한옥풍 가게와 초록 식물이 있는 좁은 골목이에요. 사진: 네이버 블로그 haemandalman (blog.naver.com/haemandalman/224209494584)" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="클룩에서 N서울타워 전망대 티켓 예약하기" >}}
 
@@ -103,17 +87,9 @@ stops:
 
 {{< collage "images/photos/seoul-namsan-ig-alley-01.webp|작은 가게가 늘어선 골목 뒤로 초록 언덕 위 N서울타워가 솟은 모습|사진: 인스타그램 @print_bakery (instagram.com/p/CUY_waXPq2R/)" "images/photos/seoul-namsan-ig-street-tower-01.webp|해 질 녘 불이 켜진 상점가와 언덕 위의 N서울타워|Photo: Instagram @ssteart (instagram.com/p/DQrP_9rktGG/)" >}}
 
-{{< figure src="images/photos/seoul-naver-pimatgol-alley-01.webp" alt="피맛골 표지판과 가게 간판이 보이는 좁은 도심 골목" caption="피맛골 표지판과 가게 간판이 보이는 좁은 도심 골목이에요. 사진: 네이버 블로그 sungmoonbook (blog.naver.com/sungmoonbook/222758472608)" >}}
-
-{{< figure src="images/photos/seoul-namsan-ig-night-01.webp" alt="밤에 불 켜진 도시 야경을 바라보는 두 사람의 뒷모습" caption="밤에 불 켜진 도시 야경을 바라보는 두 사람의 뒷모습이에요. 사진: 인스타그램 @sonykorea (instagram.com/p/C3Z81T1P2Il/)" >}}
-
 {{< figure src="images/photos/seoul-gwangjang-pancakes-01.webp" alt="광장시장의 전과 부침 요리" caption="광장시장의 전과 부침 요리이에요. 사진: Pfc. Bo Park, 2ID PAO, US Army, Public domain" >}}
 
 {{< figure src="images/photos/seoul-gwangjang-hotteok-01.webp" alt="시장 가판 철판 위에서 구워지는 호떡" caption="시장 가판 철판 위에서 구워지는 호떡이에요. 사진: 네이버 블로그 gftravel (blog.naver.com/gftravel/224479017536)" >}}
-
-{{< figure src="images/photos/seoul-gwangjang-roof-01.webp" alt="붉은 간판의 먹거리 골목 위로 유리 철골 지붕이 보이는 시장 풍경(사람 얼굴은 흐림 처리)" caption="붉은 간판의 먹거리 골목 위로 유리 철골 지붕이 보이는 시장 풍경(사람 얼굴은 흐림 처리)이에요. 사진: 인스타그램 @coffeemania1228 (instagram.com/p/DgRdyAdEiKY/)" >}}
-
-{{< figure src="images/photos/seoul-gwangjang-fabric-01.webp" alt="색색의 천 롤이 양옆에 쌓인 시장 통로" caption="색색의 천 롤이 양옆에 쌓인 시장 통로이에요. 사진: 인스타그램 @maymoran55 (instagram.com/p/Df549r1E8NZ/)" >}}
 
 {{< figure src="images/photos/seoul-gwangjang-tteokbokki-01.webp" alt="시장 노점에서 김이 나는 팬에 담긴 빨간 떡볶이를 젓는 모습" caption="시장 노점에서 김이 나는 팬에 담긴 빨간 떡볶이를 젓는 모습이에요. 사진: 인스타그램 @masisdda (instagram.com/p/Cm3swV_ych8/)" >}}
 
@@ -121,7 +97,7 @@ stops:
 
 {{< figure src="images/photos/seoul-jongno-gyerim-01.webp" alt="놋냄비에 담긴 다진 마늘을 올린 닭도리탕, 주변에 대파와 감자 등 재료가 놓여 있어요" caption="마늘을 듬뿍 올린 닭도리탕이에요. 사진: 종로계림닭도리탕원조 본점 (네이버 업체 제공)" >}}
 
-{{< collage "images/photos/seoul-jongno-gyerim-02.webp|마늘을 듬뿍 올린 계림 닭도리탕|사진: 네이버 블로그" "images/photos/seoul-jongno-gyerim-03.webp|테이블 위 계림 닭도리탕 냄비|사진: 네이버 블로그" "images/photos/seoul-jongno-gyerim-04.webp|종로 골목의 계림 가게 외관|사진: 네이버 블로그" >}}
+{{< collage "images/photos/seoul-jongno-gyerim-02.webp|마늘을 듬뿍 올린 계림 닭도리탕|사진: 네이버 블로그" "images/photos/seoul-jongno-gyerim-03.webp|테이블 위 계림 닭도리탕 냄비|사진: 네이버 블로그" >}}
 
 {{< sticker kind="yum" >}}
 

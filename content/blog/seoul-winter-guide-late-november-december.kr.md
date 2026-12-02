@@ -2,7 +2,7 @@
 title: "서울의 11월 말과 12월: 겨울은 실제로 어떻고, 어떻게 입을까"
 description: "서울 현지인이 솔직하게 알려 주는 도시의 겨울 가이드. 추위는 실제로 어떤지, 정말 통하는 겹쳐 입기, 온돌, 밤 산책, 그리고 12월에 더 좋은 곳들을 정리했습니다."
 date: 2026-11-17
-image: "images/photos/seoul-15.webp"
+image: "images/photos/seoul-winter-ig-snow-pavilion-01.webp"
 image_alt: "Hyangwonjeong Pavilion at Gyeongbokgung in snow"
 regions: ["seoul"]
 themes: ["seasonal"]
@@ -95,15 +95,11 @@ stops:
 
 오래 서 있으면 걷는 것보다 더 추우니 단단히 입고 가세요. 그러고 나서 따뜻한 곳으로 저녁을 먹으러 가세요. 찬 공기, 따뜻한 방, 뜨거운 음식. 그게 서울 겨울의 리듬이에요.
 
-{{< collage "images/photos/seoul-04.webp|밤의 한강과 대여 자전거|TurnOnTheNight, CC BY-SA 4.0" "images/photos/seoul-25.webp|한강 야경 스카이라인|valeuf, CC BY" >}}
-
 [N서울타워](https://www.klook.com/en-US/activity/17323-n-seoul-tower-ticket-combos-seoul/?aid=145455)도 겨울의 장소예요. 언덕 위라 해질녘에 춥고 바람이 불지만, 바로 그때 가는 게 좋아요. 서 있는 동안 도시의 불이 켜지니까요.
 
 일몰을 보러 가서 어둠이 내린 첫 한 시간까지 머문 뒤 저녁을 먹으러 내려가세요. 전망대 요금은 공식 안내로 성인(만 13세 이상) **{{< pr "29,000원" >}}**이에요. 야외 테라스와 광장은 따로 돈이 들지 않아요.
 
 {{< figure src="images/photos/seoul-bukchon-snow-01.webp" alt="해 질 녘 눈 덮인 한옥 지붕 너머로 N서울타워와 도시 불빛이 보이는 언덕길" caption="해 질 녘 눈 덮인 한옥 지붕 너머로 N서울타워와 도시 불빛이 보이는 언덕길이에요. 사진: 인스타그램 @bewoom_ (instagram.com/p/DgIHimbGpnJ/)" >}}
-
-{{< figure src="images/photos/seoul-gbg-snow-ed-01.webp" alt="일출 무렵 눈 덮인 경복궁 지붕" caption="일출 무렵 눈 덮인 경복궁 지붕. 사진: Korea.net, CC BY-SA 2.0 (Wikimedia Commons), 하늘 보정" >}}
 
 {{< figure src="images/photos/seoul-gbg-snow-ed-02.webp" alt="눈 덮인 처마 너머의 도시" caption="눈 덮인 처마 너머의 도시. 사진: Korea.net, CC BY-SA 2.0 (Wikimedia Commons), 하늘 보정" >}}
 

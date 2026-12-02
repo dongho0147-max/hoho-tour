@@ -2,7 +2,7 @@
 title: "Daegu in One Day by KTX: Modern Alleys, Seomun Market, and Makchang"
 description: "A one-day Daegu trip by KTX from Seoul: the Modern Alley walk, Seomun Market snacks, Kim Gwang-seok Street, and a cable car sunset."
 date: 2026-11-19
-image: "images/photos/daegu-01.webp"
+image: "images/photos/daegu-naver-twin-spire-church-01.webp"
 image_alt: "Gyesan Cathedral in Daegu, red-brick twin spires with a crucifix in front"
 regions: ["daegu"]
 themes: ["itineraries", "food-restaurants", "day-trips"]
@@ -113,8 +113,6 @@ On Friday, Saturday, and Sunday evenings the market becomes the **Seomun Night M
 
 Ride or walk east to Kim Gwang-seok Street, a 350-meter mural lane beside **Bangcheon Market** dedicated to the folk singer who grew up here. It is free, always open, and best taken slowly: the walls carry his lyrics, buskers play his songs on weekends, and the cafes along the lane are the kind you sit in for an hour without meaning to. The nearest station is Kyungpook National University Hospital on **Line 2**, per secondary sources; the exact walking time from the platform is (unconfirmed), so give yourself fifteen minutes.
 
-{{< figure src="images/photos/daegu-kim-street-01.webp" alt="Song lyrics written on a wall of Kim Gwang-seok Street in Daegu" caption="Song lyrics written on a wall of Kim Gwang-seok Street in Daegu. Photo: Choi2451, CC BY-SA 3.0" >}}
-
 {{< sticker kind="curious" >}}
 
 ## 🚡 Before dark: pick a cable car
@@ -122,10 +120,6 @@ Ride or walk east to Kim Gwang-seok Street, a 350-meter mural lane beside **Bang
 Daegu has two cable cars, and one of them fits the end of this day. Apsan Cable Car is the city one, a 15-minute ride from downtown by car. The round trip is {{< pr "14,000 KRW" >}} for adults and {{< pr "10,000 KRW" >}} for children, and the cabin climbs 180 m to 510 m in about 5 minutes. In November the first ride up is 10:30, and the last departure from the top is 18:30 Monday to Thursday and 20:30 on Fridays, weekends, and holidays, with ticket sales closing 30 minutes before the end. On a Friday or weekend evening, the 20:30 last car makes Apsan the best night view in the city.
 
 Palgongsan Cable Car is the mountain one, an hour northeast at 820 m, and it pairs with the temples on Palgongsan rather than the downtown route. The round trip is {{< pr "14,000 KRW" >}} for adults per the city tourism page, and the November hours are 09:30 to 17:10, with seasonal weekend extensions. The operator posts fares and the timetable as images, which we could not read, so both numbers are worth re-checking on the operator's site (unconfirmed) before you build a day around them.
-
-{{< figure src="images/photos/daegu-03.webp" alt="Palgongsan Cable Car over forested mountains" caption="Palgongsan Cable Car over forested mountains. Photo: Choi2451, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/daegu-naver-flag-alley-01.webp" alt="A stone-paved lane lined with ivy and flags, with apartment towers beyond" caption="A stone-paved lane lined with ivy and flags, with apartment towers beyond. Photo: Naver blog mk_sss (blog.naver.com/mk_sss/224435294681)" >}}
 
 ## 🍽️ What to eat: Daegu's official ten
 

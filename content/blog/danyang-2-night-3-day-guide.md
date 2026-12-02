@@ -114,9 +114,7 @@ The market and the river walk are on foot from the town center. For the rest, pl
 
 > **⚠️ Closure notice:** Sono Belle Danyang is **closed from December 2 to December 22, 2026** for facility work (official Sono Hotels & Resorts notice, October 28, 2026). If you travel in that window, book somewhere else. The water park and sauna reopen on December 24. A second closure is announced for January 5 to January 21, 2027. Dates may change, so check the official notice.
 
-{{< figure src="images/photos/danyang-sono-02.jpg" alt="Aerial view of Sono Belle Danyang among autumn hills" caption="Aerial view of Sono Belle Danyang among autumn hills. Photo: Korea Tourism Organization (VisitKorea)" >}}
-
-{{< collage "images/photos/danyang-sono-01.jpg|Sono Belle Danyang tower under a blue sky|Korea Tourism Organization (VisitKorea)" "images/photos/danyang-sono-03.jpg|Sunset over the Namhan River and Danyang town with the hotel towers|Korea Tourism Organization (VisitKorea)" "images/photos/danyang-sono-04.jpg|Front desk and lobby of Sono Belle Danyang|Korea Tourism Organization (VisitKorea)" >}}
+{{< collage "images/photos/danyang-sono-01.jpg|Sono Belle Danyang tower under a blue sky|Korea Tourism Organization (VisitKorea)" "images/photos/danyang-sono-03.jpg|Sunset over the Namhan River and Danyang town with the hotel towers|Korea Tourism Organization (VisitKorea)" >}}
 
 If you want the market and river walk on foot, **Danyang Tourist Hotel Edelweiss** in town is another option. All 80 rooms face the river (per the hotel's official page).
 
@@ -144,9 +142,7 @@ For the water-level view, there is a Dodamsambong cruise. In November and Decemb
 
 {{< collage "images/photos/danyang-naver-dodam-garden-01.webp|Yellow flower fields with green mountains behind the river at Danyang|Photo: Naver blog newoasis21 (blog.naver.com/newoasis21/224297083983)" "images/photos/danyang-ig-dodam-flowers-01.webp|A tour boat on the river below a green cliff, with colorful wildflowers in front|Photo: Instagram @jeje.atelier (instagram.com/p/CyA3DG9PCq9/)" >}}
 
-{{< figure src="images/photos/danyang-blog-seokmun-01.webp" alt="The Seokmun stone arch framing a green river valley" caption="The Seokmun stone arch framing a green river valley. Photo: Naver blog image (author unconfirmed)" >}}
-
-{{< collage "images/photos/danyang-dodam-06.jpg|Dodamsambong peaks in golden light with their reflection|Korea Tourism Organization" "images/photos/danyang-seokmun-04.jpg|Seokmun rock arch framing the river and a wooden deck|Korea Tourism Organization" >}}
+{{< figure src="images/photos/danyang-dodam-06.jpg" alt="Dodamsambong peaks in golden light with their reflection" caption="Dodamsambong peaks in golden light with their reflection. Korea Tourism Organization" >}}
 
 {{< sticker kind="must-visit" >}}
 
@@ -173,13 +169,9 @@ Jando is the cliffside wooden walkway along the river, about 1.2 km and free. Th
 
 {{< figure src="images/photos/danyang-v10-06.jpg" alt="Danyang River Jando walkway along the river cliff" caption="The Danyang River cliffs, with a bridge in the distance. Photo: Korea Tourism Organization, Kim Jiho, KOGL Type 1" >}}
 
-{{< figure src="images/photos/danyang-naver-river-bridges-01.webp" alt="Looking down from a hillside at a river, two bridges and a small town among green mountains" caption="Looking down from a hillside at a river, two bridges and a small town among green mountains. Photo: Naver blog trace-on (blog.naver.com/trace-on/224482308774)" >}}
-
 {{< collage "images/photos/danyang-jando-autumn-01.jpg|Danyang River Jando beside autumn leaves and blue water|Danyang County, via Telltrip" "images/photos/danyang-jando-night-01.jpg|Lights on around Danyang River Jando at night|Danyang County Culture & Tourism Instagram" >}}
 
 {{< figure src="images/photos/danyang-naver-rock-pavilion-01.webp" alt="A rock outcrop with a small pavilion above a calm lake, with its reflection in the water and mountains behind" caption="A rock outcrop with a small pavilion above a calm lake, with its reflection in the water and mountains behind. Photo: Naver blog bk-1981 (blog.naver.com/bk-1981/224489622554)" >}}
-
-{{< figure src="images/photos/danyang-naver-rocks-lake-01.webp" alt="Rock formations rising from a calm lake with mountains and a bridge in the distance" caption="Rock formations rising from a calm lake with mountains and a bridge in the distance. Photo: Naver blog gpalsxm (blog.naver.com/gpalsxm/224485310603)" >}}
 
 {{< figure src="images/photos/danyang-naver-mum-rocks-01.webp" alt="Rows of yellow chrysanthemums in front of rock formations by a lake" caption="Rows of yellow chrysanthemums in front of rock formations by a lake. Photo: Naver blog cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
 
@@ -203,11 +195,9 @@ The skywalk is a viewing platform with a walkway reaching out about 80 m above t
 
 {{< figure src="images/photos/danyang-skywalk-s4.jpg" alt="Mancheonha Skywalk tower on the ridge above the river and town" caption="The Mancheonha Skywalk tower on the ridge above the river and town. Photo: Korea Tourism Organization" >}}
 
-{{< figure src="images/photos/danyang-naver-cliff-deck-01.webp" alt="A wooden viewing deck on a wooded cliff above a still green lake" caption="A wooden viewing deck on a wooded cliff above a still green lake. Photo: Naver blog cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
-
 {{< figure src="images/photos/danyang-naver-mancheonha-skywalk-01.webp" alt="The spiral steel Mancheonha Skywalk tower under a deep blue sky" caption="The spiral steel Mancheonha Skywalk tower under a deep blue sky. Photo: Naver blog coral2016 (blog.naver.com/coral2016/224386671234)" >}}
 
-{{< collage "images/photos/danyang-skywalk-s1.jpg|Mancheonha Skywalk tower seen from below under a blue sky|Korea Tourism Organization" "images/photos/danyang-skywalk-s5.jpg|Glass walkway reaching out over the river toward the town|Korea Tourism Organization" "images/photos/danyang-skywalk-02.jpg|Aerial view of the Mancheonha Skywalk tower among green hills|Telltrip" >}}
+{{< collage "images/photos/danyang-skywalk-s5.jpg|Glass walkway reaching out over the river toward the town|Korea Tourism Organization" "images/photos/danyang-skywalk-02.jpg|Aerial view of the Mancheonha Skywalk tower among green hills|Telltrip" >}}
 
 ### Paragliding (optional, weather permitting)
 
@@ -221,7 +211,7 @@ You can paraglide from the Yangbangsan and Dusan launch sites. Courses, prices, 
 
 {{< figure src="images/photos/danyang-blog-paragliding-01.webp" alt="Paragliders in a clear blue sky above the mountains of Danyang" caption="Paragliders in a clear blue sky above the mountains of Danyang. Photo: Naver blog image (author unconfirmed)" >}}
 
-{{< collage "images/photos/danyang-paragliding-close-01.jpg|Paraglider opening a red wing at takeoff|Danyang County Office" "images/photos/danyang-paraglide-06.jpg|Orange paraglider lifting off a grassy slope|Korea Tourism Organization" "images/photos/danyang-paraglide-05.jpg|Red paraglider beside a domed building at the launch site|Korea Tourism Organization" "images/photos/danyang-paragliding-far-01.jpg|Paraglider above Danyang town and the river, seen from a distance|Seoul Travel Pass" >}}
+{{< collage "images/photos/danyang-paragliding-close-01.jpg|Paraglider opening a red wing at takeoff|Danyang County Office" "images/photos/danyang-paraglide-06.jpg|Orange paraglider lifting off a grassy slope|Korea Tourism Organization" "images/photos/danyang-paragliding-far-01.jpg|Paraglider above Danyang town and the river, seen from a distance|Seoul Travel Pass" >}}
 
 ### Suyanggae Light Tunnel (evening) {.stop data-n="6"}
 
@@ -255,8 +245,6 @@ Plan 20 to 40 minutes for the view. There is no official car park, so cars use t
 
 {{< figure src="images/photos/danyang-naver-maple-stairs-01.webp" alt="Stone stairs with red railings climbing through red maple trees" caption="Stone stairs with red railings climbing through red maple trees. Photo: Naver blog filiteee (blog.naver.com/filiteee/224486288686)" >}}
 
-{{< figure src="images/photos/danyang-naver-temple-valley-01.webp" alt="A tiled temple roof in the foreground above a forested mountain valley with small buildings" caption="A tiled temple roof in the foreground above a forested mountain valley with small buildings. Photo: Naver blog cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
-
 {{< collage "images/photos/danyang-guinsa-02.jpg|Golden-tiled red roof of a hall at Guinsa|Steve46814, CC BY-SA 3.0" "images/photos/danyang-guinsa-03.jpg|Bell pavilion with a white railing at Guinsa|Steve46814, CC BY-SA 3.0" "images/photos/danyang-guinsa-05.jpg|Red Iljumun entrance gate at Guinsa|Steve46814, CC BY-SA 3.0" >}}
 
 ### 🍲 Lunch: sogari maeuntang
@@ -269,8 +257,6 @@ Sogari (mandarin fish) maeuntang is the local dish: a spicy river-fish stew, sha
 
 {{< figure src="images/photos/danyang-ssogari-crop1.jpg" alt="Close-up of sogari maeuntang with perilla leaves and enoki mushrooms" caption="Close-up of sogari maeuntang with perilla leaves and enoki mushrooms. Photo: hyun chun kim, CC0" >}}
 
-{{< figure src="images/photos/danyang-ssogari-crop3.jpg" alt="Close-up of sogari fish on a bowl of rice" caption="Close-up of sogari fish on a bowl of rice. Photo: Haessal Blog" >}}
-
 Walk the river once more, buy a box of garlic bread, and head home by train or bus.
 
 ## 🍽️ More places worth a table
@@ -279,7 +265,7 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 - **Jangdari Sikdang**, a garlic set-meal restaurant, from about {{< pr "25,000 KRW" >}} a set. Open 10:00 to 20:00 with a 15:30 to 17:30 break, closed Mondays (local reservation listing). I could not confirm the address, so search it on Naver Map.
 
-{{< collage "images/photos/danyang-jangdari-sikdang-naver-02.webp|Jangdari Sikdang, dish 1|Photo: Naver blog" "images/photos/danyang-jangdari-sikdang-naver-01.webp|Jangdari Sikdang, dish 2|Photo: Naver blog" >}}
+{{< figure src="images/photos/danyang-jangdari-sikdang-naver-02.webp" alt="Jangdari Sikdang, dish 1" caption="Jangdari Sikdang, dish 1. Photo: Naver blog" >}}
 
 ## 🗺️ The 3 days at a glance
 

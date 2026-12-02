@@ -2,7 +2,7 @@
 title: "하루 만에 도는 동제주: 성산, 우도, 섭지코지"
 description: "동제주 하루 코스: 오전에 성산일출봉을 오르고, 오후에는 배로 우도에 가고, 섭지코지와 광치기해변에서 마무리해요. 배 시간과 요금을 담았어요."
 date: 2026-11-19
-image: "images/photos/seongsan-sunny-01.webp"
+image: "images/photos/jeju-naver-seongsan-coast-01.webp"
 image_alt: "맑은 하늘 아래 바다 위로 솟은 성산일출봉"
 regions: ["jeju"]
 themes: ["itineraries", "day-trips"]
@@ -39,8 +39,6 @@ stops:
 **이 글은 제주도와 비짓제주 등 공식 안내를 바탕으로 2026년 11월에 정리했어요.** 배 시간은 계절에 따라 바뀌고 날씨가 나쁘면 운항이 중단되니, 첫배와 막배는 당일에 꼭 확인하세요.
 
 {{< sticker kind="lets-go" >}}
-
-{{< figure src="images/photos/jeju-east-06.webp" alt="성산일출봉의 응회구" caption="성산일출봉의 응회구예요. 사진: Republic of Korea from Seoul, Republic of Korea, CC BY-SA 2.0" >}}
 
 {{< figure src="images/photos/jeju-naver-seongsan-coast-01.webp" alt="성산일출봉과 바다, 풀밭 위의 작은 흰 등대예요" caption="성산일출봉과 바다, 풀밭 위의 작은 흰 등대예요. 사진: 네이버 블로그 miya__225 (blog.naver.com/miya__225/224483365707)" >}}
 
@@ -86,10 +84,6 @@ stops:
 
 {{< figure src="images/photos/jeju-east-02.webp" alt="제주 동쪽 해안 앞바다의 우도" caption="제주 동쪽 해안 앞바다의 우도예요. 사진: 제주영상문화산업진흥원, KOGL Type 1" >}}
 
-{{< figure src="images/photos/jeju-naver-udo-ebike-01.webp" alt="우도 해안도로를 달리는 분홍색 전기 스쿠터" caption="우도 해안도로를 달리는 분홍색 전기 스쿠터. 사진: Naver blog goddns1220 (blog.naver.com/goddns1220/222391291095)" >}}
-
-{{< figure src="images/photos/jeju-blog-udo-coast-01.webp" alt="우도의 에메랄드빛 바다와 검은 바위 앞에서 든 커피잔" caption="우도의 에메랄드빛 바다와 검은 바위 앞에서 든 커피잔. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
-
 **우도 순환 도로는 해안을 따라 약 17km예요.** 쉬지 않고 걸으면 3~4시간쯤 걸려요.
 
 해변과 카페마다 서면 더 걸리는데, 그게 바로 포인트예요. 하고수동 해변은 하얀 산호 모래, 검멀레 해변은 검은 모래이고, 우도봉에는 등대가 있고 성산 쪽을 돌아보는 전망이 좋아요.
@@ -112,10 +106,6 @@ stops:
 
 {{< sticker kind="photo-spot" >}}
 
-{{< figure src="images/photos/jeju-east-03.webp" alt="성산 동쪽의 절벽 해안 섭지코지" caption="성산 동쪽의 절벽 해안 섭지코지예요. 사진: Engin Cukuroglu, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/jeju-naver-seongsan-cone-01.webp" alt="흐린 하늘 아래 성산일출봉과 앞쪽 잔디밭이에요" caption="흐린 하늘 아래 성산일출봉과 앞쪽 잔디밭이에요. 사진: 네이버 블로그 mmmbap (blog.naver.com/mmmbap/224488600642)" >}}
-
 {{< figure src="images/photos/jeju-naver-coast-path-01.webp" alt="푸른 바다 위 초록 언덕을 따라 돌담과 흙길이 이어지고 돌 표지석이 서 있는 모습" caption="푸른 바다 위 초록 언덕을 따라 돌담과 흙길이 이어지고 돌 표지석이 서 있는 모습이에요. 사진: 네이버 블로그 49joon (blog.naver.com/49joon/224476906955)" >}}
 
 {{< figure src="images/photos/jeju-naver-pavilion-silvergrass-01.webp" alt="억새가 핀 풀밭 곶 위의 작은 정자와 멀리 보이는 푸른 바다" caption="억새가 핀 풀밭 곶 위의 작은 정자와 멀리 보이는 푸른 바다이에요. 사진: 네이버 블로그 49joon (blog.naver.com/49joon/224476906955)" >}}
@@ -124,7 +114,7 @@ stops:
 
 앞에는 바다, 뒤에는 분석구예요. 수영하는 해변보다 전망 포인트이자 산책 코스로 생각하세요.
 
-{{< collage "images/photos/jeju-east-02.webp|우도|제주영상문화산업진흥원, KOGL Type 1" "images/photos/jeju-east-06.webp|성산일출봉|Republic of Korea from Seoul, Republic of Korea, CC BY-SA 2.0" >}}
+{{< figure src="images/photos/jeju-east-02.webp" alt="우도" caption="우도. 제주영상문화산업진흥원, KOGL Type 1" >}}
 
 {{< figure src="images/photos/jejue-p13-02.webp" alt="검은 바위 해안과 파란 바다, 멀리 보이는 방파제" caption="검은 바위 해안과 파란 바다, 멀리 보이는 방파제예요. 사진: Pexels" >}}
 

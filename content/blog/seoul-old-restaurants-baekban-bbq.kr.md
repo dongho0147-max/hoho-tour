@@ -21,7 +21,7 @@ stops:
     lat: 37.5776803
     lng: 126.9715276
     note: "Day 2: ginseng chicken soup"
-image: "images/photos/seoul-36.webp"
+image: "images/photos/seoul-wangbijip-bbq-02.webp"
 image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 ---
 
@@ -63,7 +63,7 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 
 > **🔥 현지 팁:** 평일 점심 피크인 **11:30~13:30**에는 줄이 생길 수 있어요. 그 시간을 피하면 편하게 들어가요. 영업시간은 가는 날 지도 앱으로 한 번 더 확인하세요.
 
-{{< collage "images/photos/seoul-imun-seolnongtang-01.webp|이문설농탕의 설렁탕과 김치|사진: 네이버 블로그" "images/photos/seoul-imun-seolnongtang-03.webp|이문설농탕 뚝배기 설렁탕|사진: 네이버 블로그" "images/photos/seoul-imun-seolnongtang-02.webp|이문설농탕 가게 외관|사진: 네이버 블로그" >}}
+{{< collage "images/photos/seoul-imun-seolnongtang-01.webp|이문설농탕의 설렁탕과 김치|사진: 네이버 블로그" "images/photos/seoul-imun-seolnongtang-03.webp|이문설농탕 뚝배기 설렁탕|사진: 네이버 블로그" >}}
 
 ## 🥣 하동관은 뭐가 다를까요? 국물 하나, 오후면 끝
 
@@ -121,7 +121,7 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 
 - **우래옥**(중구 창경궁로 62-29)은 평양냉면집이에요. 한 그릇 {{< pr "18,000원" >}}이에요. 11:30~21:00, 마지막 주문 20:40, 월요일 휴무예요(2차 자료, 2026년 9월). 2026년 10월 후기에 일요일 대기 70분이라는 글이 있으니 평일에 가세요.
 
-{{< collage "images/photos/seoul-uraeok-pyeongyang-naengmyeon-naver-01.webp|우래옥 음식 사진 1|사진: 네이버 블로그" "images/photos/seoul-uraeok-pyeongyang-naengmyeon-naver-04.webp|우래옥 음식 사진 2|사진: 네이버 블로그" >}}
+{{< figure src="images/photos/seoul-uraeok-pyeongyang-naengmyeon-naver-01.webp" alt="우래옥 음식 사진 1" caption="우래옥 음식 사진 1. 사진: 네이버 블로그" >}}
 
 ## 🗺️ 이틀 일정 한눈에
 

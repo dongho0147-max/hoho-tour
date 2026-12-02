@@ -57,8 +57,6 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 
 **이 글은 제주관광공사(비짓제주)와 각 시설의 공식 안내를 바탕으로 2026년 11월에 정리했어요.** 운영 시간은 계절에 따라 바뀌니 주요 방문지는 전날 다시 확인하세요.
 
-{{< figure src="images/photos/jeju-west-02.webp" alt="제주 서쪽 애월 해안" caption="제주 서쪽 애월 해안이에요. 사진: Jeong seolah, CC0" >}}
-
 {{< figure src="images/photos/jeju-naver-west-stone-path-01.webp" alt="터키석빛 바다와 마른 풀 옆, 검은 현무암 해안을 따라 이어진 돌길" caption="터키석빛 바다와 마른 풀 옆, 검은 현무암 해안을 따라 이어진 돌길이에요. 사진: 네이버 블로그 zhang700 (blog.naver.com/zhang700/224480807904)" >}}
 
 ## 🌊 협재해수욕장과 한림공원에서 시작하기
@@ -89,8 +87,6 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 
 방문 전 한 가지만 기억하세요. 차밭은 실제로 차를 재배하는 농장이므로 길을 벗어나 차나무 사이로 들어가면 안 돼요. 예약제 프로그램은 미리 예약하세요.
 
-{{< figure src="images/photos/jeju-west-04.webp" alt="오설록 티뮤지엄 차밭" caption="오설록 티뮤지엄 차밭이에요. 사진: Matt Kieffer, CC BY-SA 2.0" >}}
-
 > **🔥 현지 팁:** {{< mk "관광객이 몰리는 낮 시간대를 피하려면 문을 열 때 바로 가거나 늦은 오후에 가세요." >}} 카페에서는 자리부터 잡고 주문하세요.
 
 ## ☕️ 어떤 카페가 취향에 맞을까?
@@ -115,8 +111,6 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 
 가을에는 오름 전체에 억새가 피어요. 걷기 좋은 신발을 신으세요.
 
-{{< figure src="images/photos/jeju-west-03.webp" alt="제주 서쪽의 낮은 화산체, 새별오름" caption="제주 서쪽의 낮은 화산체, 새별오름이에요. 사진: M Min, CC BY 3.0" >}}
-
 {{< figure src="images/photos/jeju-naver-west-green-cone-01.webp" alt="푸른 하늘과 커다란 구름 아래 풀 덮인 화산 언덕으로 향하는 길" caption="푸른 하늘과 커다란 구름 아래 풀 덮인 화산 언덕으로 향하는 길이에요. 사진: 네이버 블로그 jnlee89z (blog.naver.com/jnlee89z/224421748275)" >}}
 
 해 지기 전에 여유 있게 정상에 도착하도록 시간을 맞추세요. 정상은 바람이 강하고 해가 지면 금세 추워지니 겉옷을 챙기세요. 하늘이 흐리다면 오름은 건너뛰고 [애월](https://www.klook.com/en-US/activity/198295-mt-halla-aewol-cafe-street-full-day-unesco-tour/?aid=145455)로 바로 가도 좋아요.
@@ -128,8 +122,6 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 **하루의 끝은 한담해안산책로예요.** 애월항에서 **곽지해수욕장**까지 해안을 따라 이어지는 길로, 총길이는 약 1.2km이고 30분이면 둘러볼 수 있어요. 용암이 굳어 만들어진 검은 바위 해안을 따라 비교적 평탄한 길이 이어져요.
 
 서쪽 해안이라 일몰을 보기에도 좋아요. 걷다가 마음에 드는 카페에 앉으세요. 일몰과 원하는 좌석이 모두 맞아떨어지지는 않으니 그날 만난 풍경을 즐겨 보세요.
-
-{{< figure src="images/photos/jeju-west-06.webp" alt="제주 서쪽 협재 근처 곽지해수욕장의 맑은 바다" caption="제주 서쪽 협재 근처 곽지해수욕장의 맑은 바다예요. 사진: Jeong seolah, CC0" >}}
 
 {{< figure src="images/photos/jeju-naver-west-coast-cottage-01.webp" alt="터키석빛 바다 위 해안길과 흰 집, 바위를 덮은 초록 덩굴" caption="터키석빛 바다 위 해안길과 흰 집, 바위를 덮은 초록 덩굴이에요. 사진: 네이버 블로그 return-to-farming (blog.naver.com/return-to-farming/2244921417)" >}}
 

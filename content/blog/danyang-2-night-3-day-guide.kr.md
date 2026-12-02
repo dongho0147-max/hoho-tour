@@ -114,9 +114,7 @@ faq:
 
 > **⚠️ 휴장 안내:** 소노벨 단양은 시설 공사로 **2026년 12월 2일~12월 22일 휴장**이에요(소노호텔앤리조트 공식 공지, 2026년 10월 28일). 이 기간에 가신다면 다른 숙소를 알아보세요. 워터파크와 사우나는 12월 24일에 다시 문을 열어요. 2027년 1월 5일~1월 21일에도 휴장이 예정되어 있어요. 날짜는 바뀔 수 있으니 공식 공지를 확인하세요.
 
-{{< figure src="images/photos/danyang-sono-02.jpg" alt="가을 산자락에 자리한 소노벨 단양 전경" caption="가을 산자락에 자리한 소노벨 단양 전경이에요. 사진: 한국관광공사(VisitKorea)" >}}
-
-{{< collage "images/photos/danyang-sono-01.jpg|푸른 하늘 아래 소노벨 단양 건물|사진: 한국관광공사(VisitKorea)" "images/photos/danyang-sono-03.jpg|노을 진 남한강과 단양 시내, 호텔 건물|사진: 한국관광공사(VisitKorea)" "images/photos/danyang-sono-04.jpg|소노벨 단양 로비와 프런트|사진: 한국관광공사(VisitKorea)" >}}
+{{< collage "images/photos/danyang-sono-01.jpg|푸른 하늘 아래 소노벨 단양 건물|사진: 한국관광공사(VisitKorea)" "images/photos/danyang-sono-03.jpg|노을 진 남한강과 단양 시내, 호텔 건물|사진: 한국관광공사(VisitKorea)" >}}
 
 시장과 강변 산책로를 걸어서 다니고 싶다면 단양읍 시내의 **단양관광호텔 에델바이스**도 후보예요. 80실 전 객실이 강 전망이에요(호텔 공식 소개).
 
@@ -146,9 +144,7 @@ faq:
 
 {{< collage "images/photos/danyang-naver-dodam-garden-01.webp|단양 강가 뒤로 푸른 산이 있는 노란 꽃밭|사진: Naver blog newoasis21 (blog.naver.com/newoasis21/224297083983)" "images/photos/danyang-ig-dodam-flowers-01.webp|초록 절벽 아래 강 위의 유람선과 앞쪽의 알록달록한 들꽃|Photo: Instagram @jeje.atelier (instagram.com/p/CyA3DG9PCq9/)" >}}
 
-{{< figure src="images/photos/danyang-blog-seokmun-01.webp" alt="푸른 강 계곡을 담은 석문 바위 아치" caption="푸른 강 계곡을 담은 석문 바위 아치. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
-
-{{< collage "images/photos/danyang-dodam-06.jpg|황금빛 햇살을 받은 도담삼봉과 물그림자|사진: 한국관광공사" "images/photos/danyang-seokmun-04.jpg|강과 나무 전망대를 감싼 석문 바위 아치|사진: 한국관광공사" >}}
+{{< figure src="images/photos/danyang-dodam-06.jpg" alt="황금빛 햇살을 받은 도담삼봉과 물그림자" caption="황금빛 햇살을 받은 도담삼봉과 물그림자. 사진: 한국관광공사" >}}
 
 {{< sticker kind="must-visit" >}}
 
@@ -175,13 +171,9 @@ faq:
 
 {{< figure src="images/photos/danyang-v10-06.jpg" alt="단양강 절벽을 따라 놓인 잔도와 강" caption="단양강과 절벽, 멀리 다리가 보여요. 사진: 한국관광공사, 김지호, KOGL 제1유형" >}}
 
-{{< figure src="images/photos/danyang-naver-river-bridges-01.webp" alt="언덕에서 내려다본 강과 두 개의 다리, 푸른 산에 둘러싸인 작은 마을" caption="언덕에서 내려다본 강과 두 개의 다리, 푸른 산에 둘러싸인 작은 마을이에요. 사진: 네이버 블로그 trace-on (blog.naver.com/trace-on/224482308774)" >}}
-
 {{< collage "images/photos/danyang-jando-autumn-01.jpg|단풍과 푸른 강물 옆으로 이어지는 단양강 잔도|사진: 단양군, 여행을 말하다" "images/photos/danyang-jando-night-01.jpg|밤에 불이 켜진 단양강 잔도 주변|사진: 단양군 문화관광 인스타그램" >}}
 
 {{< figure src="images/photos/danyang-naver-rock-pavilion-01.webp" alt="잔잔한 호수 위 작은 정자가 올라앉은 바위와 물에 비친 모습, 뒤로 산" caption="잔잔한 호수 위 작은 정자가 올라앉은 바위와 물에 비친 모습, 뒤로 산이에요. 사진: 네이버 블로그 bk-1981 (blog.naver.com/bk-1981/224489622554)" >}}
-
-{{< figure src="images/photos/danyang-naver-rocks-lake-01.webp" alt="잔잔한 호수에 솟은 바위들과 멀리 보이는 산과 다리" caption="잔잔한 호수에 솟은 바위들과 멀리 보이는 산과 다리이에요. 사진: 네이버 블로그 gpalsxm (blog.naver.com/gpalsxm/224485310603)" >}}
 
 {{< figure src="images/photos/danyang-naver-mum-rocks-01.webp" alt="호수의 바위들 앞에 줄지어 핀 노란 국화밭" caption="호수의 바위들 앞에 줄지어 핀 노란 국화밭이에요. 사진: 네이버 블로그 cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
 
@@ -209,11 +201,9 @@ faq:
 
 {{< figure src="images/photos/danyang-skywalk-s4.jpg" alt="강과 시내 위 능선에 선 만천하스카이워크 전망탑" caption="강과 시내 위 능선에 선 만천하스카이워크 전망탑이에요. 사진: 한국관광공사" >}}
 
-{{< figure src="images/photos/danyang-naver-cliff-deck-01.webp" alt="숲이 우거진 절벽 위에서 잔잔한 초록 호수를 내려다보는 나무 전망 데크" caption="숲이 우거진 절벽 위에서 잔잔한 초록 호수를 내려다보는 나무 전망 데크이에요. 사진: 네이버 블로그 cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
-
 {{< figure src="images/photos/danyang-naver-mancheonha-skywalk-01.webp" alt="짙푸른 하늘 아래 나선형 철골 만천하 스카이워크" caption="짙푸른 하늘 아래 나선형 철골 만천하 스카이워크. 사진: Naver blog coral2016 (blog.naver.com/coral2016/224386671234)" >}}
 
-{{< collage "images/photos/danyang-skywalk-s1.jpg|파란 하늘 아래에서 올려다본 만천하스카이워크 전망탑|사진: 한국관광공사" "images/photos/danyang-skywalk-s5.jpg|강 위로 뻗은 유리 전망대와 시내|사진: 한국관광공사" "images/photos/danyang-skywalk-02.jpg|초록 산 사이 만천하스카이워크 전망탑 항공 사진|사진: Telltrip" >}}
+{{< collage "images/photos/danyang-skywalk-s5.jpg|강 위로 뻗은 유리 전망대와 시내|사진: 한국관광공사" "images/photos/danyang-skywalk-02.jpg|초록 산 사이 만천하스카이워크 전망탑 항공 사진|사진: Telltrip" >}}
 
 ### 패러글라이딩(선택, 날씨 따라)
 
@@ -227,7 +217,7 @@ faq:
 
 {{< figure src="images/photos/danyang-blog-paragliding-01.webp" alt="단양 산 위 맑고 푸른 하늘의 패러글라이더들" caption="단양 산 위 맑고 푸른 하늘의 패러글라이더들. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 
-{{< collage "images/photos/danyang-paragliding-close-01.jpg|이륙하며 빨간 날개를 펴는 패러글라이더|사진: 단양군청" "images/photos/danyang-paraglide-06.jpg|풀밭 비탈에서 떠오르는 주황 패러글라이더|사진: 한국관광공사" "images/photos/danyang-paraglide-05.jpg|활공장 돔 건물 옆 빨간 패러글라이더|사진: 한국관광공사" "images/photos/danyang-paragliding-far-01.jpg|멀리 단양 시내와 강 위를 나는 패러글라이더|사진: Seoul Travel Pass" >}}
+{{< collage "images/photos/danyang-paragliding-close-01.jpg|이륙하며 빨간 날개를 펴는 패러글라이더|사진: 단양군청" "images/photos/danyang-paraglide-06.jpg|풀밭 비탈에서 떠오르는 주황 패러글라이더|사진: 한국관광공사" "images/photos/danyang-paragliding-far-01.jpg|멀리 단양 시내와 강 위를 나는 패러글라이더|사진: Seoul Travel Pass" >}}
 
 ### 수양개빛터널(저녁) {.stop data-n="6"}
 
@@ -263,8 +253,6 @@ faq:
 
 {{< figure src="images/photos/danyang-naver-maple-stairs-01.webp" alt="붉은 단풍나무 사이로 올라가는 빨간 난간의 돌계단" caption="붉은 단풍나무 사이로 올라가는 빨간 난간의 돌계단이에요. 사진: 네이버 블로그 filiteee (blog.naver.com/filiteee/224486288686)" >}}
 
-{{< figure src="images/photos/danyang-naver-temple-valley-01.webp" alt="앞쪽의 기와 지붕 너머로 숲 우거진 산골짜기와 작은 건물들이 내려다보이는 풍경" caption="앞쪽의 기와 지붕 너머로 숲 우거진 산골짜기와 작은 건물들이 내려다보이는 풍경이에요. 사진: 네이버 블로그 cofls2508 (blog.naver.com/cofls2508/224471039125)" >}}
-
 {{< collage "images/photos/danyang-guinsa-02.jpg|구인사의 금빛 기와를 얹은 붉은 전각 지붕|사진: Steve46814, CC BY-SA 3.0" "images/photos/danyang-guinsa-03.jpg|흰 난간이 둘린 구인사 종각|사진: Steve46814, CC BY-SA 3.0" "images/photos/danyang-guinsa-05.jpg|구인사 붉은 일주문|사진: Steve46814, CC BY-SA 3.0" >}}
 
 ### 🍲 점심은 쏘가리 매운탕
@@ -277,8 +265,6 @@ faq:
 
 {{< figure src="images/photos/danyang-ssogari-crop1.jpg" alt="깻잎과 팽이버섯을 올린 쏘가리 매운탕 근접 사진" caption="깻잎과 팽이버섯을 올린 쏘가리 매운탕 근접 사진이에요. 사진: hyun chun kim, CC0" >}}
 
-{{< figure src="images/photos/danyang-ssogari-crop3.jpg" alt="공깃밥 위에 올린 쏘가리 살 근접 사진" caption="공깃밥 위에 올린 쏘가리 살 근접 사진. 사진: 햇살 블로그" >}}
-
 강변을 한 번 더 걷고, 마늘빵을 한 상자 사서 기차나 버스로 돌아가세요.
 
 ## 🍽️ 한 끼 더 챙길 만한 곳
@@ -287,7 +273,7 @@ faq:
 
 - **장다리식당**은 마늘정식집이에요. 정식이 약 {{< pr "25,000원" >}}부터예요. 10:00~20:00, 15:30~17:30 브레이크타임, 월요일 휴무예요(지역 예약 정보). 주소는 확인하지 못했으니 네이버 지도로 찾으세요.
 
-{{< collage "images/photos/danyang-jangdari-sikdang-naver-02.webp|장다리식당 음식 사진 1|사진: 네이버 블로그" "images/photos/danyang-jangdari-sikdang-naver-01.webp|장다리식당 음식 사진 2|사진: 네이버 블로그" >}}
+{{< figure src="images/photos/danyang-jangdari-sikdang-naver-02.webp" alt="장다리식당 음식 사진 1" caption="장다리식당 음식 사진 1. 사진: 네이버 블로그" >}}
 
 ## 🗺️ 3일 한눈에 보기
 

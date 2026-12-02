@@ -2,7 +2,7 @@
 title: "Jeonju in One Day: Hanok Village, Bibimbap, and Gaekridan-gil from Seoul"
 description: "A one-day trip from Seoul to Jeonju by KTX: Gyeonggijeon and the Hanok Village in the morning, real Jeonju bibimbap for lunch, and cafes on Gaekridan-gil in the afternoon."
 date: 2026-11-19
-image: "images/photos/jeonju-hanok-roofs-01.webp"
+image: "images/photos/jeonju-naver-hanok-roofs-01.webp"
 image_alt: "Gray-tiled hanok roofs of Jeonju Hanok Village with the city behind"
 regions: ["jeonju"]
 themes: ["day-trips", "food-restaurants"]
@@ -98,15 +98,11 @@ Wear shoes you can walk in. The village is all on foot, the lanes are stone and 
 
 {{< figure src="images/photos/jeonju-cathedral-01.webp" alt="Red brick front of Jeondong Cathedral under a blue sky" caption="Red brick front of Jeondong Cathedral under a blue sky. Photo: Mobius6, CC BY-SA 4.0" >}}
 
-{{< figure src="images/photos/jeonju-omokdae-01.webp" alt="Hanok Village rooftops and the city seen from inside the Omokdae pavilion" caption="Hanok Village rooftops and the city seen from inside the Omokdae pavilion. Photo: Mobius6, CC BY-SA 4.0" >}}
-
 {{< figure src="images/photos/jeonju-naver-hanok-roofs-01.webp" alt="A view over rows of dark tiled hanok rooftops with hills beyond" caption="A view over rows of dark tiled hanok rooftops with hills beyond. Photo: Naver blog cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
 
 {{< figure src="images/photos/jeonju-naver-hanok-village-hall-01.webp" alt="A hanok hall beside a stone marker reading Jeonju Hanok Village, under a blue sky" caption="A hanok hall beside a stone marker reading Jeonju Hanok Village, under a blue sky. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
 {{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="A brick cathedral with two domed towers under a blue sky with autumn trees" caption="A brick cathedral with two domed towers under a blue sky with autumn trees. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
-
-{{< figure src="images/photos/jeonju-naver-hanok-lane-01.webp" alt="Low hanok buildings along a pink path in autumn light" caption="Low hanok buildings along a pink path in autumn light. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
 {{< figure src="images/photos/jeonju-ig-hanok-lane-01.webp" alt="A paved lane between hanok roofs and green trees under a blue sky" caption="A paved lane between hanok roofs and trees in Jeonju Hanok Village. Photo: Instagram @visitjeonju (instagram.com/visitjeonju/p/BiarAfkFxT0/)" >}}
 
@@ -134,13 +130,9 @@ Gaekridan-gil is the cafe street near the old Gaeksa guesthouse, about a ten min
 
 This is also the right place for a hanbok photo if you skipped it in the village. Wear it in the village in the morning, not in the afternoon, because the light is better and the streets are emptier.
 
-{{< figure src="images/photos/jeonju-04.webp" alt="A street in downtown Jeonju with shops" caption="A street in downtown Jeonju with shops. Photo: Shamus7792003, CC BY-SA 4.0" >}}
-
 ## 🌙 Should you stay the night?
 
 If you can, yes. The village changes after dark, when the day-trippers leave and the lanterns come on. If you stay, read the companion guide to the village at night for the evening plan.
-
-{{< figure src="images/photos/jeonju-05.webp" alt="A bowl of makgeolli rice wine on a wooden table" caption="A bowl of makgeolli rice wine on a wooden table. Photo: jinho kim, CC0" >}}
 
 The night version of this day, market stalls and makgeolli included, is the [Jeonju after dark guide](/blog/jeonju-night-market-cafes/). And if one market meal is not enough, the [slow food walk through Seoul's old markets](/blog/seoul-market-food-walk/) is the same idea back in the capital: walk, point, eat, repeat.
 

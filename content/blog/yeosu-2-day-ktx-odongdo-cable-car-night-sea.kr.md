@@ -67,7 +67,7 @@ map_note: "Yongsan Station is the Seoul departure point and stays off the map. H
 
 {{< sticker kind="lets-go" >}}
 
-{{< collage "images/photos/yeosu-cablecar-01.webp|바다와 여수 시내, 사장교를 배경으로 한 해상케이블카의 빨간 캐빈|Photo: 여수시청 (공공누리 제1유형)" "images/photos/yeosu-cablecar-02.webp|다리의 케이블과 주탑 곁을 지나는 빨간색, 파란색 케이블카 캐빈|Photo: 여수시청 (공공누리 제1유형)" >}}
+{{< figure src="images/photos/yeosu-cablecar-02.webp" alt="다리의 케이블과 주탑 곁을 지나는 빨간색, 파란색 케이블카 캐빈" caption="다리의 케이블과 주탑 곁을 지나는 빨간색, 파란색 케이블카 캐빈. Photo: 여수시청 (공공누리 제1유형)" >}}
 
 ## 🚄 여수 가는 법
 
@@ -105,7 +105,7 @@ map_note: "Yongsan Station is the Seoul departure point and stays off the map. H
 
 매월 첫째 수요일은 쉬어요(4~6월, 8~10월과 연휴 기간에 걸리면 제외). 태풍이나 큰비 같은 악천후 때도 닫아요. 낭만버스킹은 5월부터 10월까지 금요일과 토요일 19:30~21:30에 열려서 겨울에는 볼 수 없어요.
 
-{{< collage "images/photos/yeosu-ig-night-sea-01.webp|주황색 낮은 달이 뜬 밤, 어두운 물 위의 불 켜진 여수 다리|Photo: Instagram @cj_pic_ (instagram.com/p/DVjAVBVk1N4/)" "images/photos/yeosu-bridge-night-01.webp|해 질 녘 여수 항구와 도시 불빛, 멀리 보이는 다리|Photo: 여수시청 (공공누리 제1유형)" "images/photos/yeosu-bridge-night-02.webp|밤바다 위로 불이 켜진 이순신대교|Photo: 여수시청 (공공누리 제1유형)" >}}
+{{< collage "images/photos/yeosu-bridge-night-01.webp|해 질 녘 여수 항구와 도시 불빛, 멀리 보이는 다리|Photo: 여수시청 (공공누리 제1유형)" "images/photos/yeosu-bridge-night-02.webp|밤바다 위로 불이 켜진 이순신대교|Photo: 여수시청 (공공누리 제1유형)" >}}
 
 ## 🦀 여수의 맛
 

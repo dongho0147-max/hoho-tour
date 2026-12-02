@@ -2,7 +2,7 @@
 title: "전주 하루 여행: 서울에서 한옥마을, 비빔밥, 객리단길"
 description: "서울에서 KTX로 떠나는 전주 당일 여행: 오전에는 경기전과 한옥마을, 점심은 진짜 전주 비빔밥, 오후에는 객리단길의 카페."
 date: 2026-11-19
-image: "images/photos/jeonju-hanok-roofs-01.webp"
+image: "images/photos/jeonju-naver-hanok-roofs-01.webp"
 image_alt: "전주 한옥마을의 회색 기와지붕과 뒤로 보이는 도심"
 regions: ["jeonju"]
 themes: ["day-trips", "food-restaurants"]
@@ -110,16 +110,12 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 {{< figure src="images/photos/jeonju-cathedral-01.webp" alt="푸른 하늘 아래 붉은 벽돌의 전동성당 정면" caption="푸른 하늘 아래 붉은 벽돌의 전동성당 정면이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
 
-{{< figure src="images/photos/jeonju-omokdae-01.webp" alt="오목대 정자 안에서 본 한옥마을과 도심 전경" caption="오목대 정자 안에서 본 한옥마을과 도심 전경이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
-
 {{< figure src="images/photos/jeonju-naver-hanok-roofs-01.webp" alt="멀리 산이 보이는 짙은 기와지붕의 한옥 지붕 물결" caption="멀리 산이 보이는 짙은 기와지붕의 한옥 지붕 물결이에요. 사진: 네이버 블로그 cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
 
 {{< figure src="images/photos/jeonju-naver-hanok-village-hall-01.webp" alt="푸른 하늘 아래 전주한옥마을 표석 옆의 한옥 건물" caption="푸른 하늘 아래 전주한옥마을 표석 옆의 한옥 건물이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
 {{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="가을 나무와 푸른 하늘 아래 두 개의 돔 탑이 있는 붉은 벽돌 성당" caption="가을 나무와 푸른 하늘 아래 두 개의 돔 탑이 있는 붉은 벽돌 성당이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
-
-{{< figure src="images/photos/jeonju-naver-hanok-lane-01.webp" alt="가을 햇살 아래 분홍빛 길을 따라 이어진 낮은 한옥들" caption="가을 햇살 아래 분홍빛 길을 따라 이어진 낮은 한옥들이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
 {{< figure src="images/photos/jeonju-ig-hanok-lane-01.webp" alt="푸른 하늘 아래 한옥 지붕과 초록 나무 사이로 난 포장 골목" caption="전주 한옥마을, 한옥 지붕과 나무 사이로 난 골목이에요. Photo: Instagram @visitjeonju (instagram.com/visitjeonju/p/BiarAfkFxT0/)" >}}
 
@@ -158,13 +154,9 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 빛이 더 좋고 거리가 더 한산해요. 대여 요금과 시간은 가게마다 달라요.
 
-{{< figure src="images/photos/jeonju-04.webp" alt="가게가 있는 전주 시내의 거리" caption="가게가 있는 전주 시내의 거리예요. 사진: Shamus7792003, CC BY-SA 4.0" >}}
-
 ## 🌙 하룻밤 묵어야 할까요?
 
 **가능하다면 네.** 당일치기 손님이 떠나고 등이 켜지는 밤에는 마을이 달라져요. 마을 안에는 한옥 게스트하우스가 있고, 마당 있는 집의 온돌바닥에서 자는 것도 경험의 일부예요.
-
-{{< figure src="images/photos/jeonju-05.webp" alt="나무 테이블 위의 막걸리 한 사발" caption="나무 테이블 위의 막걸리 한 사발이에요. 사진: jinho kim, CC0" >}}
 
 시장 가판과 막걸리까지 포함한 이 하루의 밤 버전이 [해 진 뒤의 전주 가이드](/kr/blog/jeonju-night-market-cafes/)예요. 그리고 시장 한 끼로 부족하다면 [서울의 옛 시장을 천천히 걷는 먹거리 산책](/kr/blog/seoul-market-food-walk/)이 서울에서의 같은 아이디어예요. 걷고, 가리키고, 먹고, 반복하세요.
 

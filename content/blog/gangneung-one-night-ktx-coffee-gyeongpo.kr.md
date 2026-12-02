@@ -2,7 +2,7 @@
 title: "KTX로 떠나는 강릉 1박: 커피거리, 경포해변, 호수"
 description: "서울에서 KTX로 떠나는 강릉 1박 여행: 오후에는 안목 커피거리, 해 질 녘에는 경포해변과 경포호, 다음 날 아침에는 주문진과 오죽헌."
 date: 2026-11-19
-image: "images/photos/gangneung-01.webp"
+image: "images/photos/gangneung-anmok-cup-ed-01.webp"
 image_alt: "The GYEONGPO photo frame on Gyeongpo Beach"
 regions: ["gangwon"]
 themes: ["itineraries", "cafes", "day-trips"]
@@ -112,11 +112,9 @@ stops:
 
 고정 휴무일이 없고 점포별로 영업시간이 달라서, 저녁이 이르면 문 닫은 곳이 있을 수 있어요. 일찍 가는 편이 안전해요.
 
-{{< figure src="images/photos/gangneung-07.webp" alt="해 질 녘 강릉 중앙시장 입구" caption="해 질 녘 강릉 중앙시장 입구예요. 사진: Mobius6, CC BY-SA 4.0" >}}
-
 > **🔥 현지 팁:** 닭강정은 맛을 섞어서 파는 곳이 많아요. 처음이면 순한 맛과 매운 맛이 섞인 반반을 고르는 편이 안전해요. 사서 호텔이나 해변에서 드세요. 경포 근처 초당동에는 **초당순두부마을**이 있어요. 한국관광공사 안내로는 콩을 갈아 동해 바닷물로 응고시켜 만들어서 부드럽고 고소해요. 두부전골, 모두부, 짬뽕순두부가 대표 메뉴예요.
 
-{{< collage "images/photos/gangneung-donghwagarden-bonjeom-01.webp|동화가든 짬뽕순두부|사진: 네이버 블로그" "images/photos/gangneung-donghwagarden-bonjeom-02.webp|동화가든 짬뽕순두부와 밥|사진: 네이버 블로그" "images/photos/gangneung-donghwagarden-bonjeom-03.webp|동화가든 순두부 한 숟가락|사진: 네이버 블로그" "images/photos/gangneung-donghwagarden-bonjeom-05.webp|초당 동화가든 본점 외관|사진: 네이버 블로그" >}}
+{{< collage "images/photos/gangneung-donghwagarden-bonjeom-01.webp|동화가든 짬뽕순두부|사진: 네이버 블로그" "images/photos/gangneung-donghwagarden-bonjeom-02.webp|동화가든 짬뽕순두부와 밥|사진: 네이버 블로그" >}}
 
 {{< sticker kind="yum" >}}
 
@@ -132,13 +130,9 @@ stops:
 
 기차 시간 전에 여유가 있다면 정동진역에 들르세요. 강릉 남쪽 바닷가에 있는 역으로, 한국관광공사 안내로는 전국에서 바다가 가장 가까운 역이에요. 일출 명소로도 유명해요.
 
-{{< figure src="images/photos/gangneung-06.webp" alt="주문진 근처 바닷가 역, 정동진역" caption="주문진 근처 바닷가 역, 정동진역이에요. 사진: Unknown, CC0" >}}
-
 오전은 시내의 고택 오죽헌에서 마무리하세요. 율곡 이이가 태어난 집으로 알려진 곳이고, **시립박물관**이 함께 있어요. 강릉시 안내로 관람 시간은 **09:00~18:00**이고 입장은 17:00까지예요.
 
 **입장료는 어른 {{< pr "3,000원" >}}이고 만 65세 이상은 무료예요.** 정월 초하루와 설날, 추석 당일에는 실내 전시실이 쉬어요.
-
-{{< figure src="images/photos/ojukheon-gate-01.webp" alt="맑은 하늘 아래 오죽헌의 붉은 문과 돌계단" caption="맑은 하늘 아래 오죽헌의 붉은 문과 돌계단이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
 
 ## 🛏️ 1박일까요, 2박일까요?
 

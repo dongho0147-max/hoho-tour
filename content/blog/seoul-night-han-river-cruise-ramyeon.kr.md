@@ -42,8 +42,6 @@ stops:
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/photos/seoul-hangang-ig-night-purple-01.webp" alt="밤 강 건너 보라색 조명의 다리와 도시 스카이라인" caption="밤 강 건너 보라색 조명의 다리와 도시 스카이라인이에요. 사진: 인스타그램 @b5hee (instagram.com/b5hee/p/DeohaxPjzFa/)" >}}
-
 ## 🚢 어떤 크루즈를 예약할까요?
 
 **한강 유람선으로 가장 많이 타는 배는 여의도에서 출발하는 이랜드크루즈예요.** 2026년 12월 예약 사이트 기준으로 낮의 한강투어 크루즈는 성인 {{< pr "19,900원" >}}, 만 3~12세 {{< pr "13,900원" >}}이고, 선셋 크루즈({{< pr "23,900원" >}}), 달빛뮤직 크루즈({{< pr "29,900원" >}}), 별빛 크루즈({{< pr "25,900원" >}})도 올라와 있어요.
@@ -83,7 +81,7 @@ stops:
 | 달빛뮤직 크루즈 | 밤 계획, 라이브 음악 |
 | 별빛 크루즈 | 늦은 밤, 여의도 야경 |
 
-{{< collage "images/photos/seoul-04.webp|밤의 한강변 대여 자전거|사진: TurnOnTheNight, CC BY-SA 4.0" "images/photos/seoul-25.webp|밤의 한강 스카이라인|사진: valeuf, CC BY" >}}
+{{< figure src="images/photos/seoul-04.webp" alt="밤의 한강변 대여 자전거" caption="밤의 한강변 대여 자전거. 사진: TurnOnTheNight, CC BY-SA 4.0" >}}
 
 {{< sticker kind="curious" >}}
 
@@ -92,8 +90,6 @@ stops:
 **한강 라면은 강둑에서 먹는 편의점 라면이고, 서울의 의식이에요.** 한강공원 안 편의점에는 라면 조리기가 있어요. 라면을 사면 전용 용기를 주고, 용기 바코드를 조리기에 대면 기계가 물을 넣고 끓여 줘요.
 
 조리 방법은 기계 화면 안내를 따르세요. 라면은 종류와 가격이 편의점마다 달라요. 강가에서 먹으면 마땅한 수준 이상으로 맛있고, 그게 핵심이에요.
-
-{{< figure src="images/photos/han-04.webp" alt="컵 인스턴트 라면 한 개" caption="컵 인스턴트 라면 한 개예요. 사진: The Pancake of Heaven!, CC BY-SA 4.0" >}}
 
 **반포한강공원**, **뚝섬한강공원**, 여의도한강공원 모두 편의점이 있어서 라면 먹기 좋아요. 반포는 야경이 멋져서 해 질 녘에 먹기 좋아요.
 

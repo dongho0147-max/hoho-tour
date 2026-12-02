@@ -2,7 +2,7 @@
 title: "렌터카 없이 제주 3일"
 description: "렌터카 없이 떠나는 현실적인 제주 3일 일정: 제주시는 도보와 버스로, 동쪽 해안은 대중버스로, 3일차는 한라산 또는 올레길 걷기로. 운영 시간과 버스 요금을 공식 안내 기준으로 담았어요."
 date: 2026-11-19
-image: "images/photos/hallasan-boardwalk-01.webp"
+image: "images/photos/jeju-naver-turquoise-surf-01.webp"
 image_alt: "푸른 하늘과 구름 아래 한라산 능선을 따라 이어진 나무 탐방로"
 regions: ["jeju"]
 themes: ["itineraries", "day-trips"]
@@ -77,8 +77,6 @@ faq:
 
 {{< sticker kind="yum" >}}
 
-{{< figure src="images/photos/jeju-05.webp" alt="제주시 동문시장 안의 가판대" caption="제주시 동문시장 안의 가판대예요. 사진: Grapesurgeon, CC BY-SA 4.0" >}}
-
 시장을 나와서는 해안의 용두암으로 가세요. 바다에 있는 작은 용 모양 바위인데, 상시 개방이고 무료예요. 핵심은 바위 자체보다 바닷가를 따라 걷는 길이에요.
 
 무료 문화관광해설이 있는 날도 있으니 방문 전에 확인하세요. 저녁은 시내의 흑돼지 구이집에서 드세요. 인기 있는 가게는 저녁 시간에 붐비니 네이버나 캐치테이블로 미리 예약하세요.
@@ -88,8 +86,6 @@ faq:
 2일차가 하이라이트예요. 일찍 출발하면 버스로도 충분히 가능해요. 먼저 급행 101번을 타고 **함덕해수욕장**으로 가요. 함덕은 북쪽 해안에서 가장 예쁘고 가기 쉬운 해변으로, 물이 맑고 모래가 하얘요.
 
 {{< figure src="images/photos/jeju-04.webp" alt="맑은 물과 하얀 모래가 있는 조천의 함덕해수욕장" caption="맑은 물과 하얀 모래가 있는 조천의 함덕해수욕장이에요. 사진: Hong Da Hyeon, CC0" >}}
-
-{{< figure src="images/photos/jeju-naver-clear-beach-01.webp" alt="푸른 하늘 아래 옅은 모래와 맑고 얕은 바다예요" caption="푸른 하늘 아래 옅은 모래와 맑고 얕은 바다예요. 사진: 네이버 블로그 jmoqo5 (blog.naver.com/jmoqo5/224409171180)" >}}
 
 시간이 있다면 **성읍민속마을**에 들러 보세요. 초가지붕 돌집이 모여 있는 마을로, 상시 개방이고 {{< mk "입장은 무료예요" >}}. 지금도 사람이 사는 마을이라 조용히 걸어 주세요.
 
@@ -131,14 +127,6 @@ faq:
 
 {{< figure src="images/photos/jeju-naver-turbine-coast-01.webp" alt="제주 해안의 청록빛 바다, 검은 현무암, 풍력발전기예요" caption="제주 해안의 청록빛 바다, 검은 현무암, 풍력발전기예요. 사진: 네이버 블로그 jmoqo5 (blog.naver.com/jmoqo5/224409171180)" >}}
 
-{{< figure src="images/photos/jeju-naver-lava-coast-01.webp" alt="초록 식물이 덮인 검은 현무암과 멀리 항구가 보이는 밝은 바다예요" caption="초록 식물이 덮인 검은 현무암과 멀리 항구가 보이는 밝은 바다예요. 사진: 네이버 블로그 pozitzno (blog.naver.com/pozitzno/224386918152)" >}}
-
-{{< figure src="images/photos/jeju-naver-beach-swim-01.webp" alt="검은 현무암과 청록빛 바다, 얕은 물에서 노는 사람들이 보이는 해변" caption="검은 현무암과 청록빛 바다, 얕은 물에서 노는 사람들이 보이는 해변이에요. 사진: 네이버 블로그 ksm4261 (blog.naver.com/ksm4261/224195303997)" >}}
-
-{{< figure src="images/photos/jeju-naver-sunset-coast-01.webp" alt="주황빛과 회색빛 하늘 아래 해 질 녘의 바위 해안" caption="주황빛과 회색빛 하늘 아래 해 질 녘의 바위 해안이에요. 사진: 네이버 블로그 ksm4261 (blog.naver.com/ksm4261/224195303997)" >}}
-
-{{< figure src="images/photos/jeju-naver-green-hill-01.webp" alt="밝은 구름 아래 한적한 길 너머로 솟은 초록 화산 언덕" caption="밝은 구름 아래 한적한 길 너머로 솟은 초록 화산 언덕이에요. 사진: 네이버 블로그 ksm4261 (blog.naver.com/ksm4261/224195303997)" >}}
-
 ## 🛏️ 어디에 묵을까요?
 
 **세 밤 모두 제주시에 묵으세요.** 숙소를 옮기면 버스가 교통수단인 섬에서 반나절이 날아가요. 제주시는 모든 방향으로 버스 연결이 가장 좋아요.
@@ -158,7 +146,7 @@ faq:
 - **우진해장국**(제주시 서사로 11)은 고사리육개장으로 유명해요. 본관은 06:00~22:00, 별관은 08:00~16:00(별관은 화요일 휴무)이고 설과 추석에는 쉬어요. 한 그릇에 약 {{< pr "11,000원" >}}이에요(영업시간은 비짓제주, 가격은 2차 자료).
 - **올래국수 본점**(제주시 귀아랑길 24)은 고기국수가 대표예요. {{< pr "11,000원" >}}이고(제주 맛집 정보, 2026년 10월 확인) 월~토 08:00~15:00에 열어요. 일요일과 설·추석에는 쉬니 아침이나 이른 점심으로 잡으세요.
 
-{{< collage "images/photos/jeju-ujin-haejangguk-naver-02.webp|우진해장국 음식 사진 1|사진: 네이버 블로그" "images/photos/jeju-ujin-haejangguk-naver-01.webp|우진해장국 음식 사진 2|사진: 네이버 블로그" >}}
+{{< figure src="images/photos/jeju-ujin-haejangguk-naver-02.webp" alt="우진해장국 음식 사진 1" caption="우진해장국 음식 사진 1. 사진: 네이버 블로그" >}}
 
 {{< collage "images/photos/jeju-ollae-guksu-bonjeom-naver-02.webp|올래국수 음식 사진 1|사진: 네이버 블로그" "images/photos/jeju-ollae-guksu-bonjeom-naver-01.webp|올래국수 음식 사진 2|사진: 네이버 블로그" >}}
 

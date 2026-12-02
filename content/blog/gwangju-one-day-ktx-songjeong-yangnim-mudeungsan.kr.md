@@ -2,7 +2,7 @@
 title: "서울에서 광주 당일치기: 송정시장, 양림동, 무등산"
 description: "용산에서 KTX로 떠나는 광주 당일치기: 송정시장과 떡갈비 골목, 5·18민주광장, 국립아시아문화전당, 양림동, 무등산."
 date: 2026-11-19
-image: "images/photos/gwangju-mudeungsan-01.webp"
+image: "images/photos/gwangju-mudeungsan-ed-01.webp"
 image_alt: "푸른 하늘 아래 서리 낀 무등산 바위 절벽"
 regions: ["gwangju"]
 themes: ["itineraries", "food-restaurants", "day-trips"]
@@ -112,8 +112,6 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 | 여유 있으면 | 무등산 증심사 코스, 서석대까지 편도 약 3시간 30분 |
 | 주의 | 월요일은 옛 도청과 문화전당 휴관 |
 
-{{< figure src="images/photos/gwangju-01.webp" alt="겨울 광주 도심 너머 무등산" caption="겨울 광주 도심 너머 무등산이에요. 사진: Kgw1226, CC BY-SA 4.0" >}}
-
 ## 🚄 광주 가는 길
 
 **용산역에서 광주송정역까지 KTX를 타세요.** 가장 빠른 열차는 약 1시간 43분 걸려요. 요금은 열차마다 달라요.
@@ -134,8 +132,6 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 
 가게마다 시간이 달라요. 구경은 무료예요.
 
-{{< figure src="images/photos/gwangju-02.webp" alt="광주송정역 건물" caption="광주송정역 건물이에요. 사진: Saigen Jiro, CC0" >}}
-
 {{< figure src="images/photos/gwangju-naver-songjeong-market-night-01.webp" alt="밤에 불을 밝힌 1913송정역시장 골목과 시계탑" caption="밤에 불을 밝힌 1913송정역시장 골목과 시계탑. 사진: Naver blog jbcafe (blog.naver.com/jbcafe/223672451392)" >}}
 
 시장 뒤쪽에는 송정 떡갈비 거리가 있어요. 떡갈비는 광주 대표음식 7가지 가운데 하나예요. 떡갈비 가게가 모여 있고 가게마다 줄이 따로 서요.
@@ -153,10 +149,6 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 **평일 광주송정역 출발 막차는 23시 30분대로 알려져 있어요.** 주말과 공휴일 시간은 다르니 광주교통공사 시각표를 확인하세요. **2호선**은 아직 없어요.
 
 **1단계는 2028년 12월 개통이 목표예요.** **2호선** 환승을 안내하는 글은 오래된 글이에요.
-
-{{< figure src="images/photos/gwangju-naver-stream-weir-01.webp" alt="도시 하천의 작은 계단식 보와 가을 나무, 멀리 보이는 건물" caption="도시 하천의 작은 계단식 보와 가을 나무, 멀리 보이는 건물이에요. 사진: 네이버 블로그 pojooho (blog.naver.com/pojooho/222732425155)" >}}
-
-{{< figure src="images/photos/gwangju-naver-dome-hall-01.webp" alt="맑은 푸른 하늘 아래 넓은 광장 앞에 있는 유리벽 돔 건물" caption="맑은 푸른 하늘 아래 넓은 광장 앞에 있는 유리벽 돔 건물이에요. 사진: 네이버 블로그 lillyy72 (blog.naver.com/lillyy72/223517142077)" >}}
 
 ## 🕊️ 도심: 5·18민주광장과 옛 전남도청
 
@@ -198,8 +190,6 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 
 {{< figure src="images/photos/gwangju-mudeung-ridge-01.webp" alt="맑은 하늘 아래 무등산 능선으로 이어진 탐방로" caption="맑은 하늘 아래 무등산 능선으로 이어진 탐방로예요. 사진: gary4now, CC BY 3.0" >}}
 
-{{< figure src="images/photos/gwangju-commons-paragliders-01.webp" alt="무등산에서 본, 초록 능선 위를 나는 패러글라이더와 멀리 아래 펼쳐진 도시" caption="무등산에서 본, 초록 능선 위를 나는 패러글라이더와 멀리 아래 펼쳐진 도시이에요. 사진: VaneTrz20, CC BY-SA 4.0, 위키미디어 커먼즈 (commons.wikimedia.org/wiki/File:View_from_Mudeungsan.jpg)" >}}
-
 {{< figure src="images/photos/gwangju-commons-ridge-enh-01.webp" alt="풀이 덮인 무등산 능선과 너머의 계곡, 호수" caption="풀이 덮인 무등산 능선과 너머의 계곡, 호수예요. 사진: gary4now, CC BY 3.0, 보정 처리, 출처 위키미디어 커먼즈 (commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now_(2).jpg)" >}}
 
 증심사 코스는 입석대와 서석대에 오르는 대표 코스예요. 국립공원공단 안내로 6.8km이고 편도 약 3시간 30분이 걸려요. 반나절 따로 잡으세요.
@@ -215,8 +205,6 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 그 가운데 떡갈비는 광주송정역 근처에서, 나머지는 도심 식당에서 찾기 쉬워요. 송정떡갈비 본점은 떡갈비 200g 기준 약 18,000원, 한우는 약 27,000원, 오리는 약 19,000원이에요(맛집 정보 사이트, 2026년 가을~겨울). 영업시간은 가기 전에 확인하세요.
 
 {{< figure src="images/photos/gwangju-03.webp" alt="송정 떡갈비 한 접시" caption="송정 떡갈비 한 접시예요. 사진: Minseong Kim, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/gwangju-blog-tteokgalbi-01.webp" alt="밥과 국, 반찬이 가득한 떡갈비 한 상" caption="밥과 국, 반찬이 가득한 떡갈비 한 상. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 
 계절 주의사항이 하나 있어요. **대인예술시장** 야시장은 올해 시즌이 끝났어요. 다음 시즌을 기다리세요.
 

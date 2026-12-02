@@ -2,7 +2,7 @@
 title: "Incheon in a Day: Chinatown, the Old Port, and the Sea, an Hour from Seoul"
 description: "A day trip from Seoul to Incheon by subway: Chinatown and jajangmyeon, Jayu Park above the old port, the Fairy Tale Village, and a quiet winter walk by the sea."
 date: 2026-11-17
-image: "images/photos/seoul-12.webp"
+image: "images/photos/incheon-chinatown-gate-ed-01.webp"
 image_alt: "Incheon Chinatown gate, red and gold paifang"
 regions: ["incheon"]
 themes: ["day-trips"]
@@ -36,8 +36,6 @@ The draw is simple: noodles invented in Chinatown, an old port with real history
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/photos/incheon-naver-chinatown-gate-01.webp" alt="A red and gold Chinese-style gate over a street, with a few people walking beneath it" caption="A red and gold Chinese-style gate stands over the street. Photo: Naver blog hyung7548 (blog.naver.com/hyung7548/224495174477)" >}}
-
 ## 🚇 How do you get there? The subway does it all
 
 The trip starts at **Seoul Station**, on subway **Line 1**, heading toward [Incheon](https://www.klook.com/en-US/destination/c158-incheon/?aid=145455). Take the express if one comes, because it skips a string of smaller stations and saves you about fifteen minutes, but do not wait for it if a local train is already there. The local takes around an hour and twenty minutes, the express around an hour, and the fare is roughly 2,000 to {{< hl "3,000 KRW" >}} each way on a T-money card. That is less than a coffee and one of the best deals in Korean travel.
@@ -66,8 +64,6 @@ Here is the honest truth about Incheon Chinatown: you are here for jajangmyeon. 
 
 A bowl usually runs about 7,000 to {{< pr "12,000 KRW" >}}, and the difference between a good one and a great one is the shine on the sauce and the chew of the noodles. Order it with a plate of tangsuyuk, the sweet and sour pork, if you are hungry, and expect to spend roughly 10,000 to {{< pr "20,000 KRW" >}} per person for a proper lunch. Prices are ranges, last checked November 2026.
 
-{{< figure src="images/photos/incheon-01.webp" alt="Jajangmyeon, black bean noodles in a bowl" caption="Jajangmyeon, black bean noodles in a bowl. Photo: Stegano, CC BY-SA 3.0" >}}
-
 {{< figure src="images/photos/incheon-chinatown-gate-ed-01.webp" alt="The colorful gate at Incheon Chinatown" caption="The colorful gate at Incheon Chinatown. Photo: 차이나타운 (네이버 업체 제공), digitally enhanced" >}}
 
 {{< figure src="images/photos/incheon-ig-chinatown-street-01.webp" alt="A street with red Chinese-style gates and shopfronts under a pale sky" caption="A street with red Chinese-style gates and shopfronts under a pale sky. Photo: Instagram @tophj53 (instagram.com/tophj53/p/DdMBS-oH3he/)" >}}
@@ -90,8 +86,6 @@ From Chinatown, walk up to **Jayu Park**, the **Freedom Park** on the hill above
 
 The park is where General MacArthur's statue stands, from the Korean War landing in 1950, and it is one of those places where the history is not in a museum but in the ground under your feet. Sit on one of the benches there for ten minutes and do nothing. The port moves below, slow and industrial, and the city noise drops away.
 
-{{< figure src="images/photos/seoul-28.webp" alt="View from Jayu Park over trees to the harbor with cranes, ships and the sea" caption="View from Jayu Park over trees to the harbor with cranes, ships and the sea. Photo: Mobius6, CC BY-SA 4.0" >}}
-
 Right next to the park, down a small slope, is **Songwoldong Fairy Tale Village**, a hillside of houses painted with murals of storybook characters. It sounds like it should be embarrassing, and somehow it is not. The murals are bright and a little chaotic, the lanes are narrow and steep, and the whole place feels like a neighborhood that decided to have fun one year and never stopped. It is a thirty-minute wander at most, and it is best in the late afternoon, when the light comes over the rooftops and the day-trippers start heading home. If you are traveling with children, this is the part of the day they will remember.
 
 {{< sticker kind="photo-spot" >}}
@@ -104,19 +98,11 @@ A guided walk helps here if you want the port history without reading plaques al
 
 If you still have energy after the village, go down to the water. The old port area around **Wolmi Island** is a short bus or taxi ride from Chinatown, and it is where Incheon feels most like a seaside city: a promenade, a few seafood restaurants, the smell of salt, and the slow turning of the harbor. In summer it is lively, almost crowded. In late November and December, when the wind comes off the Yellow Sea, it is empty and cold and beautiful in a completely different way.
 
-{{< figure src="images/photos/seoul-29.webp" alt="Wolmi Sea Train, blue and orange monorail car, on the elevated track over the sea at Wolmido" caption="Wolmi Sea Train, blue and orange monorail car, on the elevated track over the sea at Wolmido. Photo: Trainholic, CC BY-SA 4.0" >}}
-
 {{< figure src="images/photos/incheon-naver-wolmi-building-01.webp" alt="A white curved building by the sea under a deep blue sky, seen from a railed walkway" caption="A white curved building stands by the sea under a deep blue sky. Photo: Naver blog hyung7548 (blog.naver.com/hyung7548/224495174477)" >}}
 
 {{< figure src="images/photos/incheon-ig-wolmido-wheel-sunset-01.webp" alt="A ferris wheel against an orange sunset sky" caption="A ferris wheel against an orange sunset sky. Photo: Instagram @sseo_sajin (instagram.com/sseo_sajin/p/CojouXBP82I/)" >}}
 
-{{< figure src="images/photos/incheon-ig-wolmido-wheel-train-01.webp" alt="A pink ferris wheel and a small train on a raised track by the sea" caption="A pink ferris wheel and a small train on a raised track by the sea. Photo: Instagram @abtravel0108 (instagram.com/abtravel0108/p/DdFtjl9B7QZ/)" >}}
-
-{{< figure src="images/photos/incheon-ig-wolmido-wheel-leaves-01.webp" alt="A ferris wheel framed by green leaves" caption="A ferris wheel framed by green leaves. Photo: Instagram @arap_show (instagram.com/arap_show/p/DKtmWaFv-lh/)" >}}
-
 {{< figure src="images/photos/incheon-naver-ferris-below-01.webp" alt="Looking up at a red ferris wheel and a swing ride against blue sky and clouds" caption="Looking up at a red ferris wheel and a swing ride against blue sky and clouds. Photo: Naver blog onvely8417 (blog.naver.com/onvely8417/223972727622)" >}}
-
-{{< figure src="images/photos/incheon-wolmi-train-ed-01.webp" alt="The Wolmi Sea Train crossing a blue bridge over the water" caption="The Wolmi Sea Train crossing a blue bridge over the water. Photo: Trainholic, CC BY-SA 4.0 International (Wikimedia Commons), digitally enhanced" >}}
 
 
 The Wolmi Sea Train loops the island on an elevated track, about 6 km, and it is the easiest way to see the waterfront without walking the whole promenade.
@@ -151,7 +137,7 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 - **Sinpo International Market**, 11-5 Uhyeon-ro 49beon-gil, Jemulpo-gu (tel 032-772-5812), is the place for Sinpo dakgangjeong, crisp sweet fried chicken. Shop hours vary, around 10:00 to 21:30 (Incheon city tourism page). I could not verify a specific stall or price, so compare a few counters.
 
-{{< collage "images/photos/incheon-sinpo-dakgangjeong-naver-01.webp|Sinpo dakgangjeong, dish 1|Photo: Naver blog" "images/photos/incheon-sinpo-dakgangjeong-naver-03.webp|Sinpo dakgangjeong, dish 2|Photo: Naver blog" >}}
+{{< figure src="images/photos/incheon-sinpo-dakgangjeong-naver-01.webp" alt="Sinpo dakgangjeong, dish 1" caption="Sinpo dakgangjeong, dish 1. Photo: Naver blog" >}}
 
 ## ✅ Your day at a glance
 

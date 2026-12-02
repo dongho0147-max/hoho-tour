@@ -2,7 +2,7 @@
 title: "Seoul Cafe Crawl: Seongsu, Yeonnam, and Ikseon-dong in One Day"
 description: "A one-day Seoul cafe crawl through three neighborhoods: warehouse cafes in Seongsu, leafy Yeonnam-dong by the Gyeongui Line Forest Park, and hanok cafes in Ikseon-dong."
 date: 2026-11-19
-image: "images/photos/seoul-cafe-pastry-01.webp"
+image: "images/photos/seoul-ikseon-ig-lane-01.webp"
 image_alt: "Pastries and coffee on a wooden tray"
 regions: ["seoul"]
 themes: ["cafes", "food-restaurants"]
@@ -77,8 +77,6 @@ Order something iced if the weather is warm, because Yeonnam cafes do iced coffe
 
 > **🔥 Local tip:** The window seats with park views are fought over on weekends, and some cafes run a waitlist at weekend lunchtime. Go on a weekday morning instead, then walk straight into the park while the light is still soft.
 
-{{< figure src="images/photos/seoul-cafe-window-01.webp" alt="Cafe interior with a window counter" caption="Cafe interior with a window counter. Photo: Nh kim / Pexels" >}}
-
 {{< figure src="images/photos/seoul-cafe-05.webp" alt="Inside a cafe in Hongdae with tables and a counter" caption="Inside a cafe in Hongdae with tables and a counter. Photo: seafaringwoman, CC BY 2.0" >}}
 
 ## 🏮 Why save Ikseon-dong for last?
@@ -98,8 +96,6 @@ The trade-off is size. The rooms are small, the popular places have queues, and 
 ## 🍰 What to order at each stop
 
 You do not need a fixed order, but it helps to have a plan. In Seongsu, order a flat white or a hand-drip coffee and a pastry, and judge the cafe on the coffee alone. In Yeonnam, order an iced americano and sit outside, and judge the cafe on the park view. In Ikseon-dong, order a dessert set and a tea or a latte, and judge the cafe on the room itself. Three stops, three different tests, and you will know which neighborhood is yours by the end of the day.
-
-{{< figure src="images/photos/seoul-seongsu-ig-snowman-tart-01.webp" alt="Snowman-shaped cream pastries on a cafe table with candles" caption="Snowman-shaped cream pastries on a cafe table with candles. Photo: Instagram @cheonsang_seongsu (instagram.com/cheonsang_seongsu/p/DgAYLINEkcj/)" >}}
 
 {{< sticker kind="yum" >}}
 

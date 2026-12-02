@@ -2,7 +2,7 @@
 title: "하루 만에 인천: 차이나타운, 옛 항구, 바다까지 서울에서 한 시간"
 description: "지하철로 떠나는 서울에서 가는 인천 당일치기: 차이나타운과 짜장면, 옛 항구 위 자유공원, 동화마을, 그리고 바다를 따라 걷는 조용한 겨울 산책."
 date: 2026-11-17
-image: "images/photos/seoul-12.webp"
+image: "images/photos/incheon-chinatown-gate-ed-01.webp"
 image_alt: "Incheon Chinatown gate, red and gold paifang"
 regions: ["incheon"]
 themes: ["day-trips"]
@@ -40,8 +40,6 @@ stops:
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/photos/incheon-naver-chinatown-gate-01.webp" alt="붉은색과 금색의 중국식 패루 아래로 사람들이 지나가는 거리" caption="인천 차이나타운 쪽 거리에 선 중국식 패루예요. 사진: 네이버 블로그 hyung7548 (blog.naver.com/hyung7548/224495174477)" >}}
-
 ## 🚇 어떻게 가나요? 지하철 하나면 돼요
 
 **서울역에서 지하철 1호선을 타고 인천 방면으로 가요.** 인천행 일반열차를 타면 환승 없이 종점인 인천역까지 가요. 소요 시간은 한 시간 남짓이에요.
@@ -67,8 +65,6 @@ stops:
 인천 개항 뒤 부두 노동자들이 자주 찾던 중국 요릿집에서, 중국 춘장에 한국 입맛에 맞게 캐러멜을 더해 만든 음식이라고 인천 제물포구 관광 안내가 설명해요. 붉은 문과 김 서린 창문이 있는 작은 식당에서 먹는 짜장면은 원조의 맛이 나요.
 
 가격은 가게마다 달라요. 메뉴판을 보고 고르세요. 배가 고프면 탕수육도 한 접시 시켜 보세요.
-
-{{< figure src="images/photos/incheon-01.webp" alt="그릇에 담긴 짜장면" caption="그릇에 담긴 짜장면이에요. 사진: Stegano, CC BY-SA 3.0" >}}
 
 {{< figure src="images/photos/incheon-chinatown-gate-ed-01.webp" alt="인천 차이나타운의 알록달록한 문" caption="인천 차이나타운의 알록달록한 문. 사진: 차이나타운 (네이버 업체 제공), 하늘 보정" >}}
 
@@ -100,8 +96,6 @@ stops:
 
 역사가 박물관이 아니라 발밑 땅에 있는 몇 안 되는 곳이에요. 벤치에 앉아 10분만 아무것도 하지 마세요.
 
-{{< figure src="images/photos/seoul-28.webp" alt="자유공원에서 나무 너머로 크레인, 선박, 바다가 있는 항구를 내려다본 전망" caption="자유공원에서 나무 너머로 크레인, 선박, 바다가 있는 항구를 내려다본 전망이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
-
 **공원 가까이에는 옛 사교 공간인 제물포구락부가 있어요(자유공원남로 25). 인천시 유형문화유산이고 무료예요.** **09:30~17:30**에 열고 월요일은 쉬어요.
 
 송월동 **동화마을**도 가까워요. 동화를 테마로 마을 구석구석에 벽화와 조형물을 꾸며 놓은 곳이에요(인천시 관광 안내). 최근 중구가 벽화를 새로 단장하는 사업을 진행 중이라는 보도가 있으니, 가기 전에 어떤 모습인지 확인하세요. 주민이 사는 동네라서 조용히 걷고 쓰레기를 남기지 마세요.
@@ -116,19 +110,11 @@ stops:
 
 거리와 이동 방법은 지도 앱에서 확인하세요. 여름에는 활기차고, 11월 말과 12월에 서해에서 바람이 불어오면 텅 비고 추워요. 전혀 다른 방식으로 아름다워요.
 
-{{< figure src="images/photos/seoul-29.webp" alt="월미도 바다 위 고가 선로를 달리는 파란색과 주황색 모노레일 월미 바다열차" caption="월미도 바다 위 고가 선로를 달리는 파란색과 주황색 모노레일 월미 바다열차예요. 사진: Trainholic, CC BY-SA 4.0" >}}
-
 {{< figure src="images/photos/incheon-naver-wolmi-building-01.webp" alt="바닷가 난간 산책로에서 본 푸른 하늘 아래 흰색 곡선 건물" caption="푸른 하늘 아래 바다 옆에 선 흰색 곡선 건물이에요. 사진: 네이버 블로그 hyung7548 (blog.naver.com/hyung7548/224495174477)" >}}
 
 {{< figure src="images/photos/incheon-ig-wolmido-wheel-sunset-01.webp" alt="주황빛 노을 하늘 앞의 대관람차" caption="주황빛 노을 하늘 앞의 대관람차이에요. 사진: 인스타그램 @sseo_sajin (instagram.com/sseo_sajin/p/CojouXBP82I/)" >}}
 
-{{< figure src="images/photos/incheon-ig-wolmido-wheel-train-01.webp" alt="바다 옆 분홍 대관람차와 고가 선로의 작은 열차" caption="바다 옆 분홍 대관람차와 고가 선로의 작은 열차이에요. 사진: 인스타그램 @abtravel0108 (instagram.com/abtravel0108/p/DdFtjl9B7QZ/)" >}}
-
-{{< figure src="images/photos/incheon-ig-wolmido-wheel-leaves-01.webp" alt="초록 잎 사이로 보이는 대관람차" caption="초록 잎 사이로 보이는 대관람차이에요. 사진: 인스타그램 @arap_show (instagram.com/arap_show/p/DKtmWaFv-lh/)" >}}
-
 {{< figure src="images/photos/incheon-naver-ferris-below-01.webp" alt="파란 하늘과 구름 아래 올려다본 붉은 대관람차와 놀이기구" caption="파란 하늘과 구름 아래 올려다본 붉은 대관람차와 놀이기구이에요. 사진: 네이버 블로그 onvely8417 (blog.naver.com/onvely8417/223972727622)" >}}
-
-{{< figure src="images/photos/incheon-wolmi-train-ed-01.webp" alt="바다 위 파란 다리를 건너는 월미바다열차" caption="바다 위 파란 다리를 건너는 월미바다열차. 사진: Trainholic, CC BY-SA 4.0 International (Wikimedia Commons), 하늘 보정" >}}
 
 
 월미 바다열차는 월미도를 도는 6.1km 구간을 약 42분에 달리는 모노레일이에요(인천시 관광 안내). 월미바다열차 공식 안내로 비수기인 11월부터 3월까지는 **10:00~18:00**에 운행해요. 18시까지 운영하는 날 월미바다역 기준 막차는 **17:10~17:15**에 출발해요.
@@ -167,7 +153,7 @@ stops:
 
 - **신포국제시장**(제물포구 우현로49번길 11-5, 032-772-5812)은 신포닭강정으로 유명해요. 가게마다 다르지만 대략 10:00~21:30에 열어요(인천시 관광 안내). 특정 가게나 가격은 확인하지 못했으니 몇 곳을 비교해 보세요.
 
-{{< collage "images/photos/incheon-sinpo-dakgangjeong-naver-01.webp|신포닭강정 음식 사진 1|사진: 네이버 블로그" "images/photos/incheon-sinpo-dakgangjeong-naver-03.webp|신포닭강정 음식 사진 2|사진: 네이버 블로그" >}}
+{{< figure src="images/photos/incheon-sinpo-dakgangjeong-naver-01.webp" alt="신포닭강정 음식 사진 1" caption="신포닭강정 음식 사진 1. 사진: 네이버 블로그" >}}
 
 ## ✅ 하루 요약
 

@@ -2,7 +2,7 @@
 title: "Tokyo in 3 Days: Asakusa, Shibuya, Shinjuku, and the Train Math That Saves You Money"
 description: "A 3-day Tokyo route for first-time visitors: Senso-ji and the Skytree, Shibuya Sky at sunset, a free Shinjuku observatory, plus airport trains, subway passes, and the 2026 tax-free change."
 date: 2026-11-20
-image: "images/photos/tokyo-01.webp"
+image: "images/photos/tokyo-commons-sensoji-night-01.webp"
 image_alt: "Shibuya scramble crossing at night with crowds and lit billboards"
 regions: ["tokyo"]
 themes: ["itineraries", "transit-tips"]

@@ -59,8 +59,6 @@ map_note: "대전역점은 별도의 지도 등록이 없어 대전역 위치에
 
 이 글은 그 빵 원정을 하루 일정으로 바꿨어요. 대전역점, 본점, 소제동 카페, 한밭수목원, 해 질 녘 엑스포다리까지 이어져요. 운영 시간과 휴무는 성심당 공식 누리집, 대전시, 대전컨벤션센터 안내를 바탕으로 2026년 11월에 정리했어요.
 
-{{< figure src="images/photos/daejeon-02.webp" alt="성심당 매장 안 붐비는 빵 진열 트레이, 가격표가 붙은 크루아상과 페이스트리" caption="성심당 매장 안 붐비는 빵 진열 트레이, 가격표가 붙은 크루아상과 페이스트리예요. 사진: Trainholic, CC BY-SA 4.0" >}}
-
 빵 가격과 대기 줄은 날마다 달라서 따로 적지 않았어요. 가기 전에 한 번 더 확인하세요.
 
 {{< sticker kind="lets-go" >}}
@@ -84,8 +82,6 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 **기차에서 내리면 첫 번째 성심당이 바로 있어요.** 대전역점은 대전역사 2층(동구 중앙로 215)에 있고 매일 **07:00~22:30**에 문을 열어요(성심당 공식). 연중무휴예요.
 
 요령은 간단해요. 튀김 소보로 하나를 지금 사서 따뜻할 때 먹고, 큰 쇼핑은 본점에서 하세요. 아침에는 한산한 편이라는 후기가 많고, 퇴근 시간대에는 기차에서 먹을 빵을 사려는 사람들로 붐벼요.
-
-{{< figure src="images/photos/daejeon-03.webp" alt="대전 지하철 1호선 대전역의 기차 모양 출입구" caption="대전 지하철 1호선 대전역의 기차 모양 출입구예요. 사진: Youngjin, CC BY-SA 3.0" >}}
 
 {{< figure src="images/photos/daejeon-naver-brick-cake-01.webp" alt="푸른 하늘 아래 큼직한 케이크 벽화와 붉은 장식 간판이 있는 벽돌 건물" caption="푸른 하늘 아래 큼직한 케이크 벽화와 붉은 장식 간판이 있는 벽돌 건물이에요. 사진: 네이버 블로그 wcaon (blog.naver.com/wcaon/224456175384)" >}}
 
@@ -134,8 +130,6 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 한 시간에서 한 시간 반쯤 잡으면 돼요. 추운 날에는 열대식물원이 가장 따뜻한 쉼터예요. 반입 금지 물품이 있을 수 있으니 빵은 입구 전에 먹는 편이 안전해요.
 
-{{< collage "images/photos/daejeon-04.webp|소나무와 전통 문이 있는 한밭수목원 정원, 낮하늘에 달이 보인다|사진: Ryuch, CC BY-SA 4.0" "images/photos/daejeon-05.webp|위에서 본 대전컨벤션센터, 건물에 DCC 표지|사진: Dr.JamesKwon, CC BY-SA 4.0" >}}
-
 {{< figure src="images/photos/daejeon-naver-orange-trees-01.webp" alt="가을빛에 주황색으로 빛나는 언덕 위 메타세쿼이아 나무들" caption="가을빛에 주황색으로 빛나는 언덕 위 메타세쿼이아 나무들이에요. 사진: 네이버 블로그 hoooooodie (blog.naver.com/hoooooodie/224488921762)" >}}
 
 ## 🌉 5코스: DCC와 해 질 녘 엑스포다리
@@ -169,7 +163,7 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 {{< collage "images/photos/daejeon-ohssi-kalguksu-naver-01.webp|오씨칼국수 음식 사진 1|사진: 네이버 블로그" "images/photos/daejeon-ohssi-kalguksu-naver-03.webp|오씨칼국수 음식 사진 2|사진: 네이버 블로그" >}}
 
-{{< collage "images/photos/daejeon-gwangcheon-sikdang-naver-01.webp|광천식당 음식 사진 1|사진: 네이버 블로그" "images/photos/daejeon-gwangcheon-sikdang-naver-02.webp|광천식당 음식 사진 2|사진: 네이버 블로그" >}}
+{{< figure src="images/photos/daejeon-gwangcheon-sikdang-naver-02.webp" alt="광천식당 음식 사진 2" caption="광천식당 음식 사진 2. 사진: 네이버 블로그" >}}
 
 ## 🗺️ 하루 코스, 시간대별 정리
 

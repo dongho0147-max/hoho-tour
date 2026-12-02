@@ -2,7 +2,7 @@
 title: "Seoul Northwest: A Hongdae and Yeonnam Day, With Where to Stay and Eat"
 description: "One day in Seoul's northwest: Hongdae's busking street, Yeonnam-dong's cafe street and the Gyeongui Line Forest Park, with one lunch pick and where to sleep. Checked against official pages in November 2026."
 date: 2026-11-29
-image: "images/photos/seoul-new-hongdae.webp"
+image: "images/photos/seoul-yeonnam-blue-cafe-01.webp"
 image_alt: "Hongdae street at night with neon signs and crowds"
 regions: ["seoul"]
 themes: ["day-trips"]
@@ -49,8 +49,6 @@ faq:
 {{< figure src="images/photos/seoul-hongdae-street-01.webp" alt="Neon-lit shopping street in Hongdae" caption="Neon-lit shopping street in Hongdae. Photo: lumoplank, CC0" >}}
 
 {{< figure src="images/photos/seoul-yeonnam-blue-cafe-01.webp" alt="A cafe with a blue swirl mural wall and a sign reading Yeon-Nam" caption="A cafe with a blue swirl mural wall and a sign reading Yeon-Nam. Photo: Naver blog motion_amilie (blog.naver.com/motion_amilie/224491724307)" >}}
-
-{{< figure src="images/photos/seoul-yeonnam-ig-coffee-01.webp" alt="A small round table with coffee, a latte and two pastries seen from above" caption="A small round table with coffee, a latte and two pastries seen from above. Photo: Instagram @gogogo_c_ (instagram.com/gogogo_c_/p/DgAiJf3mIYy/)" >}}
 
 ## 🍽️ The one lunch pick
 

@@ -67,7 +67,7 @@ I put this guide together from official city, tourism-board and operator pages, 
 
 {{< sticker kind="lets-go" >}}
 
-{{< collage "images/photos/yeosu-cablecar-01.webp|A red cabin of the Maritime Cable Car above the sea, with Yeosu and a cable-stayed bridge behind|Photo: Yeosu City (KOGL Type 1)" "images/photos/yeosu-cablecar-02.webp|Red and blue cable car cabins passing the cables and pylon of a bridge|Photo: Yeosu City (KOGL Type 1)" >}}
+{{< figure src="images/photos/yeosu-cablecar-02.webp" alt="Red and blue cable car cabins passing the cables and pylon of a bridge" caption="Red and blue cable car cabins passing the cables and pylon of a bridge. Photo: Yeosu City (KOGL Type 1)" >}}
 
 ## 🚄 How do you get to Yeosu?
 
@@ -105,7 +105,7 @@ Yeosu calls its evening waterfront the "night sea". Nangman Pocha Street is part
 
 It closes on the first Wednesday of each month (not in April to June or August to October, and not when that day falls in a holiday period) and on days with severe weather. Seasonal busking, the Romantic Busking shows, runs on Fridays and Saturdays from May to October, 19:30 to 21:30, so a winter visit will not have it.
 
-{{< collage "images/photos/yeosu-ig-night-sea-01.webp|A lit bridge over dark water in Yeosu at night with a low orange moon|Photo: Instagram @cj_pic_ (instagram.com/p/DVjAVBVk1N4/)" "images/photos/yeosu-bridge-night-01.webp|Yeosu harbor and city lights at dusk with a bridge in the distance|Photo: Yeosu City (KOGL Type 1)" "images/photos/yeosu-bridge-night-02.webp|Yi Sun-sin Bridge lit across the dark sea at night|Photo: Yeosu City (KOGL Type 1)" >}}
+{{< collage "images/photos/yeosu-bridge-night-01.webp|Yeosu harbor and city lights at dusk with a bridge in the distance|Photo: Yeosu City (KOGL Type 1)" "images/photos/yeosu-bridge-night-02.webp|Yi Sun-sin Bridge lit across the dark sea at night|Photo: Yeosu City (KOGL Type 1)" >}}
 
 ## 🦀 What Yeosu tastes like
 

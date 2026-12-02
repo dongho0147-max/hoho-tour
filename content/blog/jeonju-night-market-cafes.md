@@ -59,7 +59,7 @@ Start at Omokdae, the small pavilion on the hill at the edge of the [Hanok Villa
 
 From Omokdae, walk down into the village slowly. The main streets are quieter now, the hanok guesthouses glow warm from the inside, and the cafes put their tables out. This is the best hour for photos, and it is also the best hour for doing nothing in particular. Sit on a bench. Watch the village settle.
 
-{{< collage "images/photos/jeonju-night-04.webp|Hanok Village streets in the evening light|Photo: ecodallaluna, CC BY-SA 2.0" "images/photos/jeonju-night-05.webp|A Korean street-food stall|Photo: teamshaw79, CC BY-SA 2.0" >}}
+{{< figure src="images/photos/jeonju-night-05.webp" alt="A Korean street-food stall" caption="A Korean street-food stall. Photo: teamshaw79, CC BY-SA 2.0" >}}
 
 {{< figure src="images/photos/jeonju-naver-rooftops-01.webp" alt="Hanok rooftops with autumn trees and hills in morning mist" caption="Hanok rooftops with autumn trees and hills in morning mist. Photo: Naver blog hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
 
@@ -84,8 +84,6 @@ Makgeolli. Jeonju is one of the best cities in Korea for it, and the local style
 If you do not drink, the same restaurants serve the food without the makgeolli, and the night market has plenty of non-alcoholic options too. Nobody will mind. Jeonju is a food city first and a drinking city second.
 
 {{< sticker kind="yum" >}}
-
-{{< figure src="images/photos/jeonju-night-03.webp" alt="The Jeonju River by Nambu Market with trees and the river" caption="The Jeonju River by Nambu Market with trees and the river. Photo: Shamus7792003, CC BY-SA 4.0" >}}
 
 ## 🌙 Where do you go when the market closes?
 
@@ -128,10 +126,6 @@ At 17:00 on Fridays and Saturdays, a 100 m stretch of Pungnammun 2-gil, from Pun
 {{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="A brick cathedral with a central bell tower and two domed side towers under a blue sky" caption="A brick cathedral with a central bell tower and two domed side towers under a blue sky. Photo: Naver blog hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
 
 {{< figure src="images/photos/jeonju-gyeonggijeon-ed-01.webp" alt="Gyeonggijeon Shrine in Jeonju on a clear day" caption="Gyeonggijeon Shrine in Jeonju on a clear day. Photo: Bernard Gagnon, CC0 (Wikimedia Commons), digitally enhanced" >}}
-
-{{< figure src="images/photos/jeonju-pungnammun-ed-01.webp" alt="Pungnammun Gate in Jeonju" caption="Pungnammun Gate in Jeonju. Photo: Bcody80 at English Wikipedia, Public domain (Wikimedia Commons), digitally enhanced" >}}
-
-{{< figure src="images/photos/jeonju-naver-gate-01.webp" alt="A tiled-roof wooden gate beside a yellow ginkgo tree" caption="A tiled-roof wooden gate beside a yellow ginkgo tree. Photo: Naver blog cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
 
 ## 🌅 If you wake up early
 

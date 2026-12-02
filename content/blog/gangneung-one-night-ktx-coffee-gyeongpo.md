@@ -2,7 +2,7 @@
 title: "Gangneung in One Night by KTX: Coffee Street, Gyeongpo Beach, and the Lake"
 description: "A one-night Gangneung trip by KTX from Seoul: Anmok Coffee Street in the afternoon, Gyeongpo Beach and Gyeongpo Lake at sunset, and Jumunjin and Ojukheon the next morning."
 date: 2026-11-19
-image: "images/photos/gangneung-01.webp"
+image: "images/photos/gangneung-anmok-cup-ed-01.webp"
 image_alt: "The GYEONGPO photo frame on Gyeongpo Beach"
 regions: ["gangwon"]
 themes: ["itineraries", "cafes", "day-trips"]
@@ -101,11 +101,9 @@ Behind the beach sits Gyeongpo Lake, with the Gyeongpodae Pavilion on its edge. 
 
 For dinner, walk to **Gangneung Jungang Market** for dakgangjeong, the sweet and spicy fried chicken the city is known for, or eat at a restaurant near Gyeongpo Beach. The market closes in the early evening, so go before 18:00 if you want the full choice.
 
-{{< figure src="images/photos/gangneung-07.webp" alt="The entrance of Gangneung Jungang Market at dusk" caption="The entrance of Gangneung Jungang Market at dusk. Photo: Mobius6, CC BY-SA 4.0" >}}
-
 > **🔥 Local tip:** The dakgangjeong stalls sell mild, spicy, and half-and-half boxes, and the half-and-half is the safe pick for a first try. **Jungang Market** is closed on Sundays and the stalls close around 18:00, so buy your box before dinner and eat it back at your hotel or on the beach. Chodang-dong, near Gyeongpo, is the place for the soft tofu set: the tofu is made with seawater and comes with rice and side dishes, about 8,000 to {{< pr "12,000 KRW" >}}.
 
-{{< collage "images/photos/gangneung-donghwagarden-bonjeom-01.webp|Jjamppong sundubu, spicy soft tofu stew, at Donghwa Garden|Photo: Naver blog" "images/photos/gangneung-donghwagarden-bonjeom-02.webp|A bowl of spicy soft tofu stew with rice at Donghwa Garden|Photo: Naver blog" "images/photos/gangneung-donghwagarden-bonjeom-03.webp|A spoonful of soft tofu from the stew at Donghwa Garden|Photo: Naver blog" "images/photos/gangneung-donghwagarden-bonjeom-05.webp|The Donghwa Garden main branch storefront in Chodang|Photo: Naver blog" >}}
+{{< collage "images/photos/gangneung-donghwagarden-bonjeom-01.webp|Jjamppong sundubu, spicy soft tofu stew, at Donghwa Garden|Photo: Naver blog" "images/photos/gangneung-donghwagarden-bonjeom-02.webp|A bowl of spicy soft tofu stew with rice at Donghwa Garden|Photo: Naver blog" >}}
 
 {{< sticker kind="yum" >}}
 
@@ -119,11 +117,7 @@ Start the second day at **Jumunjin Beach**, about 20 minutes north by bus or tax
 
 If you have time before your train, stop at **Jeongdongjin Station** on the way back. It is the seaside station just south of Jumunjin, famous for being the closest station to the sea in Korea, and the sunrise from its platform is a classic.
 
-{{< figure src="images/photos/gangneung-06.webp" alt="Jeongdongjin Station, the seaside station near Jumunjin" caption="Jeongdongjin Station, the seaside station near Jumunjin. Photo: Unknown, CC0" >}}
-
 End the morning at Ojukheon, the historic house in town where the scholar Yulgok was born. The house and its museum take about an hour, and the black bamboo grove behind it is the part to walk slowly.
-
-{{< figure src="images/photos/ojukheon-gate-01.webp" alt="The red gate and stone steps at Ojukheon under a blue sky" caption="The red gate and stone steps at Ojukheon under a blue sky. Photo: Mobius6, CC BY-SA 4.0" >}}
 
 ## 🛏️ One night or two?
 

@@ -2,7 +2,7 @@
 title: "A Slow Food Walk Through Seoul's Old Markets"
 description: "A Seoul local's slow morning of eating through Gwangjang Market and the old Jongno alleys: bindaetteok, mayak gimbap, the fish stalls, and how to wander without a plan."
 date: 2026-11-17
-image: "images/photos/gwangjang-entrance-01.webp"
+image: "images/photos/seoul-gwangjang-spread-01.webp"
 image_alt: "The Gwangjang Market entrance and sign under a blue sky"
 regions: ["seoul"]
 themes: ["food-restaurants"]
@@ -89,7 +89,7 @@ By late morning, the market starts to fill with visitors, and that is your cue t
 
 You will pass a tea house, then a shop selling nothing but scissors, then a tiny restaurant with four tables and a line out the door. The line is the review. Join it.
 
-{{< collage "images/photos/seoul-bosingak-01.webp|Bosingak Pavilion in Jongno|Tristan Surtel, CC BY-SA 4.0" "images/photos/seoul-17.webp|Jogyesa Temple interior with golden Buddha statues|Severin.stalder, CC BY-SA 3.0" >}}
+{{< figure src="images/photos/seoul-bosingak-01.webp" alt="Bosingak Pavilion in Jongno" caption="Bosingak Pavilion in Jongno. Tristan Surtel, CC BY-SA 4.0" >}}
 
 This is where the walk stops being a food tour and becomes a wander, and that is the point. Do not plan this part. Turn down whatever alley looks interesting, stop when something smells good, and keep a coffee in your hand for the last stretch. Ikseon-dong, the hanok alley neighborhood a short walk west, is a good place to end up. The old wooden houses there have become cafes and small restaurants, and the lanes are so narrow that two people can barely pass, which is exactly why they are lovely. Sit down, order something warm, and let your feet rest. You have earned it.
 

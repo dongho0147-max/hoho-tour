@@ -40,8 +40,6 @@ This guide is written from research, not from a single visit. Routes, times, and
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/photos/seoul-hangang-ig-night-purple-01.webp" alt="A purple-lit bridge and a city skyline across the river at night" caption="A purple-lit bridge and a city skyline across the river at night. Photo: Instagram @b5hee (instagram.com/b5hee/p/DeohaxPjzFa/)" >}}
-
 ## 🚢 Which cruise should you book?
 
 The boat most people mean is the E-Land cruise from Yeouido. It has run on the Hangang since 1986, and a single Klook listing covers five ticket types, from a 40-minute daytime loop to a 70-minute music cruise. Recent listings rate it 4.4 out of 5 from more than 3,800 reviews. As of December 2026, booking listings price the 40-minute Hangang Tour Cruise at {{< pr "19,900 KRW" >}} for an adult and {{< pr "13,900 KRW" >}} for a child aged 3 to 12, with prices varying by sailing and date (booking listing price; the operator is E-Land Cruise).
@@ -79,7 +77,7 @@ One thing to know before you book: the Klook listing for this cruise is not avai
 | Moonlight Music Cruise | 70 minutes | Yeouido to Banpo Bridge | The night plan, live music |
 | Starlight Cruise | 50 minutes | Yeouido to Seogang Bridge | Late night skyline, fewer crowds |
 
-{{< collage "images/photos/seoul-04.webp|Rental bicycles along the Han River at night|Photo: TurnOnTheNight, CC BY-SA 4.0" "images/photos/seoul-25.webp|The Han River skyline at night|Photo: valeuf, CC BY" >}}
+{{< figure src="images/photos/seoul-04.webp" alt="Rental bicycles along the Han River at night" caption="Rental bicycles along the Han River at night. Photo: TurnOnTheNight, CC BY-SA 4.0" >}}
 
 {{< sticker kind="curious" >}}
 
@@ -90,8 +88,6 @@ Han River ramyeon is cup ramyeon eaten on the riverbank, and it is a Seoul ritua
 The best places for it are **Banpo Hangang Park** and **Ttukseom Hangang Park**, both of which have convenience stores, wide lawns, and good views. Yeouido Hangang Park works too, right after the cruise, since the pier is there. Go for the plain cup, not the fanciest one, and bring a jacket. The river wind after dark is cold even on a mild evening, and you will want to sit for a while.
 
 > **🔥 Local tip:** The real version uses a packet of ramyeon, not a cup. Buy a packet and a foil container at the park convenience store, set the container on the induction cooker, scan the barcode on the container, and press start: the machine adds the water and times it, usually about 4 minutes. Crack an egg in when about 1 minute 30 seconds is left. Shin Ramyun is the classic pick, Jin Ramen mild is the easier one if you do not like heat. A packet set runs about {{< pr "4,000-4,500 KRW" >}}.
-
-{{< figure src="images/photos/han-04.webp" alt="A cup of instant ramyeon" caption="A cup of instant ramyeon. Photo: The Pancake of Heaven!, CC BY-SA 4.0" >}}
 
 {{< sticker kind="yum" >}}
 

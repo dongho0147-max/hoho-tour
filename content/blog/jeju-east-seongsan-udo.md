@@ -2,7 +2,7 @@
 title: "East Jeju in One Day: Seongsan, Udo Island, and Seopjikoji"
 description: "A one-day east Jeju route: climb Seongsan Ilchulbong in the morning, take the ferry to Udo Island for the afternoon, and finish at Seopjikoji and Gwangchigi Beach, with ferry times and fares."
 date: 2026-11-19
-image: "images/photos/seongsan-sunny-01.webp"
+image: "images/photos/jeju-naver-seongsan-coast-01.webp"
 image_alt: "Seongsan Ilchulbong rising from the sea under a clear blue sky"
 regions: ["jeju"]
 themes: ["itineraries", "day-trips"]
@@ -40,8 +40,6 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/photos/jeju-east-06.webp" alt="The tuff cone of Seongsan Ilchulbong" caption="The tuff cone of Seongsan Ilchulbong. Photo: Republic of Korea from Seoul, Republic of Korea, CC BY-SA 2.0" >}}
-
 {{< figure src="images/photos/jeju-naver-seongsan-coast-01.webp" alt="Seongsan Ilchulbong beside the sea with a small white lighthouse on the grass" caption="Seongsan Ilchulbong beside the sea with a small white lighthouse on the grass. Photo: Naver blog miya__225 (blog.naver.com/miya__225/224483365707)" >}}
 
 ## 🌋 Start at Seongsan Ilchulbong, early
@@ -74,10 +72,6 @@ Udo is about 6 square km, home to around 1,800 people, and shaped like a cow lyi
 
 {{< figure src="images/photos/jeju-east-02.webp" alt="Udo Island off the east coast of Jeju" caption="Udo Island off the east coast of Jeju. Photo: 제주영상문화산업진흥원, KOGL Type 1" >}}
 
-{{< figure src="images/photos/jeju-naver-udo-ebike-01.webp" alt="A rider on a pink electric scooter on the seaside road of Udo" caption="A rider on a pink electric scooter on the seaside road of Udo. Photo: Naver blog goddns1220 (blog.naver.com/goddns1220/222391291095)" >}}
-
-{{< figure src="images/photos/jeju-blog-udo-coast-01.webp" alt="A coffee cup held up against the turquoise sea and black rocks on Udo" caption="A coffee cup held up against the turquoise sea and black rocks on Udo. Photo: Naver blog image (author unconfirmed)" >}}
-
 The loop road is about 17 km around the coast, and it takes about two hours by e-bike at an easy pace, or closer to three or four hours if you stop at every beach and cafe, which is the point. Start at Cheonjin Port, where the ferry lands, and work your way around. **Hagosudong Beach** has white coral sand, **Geommeolle Beach** has dark sand, and Udobong Peak has the lighthouse and the view back to Seongsan.
 
 > **🔥 Local tip:** Take the first bus you can from Jeju City and aim to be at Seongsan Port by 08:30 on weekends and holidays. The ferry lines and the e-bike shops at Udo fill up fast after 10:00, so arriving early gets you a bike with a full battery and a calm first hour on the island.
@@ -100,17 +94,13 @@ Come back on the ferry by mid-afternoon and walk or take a short taxi ride to Se
 
 {{< sticker kind="photo-spot" >}}
 
-{{< figure src="images/photos/jeju-east-03.webp" alt="Seopjikoji, the cliff coast east of Seongsan" caption="Seopjikoji, the cliff coast east of Seongsan. Photo: Engin Cukuroglu, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/jeju-naver-seongsan-cone-01.webp" alt="Seongsan Ilchulbong under a cloudy sky with a green lawn in front" caption="Seongsan Ilchulbong under a cloudy sky with a green lawn in front. Photo: Naver blog mmmbap (blog.naver.com/mmmbap/224488600642)" >}}
-
 {{< figure src="images/photos/jeju-naver-coast-path-01.webp" alt="A dirt path along a stone wall and green hillside above blue sea, with a stone marker" caption="A dirt path along a stone wall and green hillside above blue sea, with a stone marker. Photo: Naver blog 49joon (blog.naver.com/49joon/224476906955)" >}}
 
 {{< figure src="images/photos/jeju-naver-pavilion-silvergrass-01.webp" alt="A small pavilion on a grassy headland with silvergrass and blue sea beyond" caption="A small pavilion on a grassy headland with silvergrass and blue sea beyond. Photo: Naver blog 49joon (blog.naver.com/49joon/224476906955)" >}}
 
 Then end at **Gwangchigi Beach**, the black-sand beach that faces Seongsan Ilchulbong across the water. It is the classic photo of the east coast: dark sand in front, the cone behind. It is not a swimming beach for most of the year, so treat it as a viewpoint and a walk, not a place to lay out a towel.
 
-{{< collage "images/photos/jeju-east-02.webp|Udo Island|제주영상문화산업진흥원, KOGL Type 1" "images/photos/jeju-east-06.webp|Seongsan Ilchulbong|Republic of Korea from Seoul, Republic of Korea, CC BY-SA 2.0" >}}
+{{< figure src="images/photos/jeju-east-02.webp" alt="Udo Island" caption="Udo Island. 제주영상문화산업진흥원, KOGL Type 1" >}}
 
 ## 🛏️ Where to stay in the east
 

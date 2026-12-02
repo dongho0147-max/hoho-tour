@@ -129,8 +129,6 @@ The subway is a tool, not the trip. Plan your day around neighborhoods instead o
 
 Jongno is a good example. One station puts you next to **Jogyesa Temple** and its lanterns, and a short walk away stands Bosingak Pavilion, where the bell has marked the city for centuries.
 
-{{< collage "images/photos/seoul-17.webp|Jogyesa Temple interior with golden Buddha statues|Severin.stalder, CC BY-SA 3.0" "images/photos/seoul-bosingak-01.webp|Bosingak Pavilion in Jongno|Tristan Surtel, CC BY-SA 4.0" >}}
-
 {{< figure src="images/photos/seoul-gyeongui-sunny-01.webp" alt="Gyeongui Line Forest Trail near Hongdae on a sunny day" caption="Gyeongui Line Forest Trail near Hongdae on a sunny day. Photo: Christian Bolz, CC BY-SA 4.0" >}}
 
 {{< sticker kind="map" >}}

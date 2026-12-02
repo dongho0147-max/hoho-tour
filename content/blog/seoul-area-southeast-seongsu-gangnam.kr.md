@@ -2,7 +2,7 @@
 title: "서울 남동권: 성수, 롯데타워, 한강 피크닉 2일"
 description: "서울 남동쪽 2일 코스예요. 성수 거리와 서울숲, 롯데월드타워와 잠실 한강 피크닉, 하루 한 곳의 점심 추천과 숙소를 2026년 11월 공식 자료로 확인해 담았어요."
 date: 2026-11-29
-image: "images/photos/seoul-cafe-03.webp"
+image: "images/photos/seoul-lotte-sunset-ed-01.webp"
 image_alt: "성수동 거리의 상점들"
 regions: ["seoul"]
 themes: ["day-trips"]
@@ -83,8 +83,6 @@ faq:
 {{< figure src="images/photos/seoul-lotte-sunset-01.webp" alt="창 너머로 본 일몰 무렵의 롯데월드타워와 호수" caption="창 너머로 본 일몰 무렵의 롯데월드타워와 호수이에요. 사진: 네이버 블로그 venus-yun (blog.naver.com/venus-yun/224493176424)" >}}
 
 {{< figure src="images/photos/seoul-lotte-ig-night-01.webp" alt="주황빛 노을 아래 불이 켜지는 도시와 높은 유리 타워" caption="주황빛 노을 아래 불이 켜지는 도시와 높은 유리 타워이에요. 사진: 인스타그램 @korea_nightview (instagram.com/korea_nightview/p/DCgwRyryOf0/)" >}}
-
-{{< figure src="images/photos/seoul-sky-ig-lotte-sunset-01.webp" alt="주황빛 노을 앞의 롯데월드타워와 남산서울타워" caption="주황빛 노을 앞의 롯데월드타워와 남산서울타워이에요. 사진: 인스타그램 @seoulsky_official (instagram.com/seoulsky_official/p/DFe4Oi9BHSY/)" >}}
 
 {{< figure src="images/photos/seoul-sky-ig-river-sunset-01.webp" alt="높은 곳에서 본 해 질 녘 한강과 다리들" caption="높은 곳에서 본 해 질 녘 한강과 다리들이에요. 사진: 인스타그램 @bongtographer_ (instagram.com/bongtographer_/p/DaIJ0wVE-kR/)" >}}
 

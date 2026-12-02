@@ -59,8 +59,6 @@ Daejeon has one honest claim to fame, and the whole city knows it. People ride t
 
 This guide turns that bread run into a full day: **Daejeon Station**, both Seongsimdang branches that matter, a cafe break in Soje-dong, a free arboretum walk, and the DCC Expo area as the bridge lights up. Five stops, one metro line, and a bag of bread for the train home.
 
-{{< figure src="images/photos/daejeon-02.webp" alt="Crowded bread display trays inside Seongsimdang, croissants and pastries with price tags" caption="Crowded bread display trays inside Seongsimdang, croissants and pastries with price tags. Photo: Trainholic, CC BY-SA 4.0" >}}
-
 Routes, times, and prices below come from recent listings and reviews, checked November 2026. Treat prices as ranges, not promises, and check the queue situation before you go.
 
 {{< sticker kind="lets-go" >}}
@@ -80,8 +78,6 @@ Inside Daejeon, Metro **Line 1** does almost everything. Daejeon Station to Jung
 Your train pulls into Daejeon Station, and the first Seongsimdang is right there. The Daejeon Station branch sits on the 2nd floor inside the station, open every day 07:00 to 22:30. It sells the popular gift breads but no cakes, and the range is smaller than the main store.
 
 Here is the move: buy one fried soboro now and eat it while it is still warm. Then buy nothing else. The full shop is 15 minutes away, and you do not want to carry a gift box through the morning. Around 08:00 this branch is quiet, based on recent reviews. Around 18:00 it is packed with commuters buying bread for the train home.
-
-{{< figure src="images/photos/daejeon-03.webp" alt="The train-shaped entrance of Daejeon Station on Metro Line 1 in Daejeon" caption="The train-shaped entrance of Daejeon Station on Metro Line 1 in Daejeon. Photo: *Youngjin, CC BY-SA 3.0" >}}
 
 {{< figure src="images/photos/daejeon-naver-brick-cake-01.webp" alt="A brick building with a large cake mural and red holiday signage under a blue sky" caption="A brick building with a large cake mural and red holiday signage under a blue sky. Photo: Naver blog wcaon (blog.naver.com/wcaon/224456175384)" >}}
 
@@ -121,8 +117,6 @@ Hours depend on the season, checked November 2026. From November to March the ga
 
 Give it an hour to 90 minutes. The pine grove and the lake are the calmest corners, and the glasshouse is the warmest stop on a cold day. Food, tripods, and pets are not allowed inside, so finish your bread before the gate.
 
-{{< collage "images/photos/daejeon-04.webp|Hanbat Arboretum garden with pine trees and a traditional gate, moon visible in the daytime sky|Photo: Ryuch, CC BY-SA 4.0" "images/photos/daejeon-05.webp|Daejeon Convention Center from above, with the DCC sign on the building|Photo: Dr.JamesKwon, CC BY-SA 4.0" >}}
-
 {{< figure src="images/photos/daejeon-naver-orange-trees-01.webp" alt="Orange metasequoia trees glowing in autumn light on a hillside" caption="Orange metasequoia trees glowing in autumn light on a hillside. Photo: Naver blog hoooooodie (blog.naver.com/hoooooodie/224488921762)" >}}
 
 ## 🌉 Stop 5: DCC and the Expo Bridge at night
@@ -152,7 +146,7 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 {{< collage "images/photos/daejeon-ohssi-kalguksu-naver-01.webp|Oh-ssi Kalguksu, dish 1|Photo: Naver blog" "images/photos/daejeon-ohssi-kalguksu-naver-03.webp|Oh-ssi Kalguksu, dish 2|Photo: Naver blog" >}}
 
-{{< collage "images/photos/daejeon-gwangcheon-sikdang-naver-01.webp|Gwangcheon Sikdang, dish 1|Photo: Naver blog" "images/photos/daejeon-gwangcheon-sikdang-naver-02.webp|Gwangcheon Sikdang, dish 2|Photo: Naver blog" >}}
+{{< figure src="images/photos/daejeon-gwangcheon-sikdang-naver-02.webp" alt="Gwangcheon Sikdang, dish 2" caption="Gwangcheon Sikdang, dish 2. Photo: Naver blog" >}}
 
 ## 🗺️ Your one-day route, hour by hour
 

@@ -57,8 +57,6 @@ West Jeju is the slow side of the island. The beaches are paler, the hills are l
 
 This guide was put together from recent listings, reviews, and official pages, checked November 2026. Opening hours and cafe menus change often, so check the big ones the day before you go.
 
-{{< figure src="images/photos/jeju-west-02.webp" alt="The coast at Aewol in western Jeju" caption="The coast at Aewol in western Jeju. Photo: Jeong seolah, CC0" >}}
-
 {{< figure src="images/photos/jeju-naver-west-stone-path-01.webp" alt="A flagstone path along a black volcanic rock shore beside turquoise sea and dry grass" caption="A flagstone path along a black volcanic rock shore beside turquoise sea and dry grass. Photo: Naver blog zhang700 (blog.naver.com/zhang700/224480807904)" >}}
 
 ## 🌊 Start at Hyeopjae Beach and Hallim Park
@@ -78,8 +76,6 @@ Next door is **Hallim Park**, a garden park built on old lava fields, with palm 
 Drive or take the bus inland to **O'sulloc Tea Museum**, about 30 to 40 minutes from Hyeopjae. The museum sits beside wide rows of green tea, and the building itself is worth a slow lap even if you skip the exhibits.
 
 Two things to know before you go. First, the tea fields are a working farm, so stay on the paths and do not walk into the rows for photos. Second, the museum runs booked tea programs that sell out, so if you want one, book ahead and do not count on a walk-in spot.
-
-{{< figure src="images/photos/jeju-west-04.webp" alt="The tea fields at O'sulloc Tea Museum" caption="The tea fields at O'sulloc Tea Museum. Photo: Matt Kieffer, CC BY-SA 2.0" >}}
 
 > **🔥 Local tip:** O'sulloc is {{< mk "free to enter" >}} and open 09:00 to 18:00 every day, but the crowd peaks hard between 11:00 and 15:00, when tour buses roll in. Go right at opening or after 16:00 and the whole place breathes again. At the cafe, grab a seat first and order second: one person holds the table while the other queues, or check the mobile order option if the counter line is long.
 
@@ -103,8 +99,6 @@ The big cafes fill up on weekend afternoons, so if you want a window seat, arriv
 
 Saebyeol Oreum is a low volcanic cone, and it is the sunset stop on this route. The walk up takes about 20 to 30 minutes on a clear path, and the top gives you a wide view over the fields and the sea. In late November the sun sets around 17:30, so start up by 16:45. It is not a hard climb, but wear proper shoes: the path is dirt and loose stone in places.
 
-{{< figure src="images/photos/jeju-west-03.webp" alt="Saebyeol Oreum, a low volcanic cone in western Jeju" caption="Saebyeol Oreum, a low volcanic cone in western Jeju. Photo: M Min, CC BY 3.0" >}}
-
 {{< figure src="images/photos/jeju-naver-west-green-cone-01.webp" alt="A road leading toward a grassy volcanic hill under a blue sky with big clouds" caption="A road leading toward a grassy volcanic hill under a blue sky with big clouds. Photo: Naver blog jnlee89z (blog.naver.com/jnlee89z/224421748275)" >}}
 
 Time it so you reach the top about 30 minutes before sunset. Bring a layer: the wind on the cone is stronger than it feels at the car park, and it cools fast after the sun drops. If the sky is cloudy, skip the climb and go straight to Aewol instead. A grey sunset from a hill is not better than a good coffee by the sea.
@@ -114,8 +108,6 @@ Time it so you reach the top about 30 minutes before sunset. Bring a layer: the 
 ## 🌙 Finish on the Aewol cafe street
 
 End the day on the Handam Coastal Trail at Aewol, a flat lava-rock walk along the water lined with cafes. Walk for 30 to 40 minutes, pick a cafe, and sit. This is the part of the day to stop planning. The trail is the destination, and the sunset, the seat, and the light are never guaranteed, so enjoy whichever version you get.
-
-{{< figure src="images/photos/jeju-west-06.webp" alt="The clear water at Gwakji Beach in western Jeju" caption="The clear water at Gwakji Beach in western Jeju. Photo: Jeong seolah, CC0" >}}
 
 {{< figure src="images/photos/jeju-naver-west-coast-cottage-01.webp" alt="A coastal path above turquoise water with a white house and green vines on the rocks" caption="A coastal path above turquoise water with a white house and green vines on the rocks. Photo: Naver blog return-to-farming (blog.naver.com/return-to-farming/2244921417)" >}}
 

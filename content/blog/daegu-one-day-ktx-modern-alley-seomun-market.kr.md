@@ -2,7 +2,7 @@
 title: "대구 당일치기 KTX 여행: 근대골목, 서문시장, 막창"
 description: "서울에서 KTX로 떠나는 대구 당일치기: 근대골목 산책, 서문시장 먹거리, 김광석길, 케이블카 일몰까지."
 date: 2026-11-19
-image: "images/photos/daegu-01.webp"
+image: "images/photos/daegu-naver-twin-spire-church-01.webp"
 image_alt: "대구 계산성당, 붉은 벽돌 쌍둥이 첨탑과 앞의 십자가상"
 regions: ["daegu"]
 themes: ["itineraries", "food-restaurants", "day-trips"]
@@ -138,8 +138,6 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 
 올해 중구청이 김광석길 재정비 사업을 진행하고 있어서 일부 구간이 달라지거나 공사 중일 수 있어요. 가기 전에 중구 문화관광과(053-661-2626)에 확인하세요.
 
-{{< figure src="images/photos/daegu-kim-street-01.webp" alt="김광석다시그리기길 담벼락에 적힌 노래 가사" caption="김광석다시그리기길 담벼락에 적힌 노래 가사예요. 사진: Choi2451, CC BY-SA 3.0" >}}
-
 {{< sticker kind="curious" >}}
 
 ## 🚡 해 지기 전: 케이블카 고르기
@@ -155,10 +153,6 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 팔공산 케이블카는 산 쪽에 있어요. 동구 동화사 지구에서 출발하고, 대인 왕복 **{{< pr "14,000원" >}}**이에요. 대구시 관광 안내 기준 운영 시간은 11월 **09:30~17:10**, 12월부터 2월까지 09:30~17:00이에요.
 
 **매표는 운행 종료 1시간 전에 마감해요.** 팔공산 사찰과 묶는 코스라 도심 일정과는 따로 가야 해요.
-
-{{< figure src="images/photos/daegu-03.webp" alt="팔공산 케이블카" caption="팔공산 케이블카예요. 사진: Choi2451, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/daegu-naver-flag-alley-01.webp" alt="담쟁이와 깃발이 늘어선 돌길, 멀리 아파트 건물이 보이는 골목" caption="담쟁이와 깃발이 늘어선 돌길, 멀리 아파트 건물이 보이는 골목이에요. 사진: 네이버 블로그 mk_sss (blog.naver.com/mk_sss/224435294681)" >}}
 
 ## 🍽️ 먹거리: 대구 향토음식
 

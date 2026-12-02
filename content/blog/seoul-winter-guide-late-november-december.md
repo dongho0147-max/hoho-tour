@@ -2,7 +2,7 @@
 title: "Seoul in Late November and December: How Winter Actually Feels, and How to Dress for It"
 description: "A Seoul local's honest guide to winter in the city: what the cold really feels like, the layers that actually work, ondol floors, night walks, and the places that are better in December."
 date: 2026-11-17
-image: "images/photos/seoul-15.webp"
+image: "images/photos/seoul-winter-ig-snow-pavilion-01.webp"
 image_alt: "Hyangwonjeong Pavilion at Gyeongbokgung in snow"
 regions: ["seoul"]
 themes: ["seasonal"]
@@ -79,8 +79,6 @@ Winter changes how you use the city, and once you accept that, the season become
 
 Take the river at night. In summer, the Han River is for picnics and bicycles. In winter, it is for standing on a bridge and watching the city lights double themselves on black water, with almost nobody else around. The cold keeps the crowds away, and the view is yours. Dress for ten minutes of standing still, which is colder than ten minutes of walking, and then go somewhere warm for dinner. The contrast is the pleasure. Cold air, warm room, hot food. That is the rhythm of a Seoul winter, and it is a good one.
 
-{{< collage "images/photos/seoul-04.webp|Han River at night with rental bicycles|TurnOnTheNight, CC BY-SA 4.0" "images/photos/seoul-25.webp|Han River night skyline|valeuf, CC BY" >}}
-
 The tower is another winter place. [N Seoul Tower](https://www.klook.com/en-US/activity/17323-n-seoul-tower-ticket-combos-seoul/?aid=145455) on its hill is cold and windy at dusk, and that is exactly when you should go, because the city lights come on while you are standing there, and the whole basin turns gold below you. Go for the sunset, stay for the first hour of dark, then head down for dinner. The observatory ticket runs about {{< pr "29,000 KRW" >}} for adults at the counter, or around {{< pr "24,100 KRW" >}} booked ahead on Klook (checked November 2026), but the outdoor terrace and the plaza are free, and on a clear winter night the free view is nearly as good as the paid one.
 
 If you want the observatory ticket sorted ahead, it is easy to book before you go up the hill.
@@ -88,8 +86,6 @@ If you want the observatory ticket sorted ahead, it is easy to book before you g
 {{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
 
 {{< figure src="images/photos/seoul-bukchon-snow-01.webp" alt="Snow-covered hanok rooftops on a hillside street at dusk, with N Seoul Tower and city lights beyond" caption="Snow-covered hanok rooftops on a hillside street at dusk, with N Seoul Tower and city lights beyond. Photo: Instagram @bewoom_ (instagram.com/p/DgIHimbGpnJ/)" >}}
-
-{{< figure src="images/photos/seoul-gbg-snow-ed-01.webp" alt="Snow-dusted palace roof at Gyeongbokgung at sunrise" caption="Snow-dusted palace roof at Gyeongbokgung at sunrise. Photo: Korea.net, CC BY-SA 2.0 (Wikimedia Commons), digitally enhanced" >}}
 
 {{< figure src="images/photos/seoul-gbg-snow-ed-02.webp" alt="Snowy palace eaves with the city behind" caption="Snowy palace eaves with the city behind. Photo: Korea.net, CC BY-SA 2.0 (Wikimedia Commons), digitally enhanced" >}}
 

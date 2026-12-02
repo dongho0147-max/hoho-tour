@@ -2,7 +2,7 @@
 title: "서울 카페 크롤: 하루에 성수, 연남, 익선동"
 description: "세 동네를 도는 서울 카페 크롤 하루 코스. 성수의 창고 카페, 경의선숲길 옆 푸른 연남동, 익선동의 한옥 카페를 담았어요."
 date: 2026-11-19
-image: "images/photos/seoul-cafe-pastry-01.webp"
+image: "images/photos/seoul-ikseon-ig-lane-01.webp"
 image_alt: "나무 쟁반 위의 페이스트리와 커피"
 regions: ["seoul"]
 themes: ["cafes", "food-restaurants"]
@@ -83,8 +83,6 @@ stops:
 
 > **🔥 현지 팁:** 공원이 보이는 창가 자리는 주말에 경쟁이 치열해요. 평일 오전에 가서 빛이 아직 부드러울 때 곧장 공원으로 걸어 들어가 보세요.
 
-{{< figure src="images/photos/seoul-cafe-window-01.webp" alt="창가 카운터가 있는 카페 내부" caption="창가 카운터가 있는 카페 내부예요. 사진: Nh kim / Pexels" >}}
-
 {{< figure src="images/photos/seoul-cafe-05.webp" alt="테이블과 카운터가 있는 홍대 카페 내부" caption="테이블과 카운터가 있는 홍대 카페 내부예요. 사진: seafaringwoman, CC BY 2.0" >}}
 
 {{< figure src="images/photos/seoulcafe-p13-02.webp" alt="나뭇가지 너머로 보이는 네온 카페 간판" caption="나뭇가지 너머로 보이는 네온 카페 간판이에요. 사진: Pexels" >}}
@@ -114,8 +112,6 @@ stops:
 **정해진 순서는 없지만 계획이 있으면 편해요.** 성수에서는 플랫 화이트나 핸드드립 커피와 빵을 시키고, 커피 하나만으로 카페를 평가하세요. 연남에서는 아이스 아메리카노를 시켜 밖에 앉고, 공원 풍경으로 평가하세요.
 
 익선동에서는 디저트 세트와 차나 라테를 시키고, 공간 자체로 카페를 평가하세요. 세 곳, 세 가지 다른 시험이고, 하루가 끝날 즈음에는 어느 동네가 내 동네인지 알게 돼요.
-
-{{< figure src="images/photos/seoul-seongsu-ig-snowman-tart-01.webp" alt="캔들이 놓인 카페 테이블 위 눈사람 모양 크림 페이스트리" caption="캔들이 놓인 카페 테이블 위 눈사람 모양 크림 페이스트리이에요. 사진: 인스타그램 @cheonsang_seongsu (instagram.com/cheonsang_seongsu/p/DgAYLINEkcj/)" >}}
 
 {{< sticker kind="yum" >}}
 

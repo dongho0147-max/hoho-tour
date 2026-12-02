@@ -2,7 +2,7 @@
 title: "도쿄 3일 코스: 아사쿠사, 시부야, 신주쿠, 그리고 교통비를 아끼는 계산법"
 description: "첫 도쿄 여행자를 위한 3일 코스: 센소지와 스카이트리, 해 질 녘 시부야 스카이, 무료 신주쿠 전망대, 공항 열차와 지하철 패스, 2026년 면세 변경까지."
 date: 2026-11-20
-image: "images/photos/tokyo-01.webp"
+image: "images/photos/tokyo-commons-sensoji-night-01.webp"
 image_alt: "사람들과 불 켜진 광고판이 가득한 밤의 시부야 스크램블 교차로"
 regions: ["tokyo"]
 themes: ["itineraries", "transit-tips"]

@@ -2,7 +2,7 @@
 title: "경주의 밤: 동궁, 월지, 월정교"
 description: "경주 야간 산책 코스: 해 질 녘의 동궁과 월지, 개울 위로 불 켜진 월정교, 조명 아래의 첨성대, 그리고 늦은 간식을 위한 황리단길."
 date: 2026-11-19
-image: "images/photos/gyeongju-night-01.webp"
+image: "images/photos/gyeongju-commons-donggung-bluehour-01.webp"
 image_alt: "Donggung Palace and Wolji Pond lit up at night"
 regions: ["gyeongju"]
 themes: ["itineraries", "nightlife"]
@@ -89,17 +89,9 @@ faq:
 
 다리 앞 징검다리에 서서 강 위에서 은은하게 빛나는 다리를 담아 보세요. 다리 안으로 들어가 걸을 수도 있고, 문루 전시관은 10:00부터 열어요.
 
-{{< figure src="images/photos/gyeongju-night-05.webp" alt="황금빛 시간대의 월정교 북문" caption="황금빛 시간대의 월정교 북문이에요. 사진: Basile Morin, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/gyeongju-naver-bridge-dusk-01.webp" alt="해 질 녘 고요한 물 위에 선 누각 달린 목조 다리" caption="해 질 녘 고요한 물 위에 선 누각 달린 목조 다리이에요. 사진: 네이버 블로그 thtjs0113 (blog.naver.com/thtjs0113/224458049729)" >}}
-
 연못과 다리 사이의 걸음도 저녁의 일부예요. 고분 공원의 가장자리와 구도심의 조용한 골목을 지나는 구간이에요.
 
 겨울에 이 길을 걷는다면 따뜻하게 입으세요. 경주의 밤은 해가 지면 빠르게 추워져요.
-
-{{< figure src="images/photos/gyeongju-night-06.webp" alt="푸른 하늘 아래 대릉원의 잔디 고분들" caption="푸른 하늘 아래 대릉원의 잔디 고분들이에요. 사진: Basile Morin, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/gyeongju-naver-tomb-mound-01.webp" alt="밝은 구름 아래 나무 울타리가 있는 풀 덮인 고분" caption="밝은 구름 아래 나무 울타리가 있는 풀 덮인 고분이에요. 사진: 네이버 블로그 dusduss_ (blog.naver.com/dusduss_/224491232629)" >}}
 
 ## 🗼 조명 아래의 첨성대
 
@@ -110,10 +102,6 @@ faq:
 **겨울에 간다면 21:00를 기준으로 일정을 잡으세요.** 들어갈 곳도 사야 할 티켓도 없어서 보고 걸어가는 코스예요.
 
 {{< figure src="images/photos/gyeongju-night-03.webp" alt="밤에 푸르게 불이 켜진 첨성대" caption="밤에 푸르게 불이 켜진 첨성대예요. 사진: Brinacor, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/gyeongju-naver-observatory-day-01.webp" alt="푸른 하늘 아래 나무 울타리 너머로 보이는 돌 관측 탑" caption="푸른 하늘 아래 나무 울타리 너머로 보이는 돌 관측 탑이에요. 사진: 네이버 블로그 thtjs0113 (blog.naver.com/thtjs0113/224458049729)" >}}
-
-{{< figure src="images/photos/gyeongju-night-04.webp" alt="물 건너 정자가 보이는 낮의 안압지" caption="물 건너 정자가 보이는 낮의 안압지예요. 사진: 螺钉, CC BY-SA 3.0" >}}
 
 {{< figure src="images/photos/gyeongju-commons-anapji-night-01.webp" alt="어두워지는 하늘 아래 연못가에 불이 켜진 전각들" caption="밤의 안압지 풍경이에요. 사진: Serena Kang, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 

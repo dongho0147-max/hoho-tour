@@ -88,8 +88,6 @@ faq:
 
 {{< aff href="https://www.klook.com/ko/activity/74132-busan-oneday-tour-busan/?aid=145455" text="클룩에서 스카이캡슐·감천 일일 투어 예약하기" rel="sponsored noopener" >}}
 
-{{< figure src="images/photos/busan-naver-beach-towers-01.webp" alt="A sandy beach with footprints and city towers behind the bay" caption="발자국이 찍힌 모래사장과 만 너머 도시 건물이에요. 사진: 네이버 블로그 rkdms0946 (blog.naver.com/rkdms0946/224484355971)" >}}
-
 {{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="항구와 도시 스카이라인을 배경으로 대나무 쟁반에 올린 둥근 흰색 디저트" caption="항구와 도시 스카이라인을 배경으로 대나무 쟁반에 올린 둥근 흰색 디저트이에요. 사진: 네이버 블로그 ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
 {{< collage "images/photos/busan-naver-sky-capsule-01.webp|해운대 바다 옆 레일 위의 노란 스카이캡슐|사진: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" "images/photos/busan-haeundae-ig-capsule-01.webp|바다 옆 고가 선로를 달리는 노란 해변열차와 뒤편 고층 빌딩|Photo: Instagram @trazy_korea (instagram.com/p/CWaeGPeNXv_/)" >}}
@@ -103,8 +101,6 @@ faq:
 {{< figure src="images/photos/busan-07.webp" alt="낮의 광안리 해변과 광안대교" caption="낮의 광안리 해변과 광안대교예요. 사진: Masterhatch, CC BY" >}}
 
 {{< figure src="images/photos/busan-naver-bridge-aerial-01.webp" alt="A long suspension bridge over deep blue water with a city skyline" caption="짙푸른 바다 위 긴 현수교와 도시 스카이라인이에요. 사진: 네이버 블로그 loveyou688 (blog.naver.com/loveyou688/224456855876)" >}}
-
-{{< figure src="images/photos/busan-naver-beach-dusk-01.webp" alt="A sandy beach at dusk with a lit bridge in the distance" caption="해 질 녘 모래사장과 멀리 불 켜진 다리예요. 사진: 네이버 블로그 kkking121 (blog.naver.com/kkking121/224487832394)" >}}
 
 {{< figure src="images/photos/busan-naver-seaside-cafe-01.webp" alt="야자수와 짚 파라솔이 있는 해변 카페 테라스 위의 아이스 음료" caption="야자수와 짚 파라솔이 있는 해변 카페 테라스 위의 아이스 음료이에요. 사진: 네이버 블로그 ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
@@ -136,15 +132,11 @@ faq:
 
 {{< figure src="images/photos/busan-naver-gamcheon-sign-01.webp" alt="A heart-shaped letter sign in front of a colorful hillside town" caption="알록달록한 언덕 마을 앞의 하트 글자 조형물이에요. 사진: 네이버 블로그 dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
 
-{{< figure src="images/photos/busan-gamcheon-ig-night-01.webp" alt="밤에 불 켜진 감천 언덕 마을을 내려다보는 어린 왕자 조형물" caption="밤의 감천 마을을 내려다보는 어린 왕자 조형물이에요. Photo: Instagram (instagram.com/p/DN8VIdigUoH/)" >}}
-
 ## 🍜 둘째 날 점심: 자갈치시장과 밀면
 
 **감천에서 버스나 지하철로 자갈치시장에 가세요.** 항구 옆의 큰 **수산시장**이에요. 05:00~22:00에 열지만 매월 첫째·셋째 화요일은 쉬니 점심 계획 전에 날짜를 확인하세요. 1층에서는 활어를 팔고, 위층의 작은 식당들이 아래에서 산 재료를 요리해 줘요.
 
 **운영 시간은 05:00~22:00이고, 첫째·셋째 화요일은 쉬어요.** 회가 부담스럽다면 익힌 메뉴를 내는 식당도 있어요.
-
-{{< figure src="images/photos/busan-04.webp" alt="부산 자갈치시장" caption="부산 자갈치시장이에요. 사진: Bernard Gagnon, CC0" >}}
 
 {{< figure src="images/photos/busan-naver-fish-market-01.webp" alt="Fresh squid, fish and shellfish on ice in a market hall" caption="시장 안 얼음 위의 오징어, 생선, 조개예요. 사진: 네이버 블로그 rkdms0946 (blog.naver.com/rkdms0946/224484355971)" >}}
 
@@ -185,7 +177,7 @@ faq:
 
 - **해운대암소갈비집**(1964년부터)은 해운대해변 근처 한우구이집이에요. 11:30~22:00, 주말 15:15~16:30 브레이크타임이에요(비짓코리아). 1인 약 {{< pr "70,000원" >}}(2차 추정)이라 특별한 저녁에 어울려요.
 
-{{< collage "images/photos/busan-haeundae-amso-galbijip-naver-01.webp|해운대암소갈비집 음식 사진 1|사진: 네이버 블로그" "images/photos/busan-haeundae-amso-galbijip-naver-05.webp|해운대암소갈비집 음식 사진 2|사진: 네이버 블로그" >}}
+{{< figure src="images/photos/busan-haeundae-amso-galbijip-naver-01.webp" alt="해운대암소갈비집 음식 사진 1" caption="해운대암소갈비집 음식 사진 1. 사진: 네이버 블로그" >}}
 
 ## ✅ 2일 일정 한눈에 보기
 

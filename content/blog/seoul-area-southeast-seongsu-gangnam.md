@@ -2,7 +2,7 @@
 title: "Seoul Southeast: Two Days of Seongsu, Lotte Tower and a Han River Picnic"
 description: "Two days in Seoul's southeast: Seongsu's street and Seoul Forest, then Lotte World Tower and a Han River picnic at Jamsil, with one lunch pick per day and where to sleep. Checked against official pages in November 2026."
 date: 2026-11-29
-image: "images/photos/seoul-cafe-03.webp"
+image: "images/photos/seoul-lotte-sunset-ed-01.webp"
 image_alt: "Storefronts on a street in Seongsu-dong"
 regions: ["seoul"]
 themes: ["day-trips"]
@@ -83,8 +83,6 @@ faq:
 {{< figure src="images/photos/seoul-lotte-sunset-01.webp" alt="Lotte World Tower and the lake at sunset, seen through a window" caption="Lotte World Tower and the lake at sunset, seen through a window. Photo: Naver blog venus-yun (blog.naver.com/venus-yun/224493176424)" >}}
 
 {{< figure src="images/photos/seoul-lotte-ig-night-01.webp" alt="A tall glass tower and the city lights at dusk under an orange sky" caption="A tall glass tower and the city lights at dusk under an orange sky. Photo: Instagram @korea_nightview (instagram.com/korea_nightview/p/DCgwRyryOf0/)" >}}
-
-{{< figure src="images/photos/seoul-sky-ig-lotte-sunset-01.webp" alt="Lotte World Tower and N Seoul Tower against an orange sunset" caption="Lotte World Tower and N Seoul Tower against an orange sunset. Photo: Instagram @seoulsky_official (instagram.com/seoulsky_official/p/DFe4Oi9BHSY/)" >}}
 
 {{< figure src="images/photos/seoul-sky-ig-river-sunset-01.webp" alt="The Han River and its bridges at sunset, seen from high up" caption="The Han River and its bridges at sunset, seen from high up. Photo: Instagram @bongtographer_ (instagram.com/bongtographer_/p/DaIJ0wVE-kR/)" >}}
 

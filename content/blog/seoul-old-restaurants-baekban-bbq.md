@@ -21,7 +21,7 @@ stops:
     lat: 37.5776803
     lng: 126.9715276
     note: "Day 2: ginseng chicken soup"
-image: "images/photos/seoul-36.webp"
+image: "images/photos/seoul-wangbijip-bbq-02.webp"
 image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 ---
 
@@ -54,7 +54,7 @@ It opens at 08:00. Monday to Saturday it runs to 21:00, Sunday to 20:00, with a 
 
 > **🔥 Local tip:** The room turns over fast, so most visits report no wait, but the weekday lunch peak around 11:30 to 13:30 can draw a short line. Arrive before 11:30 or after 13:30 to walk straight in. And if you came for the mana, remember it is only served from 10:30 onward, so an 08:00 breakfast will not include it.
 
-{{< collage "images/photos/seoul-imun-seolnongtang-01.webp|A bowl of seolleongtang with kimchi at Imun Seolnongtang|Photo: Naver blog" "images/photos/seoul-imun-seolnongtang-03.webp|Seolleongtang in a black pot at Imun Seolnongtang|Photo: Naver blog" "images/photos/seoul-imun-seolnongtang-02.webp|The storefront of Imun Seolnongtang with its red signboard|Photo: Naver blog" >}}
+{{< collage "images/photos/seoul-imun-seolnongtang-01.webp|A bowl of seolleongtang with kimchi at Imun Seolnongtang|Photo: Naver blog" "images/photos/seoul-imun-seolnongtang-03.webp|Seolleongtang in a black pot at Imun Seolnongtang|Photo: Naver blog" >}}
 
 ## 🥣 What makes Hadongkwan different? One soup, three sizes, gone by afternoon
 
@@ -124,7 +124,7 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 - **Woo Lae Oak**, 62-29 Changgyeonggung-ro, Jung-gu, for Pyongyang naengmyeon, {{< pr "18,000 KRW" >}} a bowl. Open 11:30 to 21:00, last order 20:40, closed Mondays (secondary guides, September 2026). One October 2026 report mentions a 70-minute Sunday wait, so go on a weekday.
 
-{{< collage "images/photos/seoul-uraeok-pyeongyang-naengmyeon-naver-01.webp|Woo Lae Oak, dish 1|Photo: Naver blog" "images/photos/seoul-uraeok-pyeongyang-naengmyeon-naver-04.webp|Woo Lae Oak, dish 2|Photo: Naver blog" >}}
+{{< figure src="images/photos/seoul-uraeok-pyeongyang-naengmyeon-naver-01.webp" alt="Woo Lae Oak, dish 1" caption="Woo Lae Oak, dish 1. Photo: Naver blog" >}}
 
 ## 🗺️ Your two days at a glance
 

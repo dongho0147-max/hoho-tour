@@ -30,7 +30,7 @@ stops:
     lat: 35.0966115
     lng: 129.0305184
     note: "Day 2 evening: market snacks"
-image: "images/photos/seoul-32.webp"
+image: "images/photos/busan-naver-milmyeon-bowl-01.webp"
 image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 ---
 
@@ -71,15 +71,13 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 
 일찍 도착한 날의 첫 아침 식사나 늦은 기차 전의 마지막 식사로 좋아요. 점심 시간에는 붐벼도 회전이 빠른 편이에요. 국 한 그릇을 두고 오래 앉아 있는 사람이 없기 때문이에요.
 
-{{< collage "images/photos/busan-songjeong-samdae-gukbap-01.webp|송정삼대국밥 돼지국밥 한상|사진: 네이버 블로그" "images/photos/busan-songjeong-samdae-gukbap-02.webp|부추를 올린 송정삼대 돼지국밥|사진: 네이버 블로그" "images/photos/busan-songjeong-samdae-gukbap-03.webp|송정삼대 국밥과 반찬|사진: 네이버 블로그" "images/photos/busan-songjeong-samdae-gukbap-04.webp|서면 송정삼대국밥 가게 외관|사진: 네이버 블로그" >}}
+{{< collage "images/photos/busan-songjeong-samdae-gukbap-01.webp|송정삼대국밥 돼지국밥 한상|사진: 네이버 블로그" "images/photos/busan-songjeong-samdae-gukbap-02.webp|부추를 올린 송정삼대 돼지국밥|사진: 네이버 블로그" "images/photos/busan-songjeong-samdae-gukbap-04.webp|서면 송정삼대국밥 가게 외관|사진: 네이버 블로그" >}}
 
 ## 🥩 해변의 소고기국밥은? 해운대 원조할매국밥
 
 **해운대의 오래된 국밥집은 또 다른 매력이 있어요.** 해운대원조할매국밥은 돼지가 아니라 소고기국밥을 내고, 해운대역에서 걸어서 가까운 골목에 있어요. 근처에 이름이 비슷한 가게가 있으니 출발하기 전에 지도에서 한글 상호가 해운대원조할매국밥으로 나오는지 확인하세요.
 
 {{< figure src="images/photos/busan-01.webp" alt="해운대해수욕장, 넓은 백사장과 해변 산책로" caption="해운대해수욕장, 넓은 백사장과 해변 산책로예요. 사진: Mobius6, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/busan-08.webp" alt="그릇에 담긴 소고기국밥, 소고기와 밥을 말아 낸 국" caption="그릇에 담긴 소고기국밥, 소고기와 밥을 말아 낸 국이에요. 사진: Melsj, CC BY" >}}
 
 국물은 맑고 약간 매콤하고 콩나물과 무가 들어가서, 서면의 뽀얀 돼지 국물보다 가볍게 느껴져요. 선지국밥도 있어요. 해변을 아침 산책한 뒤 먹기 좋은 한 끼이고, 점심 전에 돼지국밥이 무겁게 느껴진다면 시킬 만한 그릇이에요.
 
@@ -104,8 +102,6 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 > **🔥 현지 팁:** 상호가 비슷한 가게가 여럿이니 상호보다 주소(광복로 56-14)로 찾으세요. 만두를 곁들이는 사람이 많아요.
 
 {{< sticker kind="curious" >}}
-
-{{< figure src="images/photos/seoul-38.webp" alt="스테인리스 그릇에 담긴 부산 밀면, 맑은 육수에 달걀, 빨간 양념, 오이를 올린 밀가루 면" caption="스테인리스 그릇에 담긴 부산 밀면, 맑은 육수에 달걀, 빨간 양념, 오이를 올린 밀가루 면이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
 
 {{< figure src="images/photos/busan-naver-milmyeon-bowl-01.webp" alt="달걀과 오이, 양념을 올린 밀면 한 그릇" caption="달걀과 오이, 양념을 올린 밀면 한 그릇. 사진: Naver blog imonlymine (blog.naver.com/imonlymine/224316971362)" >}}
 
@@ -133,17 +129,9 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 
 {{< figure src="images/photos/busan-04.webp" alt="부산 자갈치시장 풍경" caption="부산 자갈치시장 풍경이에요. 사진: Bernard Gagnon, CC0" >}}
 
-{{< collage "images/photos/seoul-30.webp|해 질 녘 알록달록한 언덕 집들, 감천문화마을|Basile Morin, CC BY-SA 4.0" "images/photos/seoul-31.webp|산책로와 바다 앞 고층 건물이 있는 넓은 백사장, 해운대 해변|Mobius6, CC BY-SA 4.0" >}}
-
 부산에서 하루뿐이라면 이동 시간을 먼저 계산해 보세요. 식당들이 서로 떨어져 있어서 하루에 다 가려면 욕심을 줄이는 편이 좋아요.
 
 {{< aff href="https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/?aid=145455" text="클룩에서 부산 일일 투어(스카이캡슐·감천) 둘러보기" >}}
-
-{{< figure src="images/photos/busan-naver-hillside-village-01.webp" alt="짙푸른 하늘 아래 언덕을 따라 알록달록한 낮은 집들이 모인 마을" caption="짙푸른 하늘 아래 언덕을 따라 알록달록한 낮은 집들이 모인 마을이에요. 사진: 네이버 블로그 marinebong0429 (blog.naver.com/marinebong0429/224462883137)" >}}
-
-{{< figure src="images/photos/busan-naver-glass-towers-01.webp" alt="잔잔한 물 위 다리 옆에 곡선형 유리 건물들이 선 해 질 녘 풍경" caption="잔잔한 물 위 다리 옆에 곡선형 유리 건물들이 선 해 질 녘 풍경이에요. 사진: 네이버 블로그 marinebong0429 (blog.naver.com/marinebong0429/224462883137)" >}}
-
-{{< figure src="images/photos/busan-naver-boardwalk-01.webp" alt="푸른 하늘과 흰 구름 아래 초록 습지 위로 이어진 나무 산책로" caption="푸른 하늘과 흰 구름 아래 초록 습지 위로 이어진 나무 산책로이에요. 사진: 네이버 블로그 marinebong0429 (blog.naver.com/marinebong0429/224462883137)" >}}
 
 ## ✅ 2일 일정 한눈에 보기
 

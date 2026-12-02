@@ -2,7 +2,7 @@
 title: "Gyeongju at Night: Donggung Palace, Wolji Pond, and Woljeonggyo"
 description: "A Gyeongju night walk: Donggung Palace and Wolji Pond at dusk, Woljeonggyo Bridge lit over the stream, Cheomseongdae under lights, and Hwangridan-gil for a late snack."
 date: 2026-11-19
-image: "images/photos/gyeongju-night-01.webp"
+image: "images/photos/gyeongju-commons-donggung-bluehour-01.webp"
 image_alt: "Donggung Palace and Wolji Pond lit up at night"
 regions: ["gyeongju"]
 themes: ["itineraries", "nightlife"]
@@ -71,15 +71,7 @@ Admission is {{< pr "3,000 KRW" >}} for an adult, {{< pr "2,000 KRW" >}} for you
 
 From the pond, walk about 15 minutes to **Woljeonggyo Bridge**, a wooden bridge about 61 m long. What you see is a restoration, rebuilt over about ten years and opened to the public in 2018. It is lit after sunset until 22:00, and its reflection sits in the stream below. It is free and open 09:00 to 22:00, and the gatehouse exhibition hall opens at 10:00. Cross the stepping stones in front of it only when it is dry, and watch your step.
 
-{{< figure src="images/photos/gyeongju-night-05.webp" alt="The northern gate of Woljeonggyo Bridge at golden hour" caption="The northern gate of Woljeonggyo Bridge at golden hour. Photo: Basile Morin, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/gyeongju-naver-bridge-dusk-01.webp" alt="A covered wooden bridge with towers on dark still water at dusk" caption="A covered wooden bridge with towers on dark still water at dusk. Photo: Naver blog thtjs0113 (blog.naver.com/thtjs0113/224458049729)" >}}
-
 The walk between the pond and the bridge is part of the evening. It passes the edge of the tomb park and the quiet streets of the old town, and it is the calmest stretch of the night. If you are doing this walk in winter, wear a proper coat: Gyeongju nights get cold fast once the sun is down.
-
-{{< figure src="images/photos/gyeongju-night-06.webp" alt="Grass tombs of Daereungwon under a blue sky" caption="Grass tombs of Daereungwon under a blue sky. Photo: Basile Morin, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/gyeongju-naver-tomb-mound-01.webp" alt="A grassy tomb mound with a wooden fence under bright clouds" caption="A grassy tomb mound with a wooden fence under bright clouds. Photo: Naver blog dusduss_ (blog.naver.com/dusduss_/224491232629)" >}}
 
 ## 🗼 Cheomseongdae under lights
 
@@ -87,11 +79,7 @@ From the bridge, walk 10 minutes to Cheomseongdae, the old stone observatory. At
 
 {{< figure src="images/photos/gyeongju-night-03.webp" alt="Cheomseongdae lit in blue at night" caption="Cheomseongdae lit in blue at night. Photo: Brinacor, CC BY-SA 4.0" >}}
 
-{{< figure src="images/photos/gyeongju-naver-observatory-day-01.webp" alt="A stone observatory tower behind a wooden fence under a blue sky with thin clouds" caption="A stone observatory tower behind a wooden fence under a blue sky with thin clouds. Photo: Naver blog thtjs0113 (blog.naver.com/thtjs0113/224458049729)" >}}
-
 Give it 15 to 20 minutes. There is nothing to enter and no ticket to buy, so this is a look-and-walk-on stop. The grass around it is the place to stand and look back at the tombs, which sit as dark shapes against the sky.
-
-{{< figure src="images/photos/gyeongju-night-04.webp" alt="Anapji Pond in daylight, with the pavilion across the water" caption="Anapji Pond in daylight, with the pavilion across the water. Photo: 螺钉, CC BY-SA 3.0" >}}
 
 {{< figure src="images/photos/gyeongju-commons-anapji-night-01.webp" alt="Lit pavilions along a pond under a darkening sky" caption="Anapji Pond at night. Photo: Serena Kang, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 

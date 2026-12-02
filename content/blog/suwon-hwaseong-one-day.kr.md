@@ -2,7 +2,7 @@
 title: "하루 만에 수원: 서울에서 떠나는 화성 성곽길 걷기"
 description: "서울에서 수원으로 떠나는 당일 여행: 화성 성곽길 걷기, 화성행궁, 네 개의 성문, 그리고 저녁은 수원 갈비."
 date: 2026-11-19
-image: "images/photos/suwon-hwaseong-03.webp"
+image: "images/photos/suwon-naver-pavilion-night-01.webp"
 image_alt: "Stone path along the Hwaseong Fortress wall in Suwon"
 regions: ["gyeonggi-suwon"]
 themes: ["day-trips", "itineraries"]
@@ -93,8 +93,6 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 {{< figure src="images/photos/suwon-seosangdae-night-01.webp" alt="밤에 불이 켜진 수원화성 서장대" caption="밤에 불이 켜진 수원화성 서장대예요. 사진: Jpbarrass, Public domain" >}}
 
 {{< collage "images/photos/suwon-ig-snow-pavilion-01.webp|Snow-covered roofs and pavilion at Hwaseong Fortress|사진: 인스타그램 @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/Df_28JLE7t7)" "images/photos/suwon-ig-sunset-wall-01.webp|붉은 노을 아래 수원 화성 성벽과 누각|Photo: Instagram @seoul.southkorea (instagram.com/p/Ch1pN0WPzKV/)" >}}
-
-{{< figure src="images/photos/suwon-naver-wall-walk-view-01.webp" alt="도시 위 푸른 언덕을 따라 이어지는 화성 성곽" caption="도시 위 푸른 언덕을 따라 이어지는 화성 성곽. 사진: Naver blog itski486 (blog.naver.com/itski486/224034112483)" >}}
 
 {{< figure src="images/photos/suwon-blog-wall-night-01.webp" alt="해 질 녘 불을 밝힌 도시 위의 화성 성곽" caption="해 질 녘 불을 밝힌 도시 위의 화성 성곽. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 

@@ -30,7 +30,7 @@ stops:
     lat: 35.0966115
     lng: 129.0305184
     note: "Day 2 evening: market snacks"
-image: "images/photos/seoul-32.webp"
+image: "images/photos/busan-naver-milmyeon-bowl-01.webp"
 image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 ---
 
@@ -66,13 +66,11 @@ The broth is what sets it apart. Most gukbap shops boil pork bones. This one boi
 
 The shop takes cards. It never closes, so it works as a first breakfast after an early arrival or a last meal before a late train. The wait at lunch is short even when the room looks full, because nobody lingers over a bowl of soup.
 
-{{< collage "images/photos/busan-songjeong-samdae-gukbap-01.webp|A full dwaeji gukbap table with pork and noodles at Songjeong Samdae|Photo: Naver blog" "images/photos/busan-songjeong-samdae-gukbap-02.webp|Dwaeji gukbap topped with chives at Songjeong Samdae|Photo: Naver blog" "images/photos/busan-songjeong-samdae-gukbap-03.webp|A bubbling bowl of gukbap with side dishes at Songjeong Samdae|Photo: Naver blog" "images/photos/busan-songjeong-samdae-gukbap-04.webp|The Songjeong Samdae Gukbap storefront in Seomyeon|Photo: Naver blog" >}}
+{{< collage "images/photos/busan-songjeong-samdae-gukbap-01.webp|A full dwaeji gukbap table with pork and noodles at Songjeong Samdae|Photo: Naver blog" "images/photos/busan-songjeong-samdae-gukbap-02.webp|Dwaeji gukbap topped with chives at Songjeong Samdae|Photo: Naver blog" "images/photos/busan-songjeong-samdae-gukbap-04.webp|The Songjeong Samdae Gukbap storefront in Seomyeon|Photo: Naver blog" >}}
 
 ## 🥩 What about beef soup by the beach? Haeundae Wonjo Halmae
 
 Haeundae's old soup house is a different animal. Haeundae Wonjo Halmae Gukbap serves beef gukbap, not pork, and it has been doing it for nearly 50 years near **Haeundae Beach**. The address to use is 33 Gunam-ro 21beon-gil, a short walk from **Haeundae Station** toward the sea. There is a similarly named shop nearby at number 27, so check that your map pin shows number 33 and the Korean name 해운대원조할매국밥 before you set out.
-
-{{< figure src="images/photos/busan-08.webp" alt="Beef gukbap, beef and rice soup in a bowl" caption="Beef gukbap, beef and rice soup in a bowl. Photo: Melsj, CC BY" >}}
 
 The soup is clear and mildly spicy, cooked with bean sprouts and radish, and it tastes lighter than the milky pork broth in Seomyeon. Beef gukbap is {{< pr "9,500 KRW" >}}, and the seonji version with ox-blood curd is {{< pr "9,500 KRW" >}} too. The ttarro version, with the rice served on the side instead of in the soup, is {{< pr "10,000 KRW" >}}. It is a good breakfast after a morning walk on the beach, and it is the bowl to order if pork soup sounds too heavy before noon.
 
@@ -94,8 +92,6 @@ A large milmyeon is {{< hl "9,000 KRW" >}}. The bibim version with spicy sauce i
 
 {{< sticker kind="curious" >}}
 
-{{< figure src="images/photos/seoul-38.webp" alt="Busan milmyeon in a metal bowl, wheat noodles in clear broth with egg, red paste and cucumber" caption="Busan milmyeon in a metal bowl, wheat noodles in clear broth with egg, red paste and cucumber. Photo: Mobius6, CC BY-SA 4.0" >}}
-
 {{< figure src="images/photos/busan-naver-milmyeon-bowl-01.webp" alt="A bowl of milmyeon cold noodles with egg, cucumber and a red sauce topping" caption="A bowl of milmyeon cold noodles with egg, cucumber and a red sauce topping. Photo: Naver blog imonlymine (blog.naver.com/imonlymine/224316971362)" >}}
 
 ## 🏛️ Where did milmyeon begin? Naeho Naengmyeon
@@ -114,17 +110,9 @@ The honest trade-off is the trip itself. If you are spending the day around Namp
 
 Busan is not only soup. Between meals, the city gives you two views that cost nothing: **Gamcheon Culture Village**, the hillside of colorful houses above the harbor, and Haeundae Beach, the wide sand curve with its promenade and seafront towers. Both are easy to reach by subway or bus from the restaurant areas, and both are worth an hour when your stomach needs a break.
 
-{{< collage "images/photos/seoul-30.webp|Gamcheon Culture Village, colorful hillside houses at sunset|Basile Morin, CC BY-SA 4.0" "images/photos/seoul-31.webp|Haeundae Beach, wide sand beach with promenade and seafront towers|Mobius6, CC BY-SA 4.0" >}}
-
 If you only have one day in Busan and want the sights handled for you, a guided day tour covers Gamcheon, Haeundae, and the Sky Capsule in one loop.
 
 {{< aff href="https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/?aid=145455" text="Browse the Busan day tour with Sky Capsule and Gamcheon on Klook" >}}
-
-{{< figure src="images/photos/busan-naver-hillside-village-01.webp" alt="A hillside village of colorful low houses under a deep blue sky" caption="A hillside village of colorful low houses under a deep blue sky. Photo: Naver blog marinebong0429 (blog.naver.com/marinebong0429/224462883137)" >}}
-
-{{< figure src="images/photos/busan-naver-glass-towers-01.webp" alt="Curved glass towers beside a bridge at dusk over calm water" caption="Curved glass towers beside a bridge at dusk over calm water. Photo: Naver blog marinebong0429 (blog.naver.com/marinebong0429/224462883137)" >}}
-
-{{< figure src="images/photos/busan-naver-boardwalk-01.webp" alt="A wooden boardwalk over green wetland under blue sky and white clouds" caption="A wooden boardwalk over green wetland under blue sky and white clouds. Photo: Naver blog marinebong0429 (blog.naver.com/marinebong0429/224462883137)" >}}
 
 ## ✅ Your two days at a glance
 

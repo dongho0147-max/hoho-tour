@@ -56,7 +56,7 @@ faq:
 
 오목대에서 마을로 천천히 내려오세요. 큰길은 낮보다 한산해지고, 한옥 숙소 창문에서는 따뜻한 빛이 새어 나와요. 사진을 찍기에도, 특별한 일 없이 시간을 보내기에도 좋은 때예요.
 
-{{< collage "images/photos/jeonju-night-04.webp|저녁 빛이 드는 한옥마을 거리|사진: ecodallaluna, CC BY-SA 2.0" "images/photos/jeonju-night-05.webp|한국 길거리 음식 노점|사진: teamshaw79, CC BY-SA 2.0" >}}
+{{< figure src="images/photos/jeonju-night-05.webp" alt="한국 길거리 음식 노점" caption="한국 길거리 음식 노점. 사진: teamshaw79, CC BY-SA 2.0" >}}
 
 {{< figure src="images/photos/jeonju2-p13-01.webp" alt="나뭇가지 너머로 내려다본 한옥 지붕들" caption="나뭇가지 너머로 내려다본 한옥 지붕들이에요. 사진: Pexels" >}}
 
@@ -89,8 +89,6 @@ faq:
 술을 마시지 않아도 괜찮아요. 같은 식당에서 막걸리 없이 음식을 주문할 수 있고, 야시장에도 술 없이 즐길 먹거리가 많아요. 전주는 술의 도시이기 전에 음식의 도시예요.
 
 {{< sticker kind="yum" >}}
-
-{{< figure src="images/photos/jeonju-night-03.webp" alt="남부시장 옆 나무와 강이 있는 전주천" caption="남부시장 옆 나무와 강이 있는 전주천이에요. 사진: Shamus7792003, CC BY-SA 4.0" >}}
 
 ## 🌙 시장이 문을 닫으면 어디로 갈까?
 
@@ -143,10 +141,6 @@ faq:
 {{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="푸른 하늘 아래 종탑과 둥근 지붕의 탑이 있는 벽돌 성당" caption="푸른 하늘 아래 종탑과 둥근 지붕의 탑이 있는 벽돌 성당이에요. 사진: 네이버 블로그 hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
 
 {{< figure src="images/photos/jeonju-gyeonggijeon-ed-01.webp" alt="맑은 날의 전주 경기전" caption="맑은 날의 전주 경기전. 사진: Bernard Gagnon, CC0 (Wikimedia Commons), 하늘 보정" >}}
-
-{{< figure src="images/photos/jeonju-pungnammun-ed-01.webp" alt="전주 풍남문" caption="전주 풍남문. 사진: Bcody80 at English Wikipedia, Public domain (Wikimedia Commons), 하늘 보정" >}}
-
-{{< figure src="images/photos/jeonju-naver-gate-01.webp" alt="노랗게 물든 은행나무 옆의 기와지붕 목조 문" caption="노랗게 물든 은행나무 옆의 기와지붕 목조 문이에요. 사진: 네이버 블로그 cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
 
 ## 🌅 일찍 일어났다면 새벽시장
 

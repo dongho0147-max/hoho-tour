@@ -2,7 +2,7 @@
 title: "Jeju in 3 Days Without a Rental Car"
 description: "A realistic 3-day Jeju itinerary with no rental car: Jeju City on foot and by bus, the east coast by public bus, and Hallasan or an Olle Trail walk on day 3, with fares, bus numbers, and honest trade-offs."
 date: 2026-11-19
-image: "images/photos/hallasan-boardwalk-01.webp"
+image: "images/photos/jeju-naver-turquoise-surf-01.webp"
 image_alt: "A wooden trail along a Hallasan ridge under blue sky and clouds"
 regions: ["jeju"]
 themes: ["itineraries", "day-trips"]
@@ -72,8 +72,6 @@ Spend the afternoon walking. Start at **Dongmun Traditional Market**, which is t
 
 {{< sticker kind="yum" >}}
 
-{{< figure src="images/photos/jeju-05.webp" alt="Stalls inside Dongmun Traditional Market in Jeju City" caption="Stalls inside Dongmun Traditional Market in Jeju City. Photo: Grapesurgeon, CC BY-SA 4.0" >}}
-
 After the market, walk to Yongduam Rock on the coast, about 30 minutes on foot or one short bus ride away. It is a small dragon-shaped rock in the sea, and the point is the walk there along the water, not the rock itself. Come back through the black-pork streets near the old city for dinner. Black pork barbecue runs about 15,000 to {{< pr "25,000 KRW" >}} per person, and most places have picture menus.
 
 > **🔥 Local tip:** The Nohyeong black-pork street near the airport has plenty of walk-in spots, but the popular ones fill up for the 19:00 to 21:00 dinner rush. Book ahead through Naver or Catchtable if you have your heart set on one place.
@@ -83,8 +81,6 @@ After the market, walk to Yongduam Rock on the coast, about 30 minutes on foot o
 Day 2 is the big one, and the bus makes it work if you start early. Take express bus 101 from Jeju City toward **Hamdeok Beach** first, about 40 to 50 minutes. The 201 trunk bus follows the same coast road, and the 701 and 702 are local branch buses, so skip those. Hamdeok is the prettiest easy beach on the north coast, with clear water and white sand, and it is calm before the afternoon wind.
 
 {{< figure src="images/photos/jeju-04.webp" alt="Hamdeok Beach in Jocheon with clear water and white sand" caption="Hamdeok Beach in Jocheon with clear water and white sand. Photo: Hong Da Hyeon, CC0" >}}
-
-{{< figure src="images/photos/jeju-naver-clear-beach-01.webp" alt="A pale sandy beach with clear shallow water under a blue sky" caption="A pale sandy beach with clear shallow water under a blue sky. Photo: Naver blog jmoqo5 (blog.naver.com/jmoqo5/224409171180)" >}}
 
 From Hamdeok, stay on the eastbound trunk bus toward Seongsan. The ride takes another hour or so, and the bus stops at **Seongeup Folk Village** on the way. Get off there for an hour. The village is a small cluster of thatched stone houses, and it is {{< mk "free to walk" >}} through. It is also the best place on this route to see what a Jeju farmhouse actually looked like.
 
@@ -109,14 +105,6 @@ Option B is an Olle Trail section, and it is the better pick if your legs are ti
 {{< figure src="images/photos/jeju-naver-oreum-path-01.webp" alt="A paved path between pink fences leading toward green oreum hills" caption="A paved path between pink fences leading toward green oreum hills. Photo: Naver blog miya__225 (blog.naver.com/miya__225/224483365707)" >}}
 
 {{< figure src="images/photos/jeju-naver-turbine-coast-01.webp" alt="A turquoise lagoon, black lava rocks and a wind turbine on the Jeju coast" caption="A turquoise lagoon, black lava rocks and a wind turbine on the Jeju coast. Photo: Naver blog jmoqo5 (blog.naver.com/jmoqo5/224409171180)" >}}
-
-{{< figure src="images/photos/jeju-naver-lava-coast-01.webp" alt="Black lava rocks with green plants above a bright sea and a distant harbor" caption="Black lava rocks with green plants above a bright sea and a distant harbor. Photo: Naver blog pozitzno (blog.naver.com/pozitzno/224386918152)" >}}
-
-{{< figure src="images/photos/jeju-naver-beach-swim-01.webp" alt="A turquoise beach with black lava rocks and swimmers in the shallows" caption="A turquoise beach with black lava rocks and swimmers in the shallows. Photo: Naver blog ksm4261 (blog.naver.com/ksm4261/224195303997)" >}}
-
-{{< figure src="images/photos/jeju-naver-sunset-coast-01.webp" alt="A rocky coastline at sunset under an orange and gray sky" caption="A rocky coastline at sunset under an orange and gray sky. Photo: Naver blog ksm4261 (blog.naver.com/ksm4261/224195303997)" >}}
-
-{{< figure src="images/photos/jeju-naver-green-hill-01.webp" alt="A green volcanic hill rising over a quiet road under bright clouds" caption="A green volcanic hill rising over a quiet road under bright clouds. Photo: Naver blog ksm4261 (blog.naver.com/ksm4261/224195303997)" >}}
 
 ## 🛏️ Where should you stay?
 
@@ -144,7 +132,7 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 - **Ujin Haejangguk**, 11 Seosa-ro, Jeju-si, known for its bracken yukgaejang (gosari yukgaejang). The main building is open 06:00 to 22:00 and the annex 08:00 to 16:00 (annex closed Tuesdays), and it closes for Seollal and Chuseok. About {{< pr "11,000 KRW" >}} a bowl (hours: Visit Jeju; price from a secondary listing).
 - **Ollae Guksu, main branch**, 24 Gwiarang-gil, Jeju-si, for gogi guksu (pork noodle soup), {{< pr "11,000 KRW" >}} (Jeju restaurant listing, checked October 2026). Open Monday to Saturday 08:00 to 15:00, closed Sundays and on Seollal and Chuseok, so it is a breakfast or early-lunch stop.
 
-{{< collage "images/photos/jeju-ujin-haejangguk-naver-02.webp|Ujin Haejangguk, dish 1|Photo: Naver blog" "images/photos/jeju-ujin-haejangguk-naver-01.webp|Ujin Haejangguk, dish 2|Photo: Naver blog" >}}
+{{< figure src="images/photos/jeju-ujin-haejangguk-naver-02.webp" alt="Ujin Haejangguk, dish 1" caption="Ujin Haejangguk, dish 1. Photo: Naver blog" >}}
 
 {{< collage "images/photos/jeju-ollae-guksu-bonjeom-naver-02.webp|Ollae Guksu, dish 1|Photo: Naver blog" "images/photos/jeju-ollae-guksu-bonjeom-naver-01.webp|Ollae Guksu, dish 2|Photo: Naver blog" >}}
 

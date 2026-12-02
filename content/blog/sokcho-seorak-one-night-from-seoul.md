@@ -2,7 +2,7 @@
 title: "Sokcho and Seoraksan in One Night: Mountains, Beach, and a Fishing Port from Seoul"
 description: "A one-night trip from Seoul to Sokcho and Seoraksan National Park: the cable car and Sinheungsa Temple, Sokcho Beach at sunset, Abai Village, and dinner at Daepohang Port."
 date: 2026-11-19
-image: "images/photos/sokcho-01.webp"
+image: "images/photos/sokcho-naver-seorak-cablecar-01.webp"
 image_alt: "Granite peaks in Seoraksan National Park under a blue sky"
 regions: ["gangwon"]
 themes: ["day-trips", "itineraries"]
@@ -105,7 +105,7 @@ Start at **Seoraksan National Park**, at the Sogongwon entrance on the Sokcho si
 
 The cable car is the part people remember. It lifts you over the valley in a few minutes, and the granite peaks open up below you. As of December 2026 the official cable car site lists a round trip at {{< pr "16,000 KRW" >}} for adults (middle school and up) and {{< pr "12,000 KRW" >}} for children, with no one-way ticket sold; the day's operating hours are posted on the site the day before, and if wind stops the cars, unused tickets are refunded in full up to 10 minutes before boarding. Go early if you can, because the queue grows fast on clear weekends, and the car can pause in strong wind. If the cable car is closed for weather, the valley walk to Sinheungsa is still worth your time. The temple sits in a quiet clearing with a large bronze Buddha, and the stream beside the path is the kind of place that slows you down without trying.
 
-{{< collage "images/photos/sokcho-03.webp|Sinheungsa Temple in Seoraksan National Park|Photo: De-Shao Liu, CC BY-SA 4.0" "images/photos/sokcho-06.webp|Ulsanbawi Rock seen from the Misiryeong Ridge|Photo: Misiryeong, CC BY-SA 4.0" >}}
+{{< figure src="images/photos/sokcho-03.webp" alt="Sinheungsa Temple in Seoraksan National Park" caption="Sinheungsa Temple in Seoraksan National Park. Photo: De-Shao Liu, CC BY-SA 4.0" >}}
 
 ## 🥾 How hard is the hiking, really?
 
@@ -154,8 +154,6 @@ Save the morning of day two for the coast. Sokcho Beach is a long, clean stretch
 The Gaetbae boat, a small hand-pulled ferry across the harbor channel, is the charming way to get there. It costs {{< pr "500 KRW" >}} one way for an adult and {{< pr "300 KRW" >}} for a child (official Sokcho facilities page, as of December 2026), and it runs 05:00 to 23:00 from May to October and 05:30 to 22:30 from November to April, weather permitting. If the boat is not running, the road bridge works fine and the walk is short.
 
 {{< figure src="images/photos/sokcho-04.webp" alt="Sokcho Beach with sand and the sea" caption="Sokcho Beach with sand and the sea. Photo: Dr. Thomas Liptak, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/sokcho-naver-beach-swing-01.webp" alt="A wooden bench swing on a sandy beach under a cloudy sky" caption="A wooden bench swing on a sandy beach under a cloudy sky. Photo: Naver blog daonyy22 (blog.naver.com/daonyy22/224437887087)" >}}
 
 {{< figure src="images/photos/sokcho-blog-beach-sunrise-01.webp" alt="An orange sunrise sky over the sea at Sokcho Beach" caption="An orange sunrise sky over the sea at Sokcho Beach. Photo: Naver blog image (author unconfirmed)" >}}
 

@@ -2,7 +2,7 @@
 title: "KTX로 하루 경주: 불국사, 고분, 황리단길"
 description: "서울이나 부산에서 KTX로 떠나는 경주 당일 코스: 오전에는 불국사, 오후에는 대릉원 고분군과 첨성대, 그리고 먹거리와 카페가 있는 황리단길."
 date: 2026-11-19
-image: "images/photos/gyeongju-01.webp"
+image: "images/photos/gyeongju-bulguksa-daeungjeon-ed-01.webp"
 image_alt: "The pond and stone bridge at Bulguksa Temple"
 regions: ["gyeongju"]
 themes: ["itineraries", "day-trips"]
@@ -90,12 +90,6 @@ stops:
 
 천마총은 안으로 들어가 볼 수 있는 고분이고, 그 안에서 나온 금관과 부장품을 볼 수 있어요. 천마총은 별도 입장료가 있어요(한국관광공사 안내 기준 성인 **{{< pr "3,000원" >}}**). 공원은 약 한 시간을 잡고 천천히 걸으세요. 봉분은 문 앞이 아니라 그 사이 길에서 볼 때 가장 좋아요.
 
-{{< figure src="images/photos/gyeongju-04.webp" alt="오래된 돌 관측소 첨성대" caption="오래된 돌 관측소 첨성대예요. 사진: Zsinj, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/gyeongju-daereungwon-ed-01.webp" alt="대릉원의 푸른 고분" caption="대릉원의 푸른 고분. 사진: Bernard Gagnon, CC0 (Wikimedia Commons), 하늘 보정" >}}
-
-{{< figure src="images/photos/gyeongju-naver-pagoda-dusk-01.webp" alt="부드러운 푸른 하늘 아래 낮은 건물 옆 해 질 녘의 석탑" caption="부드러운 푸른 하늘 아래 낮은 건물 옆 해 질 녘의 석탑이에요. 사진: 네이버 블로그 dusduss_ (blog.naver.com/dusduss_/224491232629)" >}}
-
 {{< figure src="images/photos/gyeongju-cheomseongdae-ed-01.webp" alt="푸른 하늘 아래 초록 들판에 선 첨성대" caption="푸른 하늘 아래 초록 들판에 선 첨성대. 사진: Basile Morin, CC BY-SA 4.0 (Wikimedia Commons), 하늘 보정" >}}
 
 고분 바로 옆에는 현존하는 동양에서 가장 오래된 천문대로 알려진 첨성대가 서 있어요. 7세기의 돌탑이고 방문객들이 예상하는 것보다 작은데, 그것이 매력의 일부예요.
@@ -111,8 +105,6 @@ stops:
 치즈 동전 팬케이크와 소프트아이스크림도 있어요. 가격은 가게마다 다르니 간판을 먼저 확인하세요.
 
 {{< figure src="images/photos/gyeongju-05.webp" alt="경주 교촌 한옥마을의 한옥 골목" caption="경주 교촌 한옥마을의 한옥 골목이에요. 사진: Seefooddiet, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/gyeongju-03.webp" alt="황리단길의 길거리 간식 십원빵" caption="황리단길의 길거리 간식 십원빵이에요. 사진: Seefooddiet, CC BY-SA 4.0" >}}
 
 {{< figure src="images/photos/gyeongju-naver-hwangnam-bread-01.webp" alt="팥소를 채운 황남빵, 하나는 반으로 갈랐어요" caption="팥소를 채운 황남빵, 하나는 반으로 갈랐어요. 사진: Naver blog baemju (blog.naver.com/baemju/222533749146)" >}}
 
@@ -140,7 +132,7 @@ stops:
 
 - **교리김밥 본점**은 오릉 근처에 있어요. 평일 08:30~17:30, 주말 08:30~18:30, 수요일 휴무예요(2차 자료). 김밥만은 포장만 되고, 앉아 먹으려면 김밥과 국수를 함께 시켜야 해요. 교리국수는 {{< pr "7,500원" >}}이에요. 주소는 네이버 지도로 확인하세요.
 
-{{< collage "images/photos/gyeongju-gyori-gimbap-bonjeom-naver-01.webp|교리김밥 음식 사진 1|사진: 네이버 블로그" "images/photos/gyeongju-gyori-gimbap-bonjeom-naver-02.webp|교리김밥 음식 사진 2|사진: 네이버 블로그" >}}
+{{< figure src="images/photos/gyeongju-gyori-gimbap-bonjeom-naver-01.webp" alt="교리김밥 음식 사진 1" caption="교리김밥 음식 사진 1. 사진: 네이버 블로그" >}}
 
 ## ✅ 경주 하루 일정 한눈에 보기
 

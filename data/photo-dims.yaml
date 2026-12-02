@@ -29,15 +29,9 @@ seoul-08:
 seoul-09:
   width: 1600
   height: 1200
-seoul-10:
-  width: 1600
-  height: 1067
 seoul-11:
   width: 1600
   height: 1065
-seoul-12:
-  width: 1600
-  height: 1067
 seoul-13:
   width: 1600
   height: 1067
@@ -50,9 +44,6 @@ seoul-15:
 seoul-16:
   width: 900
   height: 1600
-seoul-17:
-  width: 1600
-  height: 1062
 seoul-18:
   width: 1024
   height: 622
@@ -65,30 +56,12 @@ seoul-22:
 seoul-24:
   width: 1600
   height: 1200
-seoul-25:
-  width: 1024
-  height: 472
 seoul-26:
   width: 1600
   height: 1012
 seoul-27:
   width: 1200
   height: 1600
-seoul-28:
-  width: 1600
-  height: 1067
-seoul-29:
-  width: 1600
-  height: 1067
-seoul-30:
-  width: 1600
-  height: 1000
-seoul-31:
-  width: 1600
-  height: 1067
-seoul-32:
-  width: 1600
-  height: 1200
 seoul-33:
   width: 1600
   height: 1600
@@ -104,9 +77,6 @@ seoul-36:
 seoul-37:
   width: 960
   height: 720
-seoul-38:
-  width: 1600
-  height: 1067
 seoul-39:
   width: 1600
   height: 1067
@@ -279,9 +249,6 @@ han-02:
 han-03:
   width: 1024
   height: 578
-han-04:
-  width: 1600
-  height: 1600
 jeonju-01:
   width: 1600
   height: 1067
@@ -291,24 +258,12 @@ jeonju-02:
 jeonju-03:
   width: 1024
   height: 683
-jeonju-04:
-  width: 1600
-  height: 1200
-jeonju-05:
-  width: 1600
-  height: 1067
 jeonju-night-01:
   width: 1201
   height: 1600
 jeonju-night-02:
   width: 1024
   height: 576
-jeonju-night-03:
-  width: 1600
-  height: 1200
-jeonju-night-04:
-  width: 1024
-  height: 683
 jeonju-night-05:
   width: 1024
   height: 683
@@ -357,9 +312,6 @@ sokcho-04:
 sokcho-05:
   width: 1600
   height: 932
-sokcho-06:
-  width: 1600
-  height: 1200
 sokcho-07:
   width: 1600
   height: 1067
@@ -423,9 +375,6 @@ jeju-07:
 jeonju-night-06:
   width: 1600
   height: 1064
-gangneung-07:
-  width: 1600
-  height: 1067
 seoul-40:
   width: 1600
   height: 1011
@@ -447,33 +396,15 @@ seoul-44:
 busan-07:
   width: 1600
   height: 901
-busan-08:
-  width: 1600
-  height: 1600
 gyeongju-06:
   width: 1600
   height: 997
-gyeongju-night-06:
-  width: 1600
-  height: 1000
-incheon-01:
-  width: 1600
-  height: 1200
 daegu-01:
   width: 1200
   height: 1600
 daegu-02:
   width: 1600
   height: 900
-daegu-03:
-  width: 1600
-  height: 900
-gwangju-01:
-  width: 1600
-  height: 1200
-gwangju-02:
-  width: 1600
-  height: 1064
 gwangju-03:
   width: 1600
   height: 763
@@ -702,9 +633,6 @@ danyang-ssogari-crop1:
 danyang-ssogari-crop2:
   width: 830
   height: 822
-danyang-ssogari-crop3:
-  width: 998
-  height: 735
 danyang-sono-01:
   width: 940
   height: 627
@@ -714,9 +642,6 @@ danyang-sono-02:
 danyang-sono-03:
   width: 940
   height: 632
-danyang-sono-04:
-  width: 940
-  height: 627
 danyang-bobaljae-01:
   width: 1280
   height: 853
@@ -744,9 +669,6 @@ danyang-guinsa-04:
 danyang-guinsa-05:
   width: 1280
   height: 960
-danyang-skywalk-s1:
-  width: 1280
-  height: 720
 danyang-skywalk-s4:
   width: 1280
   height: 853
@@ -766,17 +688,11 @@ danyang-dodam-06:
   width: 1280
   height: 853
 
-danyang-seokmun-04:
-  width: 940
-  height: 627
 
 danyang-paraglide-04:
   width: 1280
   height: 885
 
-danyang-paraglide-05:
-  width: 940
-  height: 627
 
 danyang-paraglide-06:
   width: 940
@@ -938,21 +854,9 @@ seoul-lotte-red-trees-01:
 seoul-lotte-sunset-01:
   width: 966
   height: 725
-seoul-hanbok-pond-backs-01:
-  width: 1080
-  height: 1349
-seoul-hanbok-gate-back-01:
-  width: 1280
-  height: 1600
 seoul-gwangjang-vendor-01:
   width: 720
   height: 960
-seoul-gwangjang-roof-01:
-  width: 1080
-  height: 810
-seoul-gwangjang-fabric-01:
-  width: 1080
-  height: 1440
 seoul-gwangjang-tteokbokki-01:
   width: 720
   height: 720
@@ -965,9 +869,6 @@ seoul-namsan-ig-autumn-01:
 seoul-namsan-ig-alley-01:
   width: 1071
   height: 1339
-seoul-namsan-ig-night-01:
-  width: 1080
-  height: 1350
 seoul-bukchon-snow-01:
   width: 1080
   height: 1440
@@ -977,20 +878,11 @@ seoul-bukchon-golden-01:
 seoul-bukchon-rooftops-01:
   width: 1080
   height: 1280
-seoul-insadong-trees-01:
-  width: 1080
-  height: 1439
-seoul-insadong-brick-house-01:
-  width: 1080
-  height: 1439
 seoul-seongsu-ig-xmas-front-01:
   width: 1284
   height: 1600
 seoul-seongsu-ig-arcade-01:
   width: 1284
-  height: 1600
-seoul-seongsu-ig-snowman-tart-01:
-  width: 1212
   height: 1600
 seoul-forest-ig-autumn-01:
   width: 1122
@@ -998,15 +890,9 @@ seoul-forest-ig-autumn-01:
 seoul-hangang-ig-night-green-01:
   width: 1200
   height: 1600
-seoul-hangang-ig-night-purple-01:
-  width: 1200
-  height: 1600
 seoul-yeonnam-ig-xmas-tree-01:
   width: 1280
   height: 1600
-seoul-yeonnam-ig-coffee-01:
-  width: 1179
-  height: 1570
 seoul-lotte-ig-carousel-01:
   width: 1280
   height: 1600
@@ -1034,9 +920,6 @@ seoul-ikseon-ig-mint-stairs-01:
 seoul-palace-ig-ginkgo-01:
   width: 640
   height: 1136
-seoul-palace-ig-pond-01:
-  width: 640
-  height: 1136
 seoul-palace-ig-geunjeongjeon-dusk-01:
   width: 1440
   height: 1101
@@ -1050,9 +933,6 @@ seoul-winter-ig-snow-avenue-01:
   width: 720
   height: 900
 danyang-naver-rock-pavilion-01:
-  width: 966
-  height: 725
-danyang-naver-rocks-lake-01:
   width: 966
   height: 725
 seoul-gwanghwamun-ig-gate-01:
@@ -1070,15 +950,9 @@ suwon-ig-snow-pavilion-01:
 seoul-bukchon-naver-lane-01:
   width: 966
   height: 660
-seoul-bukchon-naver-courtyard-01:
-  width: 966
-  height: 1449
 seoul-insadong-naver-teahouse-01:
   width: 966
   height: 1288
-seoul-insadong-naver-alley-01:
-  width: 900
-  height: 1200
 busan-naver-gamcheon-view-01:
   width: 966
   height: 725
@@ -1091,51 +965,27 @@ busan-naver-gamcheon-sign-01:
 busan-naver-bridge-aerial-01:
   width: 966
   height: 543
-busan-naver-beach-dusk-01:
-  width: 966
-  height: 725
-busan-naver-beach-towers-01:
-  width: 966
-  height: 644
 busan-naver-fish-market-01:
   width: 966
   height: 644
 jeju-naver-seongsan-coast-01:
   width: 928
   height: 622
-jeju-naver-seongsan-cone-01:
-  width: 900
-  height: 900
 jeju-naver-oreum-path-01:
   width: 885
   height: 589
-jeju-naver-clear-beach-01:
-  width: 900
-  height: 900
 jeju-naver-turbine-coast-01:
   width: 900
   height: 606
-jeju-naver-lava-coast-01:
-  width: 900
-  height: 1200
 incheon-ig-wolmido-wheel-sunset-01:
   width: 1080
   height: 1350
-incheon-ig-wolmido-wheel-train-01:
-  width: 1080
-  height: 1350
-incheon-ig-wolmido-wheel-leaves-01:
-  width: 1080
-  height: 1440
 incheon-ig-chinatown-street-01:
   width: 1080
   height: 1441
 incheon-ig-lit-street-01:
   width: 1080
   height: 1080
-seoul-sky-ig-lotte-sunset-01:
-  width: 1080
-  height: 1350
 seoul-sky-ig-river-sunset-01:
   width: 1080
   height: 1440
@@ -1172,9 +1022,6 @@ sokcho-naver-market-gate-01:
 sokcho-naver-snow-crab-01:
   width: 966
   height: 1448
-sokcho-naver-beach-swing-01:
-  width: 900
-  height: 676
 seoul-palace-naver-pavilion-bridge-01:
   width: 900
   height: 675
@@ -1208,40 +1055,19 @@ busan-naver-dessert-harbor-01:
 busan-naver-seaside-cafe-01:
   width: 900
   height: 1191
-jeju-naver-beach-swim-01:
-  width: 900
-  height: 1063
-jeju-naver-sunset-coast-01:
-  width: 899
-  height: 1210
-jeju-naver-green-hill-01:
-  width: 900
-  height: 1200
 gyeongju-naver-autumn-stairs-01:
   width: 966
   height: 725
-gyeongju-naver-pagoda-dusk-01:
-  width: 900
-  height: 1200
-gyeongju-naver-tomb-mound-01:
-  width: 900
-  height: 1200
 jeonju-naver-hanok-roofs-01:
   width: 861
   height: 529
 jeonju-naver-hanok-village-hall-01:
   width: 966
   height: 589
-jeonju-naver-hanok-lane-01:
-  width: 966
-  height: 725
 daegu-naver-seomun-gate-01:
   width: 900
   height: 1200
 daegu-naver-twin-spire-church-01:
-  width: 900
-  height: 1200
-daegu-naver-flag-alley-01:
   width: 900
   height: 1200
 danyang-naver-red-temple-01:
@@ -1253,33 +1079,9 @@ danyang-naver-maple-stairs-01:
 danyang-naver-mum-rocks-01:
   width: 966
   height: 725
-danyang-naver-cliff-deck-01:
-  width: 966
-  height: 1288
 incheon-naver-ferris-below-01:
   width: 966
   height: 725
-gwangju-naver-stream-weir-01:
-  width: 966
-  height: 678
-gwangju-naver-dome-hall-01:
-  width: 966
-  height: 644
-gyeongju-naver-observatory-day-01:
-  width: 900
-  height: 1200
-gyeongju-naver-bridge-dusk-01:
-  width: 900
-  height: 1002
-danyang-naver-temple-valley-01:
-  width: 900
-  height: 1200
-danyang-naver-river-bridges-01:
-  width: 966
-  height: 1288
-seoul-naver-pimatgol-alley-01:
-  width: 966
-  height: 552
 seoul-naver-tower-pond-01:
   width: 900
   height: 1200
@@ -1316,18 +1118,6 @@ jeju-naver-west-coast-cottage-01:
 jeju-naver-west-coast-aerial-01:
   width: 966
   height: 966
-busan-naver-hillside-village-01:
-  width: 966
-  height: 1288
-busan-naver-glass-towers-01:
-  width: 900
-  height: 900
-busan-naver-boardwalk-01:
-  width: 900
-  height: 1200
-gwangju-commons-paragliders-01:
-  width: 1280
-  height: 721
 gwangju-commons-ridge-enh-01:
   width: 1448
   height: 1086
@@ -1343,9 +1133,6 @@ jeonju-naver-overview-01:
 jeonju-naver-cathedral-01:
   width: 860
   height: 1147
-jeonju-naver-gate-01:
-  width: 900
-  height: 900
 seoul-naver-gyeongbokgung-hall-01:
   width: 966
   height: 539
@@ -1361,9 +1148,6 @@ seoul-commons-gwangjang-gate-01:
 busan-naver-pork-soup-01:
   width: 900
   height: 874
-incheon-naver-chinatown-gate-01:
-  width: 966
-  height: 655
 incheon-naver-wolmi-building-01:
   width: 900
   height: 665
@@ -1445,18 +1229,12 @@ sokcho-seoraksan-valley-ed-01:
 gyeongju-bulguksa-daeungjeon-ed-01:
   width: 1535
   height: 1024
-gyeongju-daereungwon-ed-01:
-  width: 1535
-  height: 1024
 incheon-chinatown-gate-ed-01:
   width: 1086
   height: 1448
 jeonju-gyeonggijeon-ed-01:
   width: 1539
   height: 1022
-jeonju-pungnammun-ed-01:
-  width: 1536
-  height: 1024
 gwangju-mudeungsan-ed-01:
   width: 1448
   height: 1086
@@ -1475,9 +1253,6 @@ suwon-hwahongmun-ed-01:
 suwon-hwahongmun-ed-02:
   width: 1535
   height: 1024
-seoul-gbg-snow-ed-01:
-  width: 1600
-  height: 1067
 seoul-gbg-snow-ed-02:
   width: 1600
   height: 868
@@ -1496,9 +1271,6 @@ busan-naver-sky-capsule-01:
 busan-naver-jagalchi-fish-01:
   width: 1600
   height: 1067
-jeju-naver-udo-ebike-01:
-  width: 900
-  height: 674
 gyeongju-naver-hwangnam-bread-01:
   width: 1600
   height: 1600
@@ -1526,9 +1298,6 @@ sokcho-naver-seorak-cablecar-01:
 gangneung-naver-anmok-cafe-view-01:
   width: 1024
   height: 1024
-suwon-naver-wall-walk-view-01:
-  width: 900
-  height: 1200
 suwon-naver-pavilion-night-01:
   width: 1600
   height: 1068
@@ -1541,27 +1310,15 @@ incheon-naver-wolmi-walk-01:
 gyeongju-cheomseongdae-ed-01:
   width: 1755
   height: 896
-incheon-wolmi-train-ed-01:
-  width: 1535
-  height: 1024
 danyang-blog-paragliding-01:
   width: 1400
   height: 1050
-danyang-blog-seokmun-01:
-  width: 1050
-  height: 1400
 gwangju-blog-yangnim-alley-01:
   width: 1260
   height: 1680
-gwangju-blog-tteokgalbi-01:
-  width: 1254
-  height: 1254
 jeju-blog-seongsan-sunrise-01:
   width: 1600
   height: 892
-jeju-blog-udo-coast-01:
-  width: 1600
-  height: 1600
 jeju-blog-aewol-cafe-01:
   width: 1600
   height: 1200
@@ -1583,9 +1340,6 @@ suwon-blog-wall-night-01:
 seoul-blog-banpo-fountain-01:
   width: 985
   height: 1311
-seoul-blog-bukchon-alley-01:
-  width: 1600
-  height: 1068
 seoul-blog-gwangjang-jeon-01:
   width: 900
   height: 1200
@@ -1595,9 +1349,6 @@ yeosu-odongdo-aerial-01:
 yeosu-odongdo-fog-01:
   width: 1600
   height: 1063
-yeosu-cablecar-01:
-  width: 1600
-  height: 1011
 yeosu-cablecar-02:
   width: 1600
   height: 1067
@@ -1613,9 +1364,6 @@ yeosu-bridge-night-01:
 yeosu-bridge-night-02:
   width: 1600
   height: 1069
-yeosu-ig-night-sea-01:
-  width: 1061
-  height: 1483
 incheon-songdo-aerial-01:
   width: 1400
   height: 935
@@ -1653,9 +1401,6 @@ seoul-hadongkwan-gomtang-04:
 seoul-imun-seolnongtang-01:
   width: 1400
   height: 1050
-seoul-imun-seolnongtang-02:
-  width: 1400
-  height: 1400
 seoul-imun-seolnongtang-03:
   width: 1200
   height: 840
@@ -1701,9 +1446,6 @@ seoul-jongno-gyerim-02:
 seoul-jongno-gyerim-03:
   width: 1400
   height: 1050
-seoul-jongno-gyerim-04:
-  width: 900
-  height: 1200
 
 busan-songjeong-samdae-gukbap-01:
   width: 1400
@@ -1711,9 +1453,6 @@ busan-songjeong-samdae-gukbap-01:
 busan-songjeong-samdae-gukbap-02:
   width: 1200
   height: 900
-busan-songjeong-samdae-gukbap-03:
-  width: 1400
-  height: 1051
 busan-songjeong-samdae-gukbap-04:
   width: 1400
   height: 788
@@ -1732,12 +1471,6 @@ gangneung-donghwagarden-bonjeom-01:
 gangneung-donghwagarden-bonjeom-02:
   width: 1400
   height: 933
-gangneung-donghwagarden-bonjeom-03:
-  width: 1400
-  height: 1400
-gangneung-donghwagarden-bonjeom-05:
-  width: 1400
-  height: 1050
 seoul-seokam-saeng-sogeumgui-01:
   width: 1400
   height: 788
@@ -1759,9 +1492,6 @@ incheon-songdo-ig-night-02:
 busan-haeundae-amso-galbijip-naver-01:
   width: 1400
   height: 1050
-busan-haeundae-amso-galbijip-naver-05:
-  width: 1050
-  height: 1400
 daegu-miseongdang-napjakmandu-naver-01:
   width: 1400
   height: 1050
@@ -1801,13 +1531,7 @@ suwon-gabojung-galbi-naver-03:
 incheon-sinpo-dakgangjeong-naver-01:
   width: 1050
   height: 1400
-incheon-sinpo-dakgangjeong-naver-03:
-  width: 1400
-  height: 1050
 jeju-ujin-haejangguk-naver-02:
-  width: 1400
-  height: 1050
-jeju-ujin-haejangguk-naver-01:
   width: 1400
   height: 1050
 jeonju-veteran-kalguksu-naver-01:
@@ -1831,27 +1555,18 @@ jeonju-sambaekjip-kongnamul-naver-03:
 seoul-uraeok-pyeongyang-naengmyeon-naver-01:
   width: 1400
   height: 1050
-seoul-uraeok-pyeongyang-naengmyeon-naver-04:
-  width: 1050
-  height: 1400
 daegu-gukil-ttaro-gukbap-naver-01:
   width: 1202
   height: 896
 daegu-gukil-ttaro-gukbap-naver-03:
   width: 1200
   height: 800
-daejeon-gwangcheon-sikdang-naver-01:
-  width: 1400
-  height: 1400
 daejeon-gwangcheon-sikdang-naver-02:
   width: 1200
   height: 900
 gyeongju-gyori-gimbap-bonjeom-naver-01:
   width: 1400
   height: 1400
-gyeongju-gyori-gimbap-bonjeom-naver-02:
-  width: 1400
-  height: 1050
 jeju-ollae-guksu-bonjeom-naver-02:
   width: 1400
   height: 1050
@@ -1859,9 +1574,6 @@ jeju-ollae-guksu-bonjeom-naver-01:
   width: 1400
   height: 1050
 danyang-jangdari-sikdang-naver-02:
-  width: 1400
-  height: 1050
-danyang-jangdari-sikdang-naver-01:
   width: 1400
   height: 1050
 danyang-chungdoh-sundae-naver-01:

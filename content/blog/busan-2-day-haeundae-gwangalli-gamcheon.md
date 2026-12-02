@@ -72,8 +72,6 @@ If you want the capsule, the temple, and Gamcheon done for you in one day, the g
 
 {{< aff href="https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/?aid=145455" text="Book the Busan day tour with Sky Capsule and Gamcheon on Klook" >}}
 
-{{< figure src="images/photos/busan-naver-beach-towers-01.webp" alt="A sandy beach with footprints and city towers behind the bay" caption="A sandy beach with footprints and city towers behind the bay. Photo: Naver blog rkdms0946 (blog.naver.com/rkdms0946/224484355971)" >}}
-
 {{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="A round white dessert on a bamboo tray held up against a harbor and city skyline" caption="A round white dessert on a bamboo tray held up against a harbor and city skyline. Photo: Naver blog ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
 {{< collage "images/photos/busan-naver-sky-capsule-01.webp|A yellow Sky Capsule car on the rail beside the sea at Haeundae|Photo: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" "images/photos/busan-haeundae-ig-capsule-01.webp|A yellow Sea Capsule Train on its elevated track beside the sea, with towers behind|Photo: Instagram @trazy_korea (instagram.com/p/CWaeGPeNXv_/)" >}}
@@ -87,8 +85,6 @@ Take the subway or a short taxi to **Gwangalli Beach** for the evening. The beac
 {{< figure src="images/photos/busan-07.webp" alt="Gwangalli Beach and Gwangan Bridge in daylight" caption="Gwangalli Beach and Gwangan Bridge in daylight. Photo: Masterhatch, CC BY" >}}
 
 {{< figure src="images/photos/busan-naver-bridge-aerial-01.webp" alt="A long suspension bridge over deep blue water with a city skyline" caption="A long suspension bridge over deep blue water with a city skyline. Photo: Naver blog loveyou688 (blog.naver.com/loveyou688/224456855876)" >}}
-
-{{< figure src="images/photos/busan-naver-beach-dusk-01.webp" alt="A sandy beach at dusk with a lit bridge in the distance" caption="A sandy beach at dusk with a lit bridge in the distance. Photo: Naver blog kkking121 (blog.naver.com/kkking121/224487832394)" >}}
 
 {{< figure src="images/photos/busan-naver-seaside-cafe-01.webp" alt="An iced drink on a seaside cafe terrace with palm trees and straw umbrellas" caption="An iced drink on a seaside cafe terrace with palm trees and straw umbrellas. Photo: Naver blog ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
@@ -114,13 +110,9 @@ Wear proper shoes. The alleys are steep, the steps are uneven, and the loop up t
 
 {{< figure src="images/photos/busan-naver-gamcheon-sign-01.webp" alt="A heart-shaped letter sign in front of a colorful hillside town" caption="A heart-shaped letter sign in front of a colorful hillside town. Photo: Naver blog dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
 
-{{< figure src="images/photos/busan-gamcheon-ig-night-01.webp" alt="A Little Prince statue overlooking the lit hillside houses of Gamcheon at night" caption="The Little Prince statue above Gamcheon at night. Photo: Instagram (instagram.com/p/DN8VIdigUoH/)" >}}
-
 ## 🍜 Day 2 lunch: Jagalchi Market and milmyeon
 
 From Gamcheon, take the bus or subway to **Jagalchi Market**, the big seafood market by the harbor. It is open 05:00 to 22:00 but closed on the 1st and 3rd Tuesday of each month, so check the date before you plan lunch there. The ground floor sells live seafood, and the upper floors have small restaurants that cook what you buy downstairs. If raw fish is not your thing, the market building has cooked options too, and the restaurants around the edge serve grilled fish sets for about 15,000 to {{< pr "25,000 KRW" >}} per person.
-
-{{< figure src="images/photos/busan-04.webp" alt="Jagalchi Market in Busan" caption="Jagalchi Market in Busan. Photo: Bernard Gagnon, CC0" >}}
 
 {{< figure src="images/photos/busan-naver-fish-market-01.webp" alt="Fresh squid, fish and shellfish on ice in a market hall" caption="Fresh squid, fish and shellfish on ice in a market hall. Photo: Naver blog rkdms0946 (blog.naver.com/rkdms0946/224484355971)" >}}
 
@@ -143,7 +135,7 @@ Here is the short list, with what to expect at each stop.
 | Raw fish | Jagalchi Market | Pick live fish on the ground floor and eat upstairs. Open 05:00 to 22:00 |
 | Street snacks | BIFF Square | Seed hotteok is the classic |
 
-{{< collage "images/photos/busan-haeundae-amso-galbijip-naver-01.webp|Haeundae Amso Galbijip, dish 1|Photo: Naver blog" "images/photos/busan-haeundae-amso-galbijip-naver-05.webp|Haeundae Amso Galbijip, dish 2|Photo: Naver blog" >}}
+{{< figure src="images/photos/busan-haeundae-amso-galbijip-naver-01.webp" alt="Haeundae Amso Galbijip, dish 1" caption="Haeundae Amso Galbijip, dish 1. Photo: Naver blog" >}}
 
 ## 🚶 Day 2 afternoon: BIFF Square and the old town
 

@@ -2,7 +2,7 @@
 title: "Suwon in One Day: Walking the Hwaseong Fortress Wall from Seoul"
 description: "A one-day trip from Seoul to Suwon: the Hwaseong Fortress wall walk, Hwaseong Haenggung Palace, the four gates, and Suwon galbi for dinner."
 date: 2026-11-19
-image: "images/photos/seoul-10.webp"
+image: "images/photos/suwon-naver-pavilion-night-01.webp"
 image_alt: "A gate of Hwaseong Fortress in Suwon"
 regions: ["gyeonggi-suwon"]
 themes: ["day-trips", "itineraries"]
@@ -93,8 +93,6 @@ Free guided tours with a cultural heritage guide leave from the guide offices at
 {{< figure src="images/photos/suwon-seosangdae-night-01.webp" alt="Seosangdae pavilion of Hwaseong Fortress lit at night" caption="Seosangdae pavilion of Hwaseong Fortress lit at night. Photo: Jpbarrass, Public domain" >}}
 
 {{< collage "images/photos/suwon-ig-snow-pavilion-01.webp|Snow-covered roofs and pavilion at Hwaseong Fortress|Photo: Instagram @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/Df_28JLE7t7)" "images/photos/suwon-ig-sunset-wall-01.webp|The Hwaseong Fortress wall and a pavilion under a red sunset sky|Photo: Instagram @seoul.southkorea (instagram.com/p/Ch1pN0WPzKV/)" >}}
-
-{{< figure src="images/photos/suwon-naver-wall-walk-view-01.webp" alt="The Hwaseong Fortress wall running over green hills above the city" caption="The Hwaseong Fortress wall running over green hills above the city. Photo: Naver blog itski486 (blog.naver.com/itski486/224034112483)" >}}
 
 {{< figure src="images/photos/suwon-blog-wall-night-01.webp" alt="The Hwaseong Fortress wall lit up at dusk above the city" caption="The Hwaseong Fortress wall lit up at dusk above the city. Photo: Naver blog image (author unconfirmed)" >}}
 

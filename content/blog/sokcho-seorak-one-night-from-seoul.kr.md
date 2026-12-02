@@ -2,7 +2,7 @@
 title: "서울에서 떠나는 속초·설악산 1박 2일: 산과 바다, 항구를 한 번에"
 description: "서울에서 속초·설악산으로 떠나는 1박 2일: 권금성 케이블카와 신흥사, 해 질 녘 속초해수욕장, 아바이마을, 그리고 대포항 저녁."
 date: 2026-11-19
-image: "images/photos/sokcho-01.webp"
+image: "images/photos/sokcho-naver-seorak-cablecar-01.webp"
 image_alt: "푸른 하늘 아래 펼쳐진 설악산국립공원의 화강암 봉우리"
 regions: ["gangwon"]
 themes: ["day-trips", "itineraries"]
@@ -98,7 +98,7 @@ landmarks:
 
 케이블카를 못 타도 신흥사로 이어지는 계곡 산책길은 걸어볼 만해요. 길옆 계곡물 소리를 듣다 보면 자연스럽게 걸음이 느려져요.
 
-{{< collage "images/photos/sokcho-03.webp|설악산국립공원의 신흥사|사진: De-Shao Liu, CC BY-SA 4.0" "images/photos/sokcho-06.webp|미시령 능선에서 본 울산바위|사진: Misiryeong, CC BY-SA 4.0" >}}
+{{< figure src="images/photos/sokcho-03.webp" alt="설악산국립공원의 신흥사" caption="설악산국립공원의 신흥사. 사진: De-Shao Liu, CC BY-SA 4.0" >}}
 
 {{< figure src="images/photos/sokcho-p13-01.webp" alt="소나무 사이로 보이는 설악산 입구의 전통 문" caption="소나무 사이로 보이는 설악산 입구의 전통 문이에요. 사진: Pexels" >}}
 
@@ -163,8 +163,6 @@ landmarks:
 기상에 따라 바뀔 수 있어요. 편도 요금은 대인 **{{< pr "500원" >}}**, 초등학생 **{{< pr "300원" >}}**이에요(속시시설관리공단 안내).
 
 {{< figure src="images/photos/sokcho-04.webp" alt="모래사장과 바다가 펼쳐진 속초해수욕장" caption="모래사장과 바다가 펼쳐진 속초해수욕장이에요. 사진: Dr. Thomas Liptak, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/sokcho-naver-beach-swing-01.webp" alt="흐린 하늘 아래 모래사장 위 나무 그네 의자" caption="흐린 하늘 아래 모래사장 위 나무 그네 의자이에요. 사진: 네이버 블로그 daonyy22 (blog.naver.com/daonyy22/224437887087)" >}}
 
 {{< figure src="images/photos/sokcho-blog-beach-sunrise-01.webp" alt="속초해수욕장 바다 위 주황빛 일출 하늘" caption="속초해수욕장 바다 위 주황빛 일출 하늘. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
 

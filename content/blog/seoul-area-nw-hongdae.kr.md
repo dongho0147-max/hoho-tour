@@ -2,7 +2,7 @@
 title: "서울 서북권: 홍대와 연남 하루 코스, 숙소와 맛집"
 description: "서울 서북쪽 하루 코스예요. 홍대 걷고싶은거리, 연남동 카페 거리, 경의선숲길과 점심 한 곳, 숙소를 2026년 11월 공식 자료로 확인해 담았어요."
 date: 2026-11-29
-image: "images/photos/seoul-new-hongdae.webp"
+image: "images/photos/seoul-yeonnam-blue-cafe-01.webp"
 image_alt: "네온과 인파가 가득한 홍대 밤거리"
 regions: ["seoul"]
 themes: ["day-trips"]
@@ -49,8 +49,6 @@ faq:
 {{< figure src="images/photos/seoul-hongdae-street-01.webp" alt="홍대의 네온 간판이 켜진 상점가" caption="홍대의 네온 간판이 켜진 상점가이에요. 사진: lumoplank, CC0" >}}
 
 {{< figure src="images/photos/seoul-yeonnam-blue-cafe-01.webp" alt="파란 물결무늬 벽화와 연남(Yeon-Nam) 간판이 있는 카페" caption="파란 물결무늬 벽화와 연남(Yeon-Nam) 간판이 있는 카페이에요. 사진: 네이버 블로그 motion_amilie (blog.naver.com/motion_amilie/224491724307)" >}}
-
-{{< figure src="images/photos/seoul-yeonnam-ig-coffee-01.webp" alt="작은 원형 테이블 위 커피, 라떼, 빵 두 개를 위에서 본 모습" caption="작은 원형 테이블 위 커피, 라떼, 빵 두 개를 위에서 본 모습이에요. 사진: 인스타그램 @gogogo_c_ (instagram.com/gogogo_c_/p/DgAiJf3mIYy/)" >}}
 
 ## 🍽️ 점심 한 곳
 

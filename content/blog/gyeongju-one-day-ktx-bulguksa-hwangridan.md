@@ -2,7 +2,7 @@
 title: "Gyeongju in One Day by KTX: Bulguksa, Tombs, and Hwangridan-gil"
 description: "A one-day Gyeongju route by KTX from Seoul or Busan: Bulguksa Temple in the morning, Daereungwon tombs and Cheomseongdae in the afternoon, and Hwangridan-gil for food and cafes."
 date: 2026-11-19
-image: "images/photos/gyeongju-01.webp"
+image: "images/photos/gyeongju-bulguksa-daeungjeon-ed-01.webp"
 image_alt: "The pond and stone bridge at Bulguksa Temple"
 regions: ["gyeongju"]
 themes: ["itineraries", "day-trips"]
@@ -76,12 +76,6 @@ Go to Bulguksa first, while the light is good and the tour buses are still arriv
 
 Come back into town for the afternoon, and walk the Daereungwon Tomb Complex. It is a park of huge grass-covered mounds, and each one is a royal tomb from the Silla dynasty. The park is free to enter, and Cheonmachong, the one tomb you can walk inside, shows the gold crown and goods found in it. Give the park about an hour, and walk slowly: the mounds are best seen from the paths between them, not from the gate.
 
-{{< figure src="images/photos/gyeongju-04.webp" alt="Cheomseongdae, the old stone observatory" caption="Cheomseongdae, the old stone observatory. Photo: Zsinj, CC BY-SA 4.0" >}}
-
-{{< figure src="images/photos/gyeongju-daereungwon-ed-01.webp" alt="Green burial mounds at Daereungwon Tomb Complex" caption="Green burial mounds at Daereungwon Tomb Complex. Photo: Bernard Gagnon, CC0 (Wikimedia Commons), digitally enhanced" >}}
-
-{{< figure src="images/photos/gyeongju-naver-pagoda-dusk-01.webp" alt="A stone pagoda at dusk beside a low hall under a soft blue sky" caption="A stone pagoda at dusk beside a low hall under a soft blue sky. Photo: Naver blog dusduss_ (blog.naver.com/dusduss_/224491232629)" >}}
-
 {{< figure src="images/photos/gyeongju-cheomseongdae-ed-01.webp" alt="Cheomseongdae Observatory standing in a green field under a blue sky" caption="Cheomseongdae Observatory standing in a green field under a blue sky. Photo: Basile Morin, CC BY-SA 4.0 (Wikimedia Commons), digitally enhanced" >}}
 
 Right next to the tombs stands Cheomseongdae, the oldest surviving observatory in East Asia. It is a stone tower from the 7th century, and it is smaller than most visitors expect, which is part of its charm. You look at it from the grass, take your photo, and move on. Ten minutes is enough, and that is fine.
@@ -89,8 +83,6 @@ Right next to the tombs stands Cheomseongdae, the oldest surviving observatory i
 ## 🍞 Late afternoon: Hwangridan-gil
 
 End the day on Hwangridan-gil, the cafe and snack street that runs past the tombs. It is where Gyeongju eats and shops now: hanok cafes, small restaurants, and street stalls in a row. The street food is the point. Try the 10-won bread, a sweet pancake stamped to look like the old 10-won coin, for about {{< pr "3,000 KRW" >}}. Try the cheese coin pancakes and the soft-serve too. A full snack crawl runs about 10,000 to {{< pr "15,000 KRW" >}} per person.
-
-{{< figure src="images/photos/gyeongju-03.webp" alt="10-won bread, a street snack on Hwangridan-gil" caption="10-won bread, a street snack on Hwangridan-gil. Photo: Seefooddiet, CC BY-SA 4.0" >}}
 
 {{< figure src="images/photos/gyeongju-naver-hwangnam-bread-01.webp" alt="Hwangnam bread with red bean filling, one cut open" caption="Hwangnam bread with red bean filling, one cut open. Photo: Naver blog baemju (blog.naver.com/baemju/222533749146)" >}}
 
@@ -123,7 +115,7 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 - **Gyori Gimbap, main branch**, near Oreung. Open weekdays 08:30 to 17:30 and weekends 08:30 to 18:30, closed Wednesdays (secondary listings). Plain gimbap is takeout only; to sit down you order gimbap plus noodles, and the gyori guksu is {{< pr "7,500 KRW" >}}. Check the address on Naver Map.
 
-{{< collage "images/photos/gyeongju-gyori-gimbap-bonjeom-naver-01.webp|Gyori Gimbap, dish 1|Photo: Naver blog" "images/photos/gyeongju-gyori-gimbap-bonjeom-naver-02.webp|Gyori Gimbap, dish 2|Photo: Naver blog" >}}
+{{< figure src="images/photos/gyeongju-gyori-gimbap-bonjeom-naver-01.webp" alt="Gyori Gimbap, dish 1" caption="Gyori Gimbap, dish 1. Photo: Naver blog" >}}
 
 ## ✅ Your Gyeongju day at a glance
 
