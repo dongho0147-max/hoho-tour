@@ -136,7 +136,7 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-naver-snow-crab-01.webp" alt="쟁반에 담긴 선명한 주황빛 찐 대게 다리" caption="쟁반에 담긴 선명한 주황빛 찐 대게 다리이에요. 사진: 네이버 블로그 pazluz (blog.naver.com/pazluz/224370141650)" >}}
 
-> **🔥 현지 팁:** 닭강정은 앉아서 먹는 음식이라기보다 들고 가는 음식이에요. 오후에 사서 호텔에서 드세요. 인기 가게는 주말에 줄이 길 수 있어요.
+> **🔥 현지 팁:** 닭강정은 앉아서 먹는 음식이라기보다 들고 가는 음식이에요. 예를 들면 만석닭강정이 유명해요. 오후에 사서 호텔에서 드세요. 인기 가게는 주말에 줄이 길 수 있어요.
 
 {{< sticker kind="thinking" >}}
 
@@ -144,7 +144,7 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-naver-market-gate-01.webp" alt="수산시장과 종합시장을 가리키는 표지판이 달린 시장 입구 아치" caption="수산시장과 종합시장을 가리키는 표지판이 달린 시장 입구 아치이에요. 사진: 네이버 블로그 pazluz (blog.naver.com/pazluz/224370141650)" >}}
 
-{{< figure src="images/photos/sokcho-blog-dakgangjeong-01.webp" alt="깨를 뿌린 속초 닭강정" caption="깨를 뿌린 속초 닭강정. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+{{< collage "images/photos/sokcho-manseok-dakgangjeong-naver-01.webp|만석닭강정 사진 1|사진: 네이버 블로그" "images/photos/sokcho-manseok-dakgangjeong-naver-03.webp|만석닭강정 사진 2|사진: 네이버 블로그" >}}
 
 {{< collage "images/photos/sokcho-bongpo-meoguri-jip-naver-01.webp|봉포머구리집 음식 사진 1|사진: 네이버 블로그" "images/photos/sokcho-bongpo-meoguri-jip-naver-02.webp|봉포머구리집 음식 사진 2|사진: 네이버 블로그" >}}
 

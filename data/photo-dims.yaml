@@ -1331,9 +1331,6 @@ sokcho-blog-beach-sunrise-01:
 sokcho-blog-gaetbae-01:
   width: 1600
   height: 1200
-sokcho-blog-dakgangjeong-01:
-  width: 1600
-  height: 1600
 suwon-blog-wall-night-01:
   width: 1450
   height: 967
@@ -1637,5 +1634,11 @@ seoul-gyerim-dakdoritang-naver-01:
   width: 1400
   height: 1050
 seoul-gyerim-dakdoritang-naver-05:
+  width: 1050
+  height: 1400
+sokcho-manseok-dakgangjeong-naver-01:
+  width: 1400
+  height: 1050
+sokcho-manseok-dakgangjeong-naver-03:
   width: 1050
   height: 1400

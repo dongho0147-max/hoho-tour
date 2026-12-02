@@ -133,7 +133,7 @@ Dinner belongs to Daepohang Port. The port is a working harbor with a long row o
 
 > **🔥 Local tip:** The price is the catch, not the fish: agree on the set and the price before you sit down, and check whether the maeuntang (spicy fish stew) at the end is included or extra.
 
-> **🔥 Local tip:** Dakgangjeong is a takeaway game, not a sit-down one. Buy it in the afternoon, eat it cold at the hotel that night: that is exactly what it is made for. A box runs about {{< pr "20,000 KRW" >}} for boneless, based on the official online shop, checked September 2026.
+> **🔥 Local tip:** Dakgangjeong is a takeaway game, not a sit-down one. Manseok Dakgangjeong is one well-known name to try. Buy it in the afternoon, eat it cold at the hotel that night: that is exactly what it is made for. A box runs about {{< pr "20,000 KRW" >}} for boneless, based on the official online shop, checked September 2026.
 
 {{< sticker kind="thinking" >}}
 
@@ -141,7 +141,7 @@ Dinner belongs to Daepohang Port. The port is a working harbor with a long row o
 
 {{< figure src="images/photos/sokcho-naver-market-gate-01.webp" alt="A market entrance arch with signs pointing to a fish market and a general market" caption="A market entrance arch with signs pointing to a fish market and a general market. Photo: Naver blog pazluz (blog.naver.com/pazluz/224370141650)" >}}
 
-{{< figure src="images/photos/sokcho-blog-dakgangjeong-01.webp" alt="Sticky glazed Sokcho dakgangjeong fried chicken with sesame seeds" caption="Sticky glazed Sokcho dakgangjeong fried chicken with sesame seeds. Photo: Naver blog image (author unconfirmed)" >}}
+{{< collage "images/photos/sokcho-manseok-dakgangjeong-naver-01.webp|Manseok Dakgangjeong, photo 1|Photo: Naver blog" "images/photos/sokcho-manseok-dakgangjeong-naver-03.webp|Manseok Dakgangjeong, photo 2|Photo: Naver blog" >}}
 
 {{< collage "images/photos/sokcho-bongpo-meoguri-jip-naver-01.webp|Bongpo Meoguri-jip, dish 1|Photo: Naver blog" "images/photos/sokcho-bongpo-meoguri-jip-naver-02.webp|Bongpo Meoguri-jip, dish 2|Photo: Naver blog" >}}
 
