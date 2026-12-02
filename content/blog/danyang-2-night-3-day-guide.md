@@ -207,7 +207,7 @@ You can paraglide from the Yangbangsan and Dusan launch sites. Courses, prices, 
 
 {{< figure src="images/photos/danyang-paraglide-04.jpg" alt="A green paraglider at sunset above the river valley" caption="A green paraglider at sunset above the river valley. Photo: Korea Tourism Organization" >}}
 
-{{< figure src="images/photos/danyang-blog-paragliding-01.webp" alt="Paragliders in a clear blue sky above the mountains of Danyang" caption="Paragliders in a clear blue sky above the mountains of Danyang. Photo: Naver blog image (author unconfirmed)" >}}
+{{< figure src="images/photos/danyang-paragliding-commons-01.webp" alt="Paragliders over the mountains and river valley at Danyang" caption="Paragliders over the mountains and river valley at Danyang. Photo: Douglas Perkins, CC BY 4.0 (Wikimedia Commons)" >}}
 
 {{< collage "images/photos/danyang-paragliding-close-01.jpg|Paraglider opening a red wing at takeoff|Danyang County Office" "images/photos/danyang-paraglide-06.jpg|Orange paraglider lifting off a grassy slope|Korea Tourism Organization" "images/photos/danyang-paragliding-far-01.jpg|Paraglider above Danyang town and the river, seen from a distance|Seoul Travel Pass" >}}
 

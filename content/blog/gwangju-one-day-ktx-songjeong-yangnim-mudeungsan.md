@@ -146,7 +146,7 @@ Cross the main road east and the grid turns into Dongmyeong-dong, the cafe quart
 
 Fifteen minutes south on foot from the square (walking route unconfirmed, so check a map app on the day), the Yangnim-dong lanes are Gwangju's missionary quarter, a hillside of old wooden houses, churches, and gardens that feels a world away from downtown.
 
-{{< figure src="images/photos/gwangju-blog-yangnim-alley-01.webp" alt="A narrow Yangnim-dong lane with brightly painted house walls" caption="A narrow Yangnim-dong lane with brightly painted house walls. Photo: Naver blog image (author unconfirmed)" >}}
+{{< figure src="images/photos/gwangju-yangnim-church-commons-01.webp" alt="Yangnim Church, a red-brick church tower in Yangnim-dong" caption="Yangnim Church, a red-brick church tower in Yangnim-dong. Photo: Bernard Gagnon, CC0 (Wikimedia Commons)" >}}
 
 Start at the **Yangnim Village** Story Center, the tourist information point, open 10:00 to 17:00. Then walk the lanes to the Horace Underwood house, the old missionary homes, and **Penguin Village**, the alley of penguin statues and small shops that locals love for photos.
 

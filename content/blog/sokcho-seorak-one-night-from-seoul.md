@@ -113,7 +113,7 @@ Ulsanbawi Rock is the famous hard hike, and you should know what you are signing
 
 {{< figure src="images/photos/sokcho-seoraksan-valley-ed-01.webp" alt="A green valley and rocky peak in Seoraksan National Park" caption="A green valley and rocky peak in Seoraksan National Park. Photo: Raki_Man, CC BY 3.0 (Wikimedia Commons), digitally enhanced" >}}
 
-{{< figure src="images/photos/sokcho-blog-ulsanbawi-01.webp" alt="Autumn-colored Seoraksan ridges and the granite Ulsanbawi" caption="Autumn-colored Seoraksan ridges and the granite Ulsanbawi. Photo: Naver blog image (author unconfirmed)" >}}
+{{< figure src="images/photos/sokcho-ulsanbawi-commons-01.webp" alt="Granite boulders of Ulsanbawi in Seoraksan National Park" caption="Granite boulders of Ulsanbawi in Seoraksan National Park. Photo: Olga Lipunova, CC BY-SA 3.0 (Wikimedia Commons)" >}}
 
 {{< figure src="images/photos/sokcho-seorak-ig-snow-ridge-01.webp" alt="A hiker standing on a snowy rock above a snow-covered Seoraksan ridge" caption="Seoraksan ridges under snow in winter. Photo: Instagram @rok_tographer (instagram.com/p/CouWazjPGu4/)" >}}
 
@@ -151,9 +151,9 @@ The Gaetbae boat, a small hand-pulled ferry across the harbor channel, is the ch
 
 {{< figure src="images/photos/sokcho-04.webp" alt="Sokcho Beach with sand and the sea" caption="Sokcho Beach with sand and the sea. Photo: Dr. Thomas Liptak, CC BY-SA 4.0" >}}
 
-{{< figure src="images/photos/sokcho-blog-beach-sunrise-01.webp" alt="An orange sunrise sky over the sea at Sokcho Beach" caption="An orange sunrise sky over the sea at Sokcho Beach. Photo: Naver blog image (author unconfirmed)" >}}
+{{< figure src="images/photos/sokcho-beach-sunrise-commons-01.webp" alt="Sunrise over the sea at Sokcho, with the sun rising behind coastal rocks" caption="Sunrise over the sea at Sokcho, with the sun rising behind coastal rocks. Photo: Seongrae Kim, CC BY 3.0 (Wikimedia Commons)" >}}
 
-{{< figure src="images/photos/sokcho-blog-gaetbae-01.webp" alt="The Gaetbae ferry at Abai Village with the Sokcho skyline behind" caption="The Gaetbae ferry at Abai Village with the Sokcho skyline behind. Photo: Naver blog image (author unconfirmed)" >}}
+{{< figure src="images/photos/sokcho-gaetbae-commons-01.webp" alt="The Gaetbae hand-pulled ferry crossing the channel at Abai Village" caption="The Gaetbae hand-pulled ferry crossing the channel at Abai Village. Photo: Mobius6, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
 ## 🍽️ More places worth a table
 

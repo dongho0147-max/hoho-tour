@@ -118,7 +118,7 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-seoraksan-valley-ed-01.webp" alt="설악산국립공원의 푸른 계곡과 바위 봉우리" caption="설악산국립공원의 푸른 계곡과 바위 봉우리. 사진: Raki_Man, CC BY 3.0 (Wikimedia Commons), 하늘 보정" >}}
 
-{{< figure src="images/photos/sokcho-blog-ulsanbawi-01.webp" alt="가을빛 설악산 능선과 화강암 울산바위" caption="가을빛 설악산 능선과 화강암 울산바위. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+{{< figure src="images/photos/sokcho-ulsanbawi-commons-01.webp" alt="설악산 국립공원 울산바위의 화강암 바위들" caption="설악산 국립공원 울산바위의 화강암 바위들. 사진: Olga Lipunova, CC BY-SA 3.0 (위키미디어 커먼즈)" >}}
 
 {{< figure src="images/photos/sokcho-seorak-ig-snow-ridge-01.webp" alt="눈 덮인 설악산 능선 위 바위에 서 있는 등산객" caption="눈 덮인 겨울 설악산 능선이에요. Photo: Instagram @rok_tographer (instagram.com/p/CouWazjPGu4/)" >}}
 
@@ -158,9 +158,9 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-04.webp" alt="모래사장과 바다가 펼쳐진 속초해수욕장" caption="모래사장과 바다가 펼쳐진 속초해수욕장이에요. 사진: Dr. Thomas Liptak, CC BY-SA 4.0" >}}
 
-{{< figure src="images/photos/sokcho-blog-beach-sunrise-01.webp" alt="속초해수욕장 바다 위 주황빛 일출 하늘" caption="속초해수욕장 바다 위 주황빛 일출 하늘. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+{{< figure src="images/photos/sokcho-beach-sunrise-commons-01.webp" alt="속초 바다 위로 바위 뒤에서 떠오르는 일출" caption="속초 바다 위로 바위 뒤에서 떠오르는 일출. 사진: Seongrae Kim, CC BY 3.0 (위키미디어 커먼즈)" >}}
 
-{{< figure src="images/photos/sokcho-blog-gaetbae-01.webp" alt="속초 도심을 배경으로 한 아바이마을 갯배" caption="속초 도심을 배경으로 한 아바이마을 갯배. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+{{< figure src="images/photos/sokcho-gaetbae-commons-01.webp" alt="아바이마을 수로를 건너는 갯배" caption="아바이마을 수로를 건너는 갯배. 사진: Mobius6, CC BY-SA 4.0 (위키미디어 커먼즈)" >}}
 
 ## 🍽️ 한 끼 더 챙길 만한 곳
 

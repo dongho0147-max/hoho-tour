@@ -94,7 +94,7 @@ Free guided tours with a cultural heritage guide leave from the guide offices at
 
 {{< collage "images/photos/suwon-ig-snow-pavilion-01.webp|Snow-covered roofs and pavilion at Hwaseong Fortress|Photo: Instagram @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/Df_28JLE7t7)" "images/photos/suwon-ig-sunset-wall-01.webp|The Hwaseong Fortress wall and a pavilion under a red sunset sky|Photo: Instagram @seoul.southkorea (instagram.com/p/Ch1pN0WPzKV/)" >}}
 
-{{< figure src="images/photos/suwon-blog-wall-night-01.webp" alt="The Hwaseong Fortress wall lit up at dusk above the city" caption="The Hwaseong Fortress wall lit up at dusk above the city. Photo: Naver blog image (author unconfirmed)" >}}
+{{< figure src="images/photos/suwon-wall-night-commons-01.webp" alt="Hwaseong Fortress wall and pavilion lit up at night" caption="Hwaseong Fortress wall and pavilion lit up at night. Photo: Rtflakfizer, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
 ## 🏯 What is inside Hwaseong Haenggung?
 

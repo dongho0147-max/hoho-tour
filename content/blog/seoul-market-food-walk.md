@@ -79,7 +79,7 @@ The gimbap you see in the market is not the gimbap from a convenience store, and
 
 {{< figure src="images/photos/seoul-gwangjang-tteokbokki-01.webp" alt="A steaming pan of red tteokbokki rice cakes being stirred at a market stall" caption="A steaming pan of red tteokbokki rice cakes being stirred at a market stall. Photo: Instagram @masisdda (instagram.com/p/Cm3swV_ych8/)" >}}
 
-{{< figure src="images/photos/seoul-blog-gwangjang-jeon-01.webp" alt="Stacks of golden mung bean pancakes at Gwangjang Market" caption="Stacks of golden mung bean pancakes at Gwangjang Market. Photo: Naver blog image (author unconfirmed)" >}}
+{{< figure src="images/photos/seoul-gwangjang-jeon-commons-01.webp" alt="Trays of pan-fried pancakes and jeon at Gwangjang Market" caption="Trays of pan-fried pancakes and jeon at Gwangjang Market. Photo: Pfc. Bo Park, 2ID PAO, US Army, public domain (Wikimedia Commons)" >}}
 
 ## 🚶 Where do you go after the market?
 

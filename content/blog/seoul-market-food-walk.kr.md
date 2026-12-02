@@ -97,7 +97,7 @@ stops:
 
 {{< figure src="images/photos/seoul-gwangjang-tteokbokki-01.webp" alt="시장 노점에서 김이 나는 팬에 담긴 빨간 떡볶이를 젓는 모습" caption="시장 노점에서 김이 나는 팬에 담긴 빨간 떡볶이를 젓는 모습이에요. 사진: 인스타그램 @masisdda (instagram.com/p/Cm3swV_ych8/)" >}}
 
-{{< figure src="images/photos/seoul-blog-gwangjang-jeon-01.webp" alt="광장시장의 노릇하게 쌓인 빈대떡" caption="광장시장의 노릇하게 쌓인 빈대떡. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+{{< figure src="images/photos/seoul-gwangjang-jeon-commons-01.webp" alt="광장시장의 전과 부침 모둠" caption="광장시장의 전과 부침 모둠. 사진: Pfc. Bo Park, 2ID PAO, US Army, 퍼블릭 도메인 (위키미디어 커먼즈)" >}}
 
 ## 🚶 시장 다음에는 어디로 갈까요?
 

@@ -60,7 +60,7 @@ The free part is worth your time too. A coastal path drops to Umutgae Coast, whe
 
 {{< figure src="images/photos/jeju-seongsan-ig-aerial-02.webp" alt="Aerial view of the Seongsan Ilchulbong crater and the coast behind it" caption="The full crater of Seongsan Ilchulbong with the east Jeju coast behind it. Photo: Instagram @sofikraus_travelmoments (instagram.com/p/DYY27z2DCQh/)" >}}
 
-{{< figure src="images/photos/jeju-blog-seongsan-sunrise-01.webp" alt="Sunrise over the sea with Seongsan Ilchulbong in the distance" caption="Sunrise over the sea with Seongsan Ilchulbong in the distance. Photo: Naver blog image (author unconfirmed)" >}}
+{{< figure src="images/photos/jeju-seongsan-sunrise-commons-01.webp" alt="Sunrise sky over the sea with Seongsan Ilchulbong on the horizon" caption="Sunrise sky over the sea with Seongsan Ilchulbong on the horizon. Photo: Sukkim1996, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
 ## ⛴️ Take the ferry to Udo Island
 

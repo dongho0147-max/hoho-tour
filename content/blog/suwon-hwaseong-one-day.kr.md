@@ -94,7 +94,7 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 {{< collage "images/photos/suwon-ig-snow-pavilion-01.webp|Snow-covered roofs and pavilion at Hwaseong Fortress|사진: 인스타그램 @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/Df_28JLE7t7)" "images/photos/suwon-ig-sunset-wall-01.webp|붉은 노을 아래 수원 화성 성벽과 누각|Photo: Instagram @seoul.southkorea (instagram.com/p/Ch1pN0WPzKV/)" >}}
 
-{{< figure src="images/photos/suwon-blog-wall-night-01.webp" alt="해 질 녘 불을 밝힌 도시 위의 화성 성곽" caption="해 질 녘 불을 밝힌 도시 위의 화성 성곽. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+{{< figure src="images/photos/suwon-wall-night-commons-01.webp" alt="밤에 불을 밝힌 화성 성곽과 누각" caption="밤에 불을 밝힌 화성 성곽과 누각. 사진: Rtflakfizer, CC BY-SA 4.0 (위키미디어 커먼즈)" >}}
 
 ## 🏯 화성행궁 안에는 무엇이 있나요?
 

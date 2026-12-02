@@ -1310,35 +1310,8 @@ incheon-naver-wolmi-walk-01:
 gyeongju-cheomseongdae-ed-01:
   width: 1755
   height: 896
-danyang-blog-paragliding-01:
-  width: 1400
-  height: 1050
-gwangju-blog-yangnim-alley-01:
-  width: 1260
-  height: 1680
-jeju-blog-seongsan-sunrise-01:
-  width: 1600
-  height: 892
 jeju-blog-aewol-cafe-01:
   width: 1600
-  height: 1200
-sokcho-blog-ulsanbawi-01:
-  width: 1600
-  height: 900
-sokcho-blog-beach-sunrise-01:
-  width: 1600
-  height: 1200
-sokcho-blog-gaetbae-01:
-  width: 1600
-  height: 1200
-suwon-blog-wall-night-01:
-  width: 1450
-  height: 967
-seoul-blog-banpo-fountain-01:
-  width: 985
-  height: 1311
-seoul-blog-gwangjang-jeon-01:
-  width: 900
   height: 1200
 yeosu-odongdo-aerial-01:
   width: 1600
@@ -1642,3 +1615,30 @@ jeonju-pungnyeonjegwa-bonjeom-official-02:
 danyang-chungdoh-sundae-official-04:
   width: 1000
   height: 664
+sokcho-ulsanbawi-commons-01:
+  width: 1400
+  height: 933
+sokcho-beach-sunrise-commons-01:
+  width: 1400
+  height: 788
+sokcho-gaetbae-commons-01:
+  width: 1400
+  height: 933
+suwon-wall-night-commons-01:
+  width: 1400
+  height: 945
+seoul-gwangjang-jeon-commons-01:
+  width: 1400
+  height: 930
+seoul-banpo-fountain-commons-01:
+  width: 1400
+  height: 787
+gwangju-yangnim-church-commons-01:
+  width: 1000
+  height: 1400
+danyang-paragliding-commons-01:
+  width: 1400
+  height: 1050
+jeju-seongsan-sunrise-commons-01:
+  width: 1400
+  height: 933

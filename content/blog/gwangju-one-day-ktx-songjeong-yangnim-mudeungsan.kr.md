@@ -170,7 +170,7 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 
 **양림동은 광주의 선교사 마을이에요.** 오래된 선교사 사택과 교회, 정원이 모인 언덕이에요.
 
-{{< figure src="images/photos/gwangju-blog-yangnim-alley-01.webp" alt="알록달록하게 칠한 집들이 이어진 양림동 골목" caption="알록달록하게 칠한 집들이 이어진 양림동 골목. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+{{< figure src="images/photos/gwangju-yangnim-church-commons-01.webp" alt="양림동의 붉은 벽돌 양림교회 종탑" caption="양림동의 붉은 벽돌 양림교회 종탑. 사진: Bernard Gagnon, CC0 (위키미디어 커먼즈)" >}}
 
 도심과는 다른 분위기예요. 가는 길은 당일 지도 앱으로 확인하세요.
 

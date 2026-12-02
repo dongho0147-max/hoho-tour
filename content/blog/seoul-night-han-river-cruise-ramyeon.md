@@ -62,7 +62,7 @@ Here is the honest answer, and it matters. Seoul's official tourism page lists t
 
 {{< figure src="images/photos/seoul-hangang-ig-fountain-night-01.webp" alt="A long arc of lit water streaming from a bridge over the river at night, with a few people sitting on the bank" caption="A long arc of lit water streaming from a bridge over the river at night, with a few people sitting on the bank. Photo: Instagram @zhwan.c (instagram.com/zhwan.c/p/DZE-RQlGS83/)" >}}
 
-{{< figure src="images/photos/seoul-blog-banpo-fountain-01.webp" alt="The blue Banpo Rainbow Fountain lit up beside the bridge at night" caption="The blue Banpo Rainbow Fountain lit up beside the bridge at night. Photo: Naver blog image (author unconfirmed)" >}}
+{{< figure src="images/photos/seoul-banpo-fountain-commons-01.webp" alt="The Banpo Moonlight Rainbow Fountain lit up beside the bridge at night" caption="The Banpo Moonlight Rainbow Fountain lit up beside the bridge at night. Photo: Wvdp, CC0 (Wikimedia Commons)" >}}
 
 ## 🌊 What does the cruise feel like?
 

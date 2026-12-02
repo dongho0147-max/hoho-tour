@@ -213,7 +213,7 @@ faq:
 
 {{< figure src="images/photos/danyang-paraglide-04.jpg" alt="강 골짜기 위로 노을 속을 나는 초록 패러글라이더" caption="강 골짜기 위로 노을 속을 나는 초록 패러글라이더예요. 사진: 한국관광공사" >}}
 
-{{< figure src="images/photos/danyang-blog-paragliding-01.webp" alt="단양 산 위 맑고 푸른 하늘의 패러글라이더들" caption="단양 산 위 맑고 푸른 하늘의 패러글라이더들. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+{{< figure src="images/photos/danyang-paragliding-commons-01.webp" alt="단양의 산과 강 위를 나는 패러글라이더" caption="단양의 산과 강 위를 나는 패러글라이더. 사진: Douglas Perkins, CC BY 4.0 (위키미디어 커먼즈)" >}}
 
 {{< collage "images/photos/danyang-paragliding-close-01.jpg|이륙하며 빨간 날개를 펴는 패러글라이더|사진: 단양군청" "images/photos/danyang-paraglide-06.jpg|풀밭 비탈에서 떠오르는 주황 패러글라이더|사진: 한국관광공사" "images/photos/danyang-paragliding-far-01.jpg|멀리 단양 시내와 강 위를 나는 패러글라이더|사진: Seoul Travel Pass" >}}
 

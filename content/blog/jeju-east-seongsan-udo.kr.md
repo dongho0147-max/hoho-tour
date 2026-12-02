@@ -68,7 +68,7 @@ stops:
 
 {{< figure src="images/photos/jeju-seongsan-ig-aerial-02.webp" alt="성산일출봉 화구와 뒤로 이어진 해안을 하늘에서 본 모습" caption="성산일출봉 화구와 뒤로 이어진 제주 동쪽 해안이에요. Photo: Instagram @sofikraus_travelmoments (instagram.com/p/DYY27z2DCQh/)" >}}
 
-{{< figure src="images/photos/jeju-blog-seongsan-sunrise-01.webp" alt="멀리 성산일출봉이 보이는 바다 위 일출" caption="멀리 성산일출봉이 보이는 바다 위 일출. 사진: 네이버 블로그 이미지 (작성자 미확인)" >}}
+{{< figure src="images/photos/jeju-seongsan-sunrise-commons-01.webp" alt="수평선에 성산일출봉이 보이는 일출 하늘" caption="수평선에 성산일출봉이 보이는 일출 하늘. 사진: Sukkim1996, CC BY-SA 4.0 (위키미디어 커먼즈)" >}}
 
 ## ⛴️ 우도행 배를 타세요
 
