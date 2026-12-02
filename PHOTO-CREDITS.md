@@ -873,3 +873,5 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - photos/daejeon-ssd-dcc-night-01.webp: Naver blog photo by @kiki404-, post in Drive SOURCES.csv (PM Drive set 2026-12-02); rights not cleared, user takes responsibility (user messages 2026-12-01 09:30 and 2026-12-02 21:15). Credit in caption/collage. Resized and converted to WebP.
 
 - hubs/daejeon-mood-ssd-01.webp: Daejeon hub header, 3:2 crop of the Seongsimdang main store photo by Naver blog @sin7u (same source as photos/daejeon-ssd-main-exterior-01.webp); rights not cleared, user takes responsibility (user messages 2026-12-01 09:30 and 2026-12-02 21:15; hub swap requested 2026-12-03 via main). Replaces the AI-generated daejeon-mood illustration.
+
+- hubs/daegu-mood-gyesan-01.webp: Daegu hub header, 3:2 crop (digitally cropped) of photos/daegu-01.webp, Gyesan Cathedral by Šolon, CC BY-SA 4.0 (Wikimedia Commons, source link in the daegu-01.webp row above). Replaces the AI-generated daegu-mood illustration (requested 2026-12-03 via main).

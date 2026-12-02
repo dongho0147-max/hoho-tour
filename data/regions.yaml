@@ -123,7 +123,9 @@ regions:
     cities: [Daegu]
     cities_ko: [대구]
     subthemes: [itineraries, food-restaurants, day-trips]
-    image: images/hubs/daegu-mood.webp
+    image: images/hubs/daegu-mood-gyesan-01.webp
+    image_alt: "Gyesan Cathedral in Daegu, a red-brick church with twin spires behind a pine tree and a crucifix"
+    image_alt_ko: "소나무와 십자가 뒤로 쌍탑이 솟은 대구 계산성당"
     card_image: images/cards/daegu-card-home-1.webp
     blurb: "KTX in, modern alleys and Seomun Market in a day."
     blurb_ko: "KTX로 들어와 하루에 근대골목과 서문시장."
