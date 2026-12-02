@@ -3,7 +3,7 @@ title: "Tokyo in 3 Days: Asakusa, Shibuya, Shinjuku, and the Train Math That Sav
 description: "A 3-day Tokyo route for first-time visitors: Senso-ji and the Skytree, Shibuya Sky at sunset, a free Shinjuku observatory, plus airport trains, subway passes, and the 2026 tax-free change."
 date: 2026-11-20
 image: "images/photos/tokyo-commons-sensoji-night-01.webp"
-image_alt: "Shibuya scramble crossing at night with crowds and lit billboards"
+image_alt: "Senso-ji temple lit at night"
 regions: ["tokyo"]
 themes: ["itineraries", "transit-tips"]
 stops:
@@ -156,6 +156,8 @@ Time Shibuya for late afternoon. Watch the scramble crossing from the station, t
 
 The Klook listing shows 4.7 out of 5 from over 47,000 reviews, which matches the crowds. If the sunset slot is gone, the free alternative is the observation floor of the Tokyo Metropolitan Government Building in Shinjuku, which the next day covers anyway.
 
+{{< collage "images/photos/tokyo-naver-takeshita-01.webp|Takeshita Street in Harajuku, a pedestrian lane under a rainbow balloon arch|Photo: Naver blog @happyhobbang95" "images/photos/tokyo-naver-meiji-sake-01.webp|Sake barrels stacked along the Meiji Jingu approach, a woman seen from behind|Photo: Naver blog @happyhobbang95" >}}
+
 ## 🏙️ Day 3: Shinjuku, a free view, and the park that closes on Mondays
 
 Shinjuku is the world's busiest station and a full day on its own. Start at the Tokyo Metropolitan Government Building, where both observatories on the 45th floor are free. The South Observatory is closed on the first and third Tuesdays of each month and the North on the second and fourth Mondays, so one is always open on a normal day. On a clear winter morning you can see Mount Fuji from here without paying a yen. Then cross to Shinjuku Gyoen, the city's best-paid park at {{< pr "500 yen" >}}, and the single most useful fact about it is that it closes on Mondays. It opens seven days a week during cherry blossom season and the November chrysanthemum exhibition, but the rest of the year, Monday is a dead day.
@@ -173,6 +175,8 @@ Two add-ons earn their time. teamLab Planets in Toyosu is the immersive digital 
 The other is **Toyosu Market** itself, where the tuna auctions moved from Tsukiji in 2018. Watching the market from the visitor decks is free, and it pairs naturally with teamLab ten minutes away. The old Tsukiji site, remember, still lives on as the outer market from Day 1's breakfast.
 
 {{< aff href="https://www.klook.com/activity/25300-teamlab-planets-toyosu-tokyo-ticket/?aid=145455" text="Book teamLab Planets tickets on Klook" >}}
+
+{{< figure src="images/photos/tokyo-naver-ginza-01.webp" alt="Ginza main street lined with glass towers on a clear day" caption="Ginza main street lined with glass towers on a clear day. Photo: Naver blog @happyhobbang95, digitally edited" >}}
 
 ## 🛍️ Shopping: the tax-free rules changed on November 1, 2026
 

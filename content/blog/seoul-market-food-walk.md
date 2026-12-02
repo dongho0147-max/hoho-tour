@@ -80,6 +80,8 @@ The gimbap you see in the market is not the gimbap from a convenience store, and
 
 {{< figure src="images/photos/seoul-gwangjang-jeon-commons-01.webp" alt="Trays of pan-fried pancakes and jeon at Gwangjang Market" caption="Trays of pan-fried pancakes and jeon at Gwangjang Market. Photo: Pfc. Bo Park, 2ID PAO, US Army, public domain (Wikimedia Commons)" >}}
 
+{{< collage "images/photos/seoul-naver-namdaemun-tteokbokki-01.webp|Two paper cups of tteokbokki and fried snacks at Namdaemun Market|Photo: Naver blog @geeyooni" "images/photos/seoul-naver-namdaemun-goods-01.webp|A basket of colorful fabric bags and goods with a price tag at Namdaemun Market|Photo: Naver blog @geeyooni" "images/photos/seoul-naver-namdaemun-kalguksu-alley-01.webp|The arcade entrance and floor signs near Namdaemun Market|Photo: Naver blog @geeyooni" >}}
+
 ## 🚶 Where do you go after the market?
 
 By late morning, the market starts to fill with visitors, and that is your cue to leave. The walk from Gwangjang to the old streets around Jongno takes ten minutes, and it feels like stepping from one century into another and then back again. The alleys here are narrow, the buildings are low, and the shops are the kind that have been selling the same thing for forty years: brassware, paper, tea, herbal medicine.

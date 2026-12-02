@@ -116,6 +116,8 @@ stops:
 
 {{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="소규모 한식 BBQ 나이트 푸드투어 예약하기" >}}
 
+{{< collage "images/photos/seoul-naver-banpo-sunset-01.webp|반포 한강공원 나무 뒤로 번지는 노을|사진: 네이버 블로그 @taste_u" "images/photos/seoul-naver-banpo-sunset-02.webp|한강 다리와 도심 빌딩 위의 주황빛 노을|사진: 네이버 블로그 @taste_u" "images/photos/seoul-naver-banpo-picnic-01.webp|푸른 하늘 아래 피크닉하는 사람들이 있는 반포 한강공원 잔디밭|사진: 네이버 블로그 @taste_u" >}}
+
 ## 🚫 이럴 땐 건너뛰세요
 
 **예보가 폭우나 강풍이라면 크루즈는 건너뛰세요.** 운항이 취소될 수 있고, 폭풍우 속 강은 즐겁지 않아요. 분수만 보고 싶은데 11월이라면 분수는 쉬고 있어요.

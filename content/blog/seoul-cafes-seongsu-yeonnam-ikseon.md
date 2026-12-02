@@ -92,6 +92,8 @@ The trade-off is size. The rooms are small, the popular places have queues, and 
 
 {{< sticker kind="photo-spot" >}}
 
+{{< collage "images/photos/seoul-naver-ikseon-hanok-alley-01.webp|A hanok roofline and brick wall in an Ikseon-dong alley under a blue sky|Photo: Naver blog @nydelphie" "images/photos/seoul-naver-cafe-storefront-01.webp|A cafe storefront with a wreath beside the door|Photo: Naver blog @duriiiiiiiii_" "images/photos/seoul-naver-margaret-terrace-01.webp|A cafe terrace with folding chairs and climbing flowers|Photo: Naver blog @wafflefry, digitally edited" >}}
+
 ## 🍰 What to order at each stop
 
 You do not need a fixed order, but it helps to have a plan. In Seongsu, order a flat white or a hand-drip coffee and a pastry, and judge the cafe on the coffee alone. In Yeonnam, order an iced americano and sit outside, and judge the cafe on the park view. In Ikseon-dong, order a dessert set and a tea or a latte, and judge the cafe on the room itself. Three stops, three different tests, and you will know which neighborhood is yours by the end of the day.

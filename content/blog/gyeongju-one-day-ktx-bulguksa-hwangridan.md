@@ -77,6 +77,8 @@ Come back into town for the afternoon, and walk the Daereungwon Tomb Complex. It
 
 Right next to the tombs stands Cheomseongdae, the oldest surviving observatory in East Asia. It is a stone tower from the 7th century, and it is smaller than most visitors expect, which is part of its charm. You look at it from the grass, take your photo, and move on. Ten minutes is enough, and that is fine.
 
+{{< collage "images/photos/gyeongju-naver-daereungwon-02.webp|Two big trees between grassy royal tomb mounds at Daereungwon|Photo: Naver blog @1220me" "images/photos/gyeongju-naver-cheomseongdae-day-01.webp|Cheomseongdae stone observatory under a blue sky|Photo: Naver blog @1220me" >}}
+
 ## 🍞 Late afternoon: Hwangridan-gil
 
 End the day on Hwangridan-gil, the cafe and snack street that runs past the tombs. It is where Gyeongju eats and shops now: hanok cafes, small restaurants, and street stalls in a row. The street food is the point. Try the 10-won bread, a sweet pancake stamped to look like the old 10-won coin, for about {{< pr "3,000 KRW" >}}. Try the cheese coin pancakes and the soft-serve too. A full snack crawl runs about 10,000 to {{< pr "15,000 KRW" >}} per person.

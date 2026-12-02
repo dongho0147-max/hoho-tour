@@ -100,6 +100,8 @@ faq:
 
 {{< figure src="images/photos/gyeongju-commons-anapji-night-01.webp" alt="어두워지는 하늘 아래 연못가에 불이 켜진 전각들" caption="밤의 안압지 풍경이에요. 사진: Serena Kang, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
+{{< collage "images/photos/gyeongju-naver-cheomseongdae-night-01.webp|밤하늘 아래 조명이 켜진 첨성대|사진: 네이버 블로그 @owo_q" "images/photos/gyeongju-naver-daereungwon-01.webp|대릉원의 풀 덮인 왕릉 언덕과 푸른 나무, 낮 풍경|사진: 네이버 블로그 @1220me" >}}
+
 ## 🍜 황리단길에서 마무리
 
 **카페와 간식의 거리 황리단길에서 밤을 마무리하세요.** 낮보다 밤에 더 활기차고, 한옥 카페가 안쪽에서부터 빛나요. 창가 자리가 있는 카페를 골라 따뜻한 음료를 시키고 앉아 있으세요.
@@ -107,6 +109,8 @@ faq:
 배가 고프다면 노점에서 십원빵과 치즈 팬케이크를 찾아보세요. 영업 시간은 가게마다 달라요.
 
 {{< aff href="https://www.klook.com/en-US/activity/236761-gyeongju-bulguksa-temple-national-museum-full-day-cultural-tour/?aid=145455" text="경주 불국사·박물관 문화 투어 예약하기" >}}
+
+{{< figure src="images/photos/gyeongju-naver-hwangnidan-01.webp" alt="푸른 하늘 아래 황리단길 가게들" caption="푸른 하늘 아래 황리단길 가게들. 사진: 네이버 블로그 @1220me, 디지털 보정" >}}
 
 ## 💰 야경 명소: 무엇이 무료이고 무엇이 아닐까
 

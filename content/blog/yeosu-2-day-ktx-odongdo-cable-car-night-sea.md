@@ -108,6 +108,8 @@ It closes on the first Wednesday of each month (not in April to June or August t
 
 {{< aff href="https://www.klook.com/en-US/activity/166245-hyangiram-hermitage-yeosu-cable-car-dolsan-station-one-day-city-highlights-sightseeing-tour/?aid=145455" text="See the Yeosu city highlights private tour on Klook" >}}
 
+{{< collage "images/photos/yeosu-naver-nangmanpocha-dusk-01.webp|Nangman Pocha tent stalls lit at dusk|Photo: Naver blog @ontheroad_gh" "images/photos/yeosu-naver-turtleship-night-01.webp|The turtle ship replica at night|Photo: Naver blog @ontheroad_gh" "images/photos/yeosu-naver-hamel-lighthouse-01.webp|The red Hamel Lighthouse at sunset|Photo: Naver blog @ontheroad_gh" >}}
+
 ## 🦀 What Yeosu tastes like
 
 The city lists ten signature tastes, and two are the ones to plan around.

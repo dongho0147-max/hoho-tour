@@ -104,6 +104,8 @@ stops:
 
 {{< figure src="images/photos/seoulcafe-p13-03.webp" alt="길가 카페 바 자리에 나란히 앉은 두 사람의 뒷모습" caption="길가 카페 바 자리에 나란히 앉은 두 사람의 뒷모습이에요. 사진: Pexels" >}}
 
+{{< collage "images/photos/seoul-naver-ikseon-hanok-alley-01.webp|푸른 하늘 아래 익선동 골목의 한옥 지붕과 벽돌담|사진: 네이버 블로그 @nydelphie" "images/photos/seoul-naver-cafe-storefront-01.webp|문 옆에 화환이 걸린 카페 입구|사진: 네이버 블로그 @duriiiiiiiii_" "images/photos/seoul-naver-margaret-terrace-01.webp|덩굴꽃이 올라간 카페 테라스와 접이식 의자|사진: 네이버 블로그 @wafflefry, 디지털 보정" >}}
+
 ## 🍰 곳곳에서 뭘 시킬까요?
 
 **정해진 순서는 없지만 계획이 있으면 편해요.** 성수에서는 플랫 화이트나 핸드드립 커피와 빵을 시키고, 커피 하나만으로 카페를 평가하세요. 연남에서는 아이스 아메리카노를 시켜 밖에 앉고, 공원 풍경으로 평가하세요.

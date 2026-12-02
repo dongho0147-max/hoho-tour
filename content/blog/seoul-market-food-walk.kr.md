@@ -98,6 +98,8 @@ stops:
 
 {{< figure src="images/photos/seoul-gwangjang-jeon-commons-01.webp" alt="광장시장의 전과 부침 모둠" caption="광장시장의 전과 부침 모둠. 사진: Pfc. Bo Park, 2ID PAO, US Army, 퍼블릭 도메인 (위키미디어 커먼즈)" >}}
 
+{{< collage "images/photos/seoul-naver-namdaemun-tteokbokki-01.webp|남대문시장의 떡볶이와 튀김 종이컵|사진: 네이버 블로그 @geeyooni" "images/photos/seoul-naver-namdaemun-goods-01.webp|남대문시장의 알록달록한 천 가방과 잡화 바구니|사진: 네이버 블로그 @geeyooni" "images/photos/seoul-naver-namdaemun-kalguksu-alley-01.webp|남대문시장 아케이드 입구와 층별 간판|사진: 네이버 블로그 @geeyooni" >}}
+
 ## 🚶 시장 다음에는 어디로 갈까요?
 
 **오전 늦게 관광객이 늘기 시작하면 나설 때예요.** 광장시장에서 종로 쪽으로 걸어 나가면 시대를 넘나드는 느낌이 들어요. 골목은 좁고 건물은 낮고, 오래된 가게들이 눈에 띄어요.

@@ -52,6 +52,8 @@ If you lose the card, it is gone, and so is whatever balance was on it. Treat it
 
 If you want the airport leg handled before you land, a booked pickup means a driver is waiting when you walk out.
 
+{{< collage "images/photos/subway-naver-ticket-machine-01.webp|A subway ticket vending and card reload machine with a single-use card in the slot|Photo: Naver blog @ehrjfh2" "images/photos/subway-naver-gate-reader-01.webp|A subway fare gate with its card reader|Photo: Naver blog @haluyeoseos" "images/photos/subway-naver-reload-machine-01.webp|A card reload machine at a subway station|Photo: Naver blog @monohuma, digitally edited" >}}
+
 ## 🚇 How do you read a station?
 
 A Seoul subway station is a small underground neighborhood, and the signs are doing more work than they first appear to do. Every line has a color and a number, and every station has a number of its own, so you can navigate by numbers alone even if you cannot read a word of Korean. **Line 2** is green and runs in a big circle around the city.

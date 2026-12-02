@@ -78,11 +78,15 @@ Give it 15 to 20 minutes. There is nothing to enter and no ticket to buy, so thi
 
 {{< figure src="images/photos/gyeongju-commons-anapji-night-01.webp" alt="Lit pavilions along a pond under a darkening sky" caption="Anapji Pond at night. Photo: Serena Kang, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
+{{< collage "images/photos/gyeongju-naver-cheomseongdae-night-01.webp|Cheomseongdae lit up against the night sky|Photo: Naver blog @owo_q" "images/photos/gyeongju-naver-daereungwon-01.webp|A grassy royal tomb mound and a leafy tree at Daereungwon, by day|Photo: Naver blog @1220me" >}}
+
 ## 🍜 Finish on Hwangridan-gil
 
 End the night on Hwangridan-gil, the cafe and snack street. It is livelier after dark than in the daytime, and the hanok cafes glow from inside. Pick a cafe with a window seat, order something warm, and sit. If you are still hungry, look for street snacks such as 10-won bread. Stall and cafe hours vary, so check before you count on a late bite.
 
 {{< aff href="https://www.klook.com/en-US/activity/236761-gyeongju-bulguksa-temple-national-museum-full-day-cultural-tour/?aid=145455" text="Book a Gyeongju Bulguksa and museum day tour" >}}
+
+{{< figure src="images/photos/gyeongju-naver-hwangnidan-01.webp" alt="Shopfronts along Hwangridan-gil under a blue sky" caption="Shopfronts along Hwangridan-gil under a blue sky. Photo: Naver blog @1220me, digitally edited" >}}
 
 ## 💰 Night views: hours, cost and lights
 

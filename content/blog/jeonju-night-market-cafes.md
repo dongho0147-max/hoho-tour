@@ -84,6 +84,8 @@ If you do not drink, the same restaurants serve the food without the makgeolli, 
 
 {{< sticker kind="yum" >}}
 
+{{< figure src="images/photos/jeonju-naver-pungnammun-night-01.webp" alt="Pungnammun Gate lit up at night" caption="Pungnammun Gate lit up at night. Photo: Naver blog @0066olivia" >}}
+
 ## 🌙 Where do you go when the market closes?
 
 Walk to the river. The Jeonju River runs past Nambu Market, and the riverside path is quiet and well lit after dark. It is the right place to walk off dinner, and it is much calmer than the village streets. Ten minutes there resets the evening, and then you can decide whether you want a second round or a bed.
@@ -125,6 +127,8 @@ At 17:00 on Fridays and Saturdays, a 100 m stretch of Pungnammun 2-gil, from Pun
 {{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="A brick cathedral with a central bell tower and two domed side towers under a blue sky" caption="A brick cathedral with a central bell tower and two domed side towers under a blue sky. Photo: Naver blog hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
 
 {{< figure src="images/photos/jeonju-gyeonggijeon-ed-01.webp" alt="Gyeonggijeon Shrine in Jeonju on a clear day" caption="Gyeonggijeon Shrine in Jeonju on a clear day. Photo: Bernard Gagnon, CC0 (Wikimedia Commons), digitally enhanced" >}}
+
+{{< collage "images/photos/jeonju-naver-jaman-mural-01.webp|A hillside lane of blue-painted walls at Jaman Mural Village|Photo: Naver blog @dlalgus106" "images/photos/jeonju-naver-jaman-totoro-01.webp|A Totoro mural on a wall in Jaman Mural Village|Photo: Naver blog @dlalgus106" >}}
 
 ## 🌅 If you wake up early
 

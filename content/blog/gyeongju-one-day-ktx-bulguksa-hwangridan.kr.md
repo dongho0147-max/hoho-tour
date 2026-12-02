@@ -93,6 +93,8 @@ stops:
 
 잔디 위에서 바라보고 사진을 찍고 다음으로 넘어가세요. 10분이면 충분해요.
 
+{{< collage "images/photos/gyeongju-naver-daereungwon-02.webp|대릉원 풀 덮인 왕릉 사이의 큰 나무 두 그루|사진: 네이버 블로그 @1220me" "images/photos/gyeongju-naver-cheomseongdae-day-01.webp|푸른 하늘 아래 첨성대|사진: 네이버 블로그 @1220me" >}}
+
 ## 🍞 늦은 오후: 황리단길
 
 **황리단길에서 하루를 마무리하세요.** 고분 옆에 있는 카페와 길거리 간식의 거리예요. 지금 경주 사람들이 먹고 쇼핑하는 곳으로, 한옥 카페, 작은 식당, 노점이 줄지어 있어요.

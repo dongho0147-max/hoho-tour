@@ -108,6 +108,8 @@ map_note: "Yongsan Station is the Seoul departure point and stays off the map. H
 
 {{< aff href="https://www.klook.com/en-US/activity/166245-hyangiram-hermitage-yeosu-cable-car-dolsan-station-one-day-city-highlights-sightseeing-tour/?aid=145455" text="Klook에서 여수 시티 하이라이트 프라이빗 투어 보기" >}}
 
+{{< collage "images/photos/yeosu-naver-nangmanpocha-dusk-01.webp|해 질 녘 불이 켜진 낭만포차 노점들|사진: 네이버 블로그 @ontheroad_gh" "images/photos/yeosu-naver-turtleship-night-01.webp|밤의 거북선 모형|사진: 네이버 블로그 @ontheroad_gh" "images/photos/yeosu-naver-hamel-lighthouse-01.webp|해 질 녘 붉은 하멜등대|사진: 네이버 블로그 @ontheroad_gh" >}}
+
 ## 🦀 여수의 맛
 
 여수시는 대표 음식 10가지를 '여수 10미'로 꼽아요. 이 가운데 두 가지를 중심에 두면 좋아요.

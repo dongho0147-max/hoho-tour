@@ -51,6 +51,8 @@ faq:
 
 {{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="Join a small-group Korean BBQ night food tour" >}}
 
+{{< collage "images/photos/seoul-naver-hongdae-cafe-01.webp|Matcha lattes and pastries on a cafe tray|Photo: Naver blog @pang_doo" "images/photos/seoul-naver-gyeongui-line-01.webp|A tree-lined path in Gyeongui Line Forest Park|Photo: Naver blog @pang_doo" >}}
+
 ## 🍽️ The one lunch pick
 
 **Eulmildae**, Pyongyang-style cold buckwheat noodles. Google rating 4.2 from 4,482 reviews, the most reviews of any Hongdae-area place on the Korea on a Plate list (checked 25 November 2026; counts keep changing). Open daily 11:00 to 22:00, 24 Sungmun-gil, Mapo-gu, 408 m from Daeheung Station (Line 6) Exit 2. Visit Seoul says the noodles use a lot of starch and may not suit everyone. Sources: Visit Seoul for hours and address, Korea on a Plate for the rating.

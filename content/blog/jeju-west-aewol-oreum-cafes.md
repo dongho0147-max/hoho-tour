@@ -96,6 +96,8 @@ The big cafes fill up on weekend afternoons, so if you want a window seat, arriv
 
 > **🔥 Local tip:** Aewol Cafe Street gets busiest around lunch, so aim to arrive before 11:00 if you want a sea-view seat without a wait. The light after 15:00 is the pretty one for photos, and the brunch crowds thin out by then.
 
+{{< collage "images/photos/jeju-naver-aewol-cafe-seaview-01.webp|A bright cafe interior with big windows facing the sea in Aewol|Photo: Naver blog @yoo_banjang" "images/photos/jeju-naver-aewol-bomnal-01.webp|A wooden cafe hut with a deck beside the sea in Aewol|Photo: Naver blog @yoo_banjang" >}}
+
 ## 🌅 Sunset on Saebyeol Oreum
 
 Saebyeol Oreum is a low volcanic cone, and it is the sunset stop on this route. The walk up takes about 20 to 30 minutes on a clear path, and the top gives you a wide view over the fields and the sea. In late November the sun sets around 17:30, so start up by 16:45. It is not a hard climb, but wear proper shoes: the path is dirt and loose stone in places.

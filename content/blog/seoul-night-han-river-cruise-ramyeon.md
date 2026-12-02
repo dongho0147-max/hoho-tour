@@ -102,6 +102,8 @@ Rent a bike. The riverside path runs for kilometers in both directions, and the 
 
 If you want a proper dinner instead of ramyeon, the restaurants around Yeouido and Banpo are a short taxi ride away, but honestly, the ramyeon is the memory. Save the proper dinner for another night.
 
+{{< collage "images/photos/seoul-naver-banpo-sunset-01.webp|Sunset sky behind a tree beside the Han River at Banpo|Photo: Naver blog @taste_u" "images/photos/seoul-naver-banpo-sunset-02.webp|Orange sunset over the Han River bridges and city towers|Photo: Naver blog @taste_u" "images/photos/seoul-naver-banpo-picnic-01.webp|A grassy Banpo riverside lawn with picnickers under a blue sky|Photo: Naver blog @taste_u" >}}
+
 ## 🚫 Skip this if...
 
 Skip the cruise if the forecast is heavy rain or strong wind, because the sailing can be cancelled and the river is not fun in a storm. Skip the Moonlight Cruise if you only care about the fountain and it is November, because the fountain is off until April. And skip the late Starlight Cruise if you have an early morning the next day, because the river will still be there tomorrow and your alarm will not care.

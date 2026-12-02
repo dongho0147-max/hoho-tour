@@ -87,6 +87,8 @@ faq:
 
 {{< aff href="https://www.klook.com/en-US/destination/p50001575-jeonju-hanok-village/?aid=145455" text="클룩에서 전주 한옥마을 액티비티 보기" >}}
 
+{{< figure src="images/photos/jeonju-naver-pungnammun-night-01.webp" alt="밤에 조명이 켜진 풍남문" caption="밤에 조명이 켜진 풍남문. 사진: 네이버 블로그 @0066olivia" >}}
+
 ## 🌙 시장이 문을 닫으면 어디로 갈까?
 
 **남부시장 옆으로 흐르는 전주천을 따라 걸어 보세요.** 마을 골목보다 조용해서 식사 뒤에 소화도 시킬 겸 걷기 좋아요. 밤에는 길이 어두울 수 있으니 환한 구간을 따라 걸으세요.
@@ -138,6 +140,8 @@ faq:
 {{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="푸른 하늘 아래 종탑과 둥근 지붕의 탑이 있는 벽돌 성당" caption="푸른 하늘 아래 종탑과 둥근 지붕의 탑이 있는 벽돌 성당이에요. 사진: 네이버 블로그 hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
 
 {{< figure src="images/photos/jeonju-gyeonggijeon-ed-01.webp" alt="맑은 날의 전주 경기전" caption="맑은 날의 전주 경기전. 사진: Bernard Gagnon, CC0 (Wikimedia Commons), 하늘 보정" >}}
+
+{{< collage "images/photos/jeonju-naver-jaman-mural-01.webp|자만 벽화마을의 파란 벽이 이어진 언덕 골목|사진: 네이버 블로그 @dlalgus106" "images/photos/jeonju-naver-jaman-totoro-01.webp|자만 벽화마을 담벼락의 토토로 벽화|사진: 네이버 블로그 @dlalgus106" >}}
 
 ## 🌅 일찍 일어났다면 새벽시장
 
