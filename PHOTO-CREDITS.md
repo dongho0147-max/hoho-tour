@@ -875,3 +875,5 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - hubs/daejeon-mood-ssd-01.webp: Daejeon hub header, 3:2 crop of the Seongsimdang main store photo by Naver blog @sin7u (same source as photos/daejeon-ssd-main-exterior-01.webp); rights not cleared, user takes responsibility (user messages 2026-12-01 09:30 and 2026-12-02 21:15; hub swap requested 2026-12-03 via main). Replaces the AI-generated daejeon-mood illustration.
 
 - hubs/daegu-mood-gyesan-01.webp: Daegu hub header, 3:2 crop (digitally cropped) of photos/daegu-01.webp, Gyesan Cathedral by Šolon, CC BY-SA 4.0 (Wikimedia Commons, source link in the daegu-01.webp row above). Replaces the AI-generated daegu-mood illustration (requested 2026-12-03 via main).
+
+- hubs/<region>-mood-card-01.webp (seoul, busan, incheon, jeju, gyeongju, gangwon, jeonju, daegu, gwangju, gyeonggi-suwon, daejeon, chungcheong, yeosu, tokyo): 2026-12-03, each hub header is a 3:2 crop of that region's home card photo (user: "카드 썸네일이랑 똑같이 바꿔", 2026-12-03 00:28). Credits are the same as the matching images/cards/* photo above; digitally cropped.

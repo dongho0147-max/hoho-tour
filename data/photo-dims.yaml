@@ -1713,3 +1713,17 @@ daejeon-ssd-dcc-night-01:
   height: 626
 daejeon-mood-ssd-01: {width: 900, height: 600}
 daegu-mood-gyesan-01: {width: 1200, height: 800}
+seoul-mood-card-01: {width: 900, height: 600}
+busan-mood-card-01: {width: 724, height: 483}
+incheon-mood-card-01: {width: 900, height: 600}
+jeju-mood-card-01: {width: 900, height: 600}
+gyeongju-mood-card-01: {width: 900, height: 600}
+gangwon-mood-card-01: {width: 1200, height: 800}
+jeonju-mood-card-01: {width: 900, height: 600}
+daegu-mood-card-01: {width: 900, height: 600}
+gwangju-mood-card-01: {width: 900, height: 600}
+gyeonggi-suwon-mood-card-01: {width: 900, height: 600}
+daejeon-mood-card-01: {width: 900, height: 600}
+chungcheong-mood-card-01: {width: 900, height: 600}
+yeosu-mood-card-01: {width: 900, height: 600}
+tokyo-mood-card-01: {width: 900, height: 600}
