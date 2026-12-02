@@ -43,8 +43,6 @@ Bring cash. Cards work in more and more stalls every year, but the old market st
 
 > **🔥 Local tip:** Order only from a stall where the price is written down where you can see it before you order. That is the one rule worth following since a late-2025 overcharging case pushed the market to post prices openly. The two famous millstone stalls, Soonhee-ne and Park Ga-ne, list bindaetteok at about 5,000 to {{< hl "6,000 KRW" >}}, and a weekday lunch window around 11:30 to 13:00 gets you a seat at the counter without a long queue.
 
-{{< sticker kind="pro-tip" >}}
-
 If it is your first time and you want a guide for the first hour, small-group food tours cover this market well.
 
 {{< aff href="https://www.klook.com/en-US/activity/87680-seoul-food-tour/?aid=145455" text="Browse small-group Seoul food tours on Klook" >}}

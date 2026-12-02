@@ -153,8 +153,6 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 **비가 오면 돌계단이 미끄럽고 어차도 운행하지 않을 수 있으니 성곽 전체 한 바퀴는 건너뛰세요.** 11월 말에는 궁궐 야간 개장이 끝났으니 건너뛰세요.
 
-{{< sticker kind="warning" >}}
-
 ## 🛏️ 어디에 묵을까요?
 
 당일치기 코스예요. 묵는다면 행궁 근처의 No.25 수원화성행궁이 있어요. 현재 1박 요금은 확인하지 못했으니 아고다에서 날짜를 넣어 가격을 보세요.

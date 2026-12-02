@@ -89,8 +89,6 @@ Now the queue game. Arrive at 07:40 to 08:10, right at opening, and you walk in 
 
 > **💡 Pro Tip:** Decide your order before you join the queue. The two names to remember are twigim soboro, the fried streusel bun with red bean from 1980, and buchu-ppang, the chive bread from 1986. Both are the reason the shop exists. If you stand inside staring at 200 kinds of bread with no plan, the crowd will decide for you.
 
-{{< sticker kind="must-visit" >}}
-
 {{< collage "images/photos/daejeon-seongsimdang-bonjeom-naver-03.webp|Seongsimdang main store, photo 1|Photo: Naver blog" "images/photos/daejeon-seongsimdang-bonjeom-naver-04.webp|Seongsimdang main store, photo 2|Photo: Naver blog" >}}
 
 ## 🛒 What to order, and what it costs
@@ -176,5 +174,3 @@ If you stay the night, stay near Daejeon Station or in Dunsan. The station side 
 One last thing: eat the soboro on the day you buy it. It is fried, it is best warm, and tomorrow it is just a bun. The train home is the right place for the last one.
 
 {{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="Get a Korea Rail Pass for KTX day trips" >}}
-
-{{< sticker kind="warning" >}}

@@ -63,8 +63,6 @@ Seongsu is the most spacious. Yeonnam is the most relaxed. Ikseon-dong is the pr
 
 > **🔥 Local tip:** {{< mk "Do not try to visit five cafes in each neighborhood." >}} Two good cafes per neighborhood is the right pace. Three is the maximum before everything starts tasting the same and your feet give up.
 
-{{< sticker kind="thinking" >}}
-
 ## 🌳 How do you do Yeonnam-dong properly?
 
 Take the subway to **Hongik University Station** and walk to Yeonnam-dong, the quiet neighborhood just north of Hongdae. The center of it is the **Gyeongui Line Forest Park**, a long linear park built on an old railway line. The cafes sit along the park edges, with outdoor tables facing the trees. It is the most walkable cafe area in the city, and it is at its best in the late afternoon, when the light comes through the trees and the park fills with people walking dogs and riding bikes.
@@ -107,8 +105,6 @@ If you want a guided food walk to go with the cafe day, the **Gwangjang Market**
 
 Skip the crawl if you only like one kind of cafe, because the whole point is the contrast. If you only want warehouse cafes, spend the whole day in Seongsu. Skip Ikseon-dong on a Saturday evening if you hate queues, because the lanes are at their worst then. And skip the fifth cafe of the day, whatever neighborhood you are in, because by then you are drinking out of habit, not pleasure.
 
-{{< sticker kind="warning" >}}
-
 ## 🕐 Your one-day route, hour by hour
 
 | When | Where | What to do |
@@ -117,8 +113,6 @@ Skip the crawl if you only like one kind of cafe, because the whole point is the
 | Afternoon | Yeonnam-dong | Gyeongui Line Forest Park walk, park-side cafe |
 | Late afternoon | Hongdae edge | Short walk, a bakery stop if you want one |
 | Evening | Ikseon-dong | Hanok lanes, dessert cafe, lanterns after dark |
-
-{{< sticker kind="checklist" >}}
 
 Still hungry after the crawl? The [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts at Gwangjang Market with bindaetteok and mayak gimbap, and [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/) runs beef soup at dawn, baekban at noon, and barbecue at night.
 

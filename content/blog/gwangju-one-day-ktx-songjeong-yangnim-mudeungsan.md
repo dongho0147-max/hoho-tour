@@ -150,8 +150,6 @@ Fifteen minutes south on foot from the square (walking route unconfirmed, so che
 
 Start at the **Yangnim Village** Story Center, the tourist information point, open 10:00 to 17:00. Then walk the lanes to the Horace Underwood house, the old missionary homes, and **Penguin Village**, the alley of penguin statues and small shops that locals love for photos.
 
-{{< sticker kind="curious" >}}
-
 ## ⛰️ If you have half a day more: Mudeungsan
 
 Mudeungsan is the mountain that stands over every Gwangju skyline, a national park since 2013 and a UNESCO Global Geopark. The Jeungsimsa course from the temple of the same name is the classic route to Seoseokdae, the columnar rock ridge, and it takes about three hours up and two down (unconfirmed in part).

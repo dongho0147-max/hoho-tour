@@ -117,8 +117,6 @@ Ulsanbawi Rock is the famous hard hike, and you should know what you are signing
 
 {{< figure src="images/photos/sokcho-seorak-ig-snow-ridge-01.webp" alt="A hiker standing on a snowy rock above a snow-covered Seoraksan ridge" caption="Seoraksan ridges under snow in winter. Photo: Instagram @rok_tographer (instagram.com/p/CouWazjPGu4/)" >}}
 
-{{< sticker kind="tired-rest" >}}
-
 The valley trails near the entrance are the opposite: flat, shaded, and easy for anyone in walking shoes. That is the right call for a short trip. Bring water, wear shoes with grip, and dress in layers. The mountain is noticeably colder and windier than Sokcho town, even on a mild day, and the weather can turn while you are up there.
 
 ## 🍽️ Where do you sleep, and what do you eat?
@@ -134,8 +132,6 @@ Dinner belongs to Daepohang Port. The port is a working harbor with a long row o
 > **🔥 Local tip:** The price is the catch, not the fish: agree on the set and the price before you sit down, and check whether the maeuntang (spicy fish stew) at the end is included or extra.
 
 > **🔥 Local tip:** Dakgangjeong is a takeaway game, not a sit-down one. Manseok Dakgangjeong is one well-known name to try. Buy it in the afternoon, eat it cold at the hotel that night: that is exactly what it is made for. A box runs about {{< pr "20,000 KRW" >}} for boneless, based on the official online shop, checked September 2026.
-
-{{< sticker kind="thinking" >}}
 
 {{< figure src="images/photos/sokcho-05.webp" alt="Daepo Port in Sokcho with boats and harbor buildings" caption="Daepo Port in Sokcho with boats and harbor buildings. Photo: Bernard Gagnon, CC0" >}}
 

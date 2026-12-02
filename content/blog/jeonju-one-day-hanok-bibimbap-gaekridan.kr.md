@@ -104,8 +104,6 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 걷기 편한 신발을 신으세요. 마을은 전부 도보이고 골목은 돌과 벽돌이라 생각보다 많이 걷게 돼요.
 
-{{< sticker kind="map" >}}
-
 {{< figure src="images/photos/jeonju1-p13-01.webp" alt="푸른 기와지붕이 이어진 한옥 지붕들" caption="푸른 기와지붕이 이어진 한옥 지붕들이에요. 사진: Pexels" >}}
 
 {{< figure src="images/photos/jeonju-cathedral-01.webp" alt="푸른 하늘 아래 붉은 벽돌의 전동성당 정면" caption="푸른 하늘 아래 붉은 벽돌의 전동성당 정면이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
@@ -113,8 +111,6 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 {{< figure src="images/photos/jeonju-naver-hanok-roofs-01.webp" alt="멀리 산이 보이는 짙은 기와지붕의 한옥 지붕 물결" caption="멀리 산이 보이는 짙은 기와지붕의 한옥 지붕 물결이에요. 사진: 네이버 블로그 cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
 
 {{< figure src="images/photos/jeonju-naver-hanok-village-hall-01.webp" alt="푸른 하늘 아래 전주한옥마을 표석 옆의 한옥 건물" caption="푸른 하늘 아래 전주한옥마을 표석 옆의 한옥 건물이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
-
-{{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="가을 나무와 푸른 하늘 아래 두 개의 돔 탑이 있는 붉은 벽돌 성당" caption="가을 나무와 푸른 하늘 아래 두 개의 돔 탑이 있는 붉은 벽돌 성당이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
 
 {{< figure src="images/photos/jeonju-ig-hanok-lane-01.webp" alt="푸른 하늘 아래 한옥 지붕과 초록 나무 사이로 난 포장 골목" caption="전주 한옥마을, 한옥 지붕과 나무 사이로 난 골목이에요. Photo: Instagram @visitjeonju (instagram.com/visitjeonju/p/BiarAfkFxT0/)" >}}
@@ -161,8 +157,6 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 **가능하다면 네.** 당일치기 손님이 떠나고 등이 켜지는 밤에는 마을이 달라져요. 마을 안에는 한옥 게스트하우스가 있고, 마당 있는 집의 온돌바닥에서 자는 것도 경험의 일부예요.
 
 시장 가판과 막걸리까지 포함한 이 하루의 밤 버전이 [해 진 뒤의 전주 가이드](/kr/blog/jeonju-night-market-cafes/)예요. 그리고 시장 한 끼로 부족하다면 [서울의 옛 시장을 천천히 걷는 먹거리 산책](/kr/blog/seoul-market-food-walk/)이 서울에서의 같은 아이디어예요. 걷고, 가리키고, 먹고, 반복하세요.
-
-{{< sticker kind="thinking" >}}
 
 {{< aff href="https://www.klook.com/en-HK/activity/75845-naejang-mountain-jeonju-hanok-village/?aid=145455" text="클룩에서 내장산·전주 한옥마을 당일투어 보기" >}}
 

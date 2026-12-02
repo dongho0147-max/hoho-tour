@@ -169,8 +169,6 @@ stops:
 | 늦은 오후 | 월미도 | 바다열차는 17:10 막차 전에 |
 | 저녁 | 1호선으로 서울 복귀 | 도시로 돌아와 저녁 |
 
-{{< sticker kind="checklist" >}}
-
 ## 🍜 서울에서도 계속 먹어요
 
 **하루 동안의 국수와 바닷바람은 다음 끼니를 불러요.** 도시로 돌아와서는 [서울 시장 먹거리 투어](/kr/blog/seoul-market-food-walk/)로 노점을 걷고, [서울 노포: 백반과 바비큐](/kr/blog/seoul-old-restaurants-baekban-bbq/)에서 오래된 식당에 앉거나, [서울 카페 크롤: 성수, 연남, 익선](/kr/blog/seoul-cafes-seongsu-yeonnam-ikseon/)의 카페에서 느긋하게 쉬어 보세요.

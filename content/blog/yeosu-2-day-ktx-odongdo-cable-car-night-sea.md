@@ -125,8 +125,6 @@ Hyangiram is a temple on a cliff at the southern end of Dolsan island, and its n
 
 It is a long way south of the station, so plan a taxi or a tour. I could not confirm a bus schedule. The Klook private tour listed above includes Hyangiram in its title, so check what it covers before you book.
 
-{{< sticker kind="pro-tip" >}}
-
 🔥 Local tip: Sunrise times shift through the year, and the walk up from the car park includes steep steps. Check the sunrise time for your date and bring a light for the dark start.
 
 ## ✅ Your Yeosu trip at a glance
@@ -137,8 +135,6 @@ It is a long way south of the station, so plan a taxi or a tour. I could not con
 - Day 1 evening: Nangman Pocha Street, from 18:00, gejang baekban or a pocha dinner
 - Day 2 early: Hyangiram sunrise, then Dolsan gat kimchi shops on the way back
 - Day 2: KTX home from Yeosu-Expo (check the last train)
-
-{{< sticker kind="checklist" >}}
 
 ## 🛏️ If you stay the night
 

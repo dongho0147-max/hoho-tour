@@ -79,8 +79,6 @@ One thing to know before you book: the Klook listing for this cruise is not avai
 
 {{< figure src="images/photos/seoul-04.webp" alt="Rental bicycles along the Han River at night" caption="Rental bicycles along the Han River at night. Photo: TurnOnTheNight, CC BY-SA 4.0" >}}
 
-{{< sticker kind="curious" >}}
-
 ## 🍜 What is Han River ramyeon, and where do you eat it?
 
 Han River ramyeon is cup ramyeon eaten on the riverbank, and it is a Seoul ritual. You buy a cup at a convenience store in the park, add hot water from the machine, and eat it sitting on the grass or the steps by the water. It tastes better by the river than it has any right to, and that is the whole point.
@@ -117,8 +115,6 @@ Skip the cruise if the forecast is heavy rain or strong wind, because the sailin
 | Evening | E-Land Moonlight Music Cruise | 70 minutes to Banpo Bridge and back, live music |
 | After the cruise | Banpo Hangang Park | Walk the riverside, watch the bridge lights |
 | Late evening | Banpo or Ttukseom Hangang Park | Han River ramyeon from the convenience store |
-
-{{< sticker kind="checklist" >}}
 
 Keep the Seoul evening going: the [Seoul cafe crawl](/blog/seoul-cafes-seongsu-yeonnam-ikseon/) runs warehouse cafes by day and hanok lanes after dark, and the [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts the next morning at **Gwangjang Market**.
 

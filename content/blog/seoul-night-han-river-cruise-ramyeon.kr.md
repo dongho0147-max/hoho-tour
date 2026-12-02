@@ -83,8 +83,6 @@ stops:
 
 {{< figure src="images/photos/seoul-04.webp" alt="밤의 한강변 대여 자전거" caption="밤의 한강변 대여 자전거. 사진: TurnOnTheNight, CC BY-SA 4.0" >}}
 
-{{< sticker kind="curious" >}}
-
 ## 🍜 한강 라면이란, 어디서 먹을까요?
 
 **한강 라면은 강둑에서 먹는 편의점 라면이고, 서울의 의식이에요.** 한강공원 안 편의점에는 라면 조리기가 있어요. 라면을 사면 전용 용기를 주고, 용기 바코드를 조리기에 대면 기계가 물을 넣고 끓여 줘요.
@@ -133,8 +131,6 @@ stops:
 | 저녁 | 이랜드크루즈 달빛뮤직 | 야경과 라이브 음악 |
 | 크루즈 후 | 반포한강공원 | 강변 산책, 다리 조명 감상 |
 | 늦은 저녁 | 반포 또는 뚝섬한강공원 | 편의점 한강 라면 |
-
-{{< sticker kind="checklist" >}}
 
 서울의 저녁을 이어 가세요. [서울 카페 크롤](/kr/blog/seoul-cafes-seongsu-yeonnam-ikseon/)은 낮엔 창고 카페, 해 진 뒤엔 한옥 골목을 돌고, [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 다음 날 아침 **광장시장**에서 시작해요.
 

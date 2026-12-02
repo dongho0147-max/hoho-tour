@@ -144,8 +144,6 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 | Day 2 | Express bus 101 to Hamdeok | Seongeup Village, Seongsan climb | Bus back to Jeju City | Leave Seongsan by early evening |
 | Day 3 | Hallasan Eorimok or Olle walk | Cafe stop, slow afternoon | Pack, one last market snack | City buses run late |
 
-{{< sticker kind="celebrate" >}}
-
 ## 🍽️ Keep eating around Jeju
 
 - [East Jeju in one day: Seongsan, Udo, and Seopjikoji](/blog/jeju-east-seongsan-udo/) - the full east-coast loop from this guide, with the Udo ferry and the last-boat times.

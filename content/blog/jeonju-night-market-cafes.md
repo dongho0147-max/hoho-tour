@@ -73,8 +73,6 @@ The food is the point. Stalls sell grilled skewers, fried snacks, rice cakes, an
 
 > **🔥 Local tip:** Go to the night market hungry and bring cash in small bills. Many stalls are cash-only, the card readers are slow, and the queue behind you will not wait while you fumble with an app. The stalls are fully stocked and the lines shortest before 19:00, and the market starts to thin out after 21:00, so eat in the first hour. Many stalls close after 23:00 when they sell out, so go early for anything you want.
 
-{{< sticker kind="curious" >}}
-
 ## 🍶 What to order after the market
 
 Makgeolli. Jeonju is one of the best cities in Korea for it, and the local style comes with a table full of side dishes. Order a kettle of makgeolli and the food keeps coming: pancakes, stews, vegetables, and small plates you did not ask for and will finish anyway. The bars near the village and on Gaekridan-gil stay open late, and the older the room looks, the better the food tends to be.
@@ -112,8 +110,6 @@ Skip the night market if you are in Jeonju on a weekday, because the big night m
 | Evening | Nambu Market night market | Walk once, then eat at three stalls |
 | After dinner | Jeonju River path | Quiet riverside walk to reset the evening |
 | Late | Gaekridan-gil | One cafe or bar, then bed in a hanok guesthouse |
-
-{{< sticker kind="checklist" >}}
 
 ## 🥢 Nambu Night Market: how it is laid out
 

@@ -91,8 +91,6 @@ stops:
 
 {{< figure src="images/photos/seoul-gwangjang-hotteok-01.webp" alt="Hotteok sweet pancakes cooking on a griddle at a market stall" caption="Hotteok sweet pancakes cooking on a griddle at a market stall. Photo: Naver blog gftravel (blog.naver.com/gftravel/224479017536)" >}}
 
-{{< figure src="images/photos/seoul-gwangjang-tteokbokki-01.webp" alt="A steaming pan of red tteokbokki rice cakes being stirred at a market stall" caption="A steaming pan of red tteokbokki rice cakes being stirred at a market stall. Photo: Instagram @masisdda (instagram.com/p/Cm3swV_ych8/)" >}}
-
 **Lunch pick, day 2: Gyerim Dakdoritang** (spicy braised chicken). Google rating 4.1 from 1,745 reviews, the most on the Jongno list within the Insadong and Jongno 3-ga area (as of 22 November 2026). Open 11:30 to 21:30 with a break from 15:30 to 16:30, closed Sundays, 39 Donhwamun-ro 4-gil, near Jongno 3-ga Station Exit 12. Prices are about 30,000 won for the small pot (2 people), 42,000 for medium and 55,000 for large (Korean listing sites, September 2026; Naver menu photos show 28,000, 40,000 and 53,000). Sources: VisitKorea for hours and address, Korea on a Plate for the rating. If day 2 is a Sunday, swap in the Gwangjang Market stalls for lunch.
 
 {{< figure src="images/photos/seoul-jongno-gyerim-01.webp" alt="A brass pot of spicy braised chicken with a mound of minced garlic, rice cakes and scallions, with raw ingredients around it" caption="Dakdoritang, spicy braised chicken with garlic, at Gyerim. Photo: 종로계림닭도리탕원조 본점 (네이버 업체 제공)" >}}

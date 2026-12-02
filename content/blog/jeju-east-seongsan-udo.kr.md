@@ -114,7 +114,6 @@ stops:
 
 앞에는 바다, 뒤에는 분석구예요. 수영하는 해변보다 전망 포인트이자 산책 코스로 생각하세요.
 
-{{< figure src="images/photos/jeju-east-02.webp" alt="우도" caption="우도. 제주영상문화산업진흥원, KOGL Type 1" >}}
 
 {{< figure src="images/photos/jejue-p13-02.webp" alt="검은 바위 해안과 파란 바다, 멀리 보이는 방파제" caption="검은 바위 해안과 파란 바다, 멀리 보이는 방파제예요. 사진: Pexels" >}}
 
@@ -149,8 +148,6 @@ stops:
 | 16:30 | 광치기해변 | 30분 | 섭지코지에서 이동 |
 
 우도에서 11월 막배는 오후 5시 전후이니 일정이 밀리지 않게 하세요.
-
-{{< sticker kind="checklist" >}}
 
 ## 🍽️ 제주를 계속 먹어보세요
 

@@ -94,8 +94,6 @@ stops:
 
 {{< figure src="images/photos/gangneung-naver-lake-tower-01.webp" alt="구름과 높은 호텔 타워가 비치는 잔잔한 호수" caption="구름과 높은 호텔 타워가 비치는 잔잔한 호수이에요. 사진: 네이버 블로그 teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}
 
-{{< collage "images/photos/gangneung-02.webp|안목해변|Mobius6, CC BY-SA 4.0" "images/photos/gangneung-gyeongpo-beach-01.webp|경포해변 소나무길|Mobius6, CC BY-SA 4.0" "images/photos/gangneung-04.webp|주문진해변|Mobius6, CC BY-SA 4.0" >}}
-
 {{< figure src="images/photos/gangneung-p13-02.webp" alt="해변 뒤로 소나무가 늘어선 강릉 바닷가" caption="해변 뒤로 소나무가 늘어선 강릉 바닷가예요. 사진: Pexels" >}}
 
 ## 🍽️ 강릉에서 무엇을 먹을까요?
@@ -171,8 +169,6 @@ stops:
 | 다음 날 오전 | 주문진 BTS 버스정류장 |
 | 다음 날 늦은 오전 | 오죽헌 |
 | 다음 날 오후 | 서울행 KTX |
-
-{{< sticker kind="checklist" >}}
 
 ## 🍽️ 강릉을 계속 먹어보세요
 

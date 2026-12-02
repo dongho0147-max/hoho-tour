@@ -83,8 +83,6 @@ Two things to know before you go. First, the tea fields are a working farm, so s
 
 [Aewol](https://www.klook.com/en-US/activity/198295-mt-halla-aewol-cafe-street-full-day-unesco-tour/?aid=145455) has more cafes than any other stretch of coast on Jeju, and they split into two kinds. Here is how to pick.
 
-{{< sticker kind="thinking" >}}
-
 | Cafe type | What it is like | Best for |
 |---|---|---|
 | Big ocean-view cafe | Two or three floors, glass walls, a menu of lattes and cakes | Sunset photos and a long sit |
@@ -115,7 +113,7 @@ End the day on the Handam Coastal Trail at Aewol, a flat lava-rock walk along th
 
 {{< figure src="images/photos/jeju-blog-aewol-cafe-01.webp" alt="A seaside cafe terrace with straw parasols and palm trees in Aewol" caption="A seaside cafe terrace with straw parasols and palm trees in Aewol. Photo: Naver blog image (author unconfirmed)" >}}
 
-{{< collage "images/photos/jeju-west-01.webp|Hyeopjae Beach, the pale-sand beach that starts the day|Jeong seolah, CC0" "images/photos/jeju-west-07.webp|A warm matcha latte on a cafe table, the drink this coast runs on|Cendy00, CC BY 4.0" >}}
+{{< figure src="images/photos/jeju-west-01.webp" alt="Hyeopjae Beach, the pale-sand beach that starts the day" caption="Hyeopjae Beach, the pale-sand beach that starts the day. Photo: Jeong seolah, CC0" >}}
 
 If you want the west coast without driving it yourself, the 3-route join-in day tour has a west package that covers O'sulloc, the tea fields, and Aewol Cafe Street in one day, with pickup in Jeju City.
 

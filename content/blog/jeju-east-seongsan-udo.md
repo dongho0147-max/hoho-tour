@@ -100,7 +100,6 @@ Come back on the ferry by mid-afternoon and walk or take a short taxi ride to Se
 
 Then end at **Gwangchigi Beach**, the black-sand beach that faces Seongsan Ilchulbong across the water. It is the classic photo of the east coast: dark sand in front, the cone behind. It is not a swimming beach for most of the year, so treat it as a viewpoint and a walk, not a place to lay out a towel.
 
-{{< figure src="images/photos/jeju-east-02.webp" alt="Udo Island" caption="Udo Island. 제주영상문화산업진흥원, KOGL Type 1" >}}
 
 ## 🛏️ Where to stay in the east
 
@@ -130,8 +129,6 @@ The bus option works, but it has one weak point: the last bus from Seongsan to J
 | 15:30 | Ferry back to Seongsan | 15 minutes | Last boat about 17:00 in November |
 | 16:00 | Seopjikoji cliffs | 1 hour | Walk or short taxi |
 | 17:00 | Gwangchigi Beach | 30 minutes | Walk from Seopjikoji |
-
-{{< sticker kind="checklist" >}}
 
 ## 🍽️ Keep eating around Jeju
 

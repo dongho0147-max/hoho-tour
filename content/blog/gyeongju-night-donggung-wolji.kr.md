@@ -75,8 +75,6 @@ faq:
 
 > **🔥 현지 팁:** 밤 사진은 손이 흔들리기 쉬워요. 휴대폰을 난간이나 담에 기대어 고정하고 찍어 보세요.
 
-{{< sticker kind="pro-tip" >}}
-
 {{< figure src="images/photos/gyeongju-wolji-ig-night-01.webp" alt="밤에 불이 켜진 동궁과 월지, 물에 비친 황금빛 반사" caption="밤의 동궁과 월지가 연못에 비친 모습이에요. Photo: Instagram @rchrkn (instagram.com/p/CqesWuOvomo/)" >}}
 
 ## 🌉 월정교까지 걷기

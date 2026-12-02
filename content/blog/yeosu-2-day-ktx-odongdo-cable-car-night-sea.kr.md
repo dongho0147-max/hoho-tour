@@ -125,8 +125,6 @@ map_note: "Yongsan Station is the Seoul departure point and stays off the map. H
 
 역에서 한참 남쪽이라 택시나 투어를 계획해야 해요. 버스 시간표는 확인하지 못했어요. 위에 소개한 Klook 프라이빗 투어는 제목에 향일암이 들어 있으니, 예약하기 전에 구성을 확인하세요.
 
-{{< sticker kind="pro-tip" >}}
-
 🔥 현지 팁: 해 뜨는 시각은 계절마다 달라요. 주차장에서 올라가는 길에 가파른 계단이 있으니, 날짜별 일출 시각을 확인하고 어두운 새벽에 쓸 손전등을 챙기세요.
 
 ## ✅ 여수 1박 2일 한눈에 보기
@@ -137,8 +135,6 @@ map_note: "Yongsan Station is the Seoul departure point and stays off the map. H
 - 첫째 날 저녁: 낭만포차거리 18:00부터, 게장백반이나 포차 저녁
 - 둘째 날 이른 아침: 향일암 일출, 돌아오는 길에 돌산갓김치 가게
 - 둘째 날: 여수엑스포역에서 KTX로 귀가(막차 시간 확인)
-
-{{< sticker kind="checklist" >}}
 
 ## 🛏️ 하룻밤 묵는다면
 

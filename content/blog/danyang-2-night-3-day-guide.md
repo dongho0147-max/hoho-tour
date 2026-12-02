@@ -122,8 +122,6 @@ If you want the market and river walk on foot, **Danyang Tourist Hotel Edelweiss
 
 {{< aff href="https://www.klook.com/ko/hotels/detail/278013-danyang-tourist-hotel-edelweiss/?aid=145455" text="See Danyang Tourist Hotel Edelweiss rates on Klook (Korean page)" rel="sponsored noopener" >}}
 
-{{< sticker kind="tired-rest" >}}
-
 ## 🏯 Day 1: Can you see Danyang's famous views the moment you arrive?
 
 Yes. Arrive by early afternoon and keep it light. Dodamsambong, then the market, then the Jando walkway flows with no wasted travel.
@@ -275,16 +273,12 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 | Day 2 | Gosu Cave | Skywalk, optional paragliding | Suyanggae Light Tunnel |
 | Day 3 | River walk, or Bobaljae and Guinsa by car | Sogari maeuntang, head home | |
 
-{{< sticker kind="map" >}}
-
 ## 💡 Tips that save time
 
 - **Do not schedule the skywalk or the light tunnel on a Tuesday.** Both close every Tuesday.
 - **Winter days are short.** Skywalk on-site tickets and the last cave entry end by mid-afternoon.
 - **Lock in the paragliding date first** and fit the rest around it.
 - **Check your return bus first.** Some Danyang departures do not run on certain weekdays.
-
-{{< sticker kind="pro-tip" >}}
 
 ## 🎟️ Danyang tours you can book on Klook
 

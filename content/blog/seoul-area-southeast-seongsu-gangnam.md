@@ -90,8 +90,6 @@ faq:
 
 **Lunch pick, day 2: Bongpiyang, Bangi branch**, charcoal pork galbi with Pyongyang cold noodles. Google rating 4.1 from 2,115 reviews, the most on the Korea on a Plate Jamsil and Songpa list among places rated 4.0 or higher (as of 13 September 2026). Open daily 11:30 to 22:00, 1-4 Yangjae-daero 71-gil, Songpa-gu, 200 m from Bangi Station (Line 5) Exit 4. Sources: Visit Seoul for hours and address, Korea on a Plate for the rating. It is in Bangi-dong, not at the tower, so allow a separate ride.
 
-{{< sticker kind="happy" >}}
-
 {{< collage "images/photos/seoul-bongpiyang-bangi-01.webp|Pyongyang naengmyeon in a brass bowl at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-02.webp|Pork galbi grilling over charcoal at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-03.webp|Naengmyeon in cold broth at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-04.webp|Naengmyeon with sliced pork at Bongpiyang|Photo: Naver blog" >}}
 
 ## 🧭 Good to know before you go
@@ -105,8 +103,6 @@ faq:
 **Starfield Library at COEX.** It sits in the center of COEX Mall (513 Yeongdong-daero, Gangnam-gu), free for everyone, open daily 10:30 to 22:00. From Line 2 use Samseong Station Exit 5 (353 m), or from Line 9 Bongeunsa Station Exit 7 (328 m). Phone +82-2-6002-3031. Source: Visit Seoul.
 
 **Jamsil Hangang Park.** The official facility page lists a basketball court, a multi-purpose field, an in-line skating area, five fitness areas, a lawn bowling green, three Han River convenience stores (listed as partly operating when checked), 12 public restrooms, drinking fountains, areas where shade tents are allowed, a food delivery drop zone, and a separate bicycle rental shop. Bring picnic food, or order to the delivery zone, and buy drinks before you arrive. Source: Seoul Han River Parks.
-
-{{< sticker kind="pro-tip" >}}
 
 ## 🛏️ Where to sleep (night 4)
 

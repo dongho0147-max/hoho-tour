@@ -88,8 +88,6 @@ Behind the beach sits Gyeongpo Lake, with the Gyeongpodae Pavilion on its edge. 
 
 {{< figure src="images/photos/gangneung-naver-lake-tower-01.webp" alt="A calm lake reflecting a tall hotel tower and clouds" caption="A calm lake reflecting a tall hotel tower and clouds. Photo: Naver blog teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}
 
-{{< collage "images/photos/gangneung-02.webp|Anmok Beach|Mobius6, CC BY-SA 4.0" "images/photos/gangneung-gyeongpo-beach-01.webp|Pine-lined boardwalk beside Gyeongpo Beach|Mobius6, CC BY-SA 4.0" "images/photos/gangneung-04.webp|Jumunjin Beach|Mobius6, CC BY-SA 4.0" >}}
-
 ## 🍽️ What should you eat in Gangneung?
 
 | Dish | Where | Price range |
@@ -154,8 +152,6 @@ For a mid-range stay near the beach, Skybay Hotel Gyeongpo is about 224,000 won 
 | Next 09:00 | Jumunjin Beach and BTS bus stop | 1.5 hours |
 | Next 11:00 | Ojukheon House | 1 hour |
 | Next 13:00 | KTX back to Seoul | 2 hours |
-
-{{< sticker kind="checklist" >}}
 
 ## 🍽️ Keep eating around Gangneung
 

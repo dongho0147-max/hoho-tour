@@ -113,8 +113,6 @@ On Friday, Saturday, and Sunday evenings the market becomes the **Seomun Night M
 
 Ride or walk east to Kim Gwang-seok Street, a 350-meter mural lane beside **Bangcheon Market** dedicated to the folk singer who grew up here. It is free, always open, and best taken slowly: the walls carry his lyrics, buskers play his songs on weekends, and the cafes along the lane are the kind you sit in for an hour without meaning to. The nearest station is Kyungpook National University Hospital on **Line 2**, per secondary sources; the exact walking time from the platform is (unconfirmed), so give yourself fifteen minutes.
 
-{{< sticker kind="curious" >}}
-
 ## 🚡 Before dark: pick a cable car
 
 Daegu has two cable cars, and one of them fits the end of this day. Apsan Cable Car is the city one, a 15-minute ride from downtown by car. The round trip is {{< pr "14,000 KRW" >}} for adults and {{< pr "10,000 KRW" >}} for children, and the cabin climbs 180 m to 510 m in about 5 minutes. In November the first ride up is 10:30, and the last departure from the top is 18:30 Monday to Thursday and 20:30 on Fridays, weekends, and holidays, with ticket sales closing 30 minutes before the end. On a Friday or weekend evening, the 20:30 last car makes Apsan the best night view in the city.
@@ -167,8 +165,6 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 - 18:30 Makchang or jjimgalbi dinner, 1.5 hours, Back to the center
 - 20:00 Seomun Night Market (Fri to Sun only), 1.5 hours, **Line 3**, **Seomun Market Station**
 - 22:00 KTX home from Dongdaegu, -, Check the last train the day before (unconfirmed)
-
-{{< sticker kind="checklist" >}}
 
 ## 🧭 Keep going from Daegu
 

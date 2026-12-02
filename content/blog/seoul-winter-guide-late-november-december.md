@@ -71,8 +71,6 @@ The small things matter more than you would think. Hand warmers, the little pack
 
 > **🔥 Local tip:** Buy the long padded coat in Seoul instead of packing one from home. It costs roughly {{< pr "50,000-150,000 KRW" >}} in a regular shop, and it is the single purchase that changes a winter trip the most. The Seoul Plaza ice rink opens from 18 December 2026, about {{< pr "1,000 KRW" >}} an hour including skates and a helmet, so bring a {{< pr "1,000 KRW" >}} note if you plan to skate.
 
-{{< sticker kind="backpack" >}}
-
 ## 🗓️ How does a winter day work?
 
 Winter changes how you use the city, and once you accept that, the season becomes a pleasure. The days are short, so start early and use the daylight for the things that need it: the palaces, the old neighborhoods, the viewpoints. By late afternoon, move indoors or to the places that are built for the dark. This is the season when the city shows you its evening side, and the evening side is spectacular.

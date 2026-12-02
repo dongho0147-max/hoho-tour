@@ -190,8 +190,6 @@ Take the subway to **Yeouido Hangang Park**. It is the nearest big river park to
 
 Buy instant noodles and a boiled egg at the park convenience store and eat them on the riverbank. It is a small ritual for Seoulites, and it costs less than {{< pr "5,000 KRW" >}}. The full night version, cruise and all, lives in the [Han River night guide](/blog/seoul-night-han-river-cruise-ramyeon/).
 
-{{< figure src="images/photos/seoul-04.webp" alt="Han River at night with rental bicycles and a lit bridge" caption="Han River at night with rental bicycles and a lit bridge. Photo: TurnOnTheNight, CC BY-SA 4.0" >}}
-
 ## 🍜 Day 3: How much can you eat in one day?
 
 ### Start hungry at Gwangjang Market
@@ -220,8 +218,6 @@ Myeongdong is a shopping district first and a food street second, but the street
 
 After eating, shop. Skincare and cosmetics are the main draw, and most shops offer tax refunds for tourists. Ask at the counter and bring your passport.
 
-{{< figure src="images/photos/seoul-06.webp" alt="Myeongdong street at night with neon signs, taxis, and a bus" caption="Myeongdong street at night with neon signs, taxis, and a bus. Photo: Tristan Surtel, CC BY-SA 4.0" >}}
-
 ### 🌇 Watch sunset from N Seoul Tower
 
 Take the cable car up from Myeongdong (the line is part of the walk: do your shopping and snacking first, then ride up). The cable car runs 10:00 to 23:00 daily, and weather can stop it. The observatory is {{< pr "29,000 KRW" >}} for adults and {{< pr "23,000 KRW" >}} for children on the official site. Hours are 10:30 to 22:30 on weekdays and 10:00 to 23:00 on weekends, and floors 1 to 4 are free. The outdoor terrace and the city view are free. Come at sunset and stay for the lights, then ride back down for dinner in Myeongdong.
@@ -239,7 +235,6 @@ Back down from the tower, you are a short walk from Myeongdong's food street. Fo
 The old-school version of that dinner, beef soup at dawn and barbecue at night, is mapped out in [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/).
 
 {{< sticker kind="yum" >}}
-{{< sticker kind="celebrate" >}}
 
 ## 🗺️ Your 3 days at a glance
 

@@ -64,8 +64,6 @@ Book the capsule at least a week ahead. Sunset slots sell out 2 to 4 weeks ahead
 
 > **🔥 Local tip:** The official site releases each date every Tuesday at 07:00 Korea time, 4 weeks ahead, and sunset and weekend slots go in minutes. If Mipo to Cheongsapo is sold out, try the reverse direction, Cheongsapo to Mipo: it is less in demand, and the sunset light over Haeundae is just as good from that side.
 
-{{< sticker kind="pro-tip" >}}
-
 {{< aff href="https://www.klook.com/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455" text="Book the Haeundae Sky Capsule and Beach Train voucher on Klook" >}}
 
 If you want the capsule, the temple, and Gamcheon done for you in one day, the guided day tour covers all three with pickup, and it is the simplest way to fit the Sky Capsule into a short trip.
@@ -163,8 +161,6 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 |---|---|---|---|
 | Day 1 | Haeundae Beach, Dongbaekseom walk | Sky Capsule or Beach Train | Gwangalli Beach, bridge lights |
 | Day 2 | Gamcheon Culture Village | Jagalchi Market, milmyeon | BIFF Square street food |
-
-{{< sticker kind="celebrate" >}}
 
 ## 🍜 Keep eating in Busan
 

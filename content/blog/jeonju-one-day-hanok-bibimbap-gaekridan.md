@@ -94,15 +94,11 @@ Jeondong Cathedral is worth a stop on the main road. It is a large Romanesque ch
 
 Wear shoes you can walk in. The village is all on foot, the lanes are stone and brick, and you will cover several kilometers without noticing.
 
-{{< sticker kind="map" >}}
-
 {{< figure src="images/photos/jeonju-cathedral-01.webp" alt="Red brick front of Jeondong Cathedral under a blue sky" caption="Red brick front of Jeondong Cathedral under a blue sky. Photo: Mobius6, CC BY-SA 4.0" >}}
 
 {{< figure src="images/photos/jeonju-naver-hanok-roofs-01.webp" alt="A view over rows of dark tiled hanok rooftops with hills beyond" caption="A view over rows of dark tiled hanok rooftops with hills beyond. Photo: Naver blog cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
 
 {{< figure src="images/photos/jeonju-naver-hanok-village-hall-01.webp" alt="A hanok hall beside a stone marker reading Jeonju Hanok Village, under a blue sky" caption="A hanok hall beside a stone marker reading Jeonju Hanok Village, under a blue sky. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
-
-{{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="A brick cathedral with two domed towers under a blue sky with autumn trees" caption="A brick cathedral with two domed towers under a blue sky with autumn trees. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
 {{< figure src="images/photos/jeonju-ig-hanok-lane-01.webp" alt="A paved lane between hanok roofs and green trees under a blue sky" caption="A paved lane between hanok roofs and trees in Jeonju Hanok Village. Photo: Instagram @visitjeonju (instagram.com/visitjeonju/p/BiarAfkFxT0/)" >}}
 
@@ -141,8 +137,6 @@ The night version of this day, market stalls and makgeolli included, is the [Jeo
 If you are doing Jeonju as part of a longer autumn trip, one more option exists: a combined Naejangsan and Jeonju Hanok Village day tour from Seoul, which pairs the mountain foliage with the village in a single 14 to 15 hour day. It is a long day, so only pick it if you actually want both stops.
 
 {{< aff href="https://www.klook.com/en-HK/activity/75845-naejang-mountain-jeonju-hanok-village/?aid=145455" text="See the Naejangsan and Jeonju Hanok Village day tour on Klook" >}}
-
-{{< sticker kind="thinking" >}}
 
 ## 🚫 Skip this if...
 

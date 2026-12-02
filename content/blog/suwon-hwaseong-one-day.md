@@ -147,8 +147,6 @@ If you want the full combo day instead, the Starfield Library and Hwaseong tour 
 
 Skip the full wall loop if it is raining, because the stone steps get slippery and the trolley does not run either. Skip the palace night opening in late November, because the season ended on November 1. And skip the tour bus if you only want the fortress, because the train, the wall, and the palace are all simple on your own, and the tour will spend half your day driving somewhere else.
 
-{{< sticker kind="warning" >}}
-
 ## 🛏️ Where to stay
 
 This is a day trip. If you stay, No.25 Suwon Hwaseong Haenggung is near the palace. I could not find a current nightly rate, so enter your dates on Agoda to see the price.

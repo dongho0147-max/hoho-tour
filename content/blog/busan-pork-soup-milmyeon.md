@@ -90,8 +90,6 @@ A large milmyeon is {{< hl "9,000 KRW" >}}. The bibim version with spicy sauce i
 
 > **🔥 Local tip:** Find it by the address, not the name: some tourism pages list it as Gaya Milmyeon. Order the handmade king mandu with your noodles: four pieces is the popular combo, and it is the side regulars point to first.
 
-{{< sticker kind="curious" >}}
-
 {{< figure src="images/photos/busan-naver-milmyeon-bowl-01.webp" alt="A bowl of milmyeon cold noodles with egg, cucumber and a red sauce topping" caption="A bowl of milmyeon cold noodles with egg, cucumber and a red sauce topping. Photo: Naver blog imonlymine (blog.naver.com/imonlymine/224316971362)" >}}
 
 {{< collage "images/photos/busan-halmae-gaya-milmyeon-naver-01.webp|Halmae Gaya Milmyeon, photo 1|Photo: Naver blog" "images/photos/busan-halmae-gaya-milmyeon-naver-05.webp|Halmae Gaya Milmyeon, photo 2|Photo: Naver blog" >}}
@@ -124,8 +122,6 @@ If you only have one day in Busan and want the sights handled for you, a guided 
 |---|---|---|---|
 | Day 1 | Songjeong Samdae gukbap in Seomyeon | Halmae Gaya milmyeon in Nampo-dong, Gukje Market | Gamcheon Culture Village at sunset |
 | Day 2 | Haeundae beef gukbap after a beach walk | Naeho Naengmyeon in Uam-dong, if you have time | Jagalchi Market and BIFF Square snacks |
-
-{{< sticker kind="celebrate" >}}
 
 ## 🗺️ See the bowls on a 2-day route
 

@@ -91,8 +91,6 @@ stops:
 
 {{< figure src="images/photos/seoul-gwangjang-hotteok-01.webp" alt="시장 가판 철판 위에서 구워지는 호떡" caption="시장 가판 철판 위에서 구워지는 호떡이에요. 사진: 네이버 블로그 gftravel (blog.naver.com/gftravel/224479017536)" >}}
 
-{{< figure src="images/photos/seoul-gwangjang-tteokbokki-01.webp" alt="시장 노점에서 김이 나는 팬에 담긴 빨간 떡볶이를 젓는 모습" caption="시장 노점에서 김이 나는 팬에 담긴 빨간 떡볶이를 젓는 모습이에요. 사진: 인스타그램 @masisdda (instagram.com/p/Cm3swV_ych8/)" >}}
-
 **2일 차 점심: 계림식당(계림닭도리탕).** 구글 평점 4.1, 리뷰 1,745개로 인사동·종로3가 일대에서 리뷰가 가장 많아요(2026년 11월 22일 기준). 11:30~21:30, 15:30~16:30 브레이크타임, 일요일 휴무, 돈화문로4길 39, 종로3가역 12번 출구 근처예요. 가격은 소(2인) 약 30,000원, 중 약 42,000원, 대 약 55,000원이에요(맛집 정보 사이트, 2026년 9월 기준. 네이버 메뉴판 사진에는 28,000원, 40,000원, 53,000원으로 나와요). 출처: 시간·주소는 VisitKorea, 평점은 Korea on a Plate. 2일 차가 일요일이면 점심은 광장시장 노점으로 바꾸세요.
 
 {{< figure src="images/photos/seoul-jongno-gyerim-01.webp" alt="놋냄비에 담긴 다진 마늘을 올린 닭도리탕, 주변에 대파와 감자 등 재료가 놓여 있어요" caption="마늘을 듬뿍 올린 닭도리탕이에요. 사진: 종로계림닭도리탕원조 본점 (네이버 업체 제공)" >}}

@@ -75,8 +75,6 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 
 > **🔥 현지 팁:** {{< mk "이문설농탕과 하동관은 서로 다른 아침에 먹고 비교해 보세요." >}} 두 국물은 글로는 비슷해 보이는데 그릇에서는 다른 맛이라서, 서울에서 가장 싼 음식 공부가 돼요. 하동관은 시간에 민감한 곳이니 늦은 점심으로는 잡지 마세요.
 
-{{< sticker kind="curious" >}}
-
 {{< figure src="images/photos/seoul-37.webp" alt="뚝배기에 담긴 인삼 닭 수프 삼계탕, 끓는 국물 속 통닭" caption="뚝배기에 담긴 인삼 닭 수프 삼계탕, 끓는 국물 속 통닭이에요. 사진: karendotcom127, CC BY 2.0" >}}
 
 {{< collage "images/photos/seoul-hadongkwan-gomtang-01.webp|하동관 곰탕 놋그릇과 깍두기|사진: 네이버 블로그" "images/photos/seoul-hadongkwan-gomtang-02.webp|하동관 곰탕 수육을 든 숟가락|사진: 네이버 블로그" "images/photos/seoul-hadongkwan-gomtang-03.webp|파를 올린 하동관 곰탕|사진: 네이버 블로그" "images/photos/seoul-hadongkwan-gomtang-04.webp|하동관 맑은 곰탕 국물 클로즈업|사진: 네이버 블로그" >}}
@@ -103,8 +101,6 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 
 **왕비집은 모든 고기를 직원이 구워 주는 곳이에요(한국관광공사). 한우 갈빗살과 양념 갈비 같은 고기에 집중하고, 점심에는 갈비 정식을 먹을 수 있어요.** 본점은 명동에 있고, 직원이 테이블에서 고기를 구워 가위로 잘라 주기 때문에 집게를 잡아 본 적이 없어도 첫 바비큐로 쉬워요.
 
-{{< figure src="images/photos/seoul-06.webp" alt="밤의 서울 명동 남대문로, 택시와 버스가 지나가는 거리" caption="밤의 서울 명동 남대문로, 택시와 버스가 지나가는 거리예요. 사진: Tristan Surtel, CC BY-SA 4.0" >}}
-
 {{< figure src="images/photos/seoul-43.webp" alt="이글거리는 숯불 위 석쇠에서 구워지는 한우" caption="이글거리는 숯불 위 석쇠에서 구워지는 한우예요. 사진: lazy fri13th, CC BY 2.0" >}}
 
 가격은 메뉴와 시간에 따라 달라서, 가기 전에 메뉴판을 확인하세요. 2층에 있는 가게라 계단이 가파르고, 피크 시간에는 홀이 시끄러울 수 있어요. 주말 저녁에는 한 명을 먼저 보내 자리를 잡거나 예약 방법을 미리 확인하세요.
@@ -129,8 +125,6 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 | --- | --- | --- | --- |
 | 1일차 | 08:00 이문설농탕 | 종로나 서촌에서 자유 점심 | 명동 왕비집 바비큐 |
 | 2일차 | 정오 전 하동관 곰탕 | 궁궐 옆 토속촌 삼계탕 | 자유 저녁 |
-
-{{< sticker kind="celebrate" >}}
 
 {{< figure src="images/photos/seoul-commons-gwangjang-gate-01.webp" alt="파란 하늘 아래 광장시장 입구" caption="광장시장 입구예요. 사진: Bgag, CC0, 출처 위키미디어 커먼즈 (commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_01.jpg)" >}}
 
