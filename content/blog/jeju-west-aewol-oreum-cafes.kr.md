@@ -116,9 +116,9 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 
 해 지기 전에 여유 있게 정상에 도착하도록 시간을 맞추세요. 정상은 바람이 강하고 해가 지면 금세 추워지니 겉옷을 챙기세요. 하늘이 흐리다면 오름은 건너뛰고 [애월](https://www.klook.com/en-US/activity/198295-mt-halla-aewol-cafe-street-full-day-unesco-tour/?aid=145455)로 바로 가도 좋아요.
 
-{{< sticker kind="photo-spot" >}}
-
 {{< aff href="https://www.klook.com/en-US/activity/198295-mt-halla-aewol-cafe-street-full-day-unesco-tour/?aid=145455" text="한라산·애월 카페거리 당일투어 예약하기" >}}
+
+{{< sticker kind="photo-spot" >}}
 
 ## 🌙 애월 한담해안산책로에서 마무리하기
 

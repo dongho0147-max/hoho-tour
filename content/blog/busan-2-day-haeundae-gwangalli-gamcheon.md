@@ -59,6 +59,8 @@ Start at **Haeundae Beach**, the wide sand beach with the promenade and the seaf
 
 Then ride the **Haeundae Blueline Park**. The [Sky Capsule](https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455) is the slow one: private capsules for up to four people roll along an elevated rail 7 to 10 m above the shoreline between Mipo and Cheongsapo, 2 km in about 30 minutes. Tickets are one way and priced per capsule, not per person: {{< pr "40,000 KRW" >}} for a 2-seat capsule, 45,000 for 3 seats, and 50,000 for 4 seats, per the official fare page (checked November 2026). The Beach Train runs the same coastal line at ground level, about 8,000 to {{< pr "10,000 KRW" >}} per person for a single ride. A one-way Sky Capsule plus Beach Train package (all stations) is 65,000 KRW for 2 people, 78,000 for 3, and 94,000 for 4.
 
+{{< aff href="https://www.klook.com/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455" text="Book the Haeundae Sky Capsule and Beach Train voucher on Klook" >}}
+
 Book the capsule at least a week ahead. Sunset slots sell out 2 to 4 weeks ahead, and the capsule runs 08:30 to about 18:00 in winter. A Klook voucher covers the capsule or the train, but read the fine print: you still redeem the voucher on the **Blueline Park** site to pick a time slot, and Klook does not offer refunds on it.
 
 > **🔥 Local tip:** The official site releases each date every Tuesday at 07:00 Korea time, 4 weeks ahead, and sunset and weekend slots go in minutes. If Mipo to Cheongsapo is sold out, try the reverse direction, Cheongsapo to Mipo: it is less in demand, and the sunset light over Haeundae is just as good from that side.
@@ -86,8 +88,6 @@ Take the subway or a short taxi to **Gwangalli Beach** for the evening. The beac
 {{< sticker kind="photo-spot" >}}
 
 Dinner here is easy: raw fish restaurants line the beach road, and the cafes stay open late. If that is more than you want to spend, the cafes and the fried chicken places on the beach road do the same view for less.
-
-{{< aff href="https://www.klook.com/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455" text="Book the Haeundae Sky Capsule and Beach Train voucher on Klook" >}}
 
 ## 🏘️ Day 2: Gamcheon Culture Village in the morning
 

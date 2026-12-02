@@ -93,6 +93,8 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 
 정리된 하루를 원하면 대구시티투어버스도 있어요. 화요일부터 일요일까지 운행하고 월요일은 쉬어요. 노선과 시간표는 대구시티투어 공식 사이트에서 확인하세요.
 
+{{< aff href="https://www.klook.com/en-US/activity/111728-daegu-hop-on-hop-off-bus-tour-open-top/?aid=145455" text="대구 시티투어 버스 예약하기" >}}
+
 {{< sticker kind="lets-go" >}}
 
 ## 🚶 오전: 근대골목 산책
@@ -178,8 +180,6 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 산이 반나절을 먹어요. 비가 오는 날은 앞산 케이블카도 빼는 게 좋아요. 정상 전망이 전부거든요.
 
 {{< sticker kind="warning" >}}
-
-{{< aff href="https://www.klook.com/en-US/activity/111728-daegu-hop-on-hop-off-bus-tour-open-top/?aid=145455" text="대구 시티투어 버스 예약하기" >}}
 
 ## 🛏️ 어디에 묵을까요?
 

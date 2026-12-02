@@ -129,9 +129,9 @@ If you want the express ticket sorted before you land, book it ahead and activat
 
 For a first trip, stay near a subway station in one of these three areas. Myeongdong is the most central for sightseeing, and the best for food and shopping. It is crowded, but you can walk to a lot. Hongdae is younger and cheaper, with the best nightlife and cafes, and the AREX all-stop train goes straight there from the airport. Insadong and Jongno are quiet and traditional, closest to the palaces, and best if you want early mornings at Gyeongbokgung.
 
-If you pick Insadong, Ibis Ambassador Seoul Insadong is about 206,000 won a night for two adults on a winter weekday (Agoda rate via Roomrate, late November 2026, and it varies a lot by date). In Myeongdong, Lotte City Hotel Myeongdong was about 240,000 won for a twin room with tax in a 14 September 2026 price check, and quiet dates are cheaper.
-
 {{< aff href="https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="Book the AREX express ticket on Klook" >}}
+
+If you pick Insadong, Ibis Ambassador Seoul Insadong is about 206,000 won a night for two adults on a winter weekday (Agoda rate via Roomrate, late November 2026, and it varies a lot by date). In Myeongdong, Lotte City Hotel Myeongdong was about 240,000 won for a twin room with tax in a 14 September 2026 price check, and quiet dates are cheaper.
 
 ## 🏯 Day 1: Can you beat the crowds at the palace?
 
@@ -142,6 +142,8 @@ Start early. The palaces are best before the tour buses arrive.
 Seoul's main royal palace was built in 1395. Come for the 10:00 or 14:00 Royal Guard Changing Ceremony at **Gwanghwamun Gate**. It lasts about 20 minutes and is free to watch from the square.
 
 Admission is {{< pr "3,000 KRW" >}} for adults aged 19 to 64. Wear a hanbok and {{< mk "entry is free" >}}. Your photos will look far better for it. Give the palace 2 hours. Do not rush the throne hall and the back gardens.
+
+{{< aff href="https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="Book a hanbok rental near Gyeongbokgung on Klook" >}}
 
 The honest downside: the courtyard gets packed by 11, and the ceremony draws a crowd three deep. Come at 10 and you get the good light and the space. The palace is closed every Tuesday, and in winter (November to February) it is open 09:00 to 17:00 with last entry at 16:00. If your trip includes a Tuesday, swap Day 1 and Day 2. Subway: **Gyeongbokgung Station**, **Line 3**, Exit 5.
 
@@ -170,8 +172,6 @@ Insadong sits just south of Bukchon. It is the traditional craft and tea street,
 ### End the day at Cheonggyecheon Stream
 
 Walk the restored stream that runs through downtown, starting at its west end, Cheonggye Plaza. It is a 20-minute evening stroll, lit up at night, and free. It is the calmest place in central Seoul after a long day.
-
-{{< aff href="https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="Book a hanbok rental near Gyeongbokgung on Klook" >}}
 
 ## 🎨 Day 2: What does Seoul feel like outside the palace walls?
 

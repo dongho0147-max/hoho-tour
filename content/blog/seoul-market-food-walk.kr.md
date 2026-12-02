@@ -74,6 +74,8 @@ stops:
 
 포목 구역도 둘러볼 만해요. 광장시장은 1905년에 문을 연 우리나라 최초의 **상설시장**이고, 직물과 포목을 파는 상인들이 중심이 되어 시작했다고 해요. 비단과 한복 원단이 늘어선 통로는 시장 속 또 다른 시장이에요.
 
+{{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="광장시장 먹거리 워킹투어 예약하기" >}}
+
 꼭 살 필요는 없어요. 식사를 마치고 천천히 걸으며 색을 보세요.
 
 ## 🍽️ 바로 먹을 것과 포장할 것은?
@@ -97,8 +99,6 @@ stops:
 {{< figure src="images/photos/seoul-gwangjang-tteokbokki-01.webp" alt="시장 노점에서 김이 나는 팬에 담긴 빨간 떡볶이를 젓는 모습" caption="시장 노점에서 김이 나는 팬에 담긴 빨간 떡볶이를 젓는 모습이에요. 사진: 인스타그램 @masisdda (instagram.com/p/Cm3swV_ych8/)" >}}
 
 {{< figure src="images/photos/seoul-gwangjang-jeon-commons-01.webp" alt="광장시장의 전과 부침 모둠" caption="광장시장의 전과 부침 모둠. 사진: Pfc. Bo Park, 2ID PAO, US Army, 퍼블릭 도메인 (위키미디어 커먼즈)" >}}
-
-{{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="광장시장 먹거리 워킹투어 예약하기" >}}
 
 ## 🚶 시장 다음에는 어디로 갈까요?
 

@@ -42,6 +42,8 @@ This guide is written from research, not from a single visit. Routes, times, and
 
 Start in Seongsu, on **Line 2**. Seongsu used to be a factory district, and the cafes moved into the old warehouses and print shops, so the rooms are big, the ceilings are high, and the coffee is serious. This is the neighborhood for a long morning sit: order a coffee, order a pastry, and stay for an hour.
 
+{{< aff href="https://www.klook.com/en-US/activity/217039-seongsu-station-ttukseom-hangang-park-half-day-river-hidden-gems-tour/?aid=145455" text="Join a Seongsu and Hangang hidden gems tour" >}}
+
 The area around **Seongsu Station** and Seoul Forest is the walk. The streets are flat, the shopfronts are worth looking at, and the crowd is younger and calmer than Hongdae. If you like street art and small design shops, the side streets behind the main road have plenty of both. Go before noon if you can, because the popular cafes develop queues by the early afternoon, and the queue is the least fun part of a cafe day.
 
 > **🔥 Local tip:** Cafe Onion, the converted-factory bakery that put Seongsu on the map, is calmest on weekday mornings before 09:00, when the bread is fresh and there is no wait. On weekend afternoons the line can run 30 minutes to an hour, and the rooftop fills first. At the ordering kiosk, pick dine-in (매장) if you want to sit inside: takeout (포장) means a to-go cup and no indoor table, even if seats are free.
@@ -99,8 +101,6 @@ You do not need a fixed order, but it helps to have a plan. In Seongsu, order a 
 {{< sticker kind="yum" >}}
 
 If you want a guided food walk to go with the cafe day, the **Gwangjang Market** food walk runs from the market to Cheonggyecheon and **Heunginjimun Gate**, and it is a good way to eat before the cafes. It includes a kimbap, bindaetteok, or tteokbokki tasting, and it pairs well with an afternoon in Ikseon-dong, which is nearby.
-
-{{< aff href="https://www.klook.com/en-US/activity/217039-seongsu-station-ttukseom-hangang-park-half-day-river-hidden-gems-tour/?aid=145455" text="Join a Seongsu and Hangang hidden gems tour" >}}
 
 ## 🚫 Skip this if...
 

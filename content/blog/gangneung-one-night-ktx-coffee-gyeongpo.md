@@ -45,6 +45,8 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 Take the KTX from **Seoul Station** or **Cheongnyangni Station** to Gangneung Station. Book a few days ahead, because Friday evening and Sunday afternoon trains sell out.
 
+{{< aff href="https://www.klook.com/en-US/activity/127057-seoul-gangneung-ktx-train-ticket/?aid=145455" text="Book Seoul to Gangneung KTX tickets" >}}
+
 **From Gangneung Station**, take a bus or a taxi to **Anmok Beach**, about 15 to 20 minutes. A taxi runs about 10,000 to {{< hl "15,000 KRW" >}}. The bus is cheaper but slower, so take the taxi if you are short on time.
 
 > **🔥 Local tip:** Sit on the right side of the train from Seoul for the mountain views in the second half of the trip. It is a small thing, and it makes the 2 hours feel shorter. From Gangneung Station **Exit 1**, bus 202 runs to Anmok Beach in about 20 minutes, about {{< pr "1,500 KRW" >}} by card, every 15 to 20 minutes.
@@ -67,8 +69,6 @@ Start at Anmok Beach Coffee Street, the row of cafes along Anmok Beach. Gangneun
 
 Do not try to do five cafes in one afternoon. Pick two at most: one for the coffee, one for the view. The street is short, and the point is the slow afternoon, not the count. Walk the beach between them. Anmok Beach is a wide sand beach, and the walk from one end of the coffee street to the other takes about 20 minutes.
 
-{{< aff href="https://www.klook.com/en-US/activity/127057-seoul-gangneung-ktx-train-ticket/?aid=145455" text="Book Seoul to Gangneung KTX tickets" >}}
-
 ## 🌅 Sunset: Gyeongpo Beach and Gyeongpo Lake
 
 From Anmok, walk or take a short taxi to **Gyeongpo Beach**, the main beach of Gangneung. It is wider than Anmok, with a pine forest behind it and the GYEONGPO photo frame standing on the sand. The frame is the photo everyone takes, and the line for it is shortest at sunset, when most day visitors have left.
@@ -78,6 +78,8 @@ From Anmok, walk or take a short taxi to **Gyeongpo Beach**, the main beach of G
 {{< figure src="images/photos/gangneung-01.webp" alt="The GYEONGPO photo frame on Gyeongpo Beach" caption="The GYEONGPO photo frame on Gyeongpo Beach. Photo: Sergiy Galyonkin, CC BY-SA 4.0" >}}
 
 Behind the beach sits Gyeongpo Lake, with the Gyeongpodae Pavilion on its edge. Walk the lake path as the light fades. The loop takes about 40 minutes, and the pavilion is the quiet end to the day. In spring the lake path is lined with cherry blossoms, and in autumn the leaves turn, but the walk works in any season.
+
+{{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="Book the Gangneung day tour from Seoul on Klook" >}}
 
 {{< figure src="images/photos/gangneung-gyeongpo-beach-01.webp" alt="Pine-lined boardwalk beside Gyeongpo Beach and the sea" caption="Pine-lined boardwalk beside Gyeongpo Beach. Photo: Mobius6, CC BY-SA 4.0" >}}
 
@@ -107,8 +109,6 @@ For dinner, walk to **Gangneung Jungang Market** for dakgangjeong, the sweet and
 {{< collage "images/photos/gangneung-bohemian-park-yichu-coffee-naver-02.webp|Bohemian Roasters, photo 1|Photo: Naver blog" "images/photos/gangneung-bohemian-park-yichu-coffee-naver-04.webp|Bohemian Roasters, photo 2|Photo: Naver blog" >}}
 
 {{< sticker kind="yum" >}}
-
-{{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="Book the Gangneung day tour from Seoul on Klook" >}}
 
 ## 🌊 Next morning: Jumunjin and Ojukheon
 

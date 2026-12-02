@@ -83,6 +83,8 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 수원화성 문화관광해설은 수원화성관광 사이트에서 안내해요. 단체 예약이 우선이라 예약이 몰리는 날에는 현장 신청이 어려울 수 있어요. 시간과 신청 방법은 방문 전에 확인하세요.
 
+{{< aff href="https://www.klook.com/en-US/activity/29707-suwon-hwaseong-fortress-folk-village-tour/?aid=145455" text="수원 화성 당일투어 예약하기" >}}
+
 > **🔥 현지 팁:** 오전에 성벽을 걷고 점심 후에 궁궐을 보세요. 성벽은 그늘이 적어서 아침 햇살이 더 좋고 더위도 덜해요. 궁궐에는 그늘과 안뜰이 있어 한낮에 알맞아요.
 
 {{< sticker kind="photo-spot" >}}
@@ -150,8 +152,6 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 ## 🚫 이런 경우엔 건너뛰세요
 
 **비가 오면 돌계단이 미끄럽고 어차도 운행하지 않을 수 있으니 성곽 전체 한 바퀴는 건너뛰세요.** 11월 말에는 궁궐 야간 개장이 끝났으니 건너뛰세요.
-
-{{< aff href="https://www.klook.com/en-US/activity/29707-suwon-hwaseong-fortress-folk-village-tour/?aid=145455" text="수원 화성 당일투어 예약하기" >}}
 
 ## 🛏️ 어디에 묵을까요?
 

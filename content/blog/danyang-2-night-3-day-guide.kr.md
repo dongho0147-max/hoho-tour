@@ -78,6 +78,8 @@ faq:
 ---
 [단양](https://www.klook.com/en-US/activity/157939-dynamic-danyang-tour-from-seoul/?aid=145455) 2박 3일은 가는 순서만 맞추면 알차고, 틀리면 하루가 통째로 날아가요. 스카이워크는 화요일에 쉬고, 빛터널은 오후 2시에야 열고, 서울행 막차는 요일에 따라 아예 없어요.
 
+{{< aff href="https://www.klook.com/ko/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="클룩에서 소노벨 단양 요금 보기" rel="sponsored noopener" >}}
+
 이 글은 서울에서 출발하는 11월~3월 기준이에요. 동선은 한 번에 끝나게 짜고, 바뀌기 쉬운 요금과 시간은 공식 안내로 확인했어요.
 
 ## ⚠️ 순서 틀리면 하루가 날아가는 4가지
@@ -119,7 +121,7 @@ faq:
 
 시장과 강변 산책로를 걸어서 다니고 싶다면 단양읍 시내의 **단양관광호텔 에델바이스**도 후보예요. 80실 전 객실이 강 전망이에요(호텔 공식 소개).
 
-{{< aff href="https://www.klook.com/ko/activity/231975-seoul-danyang-full-day-experience-with-mancheonha-skywalk-local-food/?aid=145455" text="서울 출발 단양 당일 투어, 스카이워크와 현지 음식" rel="sponsored noopener" >}}
+{{< aff href="https://www.klook.com/ko/hotels/detail/278013-danyang-tourist-hotel-edelweiss/?aid=145455" text="클룩에서 단양관광호텔 에델바이스 요금 보기" rel="sponsored noopener" >}}
 
 ## 🏯 1일 차: 도착하자마자 단양의 대표 풍경을 다 볼 수 있을까요?
 
@@ -195,6 +197,8 @@ faq:
 ### 만천하스카이워크(이른 오후) {.stop data-n="5"}
 
 남한강 수면 위 80m 높이로 뻗은 하늘길이 있는 전망대예요(단양군 안내). 입장료는 성인 **{{< hl "4,000원" >}}**, 청소년·어린이·경로 **{{< pr "3,000원" >}}**이에요(만천하 공식 누리집). 동절기에는 09:00~17:00 운영하고 현장 발권은 오후 4시~4시 30분에 마감해요. 오후 3시 전에 도착하세요.
+
+{{< aff href="https://www.klook.com/ko/activity/231975-seoul-danyang-full-day-experience-with-mancheonha-skywalk-local-food/?aid=145455" text="서울 출발 단양 당일 투어, 스카이워크와 현지 음식" rel="sponsored noopener" >}}
 
 전망대는 셔틀버스로만 올라가요. 매주 화요일은 정기 휴장이에요(화요일이 공휴일이면 정상 운영, 만천하 공식 FAQ). 짚와이어(**{{< pr "30,000원" >}}**)와 알파인코스터(**{{< pr "18,000원" >}}**)는 별도 요금이에요.
 
@@ -284,16 +288,12 @@ faq:
 | 2일 차 | 고수동굴 | 스카이워크, 선택: 패러글라이딩 | 수양개빛터널 |
 | 3일 차 | 강변 산책, 차량은 보발재와 구인사 | 쏘가리 매운탕, 귀가 | |
 
-{{< aff href="https://www.klook.com/ko/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="클룩에서 소노벨 단양 요금 보기" rel="sponsored noopener" >}}
-
 ## 💡 시간을 아껴주는 팁
 
 - **스카이워크와 빛터널은 화요일에 잡지 마세요.** 둘 다 매주 화요일에 쉬어요.
 - **겨울은 해가 짧아요.** 스카이워크 현장 발권과 동굴 마지막 입장이 오후 중반에 끝나요.
 - **패러글라이딩 날짜를 먼저 잡고** 나머지를 맞추세요.
 - **돌아오는 차편을 먼저 확인하세요.** 단양발 버스는 요일에 따라 운행하지 않는 편이 있어요.
-
-{{< aff href="https://www.klook.com/ko/hotels/detail/278013-danyang-tourist-hotel-edelweiss/?aid=145455" text="클룩에서 단양관광호텔 에델바이스 요금 보기" rel="sponsored noopener" >}}
 
 ## 🎟️ 클룩에서 예약할 수 있는 단양 투어
 

@@ -84,6 +84,8 @@ Here is the honest answer: the bus is cheaper and more flexible, and the tour is
 
 A guided day tour from Seoul does the driving for you. The Seoraksan and [Naksansa](https://www.klook.com/en-US/activity/2529-mount-seorak-naksansa-temple-gangwon-do/?aid=145455) Temple full-day tour on Klook runs about 12.5 hours, from 07:20 to 19:50, with an English and Chinese speaking guide, and recent listings rate it 4.7 out of 5 from more than 1,100 reviews. Read the fine print before you book: on that listing the cable car is not included, so budget for it separately if you want the ride up.
 
+{{< aff href="https://www.klook.com/activity/2529-mount-seorak-naksansa-temple-gangwon-do/?aid=145455" text="See the Seoraksan and Naksansa Temple full-day tour from Seoul on Klook" >}}
+
 | Option | Time | Freedom | Best for |
 |---|---|---|---|
 | Express bus, self-guided | About 2.5 hours each way | Full - your schedule | Travelers who want sunset and a slow morning |
@@ -103,8 +105,6 @@ Start at **Seoraksan National Park**, at the Sogongwon entrance on the Sokcho si
 The cable car is the part people remember. It lifts you over the valley in a few minutes, and the granite peaks open up below you. As of December 2026 the official cable car site lists a round trip at {{< pr "16,000 KRW" >}} for adults (middle school and up) and {{< pr "12,000 KRW" >}} for children, with no one-way ticket sold; the day's operating hours are posted on the site the day before, and if wind stops the cars, unused tickets are refunded in full up to 10 minutes before boarding. Go early if you can, because the queue grows fast on clear weekends, and the car can pause in strong wind. If the cable car is closed for weather, the valley walk to Sinheungsa is still worth your time. The temple sits in a quiet clearing with a large bronze Buddha, and the stream beside the path is the kind of place that slows you down without trying.
 
 {{< figure src="images/photos/sokcho-03.webp" alt="Sinheungsa Temple in Seoraksan National Park" caption="Sinheungsa Temple in Seoraksan National Park. Photo: De-Shao Liu, CC BY-SA 4.0" >}}
-
-{{< aff href="https://www.klook.com/activity/2529-mount-seorak-naksansa-temple-gangwon-do/?aid=145455" text="See the Seoraksan and Naksansa Temple full-day tour from Seoul on Klook" >}}
 
 ## 🥾 How hard is the hiking, really?
 

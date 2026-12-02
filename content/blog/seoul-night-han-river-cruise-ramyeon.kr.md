@@ -47,6 +47,8 @@ stops:
 
 가격과 출항 시간은 날짜와 계절에 따라 바뀌니 예약 화면에서 확인하세요. 운영사 예약 사이트에는 달빛뮤직 크루즈가 11월에 19:00와 20:30, 12월에 19:30에 출항한다고 안내돼 있어요.
 
+{{< aff href="https://www.klook.com/en-US/activity/6874-eland-han-river-cruise-seoul/?aid=145455" text="한강 이랜드 크루즈 예약하기" >}}
+
 밤 계획이라면 달빛뮤직 크루즈를 예약하세요. 야경과 라이브 음악이 있어요. 가장 싼 티켓으로 낮의 한강을 먼저 보고 싶다면 낮 한강투어 크루즈가 좋아요.
 
 > **🔥 현지 팁:** {{< mk "출항 20분 전에는 매표소에 도착하세요." >}} 어디서 예약했든 매표소에서 승선신고서를 쓰고 실물 티켓으로 바꿔야 타요. 한국인 성인은 전원 신분증을 내야 해요(이랜드크루즈 이용 안내). 지하철 **5호선** 여의나루역 **3번 출구**로 나와 한강공원 쪽으로 걸어가세요. 여의도역이 아니라 여의나루역이에요. 시간 여유를 두고 가세요.
@@ -64,8 +66,6 @@ stops:
 {{< figure src="images/photos/seoul-hangang-ig-fountain-night-01.webp" alt="밤 강 위 다리에서 길게 쏟아지는 조명 물줄기와 강변에 앉은 몇몇 사람들" caption="밤 강 위 다리에서 길게 쏟아지는 조명 물줄기와 강변에 앉은 몇몇 사람들이에요. 사진: 인스타그램 @zhwan.c (instagram.com/zhwan.c/p/DZE-RQlGS83/)" >}}
 
 {{< figure src="images/photos/seoul-banpo-fountain-commons-01.webp" alt="밤에 불을 밝힌 반포대교의 달빛무지개분수" caption="밤에 불을 밝힌 반포대교의 달빛무지개분수. 사진: Wvdp, CC0 (위키미디어 커먼즈)" >}}
-
-{{< aff href="https://www.klook.com/en-US/activity/6874-eland-han-river-cruise-seoul/?aid=145455" text="한강 이랜드 크루즈 예약하기" >}}
 
 ## 🌊 크루즈는 어떤 느낌일까요?
 

@@ -56,6 +56,8 @@ This guide is written from research, not from a single visit. Routes, times, and
 
 Start at Omokdae, the small pavilion on the hill at the edge of the [Hanok Village](https://www.klook.com/en-US/destination/p50001575-jeonju-hanok-village/?aid=145455). Go up before sunset, not after. The climb is short, the view over the rooftops is the best in town, and you can watch the light change over the village. Bring a light jacket, because the hill catches the wind after dark.
 
+{{< aff href="https://www.klook.com/en-US/activity/2999-jeonju-hanok-village-tour-seoul/?aid=145455" text="Book a Jeonju Hanok Village day tour from Seoul" >}}
+
 From Omokdae, walk down into the village slowly. The main streets are quieter now, the hanok guesthouses glow warm from the inside, and the cafes put their tables out. This is the best hour for photos, and it is also the best hour for doing nothing in particular. Sit on a bench. Watch the village settle.
 
 {{< figure src="images/photos/jeonju-night-05.webp" alt="A Korean street-food stall" caption="A Korean street-food stall. Photo: teamshaw79, CC BY-SA 2.0" >}}
@@ -123,8 +125,6 @@ At 17:00 on Fridays and Saturdays, a 100 m stretch of Pungnammun 2-gil, from Pun
 {{< figure src="images/photos/jeonju-naver-cathedral-01.webp" alt="A brick cathedral with a central bell tower and two domed side towers under a blue sky" caption="A brick cathedral with a central bell tower and two domed side towers under a blue sky. Photo: Naver blog hanamaum2001 (blog.naver.com/hanamaum2001/224489108230)" >}}
 
 {{< figure src="images/photos/jeonju-gyeonggijeon-ed-01.webp" alt="Gyeonggijeon Shrine in Jeonju on a clear day" caption="Gyeonggijeon Shrine in Jeonju on a clear day. Photo: Bernard Gagnon, CC0 (Wikimedia Commons), digitally enhanced" >}}
-
-{{< aff href="https://www.klook.com/en-US/activity/2999-jeonju-hanok-village-tour-seoul/?aid=145455" text="Book a Jeonju Hanok Village day tour from Seoul" >}}
 
 ## 🌅 If you wake up early
 

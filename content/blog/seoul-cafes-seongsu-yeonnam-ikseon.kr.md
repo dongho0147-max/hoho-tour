@@ -44,6 +44,8 @@ stops:
 
 성수역과 서울숲 주변이 걷는 코스예요. 서울 공식 관광정보는 낡은 창고와 공장이 전시 공간과 카페로 바뀐 연무장길을 성수 카페 투어의 중심으로 소개해요. 스트리트 아트와 작은 디자인 숍을 좋아한다면 큰길 뒤 골목에 둘 다 있어요.
 
+{{< aff href="https://www.klook.com/en-US/activity/217039-seongsu-station-ttukseom-hangang-park-half-day-river-hidden-gems-tour/?aid=145455" text="성수·뚝섬 한강공원 반일 투어 예약하기" >}}
+
 주말에는 사람이 많이 몰리니, 가능하면 평일이나 오전에 가세요. 성동구는 주말 오후에 연무장길 차량을 통제하는 보행 안전 조치도 해 왔어요.
 
 > **🔥 현지 팁:** 성수를 유명하게 만든 카페 중 하나인 어니언은 1970년대에 지은 건물을 고쳐 만들었고, 20여 종의 빵과 커피를 팔아요. 서울 공식 관광정보 기준으로 월~금 **08:00~22:00**, 주말 **09:00~22:00**에 열어요. 주말 오후에는 붐비니 평일 오전을 노려보세요. 영업시간과 좌석 이용 방식은 가기 전에 확인하세요.
@@ -65,8 +67,6 @@ stops:
 성수가 가장 넓고, 연남이 가장 느긋하고, 익선동은 골목에 등이 켜지는 해 진 뒤가 가장 예뻐요. 세 곳을 똑같이 좋아할 필요는 없어요. 그날 기분에 맞는 곳을 골라 거기서 더 오래 머무세요.
 
 > **🔥 현지 팁:** {{< mk "동네마다 카페를 다섯 곳씩 가려 하지 마세요." >}} 동네당 좋은 카페 두 곳이 적당한 속도예요. 세 곳이 한계고, 그 이상이면 다 같은 맛이 나고 발이 항복해요.
-
-{{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="클룩에서 광장시장 먹거리·성곽 워킹투어 보기" >}}
 
 ## 🌳 연남동은 어떻게 제대로 즐길까요?
 
@@ -114,8 +114,6 @@ stops:
 
 {{< sticker kind="yum" >}}
 
-{{< aff href="https://www.klook.com/en-US/activity/217039-seongsu-station-ttukseom-hangang-park-half-day-river-hidden-gems-tour/?aid=145455" text="성수·뚝섬 한강공원 반일 투어 예약하기" >}}
-
 ## 🚫 이럴 땐 건너뛰세요
 
 **카페를 한 종류만 좋아한다면 크롤은 건너뛰세요.** 대비를 즐기는 것이 핵심이니까요. 창고 카페만 원한다면 하루 종일 성수에 머무세요.
@@ -134,3 +132,5 @@ stops:
 | 저녁 | 익선동 | 한옥 골목, 디저트 카페, 해 진 뒤 등불 |
 
 카페 크롤 후에도 배가 고픈가요? [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 **광장시장**에서 빈대떡과 마약김밥으로 시작하고, [서울의 오래된 식당](/kr/blog/seoul-old-restaurants-baekban-bbq/)은 새벽 소고기 국물, 낮 삼계탕, 밤 바비큐로 이어져요.
+
+{{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="클룩에서 광장시장 먹거리·성곽 워킹투어 보기" >}}

@@ -78,6 +78,8 @@ faq:
 ---
 A 2-night [Danyang](https://www.klook.com/en-US/activity/157939-dynamic-danyang-tour-from-seoul/?aid=145455) trip works if you get the order right, and the wrong order costs you a whole day. The skywalk is closed on Tuesdays, the light tunnel does not open until 2 pm, and some days the last bus to Seoul does not run at all.
 
+{{< aff href="https://www.klook.com/en-US/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="See Sono Belle Danyang rates on Klook" rel="sponsored noopener" >}}
+
 This guide is built for November to March from Seoul. The route is planned to flow without backtracking, and the fares and hours were checked against official pages.
 
 ## ⚠️ 4 ordering mistakes that waste a day
@@ -118,6 +120,8 @@ The market and the river walk are on foot from the town center. For the rest, pl
 {{< collage "images/photos/danyang-sono-01.jpg|Sono Belle Danyang tower under a blue sky|Korea Tourism Organization (VisitKorea)" "images/photos/danyang-sono-03.jpg|Sunset over the Namhan River and Danyang town with the hotel towers|Korea Tourism Organization (VisitKorea)" >}}
 
 If you want the market and river walk on foot, **Danyang Tourist Hotel Edelweiss** in town is another option. All 80 rooms face the river (per the hotel's official page).
+
+{{< aff href="https://www.klook.com/ko/hotels/detail/278013-danyang-tourist-hotel-edelweiss/?aid=145455" text="See Danyang Tourist Hotel Edelweiss rates on Klook (Korean page)" rel="sponsored noopener" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/231975-seoul-danyang-full-day-experience-with-mancheonha-skywalk-local-food/?aid=145455" text="Seoul to Danyang full-day tour with Mancheonha Skywalk and local food" rel="sponsored noopener" >}}
 
@@ -276,16 +280,12 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 | Day 2 | Gosu Cave | Skywalk, optional paragliding | Suyanggae Light Tunnel |
 | Day 3 | River walk, or Bobaljae and Guinsa by car | Sogari maeuntang, head home | |
 
-{{< aff href="https://www.klook.com/en-US/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="See Sono Belle Danyang rates on Klook" rel="sponsored noopener" >}}
-
 ## 💡 Tips that save time
 
 - **Do not schedule the skywalk or the light tunnel on a Tuesday.** Both close every Tuesday.
 - **Winter days are short.** Skywalk on-site tickets and the last cave entry end by mid-afternoon.
 - **Lock in the paragliding date first** and fit the rest around it.
 - **Check your return bus first.** Some Danyang departures do not run on certain weekdays.
-
-{{< aff href="https://www.klook.com/ko/hotels/detail/278013-danyang-tourist-hotel-edelweiss/?aid=145455" text="See Danyang Tourist Hotel Edelweiss rates on Klook (Korean page)" rel="sponsored noopener" >}}
 
 ## 🎟️ Danyang tours you can book on Klook
 

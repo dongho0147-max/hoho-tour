@@ -45,6 +45,8 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 Seongsan Ilchulbong is a 180 m tuff cone on the eastern tip of Jeju, and it is the first stop because the stairs get crowded by late morning. The climb is about 30 to 40 minutes of stairs to a viewing deck above the crater, which is roughly 600 m wide and covered in silver grass. From the top you see [Udo](https://www.klook.com/en-US/activity/141274-jeju-udo-island-seongsan-ilchulbong-seopjikoji-day-tour/?aid=145455) Island, Seongsan village, and the sea in one sweep.
 
+{{< aff href="https://www.klook.com/en-US/activity/237266-jeju-udo-east-jeju-full-day-tour-with-tangerine-picking/?aid=145455" text="Book the Udo and East Jeju full-day tour on Klook" >}}
+
 {{< figure src="images/photos/jeju-seongsan-ed-01.webp" alt="Seongsan Ilchulbong crater rim above green fields" caption="Seongsan Ilchulbong crater rim above green fields. Photo: Bernard Gagnon, CC0 (Wikimedia Commons), digitally enhanced" >}}
 
 {{< figure src="images/photos/jeju-seongsan-view-ed-01.webp" alt="A moss-covered rock with Seongsan town and the sea behind" caption="A moss-covered rock with Seongsan town and the sea behind. Photo: Bernard Gagnon, CC0 (Wikimedia Commons), digitally enhanced" >}}
@@ -60,8 +62,6 @@ The free part is worth your time too. A coastal path drops to Umutgae Coast, whe
 {{< figure src="images/photos/jeju-seongsan-ig-aerial-02.webp" alt="Aerial view of the Seongsan Ilchulbong crater and the coast behind it" caption="The full crater of Seongsan Ilchulbong with the east Jeju coast behind it. Photo: Instagram @sofikraus_travelmoments (instagram.com/p/DYY27z2DCQh/)" >}}
 
 {{< figure src="images/photos/jeju-seongsan-sunrise-commons-01.webp" alt="Sunrise sky over the sea with Seongsan Ilchulbong on the horizon" caption="Sunrise sky over the sea with Seongsan Ilchulbong on the horizon. Photo: Sukkim1996, CC BY-SA 4.0 (Wikimedia Commons)" >}}
-
-{{< aff href="https://www.klook.com/en-US/activity/237266-jeju-udo-east-jeju-full-day-tour-with-tangerine-picking/?aid=145455" text="Book the Udo and East Jeju full-day tour on Klook" >}}
 
 ## ⛴️ Take the ferry to Udo Island
 

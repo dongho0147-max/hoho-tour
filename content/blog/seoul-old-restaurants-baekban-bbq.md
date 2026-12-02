@@ -102,6 +102,8 @@ It is open Monday to Saturday, 11:00 to 20:00, last order 19:30, and closed on S
 
 Wangbijib is the barbecue exception in Myeongdong, a district where most grill houses aim at tour groups. The main shop is on the second floor at 26 Myeongdong 8ga-gil, a few minutes from Myeongdong Station, **Exit 9**. It has been open since 1976. The staff grill the meat at your table and cut it with scissors, which makes it an easy first barbecue even if you have never held the tongs.
 
+{{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="Join a small-group Korean BBQ night food tour" >}}
+
 Fresh pork belly is {{< pr "19,000 KRW" >}} a portion. Marinated Korean pork is {{< pr "24,000 KRW" >}}, and marinated beef short rib is {{< pr "44,000 KRW" >}}. The best value is the lunch pork galbi set at {{< pr "15,000 KRW" >}}, served from 11:30 to 15:00, and {{< pr "17,000 KRW" >}} after that. The shop is open daily from 11:30 to 22:00, last order 21:15, and it takes reservations on Naver Booking. There is a one-person hanwoo set at {{< pr "49,000 KRW" >}}, which is rare. Most barbecue rooms want two portions minimum, and solo diners get turned away.
 
 {{< figure src="images/photos/seoul-43.webp" alt="Charcoal-grilled Korean beef on a mesh grill over glowing coals" caption="Charcoal-grilled Korean beef on a mesh grill over glowing coals. Photo: lazy fri13th, CC BY 2.0" >}}
@@ -113,8 +115,6 @@ If you want the palace and the food in one guided morning, a half-day tour pairs
 {{< figure src="images/photos/seoul-34.webp" alt="Samgyeopsal, grilled pork belly slices and kimchi on a grill" caption="Samgyeopsal, grilled pork belly slices and kimchi on a grill. Photo: moso, CC BY 2.0" >}}
 
 {{< collage "images/photos/seoul-wangbijip-bbq-01.webp|Yukhoe bibimbap with side dishes at Wangbijib|Photo: Naver blog" "images/photos/seoul-wangbijip-bbq-02.webp|A full tray of bibimbap and side dishes at Wangbijib|Photo: Naver blog" "images/photos/seoul-wangbijip-bbq-03.webp|Marinated galbi on a plate at Wangbijib|Photo: Naver blog" "images/photos/seoul-wangbijip-bbq-04.webp|The Wangbijib storefront in Myeongdong|Photo: Naver blog" >}}
-
-{{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="Join a small-group Korean BBQ night food tour" >}}
 
 ## 🍽️ More places worth a table
 

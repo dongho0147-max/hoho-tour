@@ -32,6 +32,8 @@ The walk in this guide starts at **Gwangjang Market**, winds through the old str
 
 [Gwangjang Market](https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455) opens early, and the food stalls hit their stride by nine or ten in the morning. Come before the tour groups arrive and the market is still waking up: the vendors setting out their trays, the aprons, the calls across the aisle, the smell of oil and sesame and something frying that you cannot quite name. That smell is bindaetteok, the mung bean pancake the market is famous for, and you should follow it.
 
+{{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="Book a Gwangjang Market food walk" >}}
+
 > **🔥 Local tip:** Come on a weekday morning. That is when the market belongs to the regulars, the vendors have time to talk, and the aisles are walkable. Skip Sunday afternoons in peak season, when the aisles pack shoulder to shoulder.
 
 The way it works is simple. You find a stall with a hot griddle and a small crowd, you order a pancake, and you eat it standing at the counter or perched on a plastic stool with everyone else. A pancake runs roughly 5,000 to {{< pr "8,000 KRW" >}}. Add a plate of mayak gimbap, the little seaweed rolls people call addictive for a reason, for a few thousand won more, and a bowl of knife-cut noodles if you are properly hungry, and you have eaten one of the great breakfasts of the world for about 10,000 to {{< pr "20,000 KRW" >}} per person. Prices are ranges, last checked November 2026.
@@ -79,8 +81,6 @@ The gimbap you see in the market is not the gimbap from a convenience store, and
 {{< figure src="images/photos/seoul-gwangjang-tteokbokki-01.webp" alt="A steaming pan of red tteokbokki rice cakes being stirred at a market stall" caption="A steaming pan of red tteokbokki rice cakes being stirred at a market stall. Photo: Instagram @masisdda (instagram.com/p/Cm3swV_ych8/)" >}}
 
 {{< figure src="images/photos/seoul-gwangjang-jeon-commons-01.webp" alt="Trays of pan-fried pancakes and jeon at Gwangjang Market" caption="Trays of pan-fried pancakes and jeon at Gwangjang Market. Photo: Pfc. Bo Park, 2ID PAO, US Army, public domain (Wikimedia Commons)" >}}
-
-{{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="Book a Gwangjang Market food walk" >}}
 
 ## 🚶 Where do you go after the market?
 

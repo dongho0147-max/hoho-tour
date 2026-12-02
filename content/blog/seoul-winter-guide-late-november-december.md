@@ -70,8 +70,6 @@ The small things matter more than you would think. Hand warmers, the little pack
 
 > **🔥 Local tip:** Buy the long padded coat in Seoul instead of packing one from home. It costs roughly {{< pr "50,000-150,000 KRW" >}} in a regular shop, and it is the single purchase that changes a winter trip the most. The Seoul Plaza ice rink opens from 18 December 2026, about {{< pr "1,000 KRW" >}} an hour including skates and a helmet, so bring a {{< pr "1,000 KRW" >}} note if you plan to skate.
 
-{{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
-
 ## 🗓️ How does a winter day work?
 
 Winter changes how you use the city, and once you accept that, the season becomes a pleasure. The days are short, so start early and use the daylight for the things that need it: the palaces, the old neighborhoods, the viewpoints. By late afternoon, move indoors or to the places that are built for the dark. This is the season when the city shows you its evening side, and the evening side is spectacular.
@@ -79,6 +77,8 @@ Winter changes how you use the city, and once you accept that, the season become
 Take the river at night. In summer, the Han River is for picnics and bicycles. In winter, it is for standing on a bridge and watching the city lights double themselves on black water, with almost nobody else around. The cold keeps the crowds away, and the view is yours. Dress for ten minutes of standing still, which is colder than ten minutes of walking, and then go somewhere warm for dinner. The contrast is the pleasure. Cold air, warm room, hot food. That is the rhythm of a Seoul winter, and it is a good one.
 
 The tower is another winter place. [N Seoul Tower](https://www.klook.com/en-US/activity/17323-n-seoul-tower-ticket-combos-seoul/?aid=145455) on its hill is cold and windy at dusk, and that is exactly when you should go, because the city lights come on while you are standing there, and the whole basin turns gold below you. Go for the sunset, stay for the first hour of dark, then head down for dinner. The observatory ticket runs about {{< pr "29,000 KRW" >}} for adults at the counter, or around {{< pr "24,100 KRW" >}} booked ahead on Klook (checked November 2026), but the outdoor terrace and the plaza are free, and on a clear winter night the free view is nearly as good as the paid one.
+
+{{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
 
 If you want the observatory ticket sorted ahead, it is easy to book before you go up the hill.
 

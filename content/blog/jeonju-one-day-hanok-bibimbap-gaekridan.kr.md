@@ -77,6 +77,8 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 전주역에서 **한옥마을**까지는 시내버스나 택시로 이동해요. 노선 번호와 소요 시간은 지도 앱에서 당일 기준으로 확인하세요. 전동성당과 경기전은 길 하나를 사이에 두고 있어요.
 
+{{< aff href="https://www.klook.com/en-US/activity/2999-jeonju-hanok-village-tour-seoul/?aid=145455" text="전주 한옥마을 당일투어 예약하기" >}}
+
 ## 🏯 가장 먼저 무엇을 볼까요?
 
 **조선을 세운 태조의 어진을 모신 경기전에서 시작하세요.** 아침에는 경내가 고요해요. 대나무 숲과 돌담길, **어진박물관**이 있어요.
@@ -156,8 +158,6 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 **가능하다면 네.** 당일치기 손님이 떠나고 등이 켜지는 밤에는 마을이 달라져요. 마을 안에는 한옥 게스트하우스가 있고, 마당 있는 집의 온돌바닥에서 자는 것도 경험의 일부예요.
 
 시장 가판과 막걸리까지 포함한 이 하루의 밤 버전이 [해 진 뒤의 전주 가이드](/kr/blog/jeonju-night-market-cafes/)예요. 그리고 시장 한 끼로 부족하다면 [서울의 옛 시장을 천천히 걷는 먹거리 산책](/kr/blog/seoul-market-food-walk/)이 서울에서의 같은 아이디어예요. 걷고, 가리키고, 먹고, 반복하세요.
-
-{{< aff href="https://www.klook.com/en-US/activity/2999-jeonju-hanok-village-tour-seoul/?aid=145455" text="전주 한옥마을 당일투어 예약하기" >}}
 
 ## 🚫 이럴 땐 건너뛰세요
 
