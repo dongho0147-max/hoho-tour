@@ -1727,3 +1727,6 @@ daejeon-mood-card-01: {width: 900, height: 600}
 chungcheong-mood-card-01: {width: 900, height: 600}
 yeosu-mood-card-01: {width: 900, height: 600}
 tokyo-mood-card-01: {width: 900, height: 600}
+seoul-mood-hub-01: {width: 1600, height: 1067}
+gyeonggi-suwon-mood-hub-01: {width: 1600, height: 1067}
+gwangju-mood-hub-01: {width: 1600, height: 1067}
