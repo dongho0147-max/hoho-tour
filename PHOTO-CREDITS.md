@@ -834,6 +834,7 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 | cards/gwangju-card-home-1.webp | Home region card: Spring lake view, cropped 3:4 (Wikimedia Commons/Pexels, photo PM package 2026-12-02) | 900x1200 | Samual lim | Pexels License | https://www.pexels.com/photo/scenic-spring-view-in-gwangju-south-korea-31078799/ |
 | cards/suwon-card-home-1.webp | Home region card: Fortress pavilion at dusk, cropped 3:4 (Wikimedia Commons/Pexels, photo PM package 2026-12-02) | 900x1200 | Rtflakfizer | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hawseong_Fortress_Pavilion_at_night,_Suwon.5.jpg |
 | cards/gyeongju-card-home-1.webp | Home region card: Cheomseongdae behind flowers, cropped 3:4 (Wikimedia Commons/Pexels, photo PM package 2026-12-02) | 900x1200 | Christophe95 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cheomseongdae_behind_flowers.jpg |
-| cards/jeju-card-home-1.webp | Home region card: Hyeopjae Beach, cropped 3:4 (Wikimedia Commons/Pexels, photo PM package 2026-12-02) | 900x1200 | Lcarrion88 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hyeopjae_Beach_Scenery.jpg |
 
 | cards/yeosu-card-sunset-1.webp | Home region card: Yeosu cable car at sunset, 3:4 crop of hubs/yeosu-mood-ed.webp (sky corrected, user-approved edit 2026-12-01; digitally edited) | 900x1200 | 사진 출처: 여수시청 | 공공누리 제1유형 (KOGL Type 1) | https://www.yeosu.go.kr/tour/operation_guide/photo_download |
+
+| cards/jeju-card-harubang-1.webp | Home region card: Dol hareubang statue, cropped 3:4 (Wikimedia Commons, photo PM package 2026-12-02) | 900x1200 | Korea.net / Korean Culture and Information Service | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:KOCIS_Trip_to_Jeju_Island_and_Seoul_(6278644247).jpg |
