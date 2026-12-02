@@ -120,8 +120,6 @@ End the day on the Handam Coastal Trail at Aewol, a flat lava-rock walk along th
 
 {{< figure src="images/photos/jeju-blog-aewol-cafe-01.webp" alt="A seaside cafe terrace with straw parasols and palm trees in Aewol" caption="A seaside cafe terrace with straw parasols and palm trees in Aewol. Photo: Naver blog image (author unconfirmed)" >}}
 
-{{< figure src="images/photos/jeju-west-01.webp" alt="Hyeopjae Beach, the pale-sand beach that starts the day" caption="Hyeopjae Beach, the pale-sand beach that starts the day. Photo: Jeong seolah, CC0" >}}
-
 If you want the west coast without driving it yourself, the 3-route join-in day tour has a west package that covers O'sulloc, the tea fields, and Aewol Cafe Street in one day, with pickup in Jeju City.
 
 A private car with a driver is the other easy option, and it lets you set your own pace at the oreum and the cafes.

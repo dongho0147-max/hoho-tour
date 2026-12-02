@@ -98,8 +98,6 @@ On Friday, Saturday, and Sunday evenings the market becomes the **Seomun Night M
 
 {{< figure src="images/photos/daegu-02.webp" alt="Seomun Night Market in Daegu" caption="Seomun Night Market in Daegu. Photo: Choi2451, CC BY-SA 3.0" >}}
 
-{{< figure src="images/photos/daegu-naver-twin-spire-church-01.webp" alt="A red-brick church with twin spires and a round window against a blue sky" caption="A red-brick church with twin spires and a round window against a blue sky. Photo: Naver blog yun_211 (blog.naver.com/yun_211/223925424380)" >}}
-
 {{< figure src="images/photos/daegu-naver-seomun-street-food-01.webp" alt="Street food being torched on hot plates at Seomun Market" caption="Street food being torched on hot plates at Seomun Market. Photo: Naver blog pama13 (blog.naver.com/pama13/221633705216)" >}}
 
 🔥 Local tip: Ignore any listing that gives night market hours as 17:30 to midnight. That is the old schedule still floating around on the city's own older pages. The current operator and the city's March 27, 2026 notice both say 19:00, and that is the schedule to plan around.

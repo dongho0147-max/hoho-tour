@@ -103,8 +103,6 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-seoraksan-ridge-ed-01.webp" alt="맑은 하늘 아래 설악산 화강암 능선" caption="맑은 하늘 아래 설악산 화강암 능선. 사진: Taewangkorea, CC BY-SA 4.0 (Wikimedia Commons), 하늘 보정" >}}
 
-{{< figure src="images/photos/sokcho-naver-seorak-cablecar-01.webp" alt="붉은 단풍과 바위 봉우리 위를 지나는 설악산 케이블카" caption="붉은 단풍과 바위 봉우리 위를 지나는 설악산 케이블카. 사진: Naver blog taesalife (blog.naver.com/taesalife/224440692453)" >}}
-
 ## 🥾 등산은 얼마나 힘들까?
 
 **울산바위는 만만치 않은 코스예요.** 국립공원공단 안내로는 편도 3.8km, 약 2시간이에요. 왕복으로는 4시간쯤 잡아야 해요.

@@ -74,8 +74,6 @@ faq:
 
 > **🔥 현지 팁:** 밤 사진은 손이 흔들리기 쉬워요. 휴대폰을 난간이나 담에 기대어 고정하고 찍어 보세요.
 
-{{< figure src="images/photos/gyeongju-wolji-ig-night-01.webp" alt="밤에 불이 켜진 동궁과 월지, 물에 비친 황금빛 반사" caption="밤의 동궁과 월지가 연못에 비친 모습이에요. Photo: Instagram @rchrkn (instagram.com/p/CqesWuOvomo/)" >}}
-
 ## 🌉 월정교까지 걷기
 
 **동궁과 월지에서 월정교까지는 걸어서 이동할 수 있어요.** 월정교는 10년에 걸친 복원 사업 끝에 2018년에 일반에 공개된 목조 다리예요.
@@ -107,8 +105,6 @@ faq:
 **카페와 간식의 거리 황리단길에서 밤을 마무리하세요.** 낮보다 밤에 더 활기차고, 한옥 카페가 안쪽에서부터 빛나요. 창가 자리가 있는 카페를 골라 따뜻한 음료를 시키고 앉아 있으세요.
 
 배가 고프다면 노점에서 십원빵과 치즈 팬케이크를 찾아보세요. 영업 시간은 가게마다 달라요.
-
-{{< figure src="images/photos/gyeongju-commons-donggung-bluehour-01.webp" alt="푸른 저녁 하늘 아래 연못에 비친 불 켜진 전각" caption="푸른 시간대에 연못에 비친 동궁 전각이에요. 사진: Basile Morin, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/236761-gyeongju-bulguksa-temple-national-museum-full-day-cultural-tour/?aid=145455" text="경주 불국사·박물관 문화 투어 예약하기" >}}
 

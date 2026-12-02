@@ -140,8 +140,6 @@ JR동일본은 나리타·하네다 공항역과 JR EAST 트래블 서비스 센
 
 {{< figure src="images/photos/tokyo-03.webp" alt="도시 위로 우뚝 솟은 도쿄 스카이트리" caption="도시 위로 우뚝 솟은 도쿄 스카이트리예요. 사진: Sashimi-b, CC BY 4.0" >}}
 
-{{< figure src="images/photos/tokyo-commons-sensoji-night-01.webp" alt="밤의 센소지" caption="밤의 센소지예요. 사진: Kakidai, CC BY-SA 3.0, 위키미디어 커먼즈 (commons.wikimedia.org/wiki/File:Sensoji_at_night.JPG)" >}}
-
 ## 🍣 어디서 뭘 먹을까요?
 
 솔직히 도쿄는 맛없게 먹기가 어려워요. 그래서 동네별로 식사를 짜는 게 방법이에요. 하루 아침은 **쓰키지 장외시장**에서 시작하세요. 옛 시장의 먹거리 가게들이 아직 초밥 아침 식사와 꼬치 달걀말이를 팔아요. 많은 가게가 이른 오후에 문을 닫고 일요일과 공휴일에 쉬는 곳도 많으니 일찍 가세요. 든든한 시장 아침 식사는 초밥을 얼마나 제대로 먹느냐에 따라 대략 2,000엔에서 {{< pr "4,000엔" >}} 정도예요.

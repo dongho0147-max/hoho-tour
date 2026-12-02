@@ -45,8 +45,6 @@ The other thing the numbers leave out is how dry the cold is. Seoul winter air i
 
 Snow is the question everyone asks, and the honest answer is that it snows, but not much, and not reliably. Seoul gets a handful of snowfalls each winter, usually light ones that melt within a day or two, and a big snowfall is an event the whole city talks about. Do not plan your trip around snow. Plan it around the cold, and treat snow as a gift if it comes. When it does come, the palaces are the first place you should go, because the tiled roofs and the stone walls under a dusting of snow are the most beautiful thing in this city, and the crowds are nowhere to be seen.
 
-{{< figure src="images/photos/seoul-winter-ig-snow-pavilion-01.webp" alt="A snow-covered pavilion on a pond with snow-laden branches in the foreground" caption="A snow-covered pavilion on a pond with snow-laden branches in the foreground. Photo: Instagram @no_hpic (instagram.com/no_hpic/p/DC6f1eAT_8o/)" >}}
-
 {{< figure src="images/photos/seoul-winter-ig-snow-avenue-01.webp" alt="A snowy tree-lined avenue with cars and falling snow" caption="A snowy tree-lined avenue with cars and falling snow. Photo: Instagram @luna_pic20 (instagram.com/luna_pic20/p/DfjjOA9ExU7/)" >}}
 
 {{< figure src="images/photos/seoul-commons-snow-hall-02.webp" alt="A snow-covered palace hall seen across a snowy courtyard" caption="A palace hall across a snowy courtyard. Photo: Korea.net / Jeon Han, CC BY-SA 2.0 (Wikimedia Commons)" >}}

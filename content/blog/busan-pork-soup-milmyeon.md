@@ -90,8 +90,6 @@ A large milmyeon is {{< hl "9,000 KRW" >}}. The bibim version with spicy sauce i
 
 > **🔥 Local tip:** Find it by the address, not the name: some tourism pages list it as Gaya Milmyeon. Order the handmade king mandu with your noodles: four pieces is the popular combo, and it is the side regulars point to first.
 
-{{< figure src="images/photos/busan-naver-milmyeon-bowl-01.webp" alt="A bowl of milmyeon cold noodles with egg, cucumber and a red sauce topping" caption="A bowl of milmyeon cold noodles with egg, cucumber and a red sauce topping. Photo: Naver blog imonlymine (blog.naver.com/imonlymine/224316971362)" >}}
-
 {{< collage "images/photos/busan-halmae-gaya-milmyeon-naver-01.webp|Halmae Gaya Milmyeon, photo 1|Photo: Naver blog" "images/photos/busan-halmae-gaya-milmyeon-naver-05.webp|Halmae Gaya Milmyeon, photo 2|Photo: Naver blog" >}}
 
 ## 🏛️ Where did milmyeon begin? Naeho Naengmyeon

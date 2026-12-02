@@ -61,8 +61,6 @@ Here is the honest truth about Incheon Chinatown: you are here for jajangmyeon. 
 
 A bowl usually runs about 7,000 to {{< pr "12,000 KRW" >}}, and the difference between a good one and a great one is the shine on the sauce and the chew of the noodles. Order it with a plate of tangsuyuk, the sweet and sour pork, if you are hungry, and expect to spend roughly 10,000 to {{< pr "20,000 KRW" >}} per person for a proper lunch. Prices are ranges, last checked November 2026.
 
-{{< figure src="images/photos/incheon-chinatown-gate-ed-01.webp" alt="The colorful gate at Incheon Chinatown" caption="The colorful gate at Incheon Chinatown. Photo: 차이나타운 (네이버 업체 제공), digitally enhanced" >}}
-
 {{< figure src="images/photos/incheon-ig-chinatown-street-01.webp" alt="A street with red Chinese-style gates and shopfronts under a pale sky" caption="A street with red Chinese-style gates and shopfronts under a pale sky. Photo: Instagram @tophj53 (instagram.com/tophj53/p/DdMBS-oH3he/)" >}}
 
 {{< figure src="images/photos/incheon-ig-lit-street-01.webp" alt="A street strung with warm lights at dusk" caption="A street strung with warm lights at dusk. Photo: Instagram @lpics_31 (instagram.com/lpics_31/p/CmJQ3umPGMA/)" >}}

@@ -111,8 +111,6 @@ One thing to know about timing: the palace night opening ran on Friday, Saturday
 
 {{< figure src="images/photos/suwon-ig-autumn-roofs-01.webp" alt="Autumn hill and tiled roofs at Hwaseong Fortress, Suwon" caption="Autumn hill and tiled roofs at Hwaseong Fortress. Photo: Instagram @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/DfovS2hGbyX)" >}}
 
-{{< figure src="images/photos/suwon-naver-pavilion-night-01.webp" alt="Banghwasuryujeong pavilion lit at night and reflected in the pond" caption="Banghwasuryujeong pavilion lit at night and reflected in the pond. Photo: Naver blog ideabox7 (blog.naver.com/ideabox7/222071935485)" >}}
-
 ## 🚋 Should you ride the trolley?
 
 The Hwaseong Eocha trolley is the small train that loops the fortress, and it is worth it if you are short on time or your feet are tired. It runs Tuesday to Sunday, with 20 departures between 09:40 and 17:00, and it does not run on Mondays or in rain or snow. You can book all 36 seats on each run online up to the end of the following month, and unsold seats go on sale at the Yeonmudae ticket office on the day. An online booking alone will not get you on board: swap it for a paper ticket at the Yeonmudae office before your departure time.

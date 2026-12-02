@@ -69,8 +69,6 @@ stops:
 
 두 곳 사이에는 해변을 걸으세요. 안목해변은 강릉에서 가장 남쪽에 있는 해변이고, 위로 올라가면 **강문해변**, **경포해변**이 차례로 나와요. 그래서 안목에서 시작하면 코스를 짜기 편해요.
 
-{{< figure src="images/photos/gangneung-anmok-cup-ed-01.webp" alt="푸른 하늘 아래 안목해변의 커피잔 조형물" caption="푸른 하늘 아래 안목해변의 커피잔 조형물. 사진: Mobius6, CC BY-SA 4.0 (Wikimedia Commons), 하늘 보정" >}}
-
 {{< figure src="images/photos/gangneung-anmok-letterbox-ed-01.webp" alt="안목해변 모래 위의 눈 달린 빨간 우체통" caption="안목해변 모래 위의 눈 달린 빨간 우체통. 사진: Sergiy Galyonkin, CC BY-SA 4.0 (Wikimedia Commons), 하늘 보정" >}}
 
 {{< figure src="images/photos/gangneung-naver-anmok-cafe-view-01.webp" alt="소나무와 바다가 보이는 통창 카페" caption="소나무와 바다가 보이는 통창 카페. 사진: Naver blog sn98143 (blog.naver.com/sn98143/224454924063)" >}}

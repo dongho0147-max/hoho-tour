@@ -123,8 +123,6 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 
 {{< figure src="images/photos/daegu-02.webp" alt="대구 서문 야시장" caption="대구 서문 야시장이에요. 사진: Choi2451, CC BY-SA 3.0" >}}
 
-{{< figure src="images/photos/daegu-naver-twin-spire-church-01.webp" alt="푸른 하늘 아래 쌍둥이 첨탑과 둥근 창이 있는 붉은 벽돌 성당" caption="푸른 하늘 아래 쌍둥이 첨탑과 둥근 창이 있는 붉은 벽돌 성당이에요. 사진: 네이버 블로그 yun_211 (blog.naver.com/yun_211/223925424380)" >}}
-
 {{< figure src="images/photos/daegu-naver-seomun-street-food-01.webp" alt="서문시장 철판 위에서 토치로 굽는 길거리 음식" caption="서문시장 철판 위에서 토치로 굽는 길거리 음식. 사진: Naver blog pama13 (blog.naver.com/pama13/221633705216)" >}}
 
 {{< sticker kind="yum" >}}

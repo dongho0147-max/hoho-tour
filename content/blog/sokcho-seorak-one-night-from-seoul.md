@@ -100,8 +100,6 @@ Start at **Seoraksan National Park**, at the Sogongwon entrance on the Sokcho si
 
 {{< figure src="images/photos/sokcho-seoraksan-ridge-ed-01.webp" alt="Granite ridge of Seoraksan under a clear blue sky" caption="Granite ridge of Seoraksan under a clear blue sky. Photo: Taewangkorea, CC BY-SA 4.0 (Wikimedia Commons), digitally enhanced" >}}
 
-{{< figure src="images/photos/sokcho-naver-seorak-cablecar-01.webp" alt="The Seoraksan cable car over red autumn maples and rocky peaks" caption="The Seoraksan cable car over red autumn maples and rocky peaks. Photo: Naver blog taesalife (blog.naver.com/taesalife/224440692453)" >}}
-
 The cable car is the part people remember. It lifts you over the valley in a few minutes, and the granite peaks open up below you. As of December 2026 the official cable car site lists a round trip at {{< pr "16,000 KRW" >}} for adults (middle school and up) and {{< pr "12,000 KRW" >}} for children, with no one-way ticket sold; the day's operating hours are posted on the site the day before, and if wind stops the cars, unused tickets are refunded in full up to 10 minutes before boarding. Go early if you can, because the queue grows fast on clear weekends, and the car can pause in strong wind. If the cable car is closed for weather, the valley walk to Sinheungsa is still worth your time. The temple sits in a quiet clearing with a large bronze Buddha, and the stream beside the path is the kind of place that slows you down without trying.
 
 {{< figure src="images/photos/sokcho-03.webp" alt="Sinheungsa Temple in Seoraksan National Park" caption="Sinheungsa Temple in Seoraksan National Park. Photo: De-Shao Liu, CC BY-SA 4.0" >}}

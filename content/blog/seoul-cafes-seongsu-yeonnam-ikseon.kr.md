@@ -90,8 +90,6 @@ stops:
 
 **익선동은 종로3가역 근처의 한옥 골목이고, 세 곳 중 해가 진 뒤가 가장 좋아요.** 서울 공식 관광정보는 익선동을 1920년대 한옥이 보존된 골목 사이에 트렌디한 카페와 맛집, 소품 가게가 어우러진 동네로 소개해요.
 
-{{< figure src="images/photos/seoul-ikseon-ig-lane-01.webp" alt="해 질 녘 불 켜진 한옥 상점 앞 골목과 멀리 걷는 몇몇 사람들" caption="해 질 녘 불 켜진 한옥 상점 앞 골목과 멀리 걷는 몇몇 사람들이에요. 사진: 인스타그램 @seoul.jp (instagram.com/p/BmSyVseHrfH/)" >}}
-
 {{< figure src="images/photos/seoul-ikseon-ig-mint-stairs-01.webp" alt="민트색 나선 계단과 작은 테이블, 화분 나무가 있는 하얀 안뜰" caption="민트색 나선 계단과 작은 테이블, 화분 나무가 있는 하얀 안뜰이에요. 사진: 인스타그램 @cosmos.nakwon (instagram.com/p/DQ-xOjKEwyt/)" >}}
 
 골목은 좁고 지붕은 기와예요. 낮에도 매력적이지만, 겨울이나 밤에 방문하면 더 운치 있다고 해요.

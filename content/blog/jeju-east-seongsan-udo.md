@@ -39,8 +39,6 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/photos/jeju-naver-seongsan-coast-01.webp" alt="Seongsan Ilchulbong beside the sea with a small white lighthouse on the grass" caption="Seongsan Ilchulbong beside the sea with a small white lighthouse on the grass. Photo: Naver blog miya__225 (blog.naver.com/miya__225/224483365707)" >}}
-
 ## 🌋 Start at Seongsan Ilchulbong, early
 
 Seongsan Ilchulbong is a 180 m tuff cone on the eastern tip of Jeju, and it is the first stop because the stairs get crowded by late morning. The climb is about 30 to 40 minutes of stairs to a viewing deck above the crater, which is roughly 600 m wide and covered in silver grass. From the top you see [Udo](https://www.klook.com/en-US/activity/141274-jeju-udo-island-seongsan-ilchulbong-seopjikoji-day-tour/?aid=145455) Island, Seongsan village, and the sea in one sweep.

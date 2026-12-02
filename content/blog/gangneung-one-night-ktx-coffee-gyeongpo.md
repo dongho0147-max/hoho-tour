@@ -59,8 +59,6 @@ If you would rather not plan the transport at all, a day tour from Seoul covers 
 
 Start at Anmok Beach Coffee Street, the row of cafes along Anmok Beach. Gangneung calls itself a coffee city, and this street is why: the cafes roast their own beans, and the street has been a coffee destination since the first cafes opened here years ago. Pick one with a sea view, order a hand drip, and sit.
 
-{{< figure src="images/photos/gangneung-anmok-cup-ed-01.webp" alt="A giant stacked coffee-cup sculpture on Anmok Beach under a blue sky" caption="A giant stacked coffee-cup sculpture on Anmok Beach under a blue sky. Photo: Mobius6, CC BY-SA 4.0 (Wikimedia Commons), digitally enhanced" >}}
-
 {{< figure src="images/photos/gangneung-anmok-letterbox-ed-01.webp" alt="A red letterbox with eyes on the sand at Anmok Beach" caption="A red letterbox with eyes on the sand at Anmok Beach. Photo: Sergiy Galyonkin, CC BY-SA 4.0 (Wikimedia Commons), digitally enhanced" >}}
 
 {{< figure src="images/photos/gangneung-naver-anmok-cafe-view-01.webp" alt="A bright cafe with floor-to-ceiling windows facing pine trees and the sea" caption="A bright cafe with floor-to-ceiling windows facing pine trees and the sea. Photo: Naver blog sn98143 (blog.naver.com/sn98143/224454924063)" >}}

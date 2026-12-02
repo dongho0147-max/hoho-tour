@@ -111,8 +111,6 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 {{< figure src="images/photos/jeonju-cathedral-01.webp" alt="푸른 하늘 아래 붉은 벽돌의 전동성당 정면" caption="푸른 하늘 아래 붉은 벽돌의 전동성당 정면이에요. 사진: Mobius6, CC BY-SA 4.0" >}}
 
-{{< figure src="images/photos/jeonju-naver-hanok-roofs-01.webp" alt="멀리 산이 보이는 짙은 기와지붕의 한옥 지붕 물결" caption="멀리 산이 보이는 짙은 기와지붕의 한옥 지붕 물결이에요. 사진: 네이버 블로그 cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
-
 {{< figure src="images/photos/jeonju-naver-hanok-village-hall-01.webp" alt="푸른 하늘 아래 전주한옥마을 표석 옆의 한옥 건물" caption="푸른 하늘 아래 전주한옥마을 표석 옆의 한옥 건물이에요. 사진: 네이버 블로그 picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
 {{< figure src="images/photos/jeonju-ig-hanok-lane-01.webp" alt="푸른 하늘 아래 한옥 지붕과 초록 나무 사이로 난 포장 골목" caption="전주 한옥마을, 한옥 지붕과 나무 사이로 난 골목이에요. Photo: Instagram @visitjeonju (instagram.com/visitjeonju/p/BiarAfkFxT0/)" >}}

@@ -39,8 +39,6 @@ stops:
 
 {{< sticker kind="lets-go" >}}
 
-{{< figure src="images/photos/jeju-naver-seongsan-coast-01.webp" alt="성산일출봉과 바다, 풀밭 위의 작은 흰 등대예요" caption="성산일출봉과 바다, 풀밭 위의 작은 흰 등대예요. 사진: 네이버 블로그 miya__225 (blog.naver.com/miya__225/224483365707)" >}}
-
 ## 🌋 성산일출봉에서, 일찍 시작하세요
 
 **성산일출봉은 제주 동쪽 끝에 있는 높이 180m의 응회구예요.** 늦은 오전이면 계단이 붐비기 때문에 첫 번째로 가요.

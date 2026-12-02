@@ -117,8 +117,6 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 {{< figure src="images/photos/suwon-ig-autumn-roofs-01.webp" alt="Autumn hill and tiled roofs at Hwaseong Fortress, Suwon" caption="수원 화성의 가을 산과 기와지붕이에요. 사진: 인스타그램 @suwonhwaseongfortress (instagram.com/suwonhwaseongfortress/p/DfovS2hGbyX)" >}}
 
-{{< figure src="images/photos/suwon-naver-pavilion-night-01.webp" alt="밤에 불을 밝히고 연못에 비친 방화수류정" caption="밤에 불을 밝히고 연못에 비친 방화수류정. 사진: Naver blog ideabox7 (blog.naver.com/ideabox7/222071935485)" >}}
-
 ## 🚋 화성어차를 탈까요?
 
 **화성어차는 성곽을 도는 작은 열차로, 시간이 부족하거나 발이 아플 때 탈 만해요.** 화~일요일에 **09:40~17:00** 사이에 운행하고, 월요일은 쉬어요. 눈이나 비가 오는 날에는 운행이 중단될 수 있어요.

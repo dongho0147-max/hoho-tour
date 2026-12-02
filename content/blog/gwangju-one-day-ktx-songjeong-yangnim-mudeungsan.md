@@ -155,8 +155,6 @@ Start at the **Yangnim Village** Story Center, the tourist information point, op
 
 Mudeungsan is the mountain that stands over every Gwangju skyline, a national park since 2013 and a UNESCO Global Geopark. The Jeungsimsa course from the temple of the same name is the classic route to Seoseokdae, the columnar rock ridge, and it takes about three hours up and two down (unconfirmed in part).
 
-{{< figure src="images/photos/gwangju-mudeungsan-ed-01.webp" alt="Mudeungsan ridgeline and rocky slopes" caption="Mudeungsan ridgeline and rocky slopes. Photo: gary4now, CC BY 3.0 (Wikimedia Commons), digitally enhanced" >}}
-
 {{< figure src="images/photos/gwangju-commons-ridge-enh-01.webp" alt="Grassy Mudeungsan ridge with a valley and lake beyond" caption="Grassy Mudeungsan ridge with a valley and lake beyond. Photo: gary4now, CC BY 3.0, digitally enhanced, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now_(2).jpg)" >}}
 
 Cheonwangbong, the 1,187-meter summit, sits inside a military zone and is not a casual add-on, so plan it as a separate half day, not as an evening after the square.

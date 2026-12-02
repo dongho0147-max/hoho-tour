@@ -99,8 +99,6 @@ image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
 
 > **🔥 현지 팁:** 상호가 비슷한 가게가 여럿이니 상호보다 주소(광복로 56-14)로 찾으세요. 만두를 곁들이는 사람이 많아요.
 
-{{< figure src="images/photos/busan-naver-milmyeon-bowl-01.webp" alt="달걀과 오이, 양념을 올린 밀면 한 그릇" caption="달걀과 오이, 양념을 올린 밀면 한 그릇. 사진: Naver blog imonlymine (blog.naver.com/imonlymine/224316971362)" >}}
-
 {{< collage "images/photos/busan-halmae-gaya-milmyeon-naver-01.webp|할매가야밀면 사진 1|사진: 네이버 블로그" "images/photos/busan-halmae-gaya-milmyeon-naver-05.webp|할매가야밀면 사진 2|사진: 네이버 블로그" >}}
 
 ## 🏛️ 밀면은 어디서 시작됐을까요? 내호냉면

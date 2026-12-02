@@ -65,8 +65,6 @@ stops:
 
 {{< figure src="images/photos/gyeongju-01.webp" alt="불국사의 연못과 돌다리" caption="불국사의 연못과 돌다리예요. 사진: Basile Morin, CC BY-SA 4.0" >}}
 
-{{< figure src="images/photos/gyeongju-bulguksa-daeungjeon-ed-01.webp" alt="푸른 하늘 아래 불국사 대웅전" caption="푸른 하늘 아래 불국사 대웅전. 사진: Bernard Gagnon, CC0 (Wikimedia Commons), 하늘 보정" >}}
-
 {{< figure src="images/photos/gyeongju-naver-autumn-stairs-01.webp" alt="주황빛 가을 나무가 감싼 전통 건물로 이어지는 돌계단" caption="주황빛 가을 나무가 감싼 전통 건물로 이어지는 돌계단이에요. 사진: 네이버 블로그 tkfkdgo83180 (blog.naver.com/tkfkdgo83180/224482482749)" >}}
 
 {{< mk "입장은 무료예요" >}}. 개정된 문화재보호법에 따라 2023년 5월 4일부터 관람료를 받지 않아요. 입장 시간은 09:00부터이고, 11월부터 1월까지는 17:00에 입장이 마감돼요.

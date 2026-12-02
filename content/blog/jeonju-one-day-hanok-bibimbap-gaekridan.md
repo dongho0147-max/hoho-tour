@@ -97,8 +97,6 @@ Wear shoes you can walk in. The village is all on foot, the lanes are stone and 
 
 {{< figure src="images/photos/jeonju-cathedral-01.webp" alt="Red brick front of Jeondong Cathedral under a blue sky" caption="Red brick front of Jeondong Cathedral under a blue sky. Photo: Mobius6, CC BY-SA 4.0" >}}
 
-{{< figure src="images/photos/jeonju-naver-hanok-roofs-01.webp" alt="A view over rows of dark tiled hanok rooftops with hills beyond" caption="A view over rows of dark tiled hanok rooftops with hills beyond. Photo: Naver blog cardbenefitlab (blog.naver.com/cardbenefitlab/224487451463)" >}}
-
 {{< figure src="images/photos/jeonju-naver-hanok-village-hall-01.webp" alt="A hanok hall beside a stone marker reading Jeonju Hanok Village, under a blue sky" caption="A hanok hall beside a stone marker reading Jeonju Hanok Village, under a blue sky. Photo: Naver blog picksmaker (blog.naver.com/picksmaker/224487224760)" >}}
 
 {{< figure src="images/photos/jeonju-ig-hanok-lane-01.webp" alt="A paved lane between hanok roofs and green trees under a blue sky" caption="A paved lane between hanok roofs and trees in Jeonju Hanok Village. Photo: Instagram @visitjeonju (instagram.com/visitjeonju/p/BiarAfkFxT0/)" >}}

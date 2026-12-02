@@ -84,8 +84,6 @@ Order something iced if the weather is warm, because Yeonnam cafes do iced coffe
 
 Ikseon-dong is a maze of hanok lanes near Jongno 3-ga Station, and it is the best of the three after dark. The lanes are narrow, the roofs are tiled, and the cafes and restaurants sit inside renovated hanok houses with courtyards. In the daytime it is charming. In the evening, with the lights on and the lanes full, it is the most atmospheric cafe area in Seoul.
 
-{{< figure src="images/photos/seoul-ikseon-ig-lane-01.webp" alt="A hanok lane at dusk with lit lantern-style shop fronts and a few walkers far down the path" caption="A hanok lane at dusk with lit lantern-style shop fronts and a few walkers far down the path. Photo: Instagram @seoul.jp (instagram.com/p/BmSyVseHrfH/)" >}}
-
 {{< figure src="images/photos/seoul-ikseon-ig-mint-stairs-01.webp" alt="A white courtyard with a mint-green spiral staircase, small tables and a potted tree" caption="A white courtyard with a mint-green spiral staircase, small tables and a potted tree. Photo: Instagram @cosmos.nakwon (instagram.com/p/DQ-xOjKEwyt/)" >}}
 
 The trade-off is size. The rooms are small, the popular places have queues, and the lanes get crowded on weekend evenings. Go on a weekday if you can. If you go on a Saturday, arrive before 18:00 or accept the wait. Order a dessert set if the cafe has one, because Ikseon-dong cafes tend to do desserts better than the big warehouse cafes do.

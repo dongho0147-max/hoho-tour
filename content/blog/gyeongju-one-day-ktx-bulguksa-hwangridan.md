@@ -59,8 +59,6 @@ Go to Bulguksa first, while the light is good and the tour buses are still arriv
 
 {{< figure src="images/photos/gyeongju-01.webp" alt="The pond and stone bridge at Bulguksa Temple" caption="The pond and stone bridge at Bulguksa Temple. Photo: Basile Morin, CC BY-SA 4.0" >}}
 
-{{< figure src="images/photos/gyeongju-bulguksa-daeungjeon-ed-01.webp" alt="Daeungjeon hall at Bulguksa Temple under a blue sky" caption="Daeungjeon hall at Bulguksa Temple under a blue sky. Photo: Bernard Gagnon, CC0 (Wikimedia Commons), digitally enhanced" >}}
-
 {{< figure src="images/photos/gyeongju-naver-autumn-stairs-01.webp" alt="Stone stairs up to a traditional hall, framed by an orange autumn tree" caption="Stone stairs up to a traditional hall, framed by an orange autumn tree. Photo: Naver blog tkfkdgo83180 (blog.naver.com/tkfkdgo83180/224482482749)" >}}
 
 {{< mk "Admission is free" >}} - the temple stopped charging on May 4, 2023, under the revised Cultural Heritage Protection Act (checked November 2026). Parking runs {{< pr "2,000 KRW" >}} for a car and {{< pr "4,000 KRW" >}} for a bus. If you have time and legs, the walk up to Seokguram Grotto takes about 1.5 hours each way on a forest path, and a bus runs part of the way. The grotto holds a stone Buddha carved in the 8th century, and it is the quieter half of the UNESCO listing.

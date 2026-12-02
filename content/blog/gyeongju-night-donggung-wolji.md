@@ -62,8 +62,6 @@ Admission is {{< pr "3,000 KRW" >}} for an adult, {{< pr "2,000 KRW" >}} for you
 
 > **🔥 Local tip:** Bring a small tripod or rest your phone on the stone wall. Night photos here need a steady hand, and the wall along the pond is the right height for it. Flash does nothing for a pond this wide, so leave it off.
 
-{{< figure src="images/photos/gyeongju-wolji-ig-night-01.webp" alt="Donggung Palace and Wolji Pond lit up at night with a golden reflection on the water" caption="Donggung Palace and Wolji Pond at night, reflected in the water. Photo: Instagram @rchrkn (instagram.com/p/CqesWuOvomo/)" >}}
-
 ## 🌉 Walk to Woljeonggyo Bridge
 
 From the pond, walk about 15 minutes to **Woljeonggyo Bridge**, a wooden bridge about 61 m long. What you see is a restoration, rebuilt over about ten years and opened to the public in 2018. It is lit after sunset until 22:00, and its reflection sits in the stream below. It is free and open 09:00 to 22:00, and the gatehouse exhibition hall opens at 10:00. Cross the stepping stones in front of it only when it is dry, and watch your step.
@@ -83,8 +81,6 @@ Give it 15 to 20 minutes. There is nothing to enter and no ticket to buy, so thi
 ## 🍜 Finish on Hwangridan-gil
 
 End the night on Hwangridan-gil, the cafe and snack street. It is livelier after dark than in the daytime, and the hanok cafes glow from inside. Pick a cafe with a window seat, order something warm, and sit. If you are still hungry, look for street snacks such as 10-won bread. Stall and cafe hours vary, so check before you count on a late bite.
-
-{{< figure src="images/photos/gyeongju-commons-donggung-bluehour-01.webp" alt="A lit palace pavilion reflected in a still pond under a deep blue evening sky" caption="Donggung Palace reflected in Wolji Pond at blue hour. Photo: Basile Morin, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/236761-gyeongju-bulguksa-temple-national-museum-full-day-cultural-tour/?aid=145455" text="Book a Gyeongju Bulguksa and museum day tour" >}}
 

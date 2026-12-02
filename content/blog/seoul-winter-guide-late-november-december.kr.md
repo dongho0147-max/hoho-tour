@@ -53,8 +53,6 @@ stops:
 
 추위를 중심으로 짜고, 눈이 오면 선물로 여기세요. 눈이 오면 가장 먼저 궁궐에 가 보세요. 눈이 살짝 덮인 기와지붕과 돌담은 이 도시에서 가장 아름다운 풍경 중 하나예요.
 
-{{< figure src="images/photos/seoul-winter-ig-snow-pavilion-01.webp" alt="눈 덮인 연못가 정자와 눈이 쌓인 앞쪽 나뭇가지" caption="눈 덮인 연못가 정자와 눈이 쌓인 앞쪽 나뭇가지이에요. 사진: 인스타그램 @no_hpic (instagram.com/no_hpic/p/DC6f1eAT_8o/)" >}}
-
 {{< figure src="images/photos/seoul-winter-ig-snow-avenue-01.webp" alt="눈이 내리는 가로수길과 지나가는 차들" caption="눈이 내리는 가로수길과 지나가는 차들이에요. 사진: 인스타그램 @luna_pic20 (instagram.com/luna_pic20/p/DfjjOA9ExU7/)" >}}
 
 {{< figure src="images/photos/seoul-commons-snow-hall-02.webp" alt="눈 덮인 마당 너머로 보이는 눈 덮인 궁궐 전각" caption="눈 덮인 마당 너머의 궁궐 전각이에요. 사진: Korea.net / Jeon Han, CC BY-SA 2.0 (Wikimedia Commons)" >}}
