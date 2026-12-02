@@ -66,7 +66,7 @@ regions:
     image: images/hubs/jeju-mood-ed.webp
     image_alt: "Seongsan Ilchulbong crater rim above green fields under a blue sky"
     image_alt_ko: "푸른 하늘 아래 초록 들판 위로 솟은 성산일출봉"
-    card_image: images/cards/jeju-card-iconic-1.webp
+    card_image: images/cards/jeju-card-home-1.webp
     blurb: "No rental car needed: buses, the east coast, oreum hills, and seaside cafes."
     blurb_ko: "렌터카 없이: 버스, 동부 해안, 오름, 바닷가 카페."
   - slug: gyeongju
@@ -81,7 +81,7 @@ regions:
     image: images/hubs/gyeongju-mood-ed.webp
     image_alt: "Green burial mounds at Daereungwon in Gyeongju"
     image_alt_ko: "경주 대릉원의 푸른 고분"
-    card_image: images/cards/gyeongju-card-iconic-1.webp
+    card_image: images/cards/gyeongju-card-home-1.webp
     blurb: "KTX in, tombs and temples by day, Wolji Pond lit up at night."
     blurb_ko: "KTX로 들어와 낮에는 고분과 사찰, 밤에는 불 밝힌 월지."
   - slug: gangwon
@@ -111,7 +111,7 @@ regions:
     image: images/hubs/jeonju-mood-ed.webp
     image_alt: "Pungnammun Gate in Jeonju"
     image_alt_ko: "전주 풍남문"
-    card_image: images/cards/jeonju-card-free-3.webp
+    card_image: images/cards/jeonju-card-home-1.webp
     blurb: "Hanok village, bibimbap, and the night market."
     blurb_ko: "한옥마을, 비빔밥, 야시장."
   - slug: daegu
@@ -124,7 +124,7 @@ regions:
     cities_ko: [대구]
     subthemes: [itineraries, food-restaurants, day-trips]
     image: images/hubs/daegu-mood.webp
-    card_image: images/cards/daegu-card-iconic-1.webp
+    card_image: images/cards/daegu-card-home-1.webp
     blurb: "KTX in, modern alleys and Seomun Market in a day."
     blurb_ko: "KTX로 들어와 하루에 근대골목과 서문시장."
   - slug: gwangju
@@ -140,7 +140,7 @@ regions:
     image: images/hubs/gwangju-mood-ed.webp
     image_alt: "Mudeungsan ridgeline above Gwangju"
     image_alt_ko: "광주 무등산 능선"
-    card_image: images/cards/gwangju-card-acc-1.webp
+    card_image: images/cards/gwangju-card-home-1.webp
     blurb: "KTX in, Songjeong Station, Yangnim's old houses, and Mudeungsan in a day."
     blurb_ko: "KTX로 들어와 하루에 송정역, 양림동 옛집, 무등산."
   - slug: gyeonggi-suwon
@@ -155,7 +155,7 @@ regions:
     image: images/hubs/gyeonggi-suwon-mood-ed.webp
     image_alt: "Hwaseong Fortress wall over green hills in Suwon"
     image_alt_ko: "수원 푸른 언덕 위의 화성 성곽"
-    card_image: images/cards/suwon-card-iconic-1.webp
+    card_image: images/cards/suwon-card-home-1.webp
     blurb: "Hwaseong Fortress, a day trip from Seoul."
     blurb_ko: "화성, 서울에서 당일 여행."
   - slug: daejeon
@@ -197,7 +197,7 @@ regions:
     cities_ko: [여수]
     subthemes: [itineraries, food-restaurants, day-trips]
     image: images/photos/yeosu-odongdo-aerial-01.webp
-    card_image: images/cards/yeosu-card-cablecar-1.webp
+    card_image: images/cards/yeosu-card-home-1.webp
     image_alt: "Odongdo island and its breakwater road seen from above, with Yeosu harbor and blue sea"
     image_alt_ko: "위에서 내려다본 오동도와 방파제 길, 여수 항구와 푸른 바다"
     blurb: "KTX in, Odongdo, the sea cable car, the night-sea pocha street, and Hyangiram at sunrise."
