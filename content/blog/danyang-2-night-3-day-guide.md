@@ -135,7 +135,7 @@ Dodamsambong is the postcard view of Danyang: three rock peaks standing in the N
 
 {{< figure src="images/photos/danyang-dodam-04.jpg" alt="The three peaks of Dodamsambong in blue water under a bright sky" caption="The three peaks of Dodamsambong in blue water under a bright sky. Photo: Korea Tourism Organization" >}}
 
-{{< figure src="images/photos/danyang-dodamsambong-ed-01.webp" alt="Dodamsambong rock peaks reflected in the Namhan River at golden hour" caption="Dodamsambong rock peaks reflected in the Namhan River at golden hour. Photo: Seongbin Im, CC BY-SA 2.0 (Wikimedia Commons), digitally enhanced" >}}
+{{< figure src="images/photos/danyang-dodamsambong-nowm-01.webp" alt="Dodamsambong rock peaks reflected in the Namhan River at golden hour" caption="Dodamsambong rock peaks reflected in the Namhan River at golden hour. Photo: Seongbin Im, CC BY-SA 2.0 (Wikimedia Commons), digitally enhanced and cropped" >}}
 
 For the water-level view, there is a Dodamsambong cruise. In November and December it runs a shortened route, so check the fare and timetable on the operator's official site (danyangcruise.co.kr). Bring photo ID in case boarding needs it.
 
