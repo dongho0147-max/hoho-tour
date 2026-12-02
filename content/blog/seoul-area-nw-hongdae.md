@@ -51,7 +51,7 @@ faq:
 
 {{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="Join a small-group Korean BBQ night food tour" >}}
 
-{{< collage "images/photos/seoul-naver-hongdae-cafe-01.webp|Matcha lattes and pastries on a cafe tray|Photo: Naver blog @pang_doo" "images/photos/seoul-naver-gyeongui-line-01.webp|A tree-lined path in Gyeongui Line Forest Park|Photo: Naver blog @pang_doo" >}}
+{{< collage "images/photos/seoul-naver-hongdae-cafe-01.webp|Matcha lattes and pastries on a cafe tray|Photo: Naver blog @pang_doo" "images/photos/seoul-naver-gyeongui-line-01.webp|A tree-lined path in Gyeongui Line Forest Park|Photo: Naver blog @pang_doo" "images/photos/seoul-naver-hongdae-colored-street-01.webp|A colorful paved pedestrian street in Hongdae at dusk|Photo: Naver blog @bumsug78" "images/photos/seoul-naver-hongdae-tree-lights-01.webp|Trees wrapped in string lights along a Hongdae street|Photo: Naver blog @bumsug78" >}}
 
 ## 🍽️ The one lunch pick
 
@@ -59,7 +59,7 @@ faq:
 
 {{< sticker kind="yum" >}}
 
-{{< collage "images/photos/seoul-eulmildae-naengmyeon-01.webp|Pyongyang naengmyeon with beef and egg at Eulmildae|Photo: Naver blog" "images/photos/seoul-eulmildae-naengmyeon-04.webp|A bowl of naengmyeon from above at Eulmildae|Photo: Naver blog" "images/photos/seoul-eulmildae-naengmyeon-03.webp|A close-up of naengmyeon noodles topped with beef at Eulmildae|Photo: Naver blog" "images/photos/seoul-eulmildae-naengmyeon-05.webp|The modest storefront of Eulmildae|Photo: Naver blog" >}}
+{{< collage "images/photos/seoul-eulmildae-naengmyeon-01.webp|Pyongyang naengmyeon with beef and egg at Eulmildae|Photo: Naver blog" "images/photos/seoul-eulmildae-naengmyeon-05.webp|The modest storefront of Eulmildae|Photo: Naver blog" >}}
 
 ## 🛏️ Where to sleep (night 1)
 

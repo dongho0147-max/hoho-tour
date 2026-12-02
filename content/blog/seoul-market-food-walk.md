@@ -62,6 +62,8 @@ If raw fish is your thing, **Noryangjin Fisheries Wholesale Market** is a separa
 
 The same goes for the fabric section, which surprises everyone. Gwangjang is also one of the largest fabric markets in Korea, and the aisles of silk and hanbok cloth are a whole second market hiding inside the first. You do not need to buy anything. Walk through it after you eat, when your hands are free and your stomach is full, and look at the colors. The pinks and reds and golds are the same colors you will see in the hanbok rentals near the palace, and now you know where the cloth comes from.
 
+{{< collage "images/photos/seoul-naver-gwangjang-bindaetteok-01.webp|Trays of freshly fried bindaetteok mung bean pancakes at Gwangjang Market|Photo: Naver blog @springjean" "images/photos/seoul-naver-gwangjang-aisle-01.webp|The glass-roofed aisle of Gwangjang Market with its red signs|Photo: Naver blog @springjean, digitally edited" >}}
+
 ## 🍽️ What should you eat on the spot, and what should you carry?
 
 | Dish | Eat it where? | Price | Why it works |

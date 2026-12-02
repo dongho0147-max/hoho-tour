@@ -179,11 +179,13 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 
 {{< aff href="https://www.klook.com/en-US/activity/160778-gwangju-soul-walk-human-acts-5-18-democracy-old-town-tour/?aid=145455" text="클룩에서 광주 소울워크 영어 투어 예약하기" >}}
 
+{{< collage "images/photos/gwangju-naver-yangnim-missionary-house-01.webp|담쟁이덩굴로 덮인 양림동 옛 붉은 벽돌 선교사 사택|사진: 네이버 블로그 @lhyang22" "images/photos/gwangju-naver-penguin-mural-01.webp|펭귄마을 벽돌 담에 그려진 붐박스 든 펭귄 벽화|사진: 네이버 블로그 @shimky815, 디지털 보정" >}}
+
 ## ⛰️ 반나절 더 있으면: 무등산
 
 **무등산은 광주 하늘 아래 늘 서 있는 산이에요.** **국립공원**이고 유네스코 **세계지질공원**이에요.
 
-{{< figure src="images/photos/gwangju-mudeung-snow-01.webp" alt="눈 덮인 무등산 숲길과 돌계단" caption="눈 덮인 무등산 숲길과 돌계단이에요. 사진: gary4now, CC BY 3.0" >}}
+{{< figure src="images/photos/gwangju-naver-mudeungsan-sunny-01.webp" alt="맑은 푸른 하늘 아래 무등산" caption="맑은 푸른 하늘 아래 무등산. 사진: 네이버 블로그 @usazippo" >}}
 
 {{< figure src="images/photos/gwangju-commons-ridge-enh-01.webp" alt="풀이 덮인 무등산 능선과 너머의 계곡, 호수" caption="풀이 덮인 무등산 능선과 너머의 계곡, 호수예요. 사진: gary4now, CC BY 3.0, 보정 처리, 출처 위키미디어 커먼즈 (commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now_(2).jpg)" >}}
 

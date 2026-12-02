@@ -151,11 +151,15 @@ Start at the **Yangnim Village** Story Center, the tourist information point, op
 
 {{< aff href="https://www.klook.com/en-US/activity/160778-gwangju-soul-walk-human-acts-5-18-democracy-old-town-tour/?aid=145455" text="Book the Gwangju Soul Walk English tour on Klook" >}}
 
+{{< collage "images/photos/gwangju-naver-yangnim-missionary-house-01.webp|An old red-brick missionary house covered in ivy in Yangnim-dong|Photo: Naver blog @lhyang22" "images/photos/gwangju-naver-penguin-mural-01.webp|A penguin with a boombox painted on a brick wall in Penguin Village|Photo: Naver blog @shimky815, digitally edited" >}}
+
 ## ⛰️ If you have half a day more: Mudeungsan
 
 Mudeungsan is the mountain that stands over every Gwangju skyline, a national park since 2013 and a UNESCO Global Geopark. The Jeungsimsa course from the temple of the same name is the classic route to Seoseokdae, the columnar rock ridge, and it takes about three hours up and two down (unconfirmed in part).
 
 {{< figure src="images/photos/gwangju-commons-ridge-enh-01.webp" alt="Grassy Mudeungsan ridge with a valley and lake beyond" caption="Grassy Mudeungsan ridge with a valley and lake beyond. Photo: gary4now, CC BY 3.0, digitally enhanced, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now_(2).jpg)" >}}
+
+{{< figure src="images/photos/gwangju-naver-mudeungsan-sunny-01.webp" alt="Mudeungsan under a clear blue sky" caption="Mudeungsan under a clear blue sky. Photo: Naver blog @usazippo" >}}
 
 Cheonwangbong, the 1,187-meter summit, sits inside a military zone and is not a casual add-on, so plan it as a separate half day, not as an evening after the square.
 

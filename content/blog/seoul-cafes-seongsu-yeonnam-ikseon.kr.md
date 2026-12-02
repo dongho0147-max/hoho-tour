@@ -86,6 +86,8 @@ stops:
 
 {{< figure src="images/photos/seoulcafe-p13-02.webp" alt="나뭇가지 너머로 보이는 네온 카페 간판" caption="나뭇가지 너머로 보이는 네온 카페 간판이에요. 사진: Pexels" >}}
 
+{{< collage "images/photos/seoul-naver-cafe-fountain-terrace-01.webp|아침 식사 쟁반이 놓인 카페 테이블과 뒤로 보이는 풍차와 분수|사진: 네이버 블로그 @hjinnyk71" "images/photos/seoul-naver-cafe-windmill-01.webp|푸른 하늘 아래 돌바닥 테라스에 풍차와 분수가 있는 카페|사진: 네이버 블로그 @hjinnyk71" "images/photos/seoul-naver-margaret-terrace-01.webp|덩굴꽃이 올라간 카페 테라스와 접이식 의자|사진: 네이버 블로그 @wafflefry, 디지털 보정" >}}
+
 ## 🏮 왜 익선동은 마지막일까요?
 
 **익선동은 종로3가역 근처의 한옥 골목이고, 세 곳 중 해가 진 뒤가 가장 좋아요.** 서울 공식 관광정보는 익선동을 1920년대 한옥이 보존된 골목 사이에 트렌디한 카페와 맛집, 소품 가게가 어우러진 동네로 소개해요.
@@ -104,7 +106,7 @@ stops:
 
 {{< figure src="images/photos/seoulcafe-p13-03.webp" alt="길가 카페 바 자리에 나란히 앉은 두 사람의 뒷모습" caption="길가 카페 바 자리에 나란히 앉은 두 사람의 뒷모습이에요. 사진: Pexels" >}}
 
-{{< collage "images/photos/seoul-naver-ikseon-hanok-alley-01.webp|푸른 하늘 아래 익선동 골목의 한옥 지붕과 벽돌담|사진: 네이버 블로그 @nydelphie" "images/photos/seoul-naver-cafe-storefront-01.webp|문 옆에 화환이 걸린 카페 입구|사진: 네이버 블로그 @duriiiiiiiii_" "images/photos/seoul-naver-margaret-terrace-01.webp|덩굴꽃이 올라간 카페 테라스와 접이식 의자|사진: 네이버 블로그 @wafflefry, 디지털 보정" >}}
+{{< collage "images/photos/seoul-naver-ikseon-alley-night-01.webp|밤에 불이 켜진 익선동 카페 골목|사진: 네이버 블로그 @jeyjey37" "images/photos/seoul-naver-ikseon-cafe-lantern-01.webp|조명 등과 식물로 꾸며진 카페 내부|사진: 네이버 블로그 @jeyjey37" "images/photos/seoul-naver-ikseon-hanok-alley-01.webp|푸른 하늘 아래 익선동 골목의 한옥 지붕과 벽돌담|사진: 네이버 블로그 @nydelphie" >}}
 
 ## 🍰 곳곳에서 뭘 시킬까요?
 

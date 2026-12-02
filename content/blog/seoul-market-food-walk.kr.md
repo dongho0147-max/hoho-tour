@@ -76,6 +76,8 @@ stops:
 
 꼭 살 필요는 없어요. 식사를 마치고 천천히 걸으며 색을 보세요.
 
+{{< collage "images/photos/seoul-naver-gwangjang-bindaetteok-01.webp|광장시장의 갓 부친 빈대떡 쟁반|사진: 네이버 블로그 @springjean" "images/photos/seoul-naver-gwangjang-aisle-01.webp|붉은 간판이 늘어선 광장시장의 유리 지붕 통로|사진: 네이버 블로그 @springjean, 디지털 보정" >}}
+
 ## 🍽️ 바로 먹을 것과 포장할 것은?
 
 | 음식 | 어디서 먹을까요? | 좋은 이유 |

@@ -80,6 +80,8 @@ Order something iced if the weather is warm, because Yeonnam cafes do iced coffe
 
 {{< figure src="images/photos/seoul-cafe-05.webp" alt="Inside a cafe in Hongdae with tables and a counter" caption="Inside a cafe in Hongdae with tables and a counter. Photo: seafaringwoman, CC BY 2.0" >}}
 
+{{< collage "images/photos/seoul-naver-cafe-fountain-terrace-01.webp|A cafe table with a breakfast tray and a windmill and fountain behind it|Photo: Naver blog @hjinnyk71" "images/photos/seoul-naver-cafe-windmill-01.webp|A cafe terrace with a windmill and a fountain on a stone patio under a blue sky|Photo: Naver blog @hjinnyk71" "images/photos/seoul-naver-margaret-terrace-01.webp|A cafe terrace with folding chairs and climbing flowers|Photo: Naver blog @wafflefry, digitally edited" >}}
+
 ## 🏮 Why save Ikseon-dong for last?
 
 Ikseon-dong is a maze of hanok lanes near Jongno 3-ga Station, and it is the best of the three after dark. The lanes are narrow, the roofs are tiled, and the cafes and restaurants sit inside renovated hanok houses with courtyards. In the daytime it is charming. In the evening, with the lights on and the lanes full, it is the most atmospheric cafe area in Seoul.
@@ -92,7 +94,7 @@ The trade-off is size. The rooms are small, the popular places have queues, and 
 
 {{< sticker kind="photo-spot" >}}
 
-{{< collage "images/photos/seoul-naver-ikseon-hanok-alley-01.webp|A hanok roofline and brick wall in an Ikseon-dong alley under a blue sky|Photo: Naver blog @nydelphie" "images/photos/seoul-naver-cafe-storefront-01.webp|A cafe storefront with a wreath beside the door|Photo: Naver blog @duriiiiiiiii_" "images/photos/seoul-naver-margaret-terrace-01.webp|A cafe terrace with folding chairs and climbing flowers|Photo: Naver blog @wafflefry, digitally edited" >}}
+{{< collage "images/photos/seoul-naver-ikseon-alley-night-01.webp|A lantern-lit cafe alley at night in Ikseon-dong|Photo: Naver blog @jeyjey37" "images/photos/seoul-naver-ikseon-cafe-lantern-01.webp|A cafe interior with hanging lantern lights and plants|Photo: Naver blog @jeyjey37" "images/photos/seoul-naver-ikseon-hanok-alley-01.webp|A hanok roofline and brick wall in an Ikseon-dong alley under a blue sky|Photo: Naver blog @nydelphie" >}}
 
 ## 🍰 What to order at each stop
 

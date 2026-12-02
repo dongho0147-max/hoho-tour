@@ -51,7 +51,7 @@ faq:
 
 {{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="소규모 한식 BBQ 나이트 푸드투어 예약하기" >}}
 
-{{< collage "images/photos/seoul-naver-hongdae-cafe-01.webp|카페 쟁반 위의 말차 라테와 디저트|사진: 네이버 블로그 @pang_doo" "images/photos/seoul-naver-gyeongui-line-01.webp|나무가 늘어선 경의선숲길 산책로|사진: 네이버 블로그 @pang_doo" >}}
+{{< collage "images/photos/seoul-naver-hongdae-cafe-01.webp|카페 쟁반 위의 말차 라테와 디저트|사진: 네이버 블로그 @pang_doo" "images/photos/seoul-naver-gyeongui-line-01.webp|나무가 늘어선 경의선숲길 산책로|사진: 네이버 블로그 @pang_doo" "images/photos/seoul-naver-hongdae-colored-street-01.webp|해 질 녘 알록달록한 보도블록이 깔린 홍대 거리|사진: 네이버 블로그 @bumsug78" "images/photos/seoul-naver-hongdae-tree-lights-01.webp|나무마다 전구가 감긴 홍대 거리|사진: 네이버 블로그 @bumsug78" >}}
 
 ## 🍽️ 점심 한 곳
 
@@ -59,7 +59,7 @@ faq:
 
 {{< sticker kind="yum" >}}
 
-{{< collage "images/photos/seoul-eulmildae-naengmyeon-01.webp|을밀대 평양냉면|사진: 네이버 블로그" "images/photos/seoul-eulmildae-naengmyeon-04.webp|위에서 본 을밀대 냉면|사진: 네이버 블로그" "images/photos/seoul-eulmildae-naengmyeon-03.webp|을밀대 냉면 클로즈업|사진: 네이버 블로그" "images/photos/seoul-eulmildae-naengmyeon-05.webp|을밀대 가게 외관|사진: 네이버 블로그" >}}
+{{< collage "images/photos/seoul-eulmildae-naengmyeon-01.webp|을밀대 평양냉면|사진: 네이버 블로그" "images/photos/seoul-eulmildae-naengmyeon-05.webp|을밀대 가게 외관|사진: 네이버 블로그" >}}
 
 ## 🛏️ 숙소(1박)
 
