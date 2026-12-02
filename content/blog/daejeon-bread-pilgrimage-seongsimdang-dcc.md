@@ -2,8 +2,8 @@
 title: "Daejeon Bread Pilgrimage: Seongsimdang to DCC"
 description: "A one-day Daejeon bread run from Seoul: Seongsimdang main store and station branch, Soje-dong cafes, Hanbat Arboretum, and the DCC Expo area at night."
 date: 2026-11-19
-image: "images/photos/daejeon-bakery-hero-01.webp"
-image_alt: "Freshly baked loaves stacked on wooden bakery shelves"
+image: "images/photos/daejeon-ssd-main-exterior-01.webp"
+image_alt: "The Seongsimdang main store, a brick building with a clock tower under a blue sky"
 regions: ["daejeon"]
 themes: ["food-restaurants", "day-trips"]
 stops:
@@ -78,11 +78,15 @@ Here is the move: buy one fried soboro now and eat it while it is still warm. Th
 
 {{< figure src="images/photos/daejeon-naver-brick-cake-01.webp" alt="A brick building with a large cake mural and red holiday signage under a blue sky" caption="A brick building with a large cake mural and red holiday signage under a blue sky. Photo: Naver blog wcaon (blog.naver.com/wcaon/224456175384)" >}}
 
+{{< figure src="images/photos/daejeon-ssd-station-display-01.webp" alt="Bread shelves with price signs at the Seongsimdang Daejeon Station branch" caption="Bread shelves with price signs at the Seongsimdang Daejeon Station branch. Photo: Naver blog @sminji0113" >}}
+
 {{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="Get a Korea Rail Pass for KTX day trips" >}}
 
 ## 🍞 Stop 2: the main store, and the queue game
 
 The main store is at 15 Daejong-ro 480beon-gil in Jung-gu, open every day 08:00 to 22:00, all year round. One stop on **Line 1** from Daejeon Station to Jungangno, then a short walk. Or walk from the station in about 15 minutes. The building is hard to miss: a big lit sign, a queue, and the smell of fried bread from half a block away.
+
+{{< collage "images/photos/daejeon-ssd-main-exterior-01.webp|The Seongsimdang main store, a brick building with a clock tower under a blue sky|Photo: Naver blog @sin7u" "images/photos/daejeon-ssd-main-sign-01.webp|The Seongsimdang main store front with its hanja sign and a few passers-by|Photo: Naver blog @sin7u" "images/photos/daejeon-ssd-main-night-01.webp|The Seongsimdang main store lit up at night with a queue outside|Photo: pixnet blog @twostory" "images/photos/daejeon-ssd-main-entrance-night-01.webp|The Seongsimdang main store entrance at night|Photo: Naver blog @l_b_v" >}}
 
 Now the queue game. Arrive at 07:40 to 08:10, right at opening, and you walk in with a 5 to 10 minute wait even on weekends, based on recent visit reports. Arrive at 11:30, and you can wait over an hour. Weekends after noon can pass two hours. One weekday visit at 14:30 still had a line, though it moved in about 15 minutes. The line looks worse than it is.
 
@@ -90,13 +94,21 @@ Now the queue game. Arrive at 07:40 to 08:10, right at opening, and you walk in 
 
 {{< collage "images/photos/daejeon-seongsimdang-bonjeom-naver-03.webp|Seongsimdang main store, photo 1|Photo: Naver blog" "images/photos/daejeon-seongsimdang-bonjeom-naver-04.webp|Seongsimdang main store, photo 2|Photo: Naver blog" >}}
 
+{{< collage "images/photos/daejeon-ssd-70th-exhibit-01.webp|A poster for the Seongsimdang 70th anniversary exhibition at the shop front|Photo: Naver blog @sin7u" "images/photos/daejeon-ssd-bread-sculpture-01.webp|A bronze bread-bag sculpture beside the 70th anniversary sign|Photo: Naver blog @sin7u" "images/photos/daejeon-ssd-cake-boutique-01.webp|The brick Cake Boutique building next to the main store, with a cake mural|Photo: Naver blog @l_b_v" >}}
+
 ## 🛒 What to order, and what it costs
 
 Start with the classics. Buchu-ppang runs about {{< pr "2,000 KRW" >}}. The chocolate fried soboro is around {{< pr "2,000 KRW" >}}, and the matcha version is about {{< pr "3,000 KRW" >}}. Prices move with ingredient costs, so treat these as a rough guide.
 
+{{< collage "images/photos/daejeon-ssd-twigim-soboro-box-01.webp|Packaged fried soboro buns in a Seongsimdang box|Photo: pixnet blog @twostory" "images/photos/daejeon-ssd-green-topped-01.webp|A tray of green-topped savory pastries|Photo: Naver blog @l_b_v" "images/photos/daejeon-ssd-matcha-bread-01.webp|A matcha bread topped with green cubes|Photo: Naver blog @l_b_v" "images/photos/daejeon-ssd-matcha-tissue-01.webp|Green-wrapped matcha pastries next to chocolate puffs|Photo: Naver blog @sin7u" >}}
+
 Buy five to ten pieces if you plan to share. A dozen comes to roughly {{< pr "21,000 KRW" >}} by simple arithmetic. The Cake Boutique next door has its own queue, so do not join the bread line expecting cake.
 
+{{< collage "images/photos/daejeon-ssd-fried-trays-01.webp|Trays of fried breads and round buns|Photo: Naver blog @sin7u" "images/photos/daejeon-ssd-fried-rows-01.webp|Rows of fried breads on baking trays|Photo: pixnet blog @twostory" "images/photos/daejeon-ssd-red-bean-bun-01.webp|A red bean bun cut open to show the filling|Photo: Naver blog @sin7u" >}}
+
 Two practical notes. First, the main store has no dedicated parking lot. Nearby paid parking works, and the Woori-deul Park lot is the one local blogs point to, with a receipt discount, based on recent reviews. Second, if your haul is huge, there is a bread storage locker about a minute on foot from the store, called Euneungirang Seongsimirang, where you can stash boxes while you walk around.
+
+{{< collage "images/photos/daejeon-ssd-display-case-01.webp|A bread display case with price tags|Photo: Naver blog @l_b_v" "images/photos/daejeon-ssd-croissant-trays-01.webp|Golden croissants and bread rolls on trays|Photo: Naver blog @l_b_v" "images/photos/daejeon-ssd-salt-bread-01.webp|Salt bread rolls on a tray with a price sign|Photo: Naver blog @l_b_v" "images/photos/daejeon-ssd-stick-breads-01.webp|A tray of long filled breads|Photo: Naver blog @l_b_v" >}}
 
 {{< sticker kind="yum" >}}
 
@@ -127,6 +139,8 @@ Give it an hour to 90 minutes. The pine grove and the lake are the calmest corne
 The last stop is the Daejeon Convention Center, at 107 Expo-ro in Yuseong-gu. DCC opened on 21 April 2008 and is the city's main convention venue, with two connected buildings, DCC 1 and DCC 2. There is no ticket and no tour. You come for the area: the big halls, the open plaza, and the **Expo Bridge** glowing next door.
 
 Before the bridge, finish the bread run properly. The Seongsimdang DCC branch sits on the 1st floor of DCC **Exhibition Hall** 1 and opens at 08:00. It runs two separate lines, and this is the detail that saves you 20 minutes. One line is for general bakery: twigim soboro, buchu-ppang, baguettes, and savory breads. The other line is for the Cake Boutique corner: siru cake, cream rolls, and whole cakes. On weekday mornings the lines are short or walk-in, based on recent reviews. On weekend afternoons from 11:00 to 16:00, the bread line runs 15 to 30 minutes and the cake line 20 to 40 minutes. Then walk to the Expo Bridge as the light fades. The arches light up blue and red, the **Hanbit Tower** stands at the end of the bridge, and the DCC buildings glow on the right. This is the photo of the day, and it costs nothing. Stay for the full dark. The bridge looks twice as good when the sky goes black behind it.
+
+{{< figure src="images/photos/daejeon-ssd-dcc-night-01.webp" alt="The Seongsimdang DCC branch lit at night" caption="The Seongsimdang DCC branch lit at night. Photo: Naver blog @kiki404-" >}}
 
 {{< sticker kind="photo-spot" >}}
 

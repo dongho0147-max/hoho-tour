@@ -2,8 +2,8 @@
 title: "대전 빵 성지순례: 성심당에서 DCC까지"
 description: "서울에서 당일치기로 다녀오는 대전 빵 투어. 성심당 본점과 대전역점, 소제동 카페, 한밭수목원, 그리고 밤에 빛나는 DCC 엑스포 지구까지."
 date: 2026-11-19
-image: "images/photos/daejeon-bakery-hero-01.webp"
-image_alt: "나무 선반에 가득 진열된 갓 구운 빵"
+image: "images/photos/daejeon-ssd-main-exterior-01.webp"
+image_alt: "시계탑이 보이는 벽돌 건물의 성심당 본점, 푸른 하늘 아래"
 regions: ["daejeon"]
 themes: ["food-restaurants", "day-trips"]
 stops:
@@ -82,11 +82,15 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 {{< figure src="images/photos/daejeon-naver-brick-cake-01.webp" alt="푸른 하늘 아래 큼직한 케이크 벽화와 붉은 장식 간판이 있는 벽돌 건물" caption="푸른 하늘 아래 큼직한 케이크 벽화와 붉은 장식 간판이 있는 벽돌 건물이에요. 사진: 네이버 블로그 wcaon (blog.naver.com/wcaon/224456175384)" >}}
 
+{{< figure src="images/photos/daejeon-ssd-station-display-01.webp" alt="성심당 대전역점의 빵 진열대" caption="성심당 대전역점의 빵 진열대. 사진: 네이버 블로그 @sminji0113" >}}
+
 {{< aff href="https://www.klook.com/en-US/activity/2847-korea-rail-pass-seoul/?aid=145455" text="코레일패스(KTX) 구매하기" >}}
 
 ## 🍞 2코스: 본점, 줄 서기 게임
 
 **본점은 중구 대종로480번길 15에 있고 매일 08:00~22:00에 문을 열어요.** 연중무휴예요(성심당 공식). 대전역에서 **1호선**으로 중앙로역까지 가서 걸어가요.
+
+{{< collage "images/photos/daejeon-ssd-main-exterior-01.webp|시계탑이 보이는 벽돌 건물의 성심당 본점, 푸른 하늘 아래|사진: 네이버 블로그 @sin7u" "images/photos/daejeon-ssd-main-sign-01.webp|한자 간판이 걸린 성심당 본점 앞|사진: 네이버 블로그 @sin7u" "images/photos/daejeon-ssd-main-night-01.webp|밤에 불이 켜진 성심당 본점, 앞에 줄이 서 있어요|사진: 픽스넷 블로그 @twostory" "images/photos/daejeon-ssd-main-entrance-night-01.webp|밤의 성심당 본점 입구|사진: 네이버 블로그 @l_b_v" >}}
 
 줄이 길 때가 많으니 개점 시간에 맞춰 가는 편이 좋아요. 주말 낮에는 오래 기다릴 수 있다는 후기가 많아요.
 
@@ -96,13 +100,21 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 {{< collage "images/photos/daejeon-seongsimdang-bonjeom-naver-03.webp|성심당 본점 사진 1|사진: 네이버 블로그" "images/photos/daejeon-seongsimdang-bonjeom-naver-04.webp|성심당 본점 사진 2|사진: 네이버 블로그" >}}
 
+{{< collage "images/photos/daejeon-ssd-70th-exhibit-01.webp|성심당 70주년 기념 전시 포스터|사진: 네이버 블로그 @sin7u" "images/photos/daejeon-ssd-bread-sculpture-01.webp|70주년 표지 옆의 빵 봉지 모양 청동 조형물|사진: 네이버 블로그 @sin7u" "images/photos/daejeon-ssd-cake-boutique-01.webp|본점 옆 케이크 부티크의 벽돌 건물과 케이크 벽화|사진: 네이버 블로그 @l_b_v" >}}
+
 ## 🛒 무엇을 사면 좋을까요?
 
 **처음이라면 튀김 소보로, 튀소구마, 부추빵 같은 기본 빵부터 담으세요.** 가격은 바뀔 수 있으니 매장 가격표를 보세요. 나눠 먹을 거라면 다섯 개에서 열 개쯤이 적당해요.
 
+{{< collage "images/photos/daejeon-ssd-twigim-soboro-box-01.webp|성심당 박스에 담긴 튀김소보로|사진: 픽스넷 블로그 @twostory" "images/photos/daejeon-ssd-green-topped-01.webp|초록색 토핑을 얹은 빵 트레이|사진: 네이버 블로그 @l_b_v" "images/photos/daejeon-ssd-matcha-bread-01.webp|초록색 큐브를 올린 말차 빵|사진: 네이버 블로그 @l_b_v" "images/photos/daejeon-ssd-matcha-tissue-01.webp|초록 포장지에 담긴 말차 빵과 초콜릿 빵|사진: 네이버 블로그 @sin7u" >}}
+
 케이크는 케이크 부티크 매장에서 따로 팔아요. 빵 줄에 서서 케이크를 기대하지 마세요.
 
+{{< collage "images/photos/daejeon-ssd-fried-trays-01.webp|튀김빵과 동그란 빵이 담긴 트레이|사진: 네이버 블로그 @sin7u" "images/photos/daejeon-ssd-fried-rows-01.webp|트레이에 줄지어 놓인 튀김빵|사진: 픽스넷 블로그 @twostory" "images/photos/daejeon-ssd-red-bean-bun-01.webp|팥소가 보이도록 자른 단팥빵|사진: 네이버 블로그 @sin7u" >}}
+
 본점 근처에는 전용 주차장이 없다는 후기가 많아서, 차로 간다면 주변 주차장을 미리 찾아 두세요. 대중교통으로 가는 편이 속 편해요.
+
+{{< collage "images/photos/daejeon-ssd-display-case-01.webp|가격표가 붙은 빵 진열대|사진: 네이버 블로그 @l_b_v" "images/photos/daejeon-ssd-croissant-trays-01.webp|트레이에 담긴 크루아상과 롤빵|사진: 네이버 블로그 @l_b_v" "images/photos/daejeon-ssd-salt-bread-01.webp|가격표와 함께 놓인 소금빵|사진: 네이버 블로그 @l_b_v" "images/photos/daejeon-ssd-stick-breads-01.webp|길쭉한 빵이 담긴 트레이|사진: 네이버 블로그 @l_b_v" >}}
 
 {{< sticker kind="yum" >}}
 
@@ -139,6 +151,8 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 **마지막 코스는 유성구 엑스포로 107의 대전컨벤션센터(DCC)예요.** 제1전시장은 2008년에 준공했고, 제2전시장은 2022년에 준공했어요(DCC 공식). 입장권이나 투어는 없고, 이곳에 오는 이유는 주변 풍경이에요.
 
 **DCC 제1전시장 1층에 성심당 DCC점이 있어요(DCC 공식). 케이크는 케이크 부티크 매장이 따로 있으니 사려는 품목을 먼저 정하세요.** DCC 길 건너 엑스포로123번길 27-22에는 튀김 소보로, 튀소구마, 초코튀소, 부추빵만 파는 튀소정거장이 있어요. 매일 **08:00~20:00**에 영업해요(성심당 공식).
+
+{{< figure src="images/photos/daejeon-ssd-dcc-night-01.webp" alt="밤에 불이 켜진 성심당 DCC점" caption="밤에 불이 켜진 성심당 DCC점. 사진: 네이버 블로그 @kiki404-" >}}
 
 해가 질 무렵에는 엑스포다리로 걸어가세요. 한국관광공사 안내로 일몰 때 엑스포다리의 경관 조명이 켜져요. 다리 끝에서는 한빛탑이 보여요.
 
