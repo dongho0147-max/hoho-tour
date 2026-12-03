@@ -75,6 +75,8 @@ stops:
 
 {{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="클룩에서 서울 출발 강릉 당일투어 예약하기" >}}
 
+{{< collage "images/photos/gangneung-s5-anmok-beach-coffee-street-01.webp|안목해변 카페거리 해변 도로의 카페들|사진: 네이버 블로그" "images/photos/gangneung-s5-anmok-beach-coffee-street-03.webp|안목해변 카페 테라스에서 바라본 해변|사진: 네이버 블로그" "images/photos/gangneung-s5-anmok-beach-coffee-street-04.webp|안목해변 카페거리의 하얀 산토리니풍 카페 건물|사진: 네이버 블로그" "images/photos/gangneung-s5-anmok-coffee-street-blog-04.webp|안목해변 모래사장에서 바다로 이어지는 나무 데크 길|사진: 네이버 블로그" >}}
+
 ## 🌅 일몰: 경포해변과 경포호
 
 **안목에서 강릉의 대표 해변인 경포해변까지 걷거나 택시를 짧게 타고 가세요.** 해변 중앙통로에는 소나무와 해를 모티브로 한 포토존 조형물이 있어요. 모두가 찍는 사진이니 일몰 무렵 사람이 줄어들 때 찍으세요.
@@ -94,6 +96,8 @@ stops:
 {{< figure src="images/photos/gangneung-naver-lake-tower-01.webp" alt="구름과 높은 호텔 타워가 비치는 잔잔한 호수" caption="구름과 높은 호텔 타워가 비치는 잔잔한 호수이에요. 사진: 네이버 블로그 teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}
 
 {{< figure src="images/photos/gangneung-p13-02.webp" alt="해변 뒤로 소나무가 늘어선 강릉 바닷가" caption="해변 뒤로 소나무가 늘어선 강릉 바닷가예요. 사진: Pexels" >}}
+
+{{< collage "images/photos/gangneung-s5-gyeongpo-beach-01.webp|경포해변의 맑은 바다와 백사장|사진: 네이버 블로그" "images/photos/gangneung-s5-gyeongpo-beach-02.webp|소나무 너머 스카이베이 호텔 타워가 보이는 경포해변|사진: 네이버 블로그" "images/photos/gangneung-s5-gyeongpo-beach-04.webp|경포해변 입구의 소나무와 표지석|사진: 네이버 블로그" "images/photos/gangneung-s5-gyeongpodae-pavilion-05.webp|봄 벚꽃에 둘러싸인 경포대|사진: 네이버 블로그" >}}
 
 ## 🍽️ 강릉에서 무엇을 먹을까요?
 
@@ -134,6 +138,8 @@ stops:
 오전은 시내의 고택 오죽헌에서 마무리하세요. 율곡 이이가 태어난 집으로 알려진 곳이고, **시립박물관**이 함께 있어요. 강릉시 안내로 관람 시간은 **09:00~18:00**이고 입장은 17:00까지예요.
 
 **입장료는 어른 {{< pr "3,000원" >}}이고 만 65세 이상은 무료예요.** 정월 초하루와 설날, 추석 당일에는 실내 전시실이 쉬어요.
+
+{{< collage "images/photos/gangneung-s5-jumunjin-beach-03.webp|주문진해변의 유명한 해변 버스 정류장|사진: 네이버 블로그" "images/photos/gangneung-s5-jumunjin-beach-04.webp|주문진해변 바다 앞 소나무와 배 조타륜 조형물|사진: 네이버 블로그" "images/photos/gangneung-s5-ojukheon-house-03.webp|오죽헌 본채|사진: 네이버 블로그" "images/photos/gangneung-s5-ojukheon-house-04.webp|오죽헌 문으로 오르는 돌계단|사진: 네이버 블로그" >}}
 
 ## 🗓️ 강릉 1박을 한눈에
 

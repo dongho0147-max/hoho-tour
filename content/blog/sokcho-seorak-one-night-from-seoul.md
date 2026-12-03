@@ -104,6 +104,8 @@ The cable car is the part people remember. It lifts you over the valley in a few
 
 {{< figure src="images/photos/sokcho-03.webp" alt="Sinheungsa Temple in Seoraksan National Park" caption="Sinheungsa Temple in Seoraksan National Park. Photo: De-Shao Liu, CC BY-SA 4.0" >}}
 
+{{< collage "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-02.webp|Ulsanbawi Rock framed by a pine tree in Seoraksan|Photo: Naver blog" "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-03.webp|Autumn colors in the valleys of Seoraksan National Park|Photo: Naver blog" "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-04.webp|The summit ridge of Ulsanbawi in Seoraksan|Photo: Naver blog" "images/photos/sokcho-s5-gwongeumseong-cable-car-02.webp|The Seoraksan cable car over autumn foliage|Photo: Naver blog" >}}
+
 ## 🥾 How hard is the hiking, really?
 
 Ulsanbawi Rock is the famous hard hike, and you should know what you are signing up for. It is a steep stone-step climb of about 3.8 km one way, and most people take two to three hours up and less coming down. The view from the top is superb, but it is a real workout, and it eats half a day. If you only have one night, skip it and take the cable car instead.
@@ -153,6 +155,8 @@ The Gaetbae boat, a small hand-pulled ferry across the harbor channel, is the ch
 {{< figure src="images/photos/sokcho-gaetbae-commons-01.webp" alt="The Gaetbae hand-pulled ferry crossing the channel at Abai Village" caption="The Gaetbae hand-pulled ferry crossing the channel at Abai Village. Photo: Mobius6, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/2529-mount-seorak-naksansa-temple-gangwon-do/?aid=145455" text="Book a Mt. Seorak and Naksansa Temple day tour from Seoul" >}}
+
+{{< collage "images/photos/sokcho-s5-abai-village-01.webp|Fishing boats in the channel at Abai Village|Photo: Naver blog" "images/photos/sokcho-s5-abai-village-02.webp|Small boats crossing the channel toward Abai Village|Photo: Naver blog" "images/photos/sokcho-s5-abai-village-03.webp|The blue arch bridge over the channel at Abai Village|Photo: Naver blog" "images/photos/sokcho-s5-abai-village-05.webp|Boats moored under the bridge at Abai Village|Photo: Naver blog" >}}
 
 ## 🍽️ More places worth a table
 

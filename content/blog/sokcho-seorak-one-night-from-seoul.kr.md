@@ -103,6 +103,8 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-seoraksan-ridge-ed-01.webp" alt="맑은 하늘 아래 설악산 화강암 능선" caption="맑은 하늘 아래 설악산 화강암 능선. 사진: Taewangkorea, CC BY-SA 4.0 (Wikimedia Commons), 하늘 보정" >}}
 
+{{< collage "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-02.webp|소나무 사이로 보이는 설악산 울산바위|사진: 네이버 블로그" "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-03.webp|설악산 국립공원 골짜기의 가을 단풍|사진: 네이버 블로그" "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-04.webp|설악산 울산바위 정상 능선|사진: 네이버 블로그" "images/photos/sokcho-s5-gwongeumseong-cable-car-02.webp|단풍 위를 지나는 설악산 케이블카|사진: 네이버 블로그" >}}
+
 ## 🥾 등산은 얼마나 힘들까?
 
 **울산바위는 만만치 않은 코스예요.** 국립공원공단 안내로는 편도 3.8km, 약 2시간이에요. 왕복으로는 4시간쯤 잡아야 해요.
@@ -160,6 +162,8 @@ landmarks:
 {{< figure src="images/photos/sokcho-beach-sunrise-commons-01.webp" alt="속초 바다 위로 바위 뒤에서 떠오르는 일출" caption="속초 바다 위로 바위 뒤에서 떠오르는 일출. 사진: Seongrae Kim, CC BY 3.0 (위키미디어 커먼즈)" >}}
 
 {{< figure src="images/photos/sokcho-gaetbae-commons-01.webp" alt="아바이마을 수로를 건너는 갯배" caption="아바이마을 수로를 건너는 갯배. 사진: Mobius6, CC BY-SA 4.0 (위키미디어 커먼즈)" >}}
+
+{{< collage "images/photos/sokcho-s5-abai-village-01.webp|아바이마을 수로의 어선들|사진: 네이버 블로그" "images/photos/sokcho-s5-abai-village-02.webp|아바이마을 수로를 건너는 작은 배들|사진: 네이버 블로그" "images/photos/sokcho-s5-abai-village-03.webp|아바이마을 수로 위 파란 아치교|사진: 네이버 블로그" "images/photos/sokcho-s5-abai-village-05.webp|다리 아래 정박한 아바이마을의 배들|사진: 네이버 블로그" >}}
 
 ## 🍽️ 한 끼 더 챙길 만한 곳
 
