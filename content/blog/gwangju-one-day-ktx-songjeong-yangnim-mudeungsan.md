@@ -143,7 +143,9 @@ If you want the downtown story told properly, with the square, the old office, a
 
 Cross the main road east and the grid turns into Dongmyeong-dong, the cafe quarter locals call Dongmyeong-dong, a grid of low houses, book cafes, and roasteries that is at its best in the late afternoon.
 
-{{< collage "images/photos/gwangju-s5-dongmyeong-night-01.webp|A cafe alley in Dongmyeong-dong at night|Photo: Naver blog" "images/photos/gwangju-s5-dongmyeong-cup-01.webp|The coffee-cup signpost on the Dongmyeong-dong cafe street|Photo: Naver blog" "images/photos/gwangju-s5-acc-garden-01.webp|The ACC rooftop garden and the downtown skyline|Photo: Naver blog" >}}
+{{< figure src="images/photos/gwangju-s5-dongmyeong-night-01.webp" alt="A cafe alley in Dongmyeong-dong at night" caption="A cafe alley in Dongmyeong-dong at night. Photo: Naver blog" >}}
+
+{{< collage "images/photos/gwangju-s5-dongmyeong-cup-01.webp|The coffee-cup signpost on the Dongmyeong-dong cafe street|Photo: Naver blog" "images/photos/gwangju-s5-acc-garden-01.webp|The ACC rooftop garden and the downtown skyline|Photo: Naver blog" >}}
 
 ## 🐧 Late afternoon: the Yangnim-dong lanes
 
