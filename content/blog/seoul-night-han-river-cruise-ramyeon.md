@@ -63,6 +63,8 @@ Here is the honest answer, and it matters. Seoul's official tourism page lists t
 
 {{< figure src="images/photos/seoul-banpo-fountain-commons-01.webp" alt="The Banpo Moonlight Rainbow Fountain lit up beside the bridge at night" caption="The Banpo Moonlight Rainbow Fountain lit up beside the bridge at night. Photo: Wvdp, CC0 (Wikimedia Commons)" >}}
 
+{{< collage "images/photos/seoul-s5-banpo-bridge-01.webp|The Banpo Bridge rainbow fountain glowing purple at night|Photo: Naver blog" "images/photos/seoul-s5-banpo-bridge-02.webp|The Banpo Bridge fountain in rainbow colors over the river|Photo: Naver blog" "images/photos/seoul-s5-banpo-bridge-03.webp|The Banpo Bridge fountain seen from under the bridge|Photo: Naver blog" >}}
+
 ## 🌊 What does the cruise feel like?
 
 The boat leaves the Yeouido pier and turns onto the river, and the city changes shape fast. The National Assembly building, the apartment towers, and the bridges all look different from the water, and the onboard music is quiet enough to talk over. The Moonlight run goes east toward Banpo Bridge, and the return leg is the best part: the skyline behind you, the bridge ahead, and the river dark below. It is calm in a way the rest of Seoul rarely is.
@@ -103,6 +105,8 @@ Rent a bike. The riverside path runs for kilometers in both directions, and the 
 If you want a proper dinner instead of ramyeon, the restaurants around Yeouido and Banpo are a short taxi ride away, but honestly, the ramyeon is the memory. Save the proper dinner for another night.
 
 {{< collage "images/photos/seoul-naver-banpo-sunset-01.webp|Sunset sky behind a tree beside the Han River at Banpo|Photo: Naver blog @taste_u" "images/photos/seoul-naver-banpo-sunset-02.webp|Orange sunset over the Han River bridges and city towers|Photo: Naver blog @taste_u" "images/photos/seoul-naver-banpo-picnic-01.webp|A grassy Banpo riverside lawn with picnickers under a blue sky|Photo: Naver blog @taste_u" >}}
+
+{{< collage "images/photos/seoul-s5-nodeul-island-02.webp|Sunset over the river with a stage and the skyline at Nodeul Island|Photo: Naver blog" "images/photos/seoul-s5-nodeul-island-05.webp|People sitting on the lawn by the river at sunset near Nodeul Island|Photo: Naver blog" "images/photos/seoul-s5-banpo-hangang-park-01.webp|Boats and the Banpo fountain on the river at night, Namsan Tower far off|Photo: Naver blog" >}}
 
 ## 🚫 Skip this if...
 

@@ -53,6 +53,8 @@ faq:
 
 {{< collage "images/photos/seoul-naver-hongdae-cafe-01.webp|Matcha lattes and pastries on a cafe tray|Photo: Naver blog @pang_doo" "images/photos/seoul-naver-gyeongui-line-01.webp|A tree-lined path in Gyeongui Line Forest Park|Photo: Naver blog @pang_doo" "images/photos/seoul-naver-hongdae-colored-street-01.webp|A colorful paved pedestrian street in Hongdae at dusk|Photo: Naver blog @bumsug78" "images/photos/seoul-naver-hongdae-tree-lights-01.webp|Trees wrapped in string lights along a Hongdae street|Photo: Naver blog @bumsug78" >}}
 
+{{< collage "images/photos/seoul-s5-hongdae-01.webp|Hongdae shopping street at night with neon signs and food stalls|Photo: Naver blog" "images/photos/seoul-s5-hongdae-05.webp|Hongdae plaza with a patterned pavement and glass towers behind|Photo: Naver blog" "images/photos/seoul-s5-yeonnam-dong-03.webp|A tree-lined Yeonnam-dong street with small cafes|Photo: Naver blog" "images/photos/seoul-s5-gyeongui-line-forest-park-03.webp|A paved path and green lawns in Gyeongui Line Forest Park|Photo: Naver blog" >}}
+
 ## 🍽️ The one lunch pick
 
 **Eulmildae**, Pyongyang-style cold buckwheat noodles. Google rating 4.2 from 4,482 reviews, the most reviews of any Hongdae-area place on the Korea on a Plate list (checked 25 November 2026; counts keep changing). Open daily 11:00 to 22:00, 24 Sungmun-gil, Mapo-gu, 408 m from Daeheung Station (Line 6) Exit 2. Visit Seoul says the noodles use a lot of starch and may not suit everyone. Sources: Visit Seoul for hours and address, Korea on a Plate for the rating.

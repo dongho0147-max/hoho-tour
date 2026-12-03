@@ -53,6 +53,8 @@ faq:
 
 {{< collage "images/photos/seoul-naver-hongdae-cafe-01.webp|카페 쟁반 위의 말차 라테와 디저트|사진: 네이버 블로그 @pang_doo" "images/photos/seoul-naver-gyeongui-line-01.webp|나무가 늘어선 경의선숲길 산책로|사진: 네이버 블로그 @pang_doo" "images/photos/seoul-naver-hongdae-colored-street-01.webp|해 질 녘 알록달록한 보도블록이 깔린 홍대 거리|사진: 네이버 블로그 @bumsug78" "images/photos/seoul-naver-hongdae-tree-lights-01.webp|나무마다 전구가 감긴 홍대 거리|사진: 네이버 블로그 @bumsug78" >}}
 
+{{< collage "images/photos/seoul-s5-hongdae-01.webp|네온 간판과 노점이 켜진 밤의 홍대 쇼핑 거리|사진: 네이버 블로그" "images/photos/seoul-s5-hongdae-05.webp|무늬 바닥 광장과 뒤편 유리 건물이 보이는 홍대|사진: 네이버 블로그" "images/photos/seoul-s5-yeonnam-dong-03.webp|작은 카페가 늘어선 연남동 가로수길|사진: 네이버 블로그" "images/photos/seoul-s5-gyeongui-line-forest-park-03.webp|포장 산책로와 푸른 잔디가 이어진 경의선숲길|사진: 네이버 블로그" >}}
+
 ## 🍽️ 점심 한 곳
 
 **을밀대**, 평양냉면집이에요. 구글 평점 4.2, 리뷰 4,482개로 Korea on a Plate의 홍대권 목록에서 리뷰가 가장 많아요(2026년 11월 25일 기준이고 숫자는 계속 바뀌어요). 매일 11:00~22:00, 마포구 숭문길 24, 6호선 대흥역 2번 출구에서 408m예요. 비짓서울은 반죽에 전분이 많이 들어가 호불호가 갈린다고 안내해요. 출처: 시간·주소는 비짓서울, 평점은 Korea on a Plate.

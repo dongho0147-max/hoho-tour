@@ -71,6 +71,8 @@ stops:
 
 {{< aff href="https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="클룩에서 경복궁 근처 한복 대여 예약하기" >}}
 
+{{< collage "images/photos/seoul-s5-gyeongbokgung-palace-01.webp|맑은 날 넓은 돌마당 너머로 보이는 근정전|사진: 네이버 블로그" "images/photos/seoul-s5-gyeongbokgung-palace-03.webp|경복궁 전각 안의 단청 천장과 붉은 기둥|사진: 네이버 블로그" >}}
+
 ## 🍢 2일 차: 인사동, 광장시장, 해 질 녘 남산
 
 1. **오전: 인사동.** 북촌 남쪽의 전통 공예·찻집 거리예요. 인사동길에서 광장시장까지는 직선거리로 약 1.4km라서 거리를 걷다 시장에서 마무리할 수 있어요.
@@ -103,6 +105,8 @@ stops:
 **2일 차 저녁, 청계천과 조계사.** 청계천은 연중 무휴, 무료로 걸을 수 있어요. 🚇 1·2호선 시청역 4번 출구가 가까워요. 조계사는 24시간 열려 있고 입장이 무료예요(한국관광공사 안내). 올해 서울빛초롱축제는 2026년 12월 11일부터 2027년 1월 31일까지 청계천(청계광장~삼일교)에서 열리고 입장은 무료예요. 점등 시간은 공식 안내에서 확인하고 가세요. 출처: 비짓서울, 한국관광공사(2026년 12월 기준).
 
 {{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="클룩에서 N서울타워 전망대 티켓 예약하기" >}}
+
+{{< collage "images/photos/seoul-s5-jongno-alleys-02.webp|흰 담과 나무 대문이 이어지는 종로의 조용한 한옥 골목|사진: 네이버 블로그" "images/photos/seoul-s5-jongno-alleys-04.webp|노란 간판이 걸린 벽돌담 종로 골목|사진: 네이버 블로그" "images/photos/seoul-s5-ikseon-dong-04.webp|등과 징검돌이 놓인 익선동의 대나무 정원|사진: 네이버 블로그" "images/photos/seoul-s5-n-seoul-tower-02.webp|밤에 불 밝힌 남산 위의 N서울타워|사진: 네이버 블로그" >}}
 
 ## 🛏️ 숙소(2·3박)
 

@@ -61,6 +61,8 @@ faq:
 
 {{< aff href="https://www.klook.com/en-US/activity/217039-seongsu-station-ttukseom-hangang-park-half-day-river-hidden-gems-tour/?aid=145455" text="Join a Seongsu and Hangang hidden gems tour" >}}
 
+{{< collage "images/photos/seoul-s5-seongsu-yeonmujang-gil-02.webp|A Seongsu back street with a colorful mural on the right|Photo: Naver blog" "images/photos/seoul-s5-seongsu-yeonmujang-gil-04.webp|A narrow Seongsu lane lined with shopfronts|Photo: Naver blog" "images/photos/seoul-s5-seoul-forest-02.webp|Autumn trees reflected in a water channel in Seoul Forest|Photo: Naver blog" "images/photos/seoul-s5-seoul-forest-03.webp|A calm water channel running through Seoul Forest|Photo: Naver blog" >}}
+
 ## 🏙️ Day 2: Lotte World Tower and a Han River picnic
 
 1. **Afternoon: Seoul Sky.** The observatory is at 500 m in Lotte World Tower, 300 Olympic-ro, Songpa-gu. It opens at 10:30 and the official hours page shows a 22:00 deadline, with ticket sales and admission closing one hour before the end of business hours. Check the official hours calendar for your date. Adult ticket 33,000 KRW, youth 29,000 KRW. Sources: Seoul Sky official and Visit Seoul.
@@ -91,6 +93,8 @@ faq:
 **Lunch pick, day 2: Bongpiyang, Bangi branch**, charcoal pork galbi with Pyongyang cold noodles. Google rating 4.1 from 2,115 reviews, the most on the Korea on a Plate Jamsil and Songpa list among places rated 4.0 or higher (as of 13 September 2026). Open daily 11:30 to 22:00, 1-4 Yangjae-daero 71-gil, Songpa-gu, 200 m from Bangi Station (Line 5) Exit 4. Sources: Visit Seoul for hours and address, Korea on a Plate for the rating. It is in Bangi-dong, not at the tower, so allow a separate ride.
 
 {{< collage "images/photos/seoul-bongpiyang-bangi-01.webp|Pyongyang naengmyeon in a brass bowl at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-02.webp|Pork galbi grilling over charcoal at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-03.webp|Naengmyeon in cold broth at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-04.webp|Naengmyeon with sliced pork at Bongpiyang|Photo: Naver blog" >}}
+
+{{< collage "images/photos/seoul-s5-lotte-world-tower-01.webp|Lotte World Tower lit up at night above the city|Photo: Naver blog" "images/photos/seoul-s5-lotte-world-tower-04.webp|Lotte World Tower rising over Seokchon Lake from above|Photo: Naver blog" "images/photos/seoul-s5-jamsil-hangang-park-03.webp|A bike path along the river at Jamsil Hangang Park|Photo: Naver blog" "images/photos/seoul-s5-jamsil-hangang-park-04.webp|A boardwalk beside the river at Jamsil Hangang Park|Photo: Naver blog" >}}
 
 ## 🛏️ Where to sleep (night 4)
 

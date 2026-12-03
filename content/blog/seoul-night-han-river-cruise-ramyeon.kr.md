@@ -67,6 +67,8 @@ stops:
 
 {{< figure src="images/photos/seoul-banpo-fountain-commons-01.webp" alt="밤에 불을 밝힌 반포대교의 달빛무지개분수" caption="밤에 불을 밝힌 반포대교의 달빛무지개분수. 사진: Wvdp, CC0 (위키미디어 커먼즈)" >}}
 
+{{< collage "images/photos/seoul-s5-banpo-bridge-01.webp|밤에 보랏빛으로 빛나는 반포대교 달빛무지개분수|사진: 네이버 블로그" "images/photos/seoul-s5-banpo-bridge-02.webp|강 위에서 무지개색으로 빛나는 반포대교 분수|사진: 네이버 블로그" "images/photos/seoul-s5-banpo-bridge-03.webp|다리 아래에서 본 반포대교 분수|사진: 네이버 블로그" >}}
+
 ## 🌊 크루즈는 어떤 느낌일까요?
 
 **배가 여의도 선착장을 떠나 강으로 들어서면 도시의 모양이 빠르게 바뀌어요.** 국회의사당, 아파트 단지, 다리들이 물에서 보면 다 다르게 보여요.
@@ -117,6 +119,8 @@ stops:
 {{< aff href="https://www.klook.com/en-US/activity/919-korean-night-dining-tour-seoul/?aid=145455" text="소규모 한식 BBQ 나이트 푸드투어 예약하기" >}}
 
 {{< collage "images/photos/seoul-naver-banpo-sunset-01.webp|반포 한강공원 나무 뒤로 번지는 노을|사진: 네이버 블로그 @taste_u" "images/photos/seoul-naver-banpo-sunset-02.webp|한강 다리와 도심 빌딩 위의 주황빛 노을|사진: 네이버 블로그 @taste_u" "images/photos/seoul-naver-banpo-picnic-01.webp|푸른 하늘 아래 피크닉하는 사람들이 있는 반포 한강공원 잔디밭|사진: 네이버 블로그 @taste_u" >}}
+
+{{< collage "images/photos/seoul-s5-nodeul-island-02.webp|노들섬의 노을과 무대, 건너편 도시 풍경|사진: 네이버 블로그" "images/photos/seoul-s5-nodeul-island-05.webp|해 질 녘 강가 잔디밭에 앉은 사람들|사진: 네이버 블로그" "images/photos/seoul-s5-banpo-hangang-park-01.webp|밤 강 위의 배와 반포대교 분수, 멀리 남산타워|사진: 네이버 블로그" >}}
 
 ## 🚫 이럴 땐 건너뛰세요
 

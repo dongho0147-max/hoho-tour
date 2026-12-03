@@ -61,6 +61,8 @@ faq:
 
 {{< aff href="https://www.klook.com/en-US/activity/217039-seongsu-station-ttukseom-hangang-park-half-day-river-hidden-gems-tour/?aid=145455" text="성수·뚝섬 한강공원 반일 투어 예약하기" >}}
 
+{{< collage "images/photos/seoul-s5-seongsu-yeonmujang-gil-02.webp|오른쪽에 알록달록한 벽화가 있는 성수동 골목|사진: 네이버 블로그" "images/photos/seoul-s5-seongsu-yeonmujang-gil-04.webp|가게 입구가 이어지는 성수동 좁은 골목|사진: 네이버 블로그" "images/photos/seoul-s5-seoul-forest-02.webp|서울숲 물길에 비친 가을 나무|사진: 네이버 블로그" "images/photos/seoul-s5-seoul-forest-03.webp|서울숲을 가로지르는 잔잔한 물길|사진: 네이버 블로그" >}}
+
 ## 🏙️ 2일 차: 롯데월드타워와 한강 피크닉
 
 1. **오후: 서울스카이.** 송파구 올림픽로 300 롯데월드타워 500m 높이의 전망대예요. 10:30에 열고 공식 운영시간 페이지에는 마감이 22:00로 나오며, 매표와 입장은 영업 종료 1시간 전에 마감돼요. 날짜별 운영시간은 공식 페이지에서 확인하세요. 성인 33,000원, 청소년 29,000원이에요. 출처: 서울스카이 공식, 비짓서울.
@@ -91,6 +93,8 @@ faq:
 **2일 차 점심: Bongpiyang 방이점(봉피양)**, 숯불 돼지갈비와 평양냉면이에요. 구글 평점 4.1, 리뷰 2,115개로 Korea on a Plate 잠실·송파 목록에서 평점 4.0 이상 중 리뷰가 가장 많아요(2026년 9월 13일 기준). 매일 11:30~22:00, 송파구 양재대로71길 1-4, 5호선 방이역 4번 출구에서 200m예요. 출처: 시간·주소는 비짓서울, 평점은 Korea on a Plate. 방이동에 있어서 타워 바로 옆이 아니에요. 이동 시간을 따로 잡으세요.
 
 {{< collage "images/photos/seoul-bongpiyang-bangi-01.webp|봉피양 평양냉면|사진: 네이버 블로그" "images/photos/seoul-bongpiyang-bangi-02.webp|봉피양 숯불 돼지갈비|사진: 네이버 블로그" "images/photos/seoul-bongpiyang-bangi-03.webp|봉피양 물냉면|사진: 네이버 블로그" "images/photos/seoul-bongpiyang-bangi-04.webp|봉피양 냉면과 수육|사진: 네이버 블로그" >}}
+
+{{< collage "images/photos/seoul-s5-lotte-world-tower-01.webp|밤하늘 아래 불 밝힌 롯데월드타워|사진: 네이버 블로그" "images/photos/seoul-s5-lotte-world-tower-04.webp|위에서 내려다본 석촌호수와 롯데월드타워|사진: 네이버 블로그" "images/photos/seoul-s5-jamsil-hangang-park-03.webp|잠실한강공원 강변 자전거길|사진: 네이버 블로그" "images/photos/seoul-s5-jamsil-hangang-park-04.webp|잠실한강공원 강변 나무 데크길|사진: 네이버 블로그" >}}
 
 ## 🛏️ 숙소(4박째)
 

@@ -71,6 +71,8 @@ stops:
 
 {{< aff href="https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="Book a hanbok rental near Gyeongbokgung on Klook" >}}
 
+{{< collage "images/photos/seoul-s5-gyeongbokgung-palace-01.webp|Geunjeongjeon throne hall across the wide stone courtyard on a clear day|Photo: Naver blog" "images/photos/seoul-s5-gyeongbokgung-palace-03.webp|Painted wooden ceiling and red pillars inside a Gyeongbokgung hall|Photo: Naver blog" >}}
+
 ## 🍢 Day 2: Insadong, Gwangjang, then Namsan at sunset
 
 1. **Morning: Insadong.** The traditional craft and tea street, south of Bukchon. Insadong-gil is about 1.4 km from Gwangjang Market in a straight line, so you can end the street walk at the market.
@@ -103,6 +105,8 @@ stops:
 **Day 2 evening: Cheonggyecheon and Jogyesa.** Cheonggyecheon Stream is open daily and free to walk. The nearest station is City Hall (Lines 1 and 2), Exit 4. Jogyesa Temple is open 24 hours and free to enter (Korea Tourism Organization). This winter's Seoul Lantern Festival runs from December 11, 2026 to January 31, 2027 along Cheonggyecheon (Cheonggye Plaza to Samilgyo Bridge) and is free. Check the official page for lighting hours before you go. Source: Visit Seoul and Korea Tourism Organization, as of December 2026.
 
 {{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
+
+{{< collage "images/photos/seoul-s5-jongno-alleys-02.webp|A quiet hanok alley in Jongno with white walls and wooden doors|Photo: Naver blog" "images/photos/seoul-s5-jongno-alleys-04.webp|A brick-walled Jongno alley with a yellow signboard|Photo: Naver blog" "images/photos/seoul-s5-ikseon-dong-04.webp|A bamboo courtyard with lanterns and stepping stones in Ikseon-dong|Photo: Naver blog" "images/photos/seoul-s5-n-seoul-tower-02.webp|N Seoul Tower lit up on Namsan hill at night|Photo: Naver blog" >}}
 
 ## 🛏️ Where to sleep (nights 2 and 3)
 
