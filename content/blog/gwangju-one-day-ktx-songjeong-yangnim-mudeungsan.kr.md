@@ -167,7 +167,7 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 
 전당 근처의 동명동은 카페 거리로 알려진 동네예요. 낮은 집과 작은 카페가 모여 있고, 늦은 오후에 걷기 좋아요.
 
-{{< collage "images/photos/gwangju-s5-acc-garden-01.webp|국립아시아문화전당 옥상 정원과 도심 전경|Photo: 네이버 블로그" "images/photos/gwangju-s5-dongmyeong-cup-01.webp|동명동 카페 거리의 커피잔 표지판|Photo: 네이버 블로그" "images/photos/gwangju-s5-dongmyeong-night-01.webp|동명동 카페 골목의 밤|Photo: 네이버 블로그" >}}
+{{< collage "images/photos/gwangju-s5-dongmyeong-night-01.webp|동명동 카페 골목의 밤|Photo: 네이버 블로그" "images/photos/gwangju-s5-dongmyeong-cup-01.webp|동명동 카페 거리의 커피잔 표지판|Photo: 네이버 블로그" "images/photos/gwangju-s5-acc-garden-01.webp|국립아시아문화전당 옥상 정원과 도심 전경|Photo: 네이버 블로그" >}}
 
 ## 🐧 늦은 오후: 양림동 골목
 
