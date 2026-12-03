@@ -74,6 +74,8 @@ faq:
 
 > **🔥 현지 팁:** 밤 사진은 손이 흔들리기 쉬워요. 휴대폰을 난간이나 담에 기대어 고정하고 찍어 보세요.
 
+{{< collage "images/photos/gyeongju-s5-donggung-wolji-01.webp|밤에 월지 건너편에서 금빛으로 빛나는 동궁 전각|사진: 네이버 블로그" "images/photos/gyeongju-s5-donggung-wolji-02.webp|보랏빛 노을 아래 불 밝힌 동궁 전각|사진: 네이버 블로그" "images/photos/gyeongju-s5-donggung-wolji-03.webp|소나무와 함께 밤에 불 밝힌 월지와 전각|사진: 네이버 블로그" "images/photos/gyeongju-s5-donggung-wolji-04.webp|해 질 녘 불 밝힌 석축과 전각이 비치는 월지|사진: 네이버 블로그" >}}
+
 ## 🌉 월정교까지 걷기
 
 **동궁과 월지에서 월정교까지는 걸어서 이동할 수 있어요.** 월정교는 10년에 걸친 복원 사업 끝에 2018년에 일반에 공개된 목조 다리예요.
@@ -87,6 +89,8 @@ faq:
 연못과 다리 사이의 걸음도 저녁의 일부예요. 고분 공원의 가장자리와 구도심의 조용한 골목을 지나는 구간이에요.
 
 겨울에 이 길을 걷는다면 따뜻하게 입으세요. 경주의 밤은 해가 지면 빠르게 추워져요.
+
+{{< collage "images/photos/gyeongju-s5-woljeonggyo-bridge-03.webp|해 질 녘 개울 위로 불 밝힌 월정교|사진: 네이버 블로그" "images/photos/gyeongju-s5-woljeonggyo-bridge-04.webp|구름 낀 저녁 하늘 아래 물에 비친 월정교|사진: 네이버 블로그" "images/photos/gyeongju-s5-woljeonggyo-bridge-05.webp|강변 산책로와 함께 보이는 낮의 월정교|사진: 네이버 블로그" "images/photos/gyeongju-s5-gyochon-village-01.webp|햇살 아래 개울가에서 본 월정교|사진: 네이버 블로그" >}}
 
 ## 🗼 조명 아래의 첨성대
 
@@ -102,6 +106,8 @@ faq:
 
 {{< collage "images/photos/gyeongju-naver-cheomseongdae-night-01.webp|밤하늘 아래 조명이 켜진 첨성대|사진: 네이버 블로그 @owo_q" "images/photos/gyeongju-naver-daereungwon-01.webp|대릉원의 풀 덮인 왕릉 언덕과 푸른 나무, 낮 풍경|사진: 네이버 블로그 @1220me" >}}
 
+{{< collage "images/photos/gyeongju-s5-cheomseongdae-01.webp|짙푸른 하늘 아래 선 첨성대|사진: 네이버 블로그" "images/photos/gyeongju-s5-cheomseongdae-04.webp|부드러운 저녁 하늘을 배경으로 선 첨성대|사진: 네이버 블로그" "images/photos/gyeongju-s5-cheomseongdae-05.webp|해바라기밭 너머 노을 속 첨성대|사진: 네이버 블로그" >}}
+
 ## 🍜 황리단길에서 마무리
 
 **카페와 간식의 거리 황리단길에서 밤을 마무리하세요.** 낮보다 밤에 더 활기차고, 한옥 카페가 안쪽에서부터 빛나요. 창가 자리가 있는 카페를 골라 따뜻한 음료를 시키고 앉아 있으세요.
@@ -111,6 +117,8 @@ faq:
 {{< aff href="https://www.klook.com/en-US/activity/236761-gyeongju-bulguksa-temple-national-museum-full-day-cultural-tour/?aid=145455" text="경주 불국사·박물관 문화 투어 예약하기" >}}
 
 {{< figure src="images/photos/gyeongju-naver-hwangnidan-01.webp" alt="푸른 하늘 아래 황리단길 가게들" caption="푸른 하늘 아래 황리단길 가게들. 사진: 네이버 블로그 @1220me, 디지털 보정" >}}
+
+{{< collage "images/photos/gyeongju-s5-hwangridan-gil-03.webp|밤에 가게 불빛이 켜진 황리단길|사진: 네이버 블로그" "images/photos/gyeongju-s5-hwangridan-gil-02.webp|햇살이 비치는 황리단길 모퉁이의 한옥풍 상점|사진: 네이버 블로그" "images/photos/gyeongju-s5-hwangridan-gil-05.webp|언덕이 보이는 한옥풍 상점이 이어진 황리단길|사진: 네이버 블로그" >}}
 
 ## 💰 야경 명소: 무엇이 무료이고 무엇이 아닐까
 

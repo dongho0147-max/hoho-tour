@@ -81,6 +81,8 @@ stops:
 
 {{< sticker kind="must-visit" >}}
 
+{{< collage "images/photos/gyeongju-s5-bulguksa-01.webp|푸른 하늘 아래 불국사 마당의 다보탑|사진: 네이버 블로그" "images/photos/gyeongju-s5-bulguksa-04.webp|구름 아래 불국사 마당과 다보탑|사진: 네이버 블로그" "images/photos/gyeongju-s5-bulguksa-03.webp|전각을 뒤에 둔 불국사 석가탑|사진: 네이버 블로그" "images/photos/gyeongju-s5-bulguksa-02.webp|불국사 다보탑 근접 모습|사진: 네이버 블로그" >}}
+
 ## 🪦 오후: 고분군과 첨성대
 
 **오후에는 시내로 돌아와 대릉원 고분군을 걸으세요.** 거대한 잔디 봉분이 모여 있는 공원이고, 하나하나가 신라 왕과 귀족의 무덤이에요. 대릉원은 **09:00~22:00**에 열고 입장은 21:30에 마감해요.
@@ -94,6 +96,8 @@ stops:
 잔디 위에서 바라보고 사진을 찍고 다음으로 넘어가세요. 10분이면 충분해요.
 
 {{< collage "images/photos/gyeongju-naver-daereungwon-02.webp|대릉원 풀 덮인 왕릉 사이의 큰 나무 두 그루|사진: 네이버 블로그 @1220me" "images/photos/gyeongju-naver-cheomseongdae-day-01.webp|푸른 하늘 아래 첨성대|사진: 네이버 블로그 @1220me" >}}
+
+{{< collage "images/photos/gyeongju-s5-daereungwon-01.webp|나무가 선 대릉원의 둥근 푸른 고분|사진: 네이버 블로그" "images/photos/gyeongju-s5-daereungwon-03.webp|부드러운 빛이 드는 대릉원 고분 사이 길|사진: 네이버 블로그" "images/photos/gyeongju-s5-daereungwon-04.webp|가을 고분 옆 포장 산책로|사진: 네이버 블로그" "images/photos/gyeongju-s5-cheomseongdae-01.webp|푸른 하늘 아래 선 첨성대|사진: 네이버 블로그" >}}
 
 ## 🍞 늦은 오후: 황리단길
 
@@ -114,6 +118,8 @@ stops:
 저녁으로는 경주 향토 음식인 쌈밥(잎채소에 싸 먹는 밥)과 지역 한우 식당이 있어요. 저녁 열차를 타야 한다면 일찍 드세요. 인기 있는 가게는 저녁 시간에 붐벼요.
 
 {{< aff href="https://www.klook.com/ko/activity/161323-gyeongju-unesco-legacy-1-day-tour-from-busan/?aid=145455" text="클룩에서 경주 유네스코 1일 투어 예약하기" rel="sponsored noopener" >}}
+
+{{< collage "images/photos/gyeongju-s5-hwangridan-gil-02.webp|황리단길 모퉁이의 한옥풍 상점|사진: 네이버 블로그" "images/photos/gyeongju-s5-hwangridan-gil-03.webp|불빛이 켜진 밤의 황리단길|사진: 네이버 블로그" "images/photos/gyeongju-s5-hwangridan-gil-05.webp|언덕이 보이는 한옥풍 상점가 황리단길|사진: 네이버 블로그" >}}
 
 ## ⚖️ 투어로 갈까, 혼자 갈까?
 

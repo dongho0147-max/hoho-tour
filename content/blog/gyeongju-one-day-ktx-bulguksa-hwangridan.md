@@ -69,6 +69,8 @@ Go to Bulguksa first, while the light is good and the tour buses are still arriv
 
 {{< sticker kind="must-visit" >}}
 
+{{< collage "images/photos/gyeongju-s5-bulguksa-01.webp|Dabotap pagoda in the Bulguksa courtyard under a blue sky|Photo: Naver blog" "images/photos/gyeongju-s5-bulguksa-04.webp|Dabotap with the courtyard and clouds at Bulguksa|Photo: Naver blog" "images/photos/gyeongju-s5-bulguksa-03.webp|Seokgatap three-story pagoda at Bulguksa with the hall behind|Photo: Naver blog" "images/photos/gyeongju-s5-bulguksa-02.webp|A close view of the Dabotap pagoda at Bulguksa|Photo: Naver blog" >}}
+
 ## 🪦 Afternoon: tombs and the observatory
 
 Come back into town for the afternoon, and walk the Daereungwon Tomb Complex. It is a park of huge grass-covered mounds, and each one is a royal tomb from the Silla dynasty. The park is free to enter, and Cheonmachong, the one tomb you can walk inside, shows the gold crown and goods found in it. Give the park about an hour, and walk slowly: the mounds are best seen from the paths between them, not from the gate.
@@ -78,6 +80,8 @@ Come back into town for the afternoon, and walk the Daereungwon Tomb Complex. It
 Right next to the tombs stands Cheomseongdae, the oldest surviving observatory in East Asia. It is a stone tower from the 7th century, and it is smaller than most visitors expect, which is part of its charm. You look at it from the grass, take your photo, and move on. Ten minutes is enough, and that is fine.
 
 {{< collage "images/photos/gyeongju-naver-daereungwon-02.webp|Two big trees between grassy royal tomb mounds at Daereungwon|Photo: Naver blog @1220me" "images/photos/gyeongju-naver-cheomseongdae-day-01.webp|Cheomseongdae stone observatory under a blue sky|Photo: Naver blog @1220me" >}}
+
+{{< collage "images/photos/gyeongju-s5-daereungwon-01.webp|Round green burial mounds with trees at Daereungwon|Photo: Naver blog" "images/photos/gyeongju-s5-daereungwon-03.webp|A stone path between the mounds at Daereungwon in soft light|Photo: Naver blog" "images/photos/gyeongju-s5-daereungwon-04.webp|A paved walkway beside the tomb mounds in autumn|Photo: Naver blog" "images/photos/gyeongju-s5-cheomseongdae-01.webp|Cheomseongdae observatory tower under a blue sky|Photo: Naver blog" >}}
 
 ## 🍞 Late afternoon: Hwangridan-gil
 
@@ -92,6 +96,8 @@ End the day on Hwangridan-gil, the cafe and snack street that runs past the tomb
 For dinner, the street has Gyeongju specialties: ssambap (rice with leaf wraps) and the local hanwoo beef restaurants. Eat early if you need the evening train, because the popular places fill up after 18:00.
 
 {{< aff href="https://www.klook.com/en-US/activity/161323-gyeongju-unesco-legacy-1-day-tour-from-busan/?aid=145455" text="Book the Gyeongju UNESCO day tour from Busan on Klook" >}}
+
+{{< collage "images/photos/gyeongju-s5-hwangridan-gil-02.webp|Hanok-style shopfronts on a Hwangridan-gil corner|Photo: Naver blog" "images/photos/gyeongju-s5-hwangridan-gil-03.webp|Hwangridan-gil at night with lit windows|Photo: Naver blog" "images/photos/gyeongju-s5-hwangridan-gil-05.webp|Hwangridan-gil with hanok-style shops and a hill behind|Photo: Naver blog" >}}
 
 ## ⚖️ Should you take the tour or go solo?
 

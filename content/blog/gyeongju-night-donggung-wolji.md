@@ -62,11 +62,15 @@ Admission is {{< pr "3,000 KRW" >}} for an adult, {{< pr "2,000 KRW" >}} for you
 
 > **🔥 Local tip:** Bring a small tripod or rest your phone on the stone wall. Night photos here need a steady hand, and the wall along the pond is the right height for it. Flash does nothing for a pond this wide, so leave it off.
 
+{{< collage "images/photos/gyeongju-s5-donggung-wolji-01.webp|Donggung Palace pavilions lit gold across Wolji Pond at night|Photo: Naver blog" "images/photos/gyeongju-s5-donggung-wolji-02.webp|Lit pavilions at Donggung under a purple dusk sky|Photo: Naver blog" "images/photos/gyeongju-s5-donggung-wolji-03.webp|Wolji Pond with the lit pavilions and pines at night|Photo: Naver blog" "images/photos/gyeongju-s5-donggung-wolji-04.webp|Wolji Pond at dusk with a lit stone wall and pavilion reflections|Photo: Naver blog" >}}
+
 ## 🌉 Walk to Woljeonggyo Bridge
 
 From the pond, walk about 15 minutes to **Woljeonggyo Bridge**, a wooden bridge about 61 m long. What you see is a restoration, rebuilt over about ten years and opened to the public in 2018. It is lit after sunset until 22:00, and its reflection sits in the stream below. It is free and open 09:00 to 22:00, and the gatehouse exhibition hall opens at 10:00. Cross the stepping stones in front of it only when it is dry, and watch your step.
 
 The walk between the pond and the bridge is part of the evening. It passes the edge of the tomb park and the quiet streets of the old town, and it is the calmest stretch of the night. If you are doing this walk in winter, wear a proper coat: Gyeongju nights get cold fast once the sun is down.
+
+{{< collage "images/photos/gyeongju-s5-woljeonggyo-bridge-03.webp|Woljeonggyo Bridge lit at dusk over the stream|Photo: Naver blog" "images/photos/gyeongju-s5-woljeonggyo-bridge-04.webp|Woljeonggyo Bridge and its reflection under a cloudy evening sky|Photo: Naver blog" "images/photos/gyeongju-s5-woljeonggyo-bridge-05.webp|Woljeonggyo Bridge in daylight with a riverside path|Photo: Naver blog" "images/photos/gyeongju-s5-gyochon-village-01.webp|Woljeonggyo Bridge from the stream bank in the sun|Photo: Naver blog" >}}
 
 ## 🗼 Cheomseongdae under lights
 
@@ -80,6 +84,8 @@ Give it 15 to 20 minutes. There is nothing to enter and no ticket to buy, so thi
 
 {{< collage "images/photos/gyeongju-naver-cheomseongdae-night-01.webp|Cheomseongdae lit up against the night sky|Photo: Naver blog @owo_q" "images/photos/gyeongju-naver-daereungwon-01.webp|A grassy royal tomb mound and a leafy tree at Daereungwon, by day|Photo: Naver blog @1220me" >}}
 
+{{< collage "images/photos/gyeongju-s5-cheomseongdae-01.webp|Cheomseongdae observatory tower under a deep blue sky|Photo: Naver blog" "images/photos/gyeongju-s5-cheomseongdae-04.webp|Cheomseongdae with a soft evening sky behind it|Photo: Naver blog" "images/photos/gyeongju-s5-cheomseongdae-05.webp|Cheomseongdae at sunset beyond a field of sunflowers|Photo: Naver blog" >}}
+
 ## 🍜 Finish on Hwangridan-gil
 
 End the night on Hwangridan-gil, the cafe and snack street. It is livelier after dark than in the daytime, and the hanok cafes glow from inside. Pick a cafe with a window seat, order something warm, and sit. If you are still hungry, look for street snacks such as 10-won bread. Stall and cafe hours vary, so check before you count on a late bite.
@@ -87,6 +93,8 @@ End the night on Hwangridan-gil, the cafe and snack street. It is livelier after
 {{< aff href="https://www.klook.com/en-US/activity/236761-gyeongju-bulguksa-temple-national-museum-full-day-cultural-tour/?aid=145455" text="Book a Gyeongju Bulguksa and museum day tour" >}}
 
 {{< figure src="images/photos/gyeongju-naver-hwangnidan-01.webp" alt="Shopfronts along Hwangridan-gil under a blue sky" caption="Shopfronts along Hwangridan-gil under a blue sky. Photo: Naver blog @1220me, digitally edited" >}}
+
+{{< collage "images/photos/gyeongju-s5-hwangridan-gil-03.webp|Hwangridan-gil lit street with shop windows at night|Photo: Naver blog" "images/photos/gyeongju-s5-hwangridan-gil-02.webp|Hanok-style shopfronts on a Hwangridan-gil corner in the sun|Photo: Naver blog" "images/photos/gyeongju-s5-hwangridan-gil-05.webp|Hwangridan-gil street with hanok-style shops and a hill behind|Photo: Naver blog" >}}
 
 ## 💰 Night views: hours, cost and lights
 
