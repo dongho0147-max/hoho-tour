@@ -135,7 +135,7 @@ Dodamsambong is the postcard view of Danyang: three rock peaks standing in the N
 
 {{< figure src="images/photos/danyang-dodam-04.jpg" alt="The three peaks of Dodamsambong in blue water under a bright sky" caption="The three peaks of Dodamsambong in blue water under a bright sky. Photo: Korea Tourism Organization" >}}
 
-{{< figure src="images/photos/danyang-dodamsambong-nowm-01.webp" alt="Dodamsambong rock peaks reflected in the Namhan River at golden hour" caption="Dodamsambong rock peaks reflected in the Namhan River at golden hour. Photo: Seongbin Im, CC BY-SA 2.0 (Wikimedia Commons), digitally enhanced and cropped" >}}
+{{< figure src="images/photos/danyang-dodamsambong-ke-01.webp" alt="Dodamsambong rock peaks and the red pavilion above the Namhan River" caption="Dodamsambong rock peaks and the red pavilion above the Namhan River. Photo: Ken Eckert, CC BY-SA 4.0 (Wikimedia Commons, commons.wikimedia.org/wiki/File:Dodamsambong_Rocks,_near_Danyang,_Korea.jpg)" >}}
 
 For the water-level view, there is a Dodamsambong cruise. In November and December it runs a shortened route, so check the fare and timetable on the operator's official site (danyangcruise.co.kr). Bring photo ID in case boarding needs it.
 
@@ -188,7 +188,7 @@ Jando is the cliffside wooden walkway along the river, about 1.2 km and free. Th
 
 **Gosu Cave** is a registered Natural Monument (No. 256) and open every day of the year. Entry starts at 09:00, with the last entry at 17:00. An adult ticket is {{< pr "11,000 KRW" >}} at the door (list price). Online tickets are listed at 9,900 KRW (Gosu Cave website). Plan about 1 hour inside. The cave stays cool all year, and parts of the floor are wet, so wear shoes with grip.
 
-{{< figure src="images/photos/danyang-v10-04.jpg" alt="Stalactites and limestone formations inside Gosu Cave" caption="Stalactites and limestone inside Gosu Cave. Photo: Korea Tourism Organization, Woo Changmin, KOGL Type 1" >}}
+{{< figure src="images/photos/danyang-gosu-cave-commons-02.webp" alt="Orange stalagmites and flowstone inside Gosu Cave" caption="Orange stalagmites and flowstone inside Gosu Cave. Photo: Steve46814, CC BY-SA 3.0 (Wikimedia Commons, commons.wikimedia.org/wiki/File:Korea-Danyang-Gosu_Cave_3185-07.JPG), resized" >}}
 
 {{< collage "images/photos/danyang-gosu-02.jpg|Orange stalactites hanging inside Gosu Cave|Olga Lipunova, CC BY-SA 3.0" "images/photos/danyang-gosu-entrance-01.jpg|Gosu Cave entrance sign and stairs|Telltrip" >}}
 
@@ -220,7 +220,7 @@ An old railway tunnel turned into a light show, with an LED garden outside. In w
 
 {{< figure src="images/photos/danyang-tunnel-rainbow-01.jpg" alt="Rainbow-lit tunnel entrance" caption="A tunnel lit in rainbow colors. Photo: Suyanggae Light Tunnel official, via Telltrip" >}}
 
-{{< collage "images/photos/danyang-tunnel-media-01.jpg|Media-art corridor with video on the walls and ceiling|Danyang official blog, via Telltrip" "images/photos/danyang-blog-07-tunnel.jpg|Suyanggae Light Tunnel LED garden at night|Suyanggae Light Tunnel official site" >}}
+{{< collage "images/photos/danyang-tunnel-media-01.jpg|Media-art corridor with video on the walls and ceiling|Danyang official blog, via Telltrip" "images/photos/danyang-blog-07-tunnel.jpg|Suyanggae Light Tunnel LED garden at night|Suyanggae Light Tunnel official site" "images/photos/danyang-naver-suyanggae-tunnel-01.webp|A tunnel corridor hung with colored lanterns and lights|Photo: Naver blog @fintns" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/158780-danyang-private-taxi-tour/?aid=145455" text="Danyang private taxi tour" rel="sponsored noopener" >}}
 

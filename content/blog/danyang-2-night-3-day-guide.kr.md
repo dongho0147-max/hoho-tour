@@ -135,7 +135,7 @@ faq:
 
 {{< figure src="images/photos/danyang-dodam-04.jpg" alt="파란 하늘 아래 푸른 물 위에 솟은 도담삼봉 세 봉우리" caption="파란 하늘 아래 푸른 물 위에 솟은 도담삼봉이에요. 사진: 한국관광공사" >}}
 
-{{< figure src="images/photos/danyang-dodamsambong-nowm-01.webp" alt="남한강에 비친 도담삼봉 바위 봉우리" caption="남한강에 비친 도담삼봉 바위 봉우리. 사진: Seongbin Im, CC BY-SA 2.0 (Wikimedia Commons), 하늘 보정 및 자름" >}}
+{{< figure src="images/photos/danyang-dodamsambong-ke-01.webp" alt="남한강 위로 솟은 도담삼봉 바위 봉우리와 붉은 정자" caption="남한강 위로 솟은 도담삼봉 바위 봉우리와 붉은 정자. 사진: Ken Eckert, CC BY-SA 4.0 (Wikimedia Commons, commons.wikimedia.org/wiki/File:Dodamsambong_Rocks,_near_Danyang,_Korea.jpg)" >}}
 
 물 위에서 보고 싶다면 도담삼봉 유람선이 있어요. 11~12월에는 단축 운항이라 요금과 시간표는 도담삼봉유람선 공식 누리집(danyangcruise.co.kr)에서 확인하세요. 승선할 때 신분증이 필요할 수 있어요.
 
@@ -190,7 +190,7 @@ faq:
 
 **성인 요금은 {{< pr "11,000원" >}}이에요(현장 정가). 온라인 예매는 9,900원으로 안내돼요(고수동굴 누리집).** 안에서 1시간쯤 잡으세요. 동굴 안은 일 년 내내 서늘하고 바닥이 젖은 구간이 있으니 미끄럼 방지 신발을 신으세요.
 
-{{< figure src="images/photos/danyang-v10-04.jpg" alt="고수동굴 내부의 종유석과 석회암 지형" caption="고수동굴 안의 종유석과 석회암이에요. 사진: 한국관광공사, 우창민, KOGL 제1유형" >}}
+{{< figure src="images/photos/danyang-gosu-cave-commons-02.webp" alt="고수동굴 안의 주황빛 석순과 석주" caption="고수동굴 안의 주황빛 석순과 석주예요. 사진: Steve46814, CC BY-SA 3.0 (Wikimedia Commons, commons.wikimedia.org/wiki/File:Korea-Danyang-Gosu_Cave_3185-07.JPG), 크기 조정" >}}
 
 {{< collage "images/photos/danyang-gosu-02.jpg|주황빛 종유석이 늘어진 고수동굴 내부|사진: Olga Lipunova, CC BY-SA 3.0" "images/photos/danyang-gosu-entrance-01.jpg|고수동굴 입구 간판과 계단|사진: 여행을 말하다(Telltrip)" >}}
 
@@ -228,7 +228,7 @@ faq:
 
 {{< figure src="images/photos/danyang-tunnel-rainbow-01.jpg" alt="무지개빛 조명이 이어지는 터널 입구" caption="무지개빛 조명이 이어진 터널이에요. 사진: 수양개빛터널 공식, 여행을 말하다" >}}
 
-{{< collage "images/photos/danyang-tunnel-media-01.jpg|벽과 천장이 영상으로 채워진 미디어 아트 복도|사진: 단양 공식 블로그, 여행을 말하다" "images/photos/danyang-blog-07-tunnel.jpg|수양개빛터널 LED 정원의 밤 풍경|사진: 수양개빛터널 공식 사이트" >}}
+{{< collage "images/photos/danyang-tunnel-media-01.jpg|벽과 천장이 영상으로 채워진 미디어 아트 복도|사진: 단양 공식 블로그, 여행을 말하다" "images/photos/danyang-blog-07-tunnel.jpg|수양개빛터널 LED 정원의 밤 풍경|사진: 수양개빛터널 공식 사이트" "images/photos/danyang-naver-suyanggae-tunnel-01.webp|색색의 등이 천장과 벽에 가득 달린 빛터널 복도|사진: 네이버 블로그 @fintns" >}}
 
 {{< aff href="https://www.klook.com/ko/activity/158780-danyang-private-taxi-tour/?aid=145455" text="단양 프라이빗 택시 투어" rel="sponsored noopener" >}}
 

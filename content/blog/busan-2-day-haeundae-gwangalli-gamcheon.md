@@ -75,7 +75,7 @@ If you want the capsule, the temple, and Gamcheon done for you in one day, the g
 
 ## 🌉 Day 1 evening: Gwangalli Beach and the bridge
 
-Take the subway or a short taxi to **Gwangalli Beach** for the evening. The beach curves around the bay, and the **Gwangan Bridge** lights up over the water after dark. Walk the beachfront, pick a cafe with a second-floor window, and stay for the light show. The bridge puts on a light display on weekend evenings, and the beachfront is at its best then.
+Take the subway or a short taxi to **Gwangalli Beach** for the evening. The beach curves around the bay, and the **Gwangan Bridge** lights up over the water after dark. Busan City lists the bridge at 7,420 m long (source: busan.go.kr, The Seven Bridges of Busan, checked Dec 2026). Walk the beachfront, pick a cafe with a second-floor window, and stay for the light show. The bridge puts on a light display on weekend evenings, and the beachfront is at its best then.
 
 {{< figure src="images/photos/busan-07.webp" alt="Gwangalli Beach and Gwangan Bridge in daylight" caption="Gwangalli Beach and Gwangan Bridge in daylight. Photo: Masterhatch, CC BY" >}}
 

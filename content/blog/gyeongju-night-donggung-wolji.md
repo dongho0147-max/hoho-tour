@@ -50,7 +50,7 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 ## 🌆 Start at dusk: Donggung Palace and Wolji Pond
 
-Start at **Donggung Palace** and Wolji Pond, the old secondary palace of the Silla royal family. Gyeongju City, citing the Samguk Sagi, says the pond was built in 674 and the palace in 679. The pavilions around the pond are lit after dark. The reflection on the still water is the most photographed night scene in Gyeongju, and it is best in the first hour after the lights come on, when the sky still holds some blue.
+Start at **Donggung Palace** and Wolji Pond, the old secondary palace of the Silla royal family. Gyeongju City, citing the Samguk Sagi, says the pond was built in 674 and the palace in 679. Korea Tourism Organization says the palace served as the eastern palace where the prince lived, and banquets were held there for auspicious events and to welcome important guests (source: english.visitkorea.or.kr, Donggung Palace and Wolji Pond page, checked Dec 2026). The pavilions around the pond are lit after dark. The reflection on the still water is the most photographed night scene in Gyeongju, and it is best in the first hour after the lights come on, when the sky still holds some blue.
 
 Admission is {{< pr "3,000 KRW" >}} for an adult, {{< pr "2,000 KRW" >}} for youth and military, and {{< pr "1,000 KRW" >}} for a child aged 7 to 12. It is free for age 6 and under and for 65 and over. It is open 09:00 to 22:00 all year, and the last ticket is at 21:30. Give it 40 to 50 minutes: walk the pond loop slowly, stop at the main pavilion, and then walk to the far side for the wide view back. The far side is where the reflection photo works, and it is quieter than the entrance.
 
