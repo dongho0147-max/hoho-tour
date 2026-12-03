@@ -67,7 +67,7 @@ Spend the afternoon walking. Start at **Dongmun Traditional Market**, which is t
 
 {{< sticker kind="yum" >}}
 
-After the market, walk to Yongduam Rock on the coast, about 30 minutes on foot or one short bus ride away. It is a small dragon-shaped rock in the sea, and the point is the walk there along the water, not the rock itself. Come back through the black-pork streets near the old city for dinner. Black pork barbecue runs about 15,000 to {{< pr "25,000 KRW" >}} per person, and most places have picture menus.
+After the market, walk to Yongduam Rock on the coast, about 30 minutes on foot or one short bus ride away. It is a small dragon-shaped rock in the sea, and the point is the walk there along the water, not the rock itself. Come back through the black-pork streets near the old city for dinner. Korea Tourism Organization notes that most of the black pork served in Jeju restaurants comes from crossbred pigs, so read "black pork" on a menu as a Jeju style of pork, not a promise of the native breed (source: english.visitkorea.or.kr, Heukdwaeji page, checked Dec 2026). Black pork barbecue runs about 15,000 to {{< pr "25,000 KRW" >}} per person, and most places have picture menus.
 
 > **🔥 Local tip:** The Nohyeong black-pork street near the airport has plenty of walk-in spots, but the popular ones fill up for the 19:00 to 21:00 dinner rush. Book ahead through Naver or Catchtable if you have your heart set on one place.
 

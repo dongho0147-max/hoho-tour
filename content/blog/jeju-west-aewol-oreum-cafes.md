@@ -60,7 +60,7 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 ## 🌊 Start at Hyeopjae Beach and Hallim Park
 
-Start at **Hyeopjae Beach**, on the northwest coast. It is the pale-sand beach the west is known for, with shallow turquoise water and **Biyangdo Island** sitting offshore. The beach is free and open at any hour, but swimming is a summer thing: Jeju's lifeguarded 2026 beach season ran June 24 to September 6. Come in the morning, when the light is soft and the wind is low. Outside that window, treat it as a shore walk, not a swim.
+Start at **Hyeopjae Beach**, on the northwest coast. It is the pale-sand beach the west is known for, with shallow turquoise water and **Biyangdo Island** sitting offshore. The beach is free and open at any hour, but swimming is a summer thing: Jeju's lifeguarded 2026 beach season ran June 24 to September 6, 10:00 to 19:00, with evening hours to 21:00 from July 15 to August 15. A parasol was 20,000 KRW and a wooden platform 30,000 KRW (as of Dec 2026, source: Visit Jeju, Hyeopjae Beach page, visitjeju.net). Come in the morning, when the light is soft and the wind is low. Outside that window, treat it as a shore walk, not a swim.
 
 Next door is **Hallim Park**, a garden park built on old lava fields, with palm gardens, a bonsai garden, and two lava caves you walk through underground. Give it 1.5 to 2 hours. Admission is {{< pr "15,000 KRW" >}} for an adult, {{< pr "12,000 KRW" >}} for seniors 65 and over, {{< pr "10,000 KRW" >}} for teens, and {{< pr "9,000 KRW" >}} for children aged 3 to 12 (official Hallim Park page, as of December 2026). Ticket sales run from 09:00 and stop at 16:30 from November to February, 17:30 in March to May and September to October, and 18:00 in June to August, so do not leave it for late afternoon. Parking is free. The park is the weather-proof part of this day: if the wind picks up on the beach, the palm garden and the caves still work. Only small dogs under 7 kg are allowed, on a leash and with a waste bag (Hallim Park official guide).
 
@@ -100,7 +100,7 @@ The big cafes fill up on weekend afternoons, so if you want a window seat, arriv
 
 ## 🌅 Sunset on Saebyeol Oreum
 
-Saebyeol Oreum is a low volcanic cone, and it is the sunset stop on this route. The walk up takes about 20 to 30 minutes on a clear path, and the top gives you a wide view over the fields and the sea. In late November the sun sets around 17:30, so start up by 16:45. It is not a hard climb, but wear proper shoes: the path is dirt and loose stone in places.
+Saebyeol Oreum is a low volcanic cone, and it is the sunset stop on this route. The summit is 519.3 m (source: Visit Jeju, Saebyeol Oreum page, visitjeju.net, checked Dec 2026), and the walk up takes about 20 to 30 minutes on a clear path, and the top gives you a wide view over the fields and the sea. In late November the sun sets around 17:30, so start up by 16:45. It is not a hard climb, but wear proper shoes: the path is dirt and loose stone in places.
 
 > **🔥 Local tip:** Saebyeol Oreum has two entrances, east and west, and the west trail is the steeper one, so pick by how your legs feel. It is open year-round. Many oreum do not show up well on GPS and some have no parking, so check the Jeju Tourism Information Center (064-740-6000) for current access before you go. Dogs are allowed on a leash of 2 m or shorter, and you must clean up after them. Watch for snakes and ticks. The address is San 59-8, Bongseong-ri, Aewol-eup. Source: Visit Jeju, as of December 2026.
 

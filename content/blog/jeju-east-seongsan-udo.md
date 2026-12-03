@@ -41,7 +41,7 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 ## 🌋 Start at Seongsan Ilchulbong, early
 
-Seongsan Ilchulbong is a 180 m tuff cone on the eastern tip of Jeju, and it is the first stop because the stairs get crowded by late morning. The climb is about 30 to 40 minutes of stairs to a viewing deck above the crater, which is roughly 600 m wide and covered in silver grass. From the top you see [Udo](https://www.klook.com/en-US/activity/141274-jeju-udo-island-seongsan-ilchulbong-seopjikoji-day-tour/?aid=145455) Island, Seongsan village, and the sea in one sweep.
+Seongsan Ilchulbong is a 180 m tuff cone on the eastern tip of Jeju, and it is the first stop because the stairs get crowded by late morning. The climb is about 30 to 40 minutes of stairs to a viewing deck above the crater, which is roughly 600 m wide and covered in silver grass. Visit Jeju lists the peak as a UNESCO World Natural Heritage site and Natural Monument No. 420 (source: visitjeju.net, Seongsan Ilchulbong page, checked Dec 2026). From the top you see [Udo](https://www.klook.com/en-US/activity/141274-jeju-udo-island-seongsan-ilchulbong-seopjikoji-day-tour/?aid=145455) Island, Seongsan village, and the sea in one sweep.
 
 {{< aff href="https://www.klook.com/en-US/activity/237266-jeju-udo-east-jeju-full-day-tour-with-tangerine-picking/?aid=145455" text="Book the Udo and East Jeju full-day tour on Klook" >}}
 
@@ -71,7 +71,7 @@ Udo is about 6 square km, home to around 1,800 people, and shaped like a cow lyi
 
 {{< figure src="images/photos/jeju-east-02.webp" alt="Udo Island off the east coast of Jeju" caption="Udo Island off the east coast of Jeju. Photo: 제주영상문화산업진흥원, KOGL Type 1" >}}
 
-The loop road is about 17 km around the coast, and it takes about two hours by e-bike at an easy pace, or closer to three or four hours if you stop at every beach and cafe, which is the point. Start at Cheonjin Port, where the ferry lands, and work your way around. **Hagosudong Beach** has white coral sand, **Geommeolle Beach** has dark sand, and Udobong Peak has the lighthouse and the view back to Seongsan.
+The loop road is about 17 km around the coast, and it takes about two hours by e-bike at an easy pace, or closer to three or four hours if you stop at every beach and cafe, which is the point. Start at Cheonjin Port, where the ferry lands, and work your way around. **Hagosudong Beach** has a wide sandy shore, **Geommeolle Beach** has dark sand, and Udobong Peak has the lighthouse and the view back to Seongsan. The white grains on Seobinbaeksa beach, once called Coral Beach, are not coral but rhodoliths, hardened red algae, and the beach is a protected Natural Monument. Source: Visit Jeju, Udo page (visitjeju.net), checked Dec 2026.
 
 > **🔥 Local tip:** Take the first bus you can from Jeju City and aim to be at Seongsan Port by 08:30 on weekends and holidays. The ferry lines and the e-bike shops at Udo fill up fast after 10:00, so arriving early gets you a bike with a full battery and a calm first hour on the island.
 
@@ -85,7 +85,7 @@ There is also a private version of the same loop, which suits a group that wants
 
 ## 🌅 Finish at Seopjikoji and Gwangchigi Beach
 
-Come back on the ferry by mid-afternoon and walk or take a short taxi ride to Seopjikoji, the cliff coast just east of the peak. It is a dramatic stretch of basalt cliff with a small lighthouse, and it is at its best in the late afternoon light. Give it about an hour, including the walk out to the point.
+Come back on the ferry by mid-afternoon and walk or take a short taxi ride to Seopjikoji, the cliff coast just east of the peak. It is a dramatic stretch of basalt cliff with a small lighthouse, and it is at its best in the late afternoon light. On the grassland you can also see Hyeopja Yeondae, a Joseon-era coastal signal station of stacked stone about 4 m high, and offshore Seondolbawi Rock (source: Visit Jeju, Seopjikoji page, visitjeju.net, checked Dec 2026). Give it about an hour, including the walk out to the point.
 
 {{< sticker kind="photo-spot" >}}
 
