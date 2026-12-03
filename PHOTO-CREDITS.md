@@ -966,3 +966,15 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - photos/seoul-s5-nodeul-island-02.webp: blog (Naver) (Drive set nodeul-island-02). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-night-han-river-cruise-ramyeon (2026-12-03).
 - photos/seoul-s5-nodeul-island-05.webp: blog (Naver) (Drive set nodeul-island-05). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-night-han-river-cruise-ramyeon (2026-12-03).
 - photos/seoul-s5-banpo-hangang-park-01.webp: blog (Naver) (Drive set banpo-hangang-park-01). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-night-han-river-cruise-ramyeon (2026-12-03).
+- photos/busan-s5-haeundae-beach-01.webp: blog (Naver) (Drive set haeundae-beach-01). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in busan-2-day-haeundae-gwangalli-gamcheon (2026-12-03).
+- photos/busan-s5-haeundae-beach-02.webp: blog (Naver) (Drive set haeundae-beach-02). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in busan-2-day-haeundae-gwangalli-gamcheon (2026-12-03).
+- photos/busan-s5-haeundae-beach-04.webp: blog (Naver) (Drive set haeundae-beach-04). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in busan-2-day-haeundae-gwangalli-gamcheon (2026-12-03).
+- photos/busan-s5-gwangalli-beach-01.webp: blog (Naver) (Drive set gwangalli-beach-01). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in busan-2-day-haeundae-gwangalli-gamcheon (2026-12-03).
+- photos/busan-s5-gwangalli-beach-03.webp: blog (Naver) (Drive set gwangalli-beach-03). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in busan-2-day-haeundae-gwangalli-gamcheon (2026-12-03).
+- photos/busan-s5-gwangalli-beach-04.webp: blog (Naver) (Drive set gwangalli-beach-04). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in busan-2-day-haeundae-gwangalli-gamcheon (2026-12-03).
+- photos/busan-s5-gamcheon-culture-village-01.webp: blog (Naver) (Drive set gamcheon-culture-village-01). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in busan-2-day-haeundae-gwangalli-gamcheon (2026-12-03).
+- photos/busan-s5-gamcheon-culture-village-03.webp: blog (Naver) (Drive set gamcheon-culture-village-03). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in busan-2-day-haeundae-gwangalli-gamcheon (2026-12-03).
+- photos/busan-s5-gamcheon-culture-village-04.webp: blog (Naver) (Drive set gamcheon-culture-village-04). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in busan-2-day-haeundae-gwangalli-gamcheon (2026-12-03).
+- photos/busan-s5-biff-square-01.webp: blog (Naver) (Drive set biff-square-01). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in busan-2-day-haeundae-gwangalli-gamcheon (2026-12-03).
+- photos/busan-s5-biff-square-02.webp: blog (Naver) (Drive set biff-square-02). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in busan-2-day-haeundae-gwangalli-gamcheon (2026-12-03).
+- photos/busan-s5-biff-square-05.webp: blog (Naver) (Drive set biff-square-05). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in busan-2-day-haeundae-gwangalli-gamcheon (2026-12-03).
