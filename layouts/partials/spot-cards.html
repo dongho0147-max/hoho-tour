@@ -1,0 +1,59 @@
+{{/* Spot cards (approved by Dongho 2026-12-03, option C+A): each "###" stop that has a photo becomes a card
+   with the photo as a cover band. Progressive enhancement: without JS the page keeps the plain layout. */}}
+<style>
+.spot-card{margin:40px 0;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 6px 24px rgba(28,38,33,.08)}
+.spot-cover{position:relative;height:260px;background:var(--cream-2)}
+.spot-cover>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;display:block}
+.spot-cover:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.7));pointer-events:none}
+.spot-cover h2,.spot-cover h3{position:absolute;left:22px;right:22px;bottom:16px;z-index:2;margin:0;color:#fff;font-size:26px;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.spot-num{position:absolute;top:14px;left:14px;z-index:2;background:var(--coral);color:#fff;border-radius:999px;padding:4px 12px;font-weight:700;font-size:13px}
+.spot-credit-bar{display:none}
+.spot-credit{position:absolute;right:10px;top:14px;z-index:2;max-width:62%;font-size:11px;line-height:1.35;color:#fff;background:rgba(0,0,0,.5);padding:3px 8px;border-radius:6px}
+.spot-body{padding:20px 24px 6px}
+.spot-body>:first-child{margin-top:0}
+.spot-body figure,.spot-body .collage-grid{margin-left:0;margin-right:0}
+.spot-facts{display:flex;flex-wrap:wrap;gap:8px;padding:14px 24px 18px;margin-top:6px;border-top:1px solid var(--line-2);background:var(--cream)}
+.spot-facts span{background:var(--green-soft);color:var(--green-ink);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600}
+@media(max-width:600px){
+.spot-cover{height:190px}.spot-cover h2,.spot-cover h3{font-size:20px;left:16px;right:16px}
+.spot-credit{display:none}.spot-credit-bar{display:block;background:var(--cream-2);color:var(--ink-3);padding:5px 16px;font-size:11px;line-height:1.35}
+.spot-card{margin:28px 0}.spot-body{padding:16px 16px 4px}.spot-facts{padding:12px 16px 14px}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var body=document.querySelector('.post-body');if(!body)return;
+var n=0;[].slice.call(body.querySelectorAll('h2,h3')).forEach(function(h){
+ if(h.closest('.spot-card')||h.parentNode!==body)return;
+ var nodes=[],el=h.nextElementSibling;
+ while(el&&!/^H[1-3]$/.test(el.tagName)){nodes.push(el);el=el.nextElementSibling;}
+ var img=null,cr='',host=null,item=null;
+ for(var i=0;i<nodes.length&&!img;i++){
+  var f=nodes[i].matches('figure.shortcode-figure')?nodes[i]:null;
+  if(f){img=f.querySelector('img');host=f;var c=f.querySelector('figcaption');var cc2=f.querySelector('.cap-credit');var m=c&&c.textContent.match(/(?:Photo|사진)\s*:.*$/);cr=cc2?cc2.textContent:(m?m[0]:'');}
+ }
+ if(!img){for(var j=0;j<nodes.length&&!img;j++){
+  if(nodes[j].classList&&nodes[j].classList.contains('collage-grid')){var its=nodes[j].querySelectorAll('.collage-item');
+   if(its.length>2){item=its[0];img=item.querySelector('img');var cc=item.querySelector('.cap-credit');cr=cc?cc.textContent:'';host=item;}}}}
+ if(!img)return;
+ n++;
+ var card=document.createElement('div');card.className='spot-card';
+ var cov=document.createElement('div');cov.className='spot-cover';
+ var num=document.createElement('span');num.className='spot-num';num.textContent=(n<10?'0':'')+n;
+ img.loading='eager';cov.appendChild(img);cov.appendChild(num);
+ var hh=h.cloneNode(true);cov.appendChild(hh);
+ cr=cr.replace(/([^\s])((?:Photo|사진)\s*:)/,'$1 $2').trim();
+ if(cr){var s=document.createElement('span');s.className='spot-credit';s.textContent=cr;cov.appendChild(s);}
+ var b=document.createElement('div');b.className='spot-body';
+ var txt='';
+ nodes.forEach(function(x){if(x===host){x.remove();return;}b.appendChild(x);});
+ var emptyFig=host&&host.parentNode;if(emptyFig&&host.classList.contains('collage-item')&&!host.parentNode.querySelector('.collage-item')){host.parentNode.remove();}
+ txt=b.textContent;var facts=[];
+ var cl=txt.match(/closed every (\w+)/i);if(cl)facts.push('Closed '+cl[1]+'s');
+ var kc=txt.match(/매주 (.)요일[^.]{0,12}휴/);if(kc)facts.push(kc[1]+'요일 휴무');
+ var sb=txt.match(/Subway:\s*([^.]{3,60})/);if(sb)facts.push('Subway: '+sb[1].trim());
+ var kb=txt.match(/지하철[:\s]*([^.]{3,40})/);if(kb&&!sb)facts.push('지하철 '+kb[1].trim());
+ card.appendChild(cov);if(cr){var sb2=document.createElement('div');sb2.className='spot-credit-bar';sb2.textContent=cr;card.appendChild(sb2);}card.appendChild(b);
+ if(facts.length){var fc=document.createElement('div');fc.className='spot-facts';facts.slice(0,3).forEach(function(t){var sp=document.createElement('span');sp.textContent=t;fc.appendChild(sp);});card.appendChild(fc);}
+ h.parentNode.insertBefore(card,h);h.remove();
+});});
+</script>
