@@ -1095,3 +1095,13 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - photos/sokcho-s5-seoraksan-ulsanbawi-blog-03.webp: blog (naver image search) (Drive set seoraksan-ulsanbawi-blog-03). Credit per SOURCES.csv: 네이버 블로그 이미지 (작성자 미확인), 게시물 제목: 설악산.권금성. 울산바위 산행 [차마시 활마시]. Placed in sokcho-seorak-one-night-from-seoul (2026-12-03).
 - photos/sokcho-s5-seoraksan-ulsanbawi-blog-04.webp: blog (naver image search) (Drive set seoraksan-ulsanbawi-blog-04). Credit per SOURCES.csv: 네이버 블로그 이미지 (작성자 미확인), 게시물 제목: 설연휴 국내여행 설악산 등산 울산바위 코스 카페 설악산로, 고성 더엠브로시아. Placed in sokcho-seorak-one-night-from-seoul (2026-12-03).
 - photos/sokcho-s5-gwongeumseong-cable-car-02.webp: blog (Naver) (Drive set gwongeumseong-cable-car-02). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in sokcho-seorak-one-night-from-seoul (2026-12-03).
+
+## Video loops (2026-12-03)
+5-second muted loops, cut from YouTube clips listed in [호호투어]_지역별_클립_출처목록.csv (Drive). Per Dongho's instruction (relayed by main 2026-12-03): reuse allowed with source credit. Excluded: clips with no verified source (gyeongju bulguksa subclips x6, gangneung jumunjin_market, busan hook_01), watermarks (gangneung jeongdongjin_01 ART PRO DRONE, gyeongju hwangnidan 다경뉴스/다경TV, jeju seopjikoji GS Media) and burned-in title text in the chosen segment (gyeongju woljeonggyo, portrait/low-res).
+- videos/loops/donggung-wolji-loop-01 (webm+mp4): [세모]_gyeongju_donggung_01.mp4 20-25s, channel Koreanet. Credit: Video: Koreanet (YouTube). In gyeongju-night-donggung-wolji.
+- videos/loops/cheomseongdae-loop-01: [세모]_gyeongju_cheomseongdae_01.mp4 30-35s, channel blank. Credit: Video: blank (YouTube). In gyeongju-night-donggung-wolji.
+- videos/loops/bulguksa-loop-01: [세모]_gyeongju_bulguksa_01_small.mp4 11-16s (letterbox bars cropped), channel HD Walk. Credit: Video: HD Walk (YouTube). In gyeongju-one-day-ktx-bulguksa-hwangridan.
+- videos/loops/daereungwon-loop-01: [세모]_gyeongju_daereungwon_01.mp4 15-20s, channel 프레. Credit: Video: 프레 (YouTube). In gyeongju-one-day-ktx-bulguksa-hwangridan.
+- videos/loops/anmok-loop-01: [세모]_gangneung_anmok_01_small.mp4 10-15s, channel 그린티동네방네미디어. Credit: Video: 그린티동네방네미디어 (YouTube). In gangneung-one-night-ktx-coffee-gyeongpo.
+- videos/loops/gyeongpo-loop-01: [세모]_gangneung_gyeongpo_01.mp4 50-55s, channel MongDdang Film. Credit: Video: MongDdang Film (YouTube). In gangneung-one-night-ktx-coffee-gyeongpo.
+- videos/loops/ojukheon-loop-01: [세모]_gangneung_ojukheon_01.mp4 15-20s, channel The 쉼, 여행. Credit: Video: The 쉼, 여행 (YouTube). In gangneung-one-night-ktx-coffee-gyeongpo.

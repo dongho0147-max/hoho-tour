@@ -69,6 +69,8 @@ Do not try to do five cafes in one afternoon. Pick two at most: one for the coff
 
 {{< collage "images/photos/gangneung-s5-anmok-beach-coffee-street-01.webp|Cafes lining the beachside road at Anmok Beach|Photo: Naver blog" "images/photos/gangneung-s5-anmok-beach-coffee-street-03.webp|The beach seen from a cafe terrace on Anmok Coffee Street|Photo: Naver blog" "images/photos/gangneung-s5-anmok-beach-coffee-street-04.webp|A white Santorini-style cafe building on Anmok Coffee Street|Photo: Naver blog" "images/photos/gangneung-s5-anmok-coffee-street-blog-04.webp|A wooden walkway across the sand to the sea at Anmok Beach|Photo: Naver blog" >}}
 
+{{< videoloop src="anmok-loop-01" w="960" h="540" alt="Anmok Beach and the coffee street from above" caption="Anmok Beach and the coffee street from above." credit="Video: 그린티동네방네미디어 (YouTube)" >}}
+
 ## 🌅 Sunset: Gyeongpo Beach and Gyeongpo Lake
 
 From Anmok, walk or take a short taxi to **Gyeongpo Beach**, the main beach of Gangneung. It is wider than Anmok, with a pine forest behind it and the GYEONGPO photo frame standing on the sand. The frame is the photo everyone takes, and the line for it is shortest at sunset, when most day visitors have left.
@@ -90,6 +92,8 @@ Behind the beach sits Gyeongpo Lake, with the Gyeongpodae Pavilion on its edge. 
 {{< figure src="images/photos/gangneung-naver-lake-tower-01.webp" alt="A calm lake reflecting a tall hotel tower and clouds" caption="A calm lake reflecting a tall hotel tower and clouds. Photo: Naver blog teenwellfit_ (blog.naver.com/teenwellfit_/224461060250)" >}}
 
 {{< collage "images/photos/gangneung-s5-gyeongpo-beach-01.webp|Clear blue water and pale sand at Gyeongpo Beach|Photo: Naver blog" "images/photos/gangneung-s5-gyeongpo-beach-02.webp|Gyeongpo Beach with the Skybay Hotel tower behind the pines|Photo: Naver blog" "images/photos/gangneung-s5-gyeongpo-beach-04.webp|A pine tree and stone sign at the entrance to Gyeongpo Beach|Photo: Naver blog" "images/photos/gangneung-s5-gyeongpodae-pavilion-05.webp|Gyeongpodae Pavilion framed by spring cherry blossoms|Photo: Naver blog" >}}
+
+{{< videoloop src="gyeongpo-loop-01" w="960" h="540" alt="Waves rolling onto Gyeongpo Beach at sunset" caption="Waves rolling onto Gyeongpo Beach at sunset." credit="Video: MongDdang Film (YouTube)" >}}
 
 ## 🍽️ What should you eat in Gangneung?
 
@@ -125,6 +129,8 @@ If you have time before your train, stop at **Jeongdongjin Station** on the way 
 End the morning at Ojukheon, the historic house in town where the scholar Yulgok was born. The house and its museum take about an hour, and the black bamboo grove behind it is the part to walk slowly.
 
 {{< collage "images/photos/gangneung-s5-jumunjin-beach-03.webp|The famous beach bus stop on Jumunjin Beach|Photo: Naver blog" "images/photos/gangneung-s5-jumunjin-beach-04.webp|A pine tree and ship wheel sculpture by the sea at Jumunjin Beach|Photo: Naver blog" "images/photos/gangneung-s5-ojukheon-house-03.webp|The main hall of Ojukheon House|Photo: Naver blog" "images/photos/gangneung-s5-ojukheon-house-04.webp|Stone steps up to the gate at Ojukheon|Photo: Naver blog" >}}
+
+{{< videoloop src="ojukheon-loop-01" w="960" h="540" alt="The gates of Ojukheon House" caption="The gates of Ojukheon House." credit="Video: The 쉼, 여행 (YouTube)" >}}
 
 ## 🛏️ One night or two?
 

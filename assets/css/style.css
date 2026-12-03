@@ -1166,3 +1166,9 @@ html:not(.is-touch) .home-map--first .map-pin[data-href]:hover text,.home-map--f
   .home-map--first .map-pin.is-selected text{font-size:1.5em;transform:translateY(-6px);stroke-width:5px}
 }
 @media(prefers-reduced-motion:reduce){.home-map--first .map-pin text{transition:none}.home-map--first .map-pin.is-selected text{transform:none}}
+
+/* video loops */
+.loop-figure{margin:1.8em 0}
+.loop-figure video{width:100%;height:auto;display:block;border-radius:10px;background:#000}
+.loop-figure figcaption{font-size:12px;line-height:1.45;color:var(--ink-3);text-align:center;margin-top:6px}
+.loop-figure figcaption .cap-credit{position:static;display:inline;margin-left:6px;padding:0;background:none;color:var(--ink-3);font-size:inherit;letter-spacing:0}

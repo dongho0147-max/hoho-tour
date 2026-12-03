@@ -71,6 +71,8 @@ Go to Bulguksa first, while the light is good and the tour buses are still arriv
 
 {{< collage "images/photos/gyeongju-s5-bulguksa-01.webp|Dabotap pagoda in the Bulguksa courtyard under a blue sky|Photo: Naver blog" "images/photos/gyeongju-s5-bulguksa-04.webp|Dabotap with the courtyard and clouds at Bulguksa|Photo: Naver blog" "images/photos/gyeongju-s5-bulguksa-03.webp|Seokgatap three-story pagoda at Bulguksa with the hall behind|Photo: Naver blog" "images/photos/gyeongju-s5-bulguksa-02.webp|A close view of the Dabotap pagoda at Bulguksa|Photo: Naver blog" >}}
 
+{{< videoloop src="bulguksa-loop-01" w="960" h="408" alt="Autumn colors over the roofs of Bulguksa Temple" caption="Autumn colors over the roofs of Bulguksa." credit="Video: HD Walk (YouTube)" >}}
+
 ## 🪦 Afternoon: tombs and the observatory
 
 Come back into town for the afternoon, and walk the Daereungwon Tomb Complex. It is a park of huge grass-covered mounds, and each one is a royal tomb from the Silla dynasty. The park is free to enter, and Cheonmachong, the one tomb you can walk inside, shows the gold crown and goods found in it. Give the park about an hour, and walk slowly: the mounds are best seen from the paths between them, not from the gate.
@@ -82,6 +84,8 @@ Right next to the tombs stands Cheomseongdae, the oldest surviving observatory i
 {{< collage "images/photos/gyeongju-naver-daereungwon-02.webp|Two big trees between grassy royal tomb mounds at Daereungwon|Photo: Naver blog @1220me" "images/photos/gyeongju-naver-cheomseongdae-day-01.webp|Cheomseongdae stone observatory under a blue sky|Photo: Naver blog @1220me" >}}
 
 {{< collage "images/photos/gyeongju-s5-daereungwon-01.webp|Round green burial mounds with trees at Daereungwon|Photo: Naver blog" "images/photos/gyeongju-s5-daereungwon-03.webp|A stone path between the mounds at Daereungwon in soft light|Photo: Naver blog" "images/photos/gyeongju-s5-daereungwon-04.webp|A paved walkway beside the tomb mounds in autumn|Photo: Naver blog" "images/photos/gyeongju-s5-cheomseongdae-01.webp|Cheomseongdae observatory tower under a blue sky|Photo: Naver blog" >}}
+
+{{< videoloop src="daereungwon-loop-01" w="960" h="540" alt="The royal tombs of Daereungwon from above" caption="The royal tombs of Daereungwon from above." credit="Video: 프레 (YouTube)" >}}
 
 ## 🍞 Late afternoon: Hwangridan-gil
 

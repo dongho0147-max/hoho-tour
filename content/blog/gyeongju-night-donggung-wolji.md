@@ -64,6 +64,8 @@ Admission is {{< pr "3,000 KRW" >}} for an adult, {{< pr "2,000 KRW" >}} for you
 
 {{< collage "images/photos/gyeongju-s5-donggung-wolji-01.webp|Donggung Palace pavilions lit gold across Wolji Pond at night|Photo: Naver blog" "images/photos/gyeongju-s5-donggung-wolji-02.webp|Lit pavilions at Donggung under a purple dusk sky|Photo: Naver blog" "images/photos/gyeongju-s5-donggung-wolji-03.webp|Wolji Pond with the lit pavilions and pines at night|Photo: Naver blog" "images/photos/gyeongju-s5-donggung-wolji-04.webp|Wolji Pond at dusk with a lit stone wall and pavilion reflections|Photo: Naver blog" >}}
 
+{{< videoloop src="donggung-wolji-loop-01" w="960" h="540" alt="Donggung Palace and Wolji Pond at dusk" caption="Donggung Palace and Wolji Pond at dusk." credit="Video: Koreanet (YouTube)" >}}
+
 ## 🌉 Walk to Woljeonggyo Bridge
 
 From the pond, walk about 15 minutes to **Woljeonggyo Bridge**, a wooden bridge about 61 m long. What you see is a restoration, rebuilt over about ten years and opened to the public in 2018. It is lit after sunset until 22:00, and its reflection sits in the stream below. It is free and open 09:00 to 22:00, and the gatehouse exhibition hall opens at 10:00. Cross the stepping stones in front of it only when it is dry, and watch your step.
@@ -85,6 +87,8 @@ Give it 15 to 20 minutes. There is nothing to enter and no ticket to buy, so thi
 {{< collage "images/photos/gyeongju-naver-cheomseongdae-night-01.webp|Cheomseongdae lit up against the night sky|Photo: Naver blog @owo_q" "images/photos/gyeongju-naver-daereungwon-01.webp|A grassy royal tomb mound and a leafy tree at Daereungwon, by day|Photo: Naver blog @1220me" >}}
 
 {{< collage "images/photos/gyeongju-s5-cheomseongdae-01.webp|Cheomseongdae observatory tower under a deep blue sky|Photo: Naver blog" "images/photos/gyeongju-s5-cheomseongdae-04.webp|Cheomseongdae with a soft evening sky behind it|Photo: Naver blog" "images/photos/gyeongju-s5-cheomseongdae-05.webp|Cheomseongdae at sunset beyond a field of sunflowers|Photo: Naver blog" >}}
+
+{{< videoloop src="cheomseongdae-loop-01" w="960" h="540" alt="Cheomseongdae Observatory under a blue sky" caption="Cheomseongdae Observatory under a bright sky." credit="Video: blank (YouTube)" >}}
 
 ## 🍜 Finish on Hwangridan-gil
 

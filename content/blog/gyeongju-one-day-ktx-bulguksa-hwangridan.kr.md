@@ -83,6 +83,8 @@ stops:
 
 {{< collage "images/photos/gyeongju-s5-bulguksa-01.webp|푸른 하늘 아래 불국사 마당의 다보탑|사진: 네이버 블로그" "images/photos/gyeongju-s5-bulguksa-04.webp|구름 아래 불국사 마당과 다보탑|사진: 네이버 블로그" "images/photos/gyeongju-s5-bulguksa-03.webp|전각을 뒤에 둔 불국사 석가탑|사진: 네이버 블로그" "images/photos/gyeongju-s5-bulguksa-02.webp|불국사 다보탑 근접 모습|사진: 네이버 블로그" >}}
 
+{{< videoloop src="bulguksa-loop-01" w="960" h="408" alt="불국사 전각 위 가을 단풍" caption="불국사 전각 위로 가을 단풍이 물들었어요." credit="영상: HD Walk (YouTube)" >}}
+
 ## 🪦 오후: 고분군과 첨성대
 
 **오후에는 시내로 돌아와 대릉원 고분군을 걸으세요.** 거대한 잔디 봉분이 모여 있는 공원이고, 하나하나가 신라 왕과 귀족의 무덤이에요. 대릉원은 **09:00~22:00**에 열고 입장은 21:30에 마감해요.
@@ -98,6 +100,8 @@ stops:
 {{< collage "images/photos/gyeongju-naver-daereungwon-02.webp|대릉원 풀 덮인 왕릉 사이의 큰 나무 두 그루|사진: 네이버 블로그 @1220me" "images/photos/gyeongju-naver-cheomseongdae-day-01.webp|푸른 하늘 아래 첨성대|사진: 네이버 블로그 @1220me" >}}
 
 {{< collage "images/photos/gyeongju-s5-daereungwon-01.webp|나무가 선 대릉원의 둥근 푸른 고분|사진: 네이버 블로그" "images/photos/gyeongju-s5-daereungwon-03.webp|부드러운 빛이 드는 대릉원 고분 사이 길|사진: 네이버 블로그" "images/photos/gyeongju-s5-daereungwon-04.webp|가을 고분 옆 포장 산책로|사진: 네이버 블로그" "images/photos/gyeongju-s5-cheomseongdae-01.webp|푸른 하늘 아래 선 첨성대|사진: 네이버 블로그" >}}
+
+{{< videoloop src="daereungwon-loop-01" w="960" h="540" alt="하늘에서 본 대릉원 왕릉" caption="하늘에서 본 대릉원 왕릉이에요." credit="영상: 프레 (YouTube)" >}}
 
 ## 🍞 늦은 오후: 황리단길
 

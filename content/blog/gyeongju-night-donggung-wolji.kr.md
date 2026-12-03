@@ -76,6 +76,8 @@ faq:
 
 {{< collage "images/photos/gyeongju-s5-donggung-wolji-01.webp|밤에 월지 건너편에서 금빛으로 빛나는 동궁 전각|사진: 네이버 블로그" "images/photos/gyeongju-s5-donggung-wolji-02.webp|보랏빛 노을 아래 불 밝힌 동궁 전각|사진: 네이버 블로그" "images/photos/gyeongju-s5-donggung-wolji-03.webp|소나무와 함께 밤에 불 밝힌 월지와 전각|사진: 네이버 블로그" "images/photos/gyeongju-s5-donggung-wolji-04.webp|해 질 녘 불 밝힌 석축과 전각이 비치는 월지|사진: 네이버 블로그" >}}
 
+{{< videoloop src="donggung-wolji-loop-01" w="960" h="540" alt="해 질 녘 동궁과 월지" caption="해 질 녘 동궁과 월지예요." credit="영상: Koreanet (YouTube)" >}}
+
 ## 🌉 월정교까지 걷기
 
 **동궁과 월지에서 월정교까지는 걸어서 이동할 수 있어요.** 월정교는 10년에 걸친 복원 사업 끝에 2018년에 일반에 공개된 목조 다리예요.
@@ -107,6 +109,8 @@ faq:
 {{< collage "images/photos/gyeongju-naver-cheomseongdae-night-01.webp|밤하늘 아래 조명이 켜진 첨성대|사진: 네이버 블로그 @owo_q" "images/photos/gyeongju-naver-daereungwon-01.webp|대릉원의 풀 덮인 왕릉 언덕과 푸른 나무, 낮 풍경|사진: 네이버 블로그 @1220me" >}}
 
 {{< collage "images/photos/gyeongju-s5-cheomseongdae-01.webp|짙푸른 하늘 아래 선 첨성대|사진: 네이버 블로그" "images/photos/gyeongju-s5-cheomseongdae-04.webp|부드러운 저녁 하늘을 배경으로 선 첨성대|사진: 네이버 블로그" "images/photos/gyeongju-s5-cheomseongdae-05.webp|해바라기밭 너머 노을 속 첨성대|사진: 네이버 블로그" >}}
+
+{{< videoloop src="cheomseongdae-loop-01" w="960" h="540" alt="파란 하늘 아래 첨성대" caption="맑은 하늘 아래 첨성대예요." credit="영상: blank (YouTube)" >}}
 
 ## 🍜 황리단길에서 마무리
 

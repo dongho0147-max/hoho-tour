@@ -77,6 +77,8 @@ stops:
 
 {{< collage "images/photos/gangneung-s5-anmok-beach-coffee-street-01.webp|안목해변 카페거리 해변 도로의 카페들|사진: 네이버 블로그" "images/photos/gangneung-s5-anmok-beach-coffee-street-03.webp|안목해변 카페 테라스에서 바라본 해변|사진: 네이버 블로그" "images/photos/gangneung-s5-anmok-beach-coffee-street-04.webp|안목해변 카페거리의 하얀 산토리니풍 카페 건물|사진: 네이버 블로그" "images/photos/gangneung-s5-anmok-coffee-street-blog-04.webp|안목해변 모래사장에서 바다로 이어지는 나무 데크 길|사진: 네이버 블로그" >}}
 
+{{< videoloop src="anmok-loop-01" w="960" h="540" alt="하늘에서 본 안목해변과 카페거리" caption="하늘에서 본 안목해변과 카페거리예요." credit="영상: 그린티동네방네미디어 (YouTube)" >}}
+
 ## 🌅 일몰: 경포해변과 경포호
 
 **안목에서 강릉의 대표 해변인 경포해변까지 걷거나 택시를 짧게 타고 가세요.** 해변 중앙통로에는 소나무와 해를 모티브로 한 포토존 조형물이 있어요. 모두가 찍는 사진이니 일몰 무렵 사람이 줄어들 때 찍으세요.
@@ -98,6 +100,8 @@ stops:
 {{< figure src="images/photos/gangneung-p13-02.webp" alt="해변 뒤로 소나무가 늘어선 강릉 바닷가" caption="해변 뒤로 소나무가 늘어선 강릉 바닷가예요. 사진: Pexels" >}}
 
 {{< collage "images/photos/gangneung-s5-gyeongpo-beach-01.webp|경포해변의 맑은 바다와 백사장|사진: 네이버 블로그" "images/photos/gangneung-s5-gyeongpo-beach-02.webp|소나무 너머 스카이베이 호텔 타워가 보이는 경포해변|사진: 네이버 블로그" "images/photos/gangneung-s5-gyeongpo-beach-04.webp|경포해변 입구의 소나무와 표지석|사진: 네이버 블로그" "images/photos/gangneung-s5-gyeongpodae-pavilion-05.webp|봄 벚꽃에 둘러싸인 경포대|사진: 네이버 블로그" >}}
+
+{{< videoloop src="gyeongpo-loop-01" w="960" h="540" alt="석양 아래 경포해변에 밀려오는 파도" caption="석양 아래 경포해변에 파도가 밀려와요." credit="영상: MongDdang Film (YouTube)" >}}
 
 ## 🍽️ 강릉에서 무엇을 먹을까요?
 
@@ -140,6 +144,8 @@ stops:
 **입장료는 어른 {{< pr "3,000원" >}}이고 만 65세 이상은 무료예요.** 정월 초하루와 설날, 추석 당일에는 실내 전시실이 쉬어요.
 
 {{< collage "images/photos/gangneung-s5-jumunjin-beach-03.webp|주문진해변의 유명한 해변 버스 정류장|사진: 네이버 블로그" "images/photos/gangneung-s5-jumunjin-beach-04.webp|주문진해변 바다 앞 소나무와 배 조타륜 조형물|사진: 네이버 블로그" "images/photos/gangneung-s5-ojukheon-house-03.webp|오죽헌 본채|사진: 네이버 블로그" "images/photos/gangneung-s5-ojukheon-house-04.webp|오죽헌 문으로 오르는 돌계단|사진: 네이버 블로그" >}}
+
+{{< videoloop src="ojukheon-loop-01" w="960" h="540" alt="오죽헌의 대문" caption="오죽헌의 대문이에요." credit="영상: The 쉼, 여행 (YouTube)" >}}
 
 ## 🗓️ 강릉 1박을 한눈에
 
