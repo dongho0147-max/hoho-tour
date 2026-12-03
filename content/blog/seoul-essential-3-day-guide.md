@@ -82,7 +82,7 @@ faq:
   - q: "Can I walk around Bukchon in the evening?"
     a: "Not in the Red Zone. Tourists, except people with accommodation there or shoppers in the area, cannot enter from 17:00 to 10:00 the next day, and a 100,000 KRW fine has applied since March 2025. Plan Bukchon for the day. Sources: VISITKOREA, Visit Seoul."
   - q: "What is the cheapest way from Incheon Airport?"
-    a: "The AREX all-stop train to Hongik University Station takes about 1 hour and costs from 4,750 KRW. Limousine bus 6002 takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW. Source: Visit Seoul, Airport to City (as of June 2026)."
+    a: "The AREX all-stop train to Hongik University Station takes about 1 hour and costs from 4,750 KRW. Limousine bus 6002 takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW. Sources: Visit Seoul, Airport to City (as of June 2026); airportrailroad.com fare table (checked Dec 2026)."
   - q: "How much is the N Seoul Tower observatory?"
     a: "29,000 KRW for adults and 23,000 KRW for children, weekdays 10:00 to 22:30 and weekends and holidays 10:00 to 23:00. Seniors 65 and over pay the child price. Floors 1 to 4 are free, and the tower is open every day (checked Dec 2026). Source: N Seoul Tower."
   - q: "Is there something to see at Cheonggyecheon at night?"
@@ -221,7 +221,7 @@ After eating, shop. Skincare and cosmetics are the main draw, and most shops off
 
 ### 🌇 Watch sunset from N Seoul Tower
 
-Take the cable car up from Myeongdong (the line is part of the walk: do your shopping and snacking first, then ride up). The cable car runs 10:00 to 23:00 daily, and weather can stop it. The observatory is {{< pr "29,000 KRW" >}} for adults and {{< pr "23,000 KRW" >}} for children on the official site. Hours are 10:00 to 22:30 on weekdays and 10:00 to 23:00 on weekends and holidays (checked Dec 2026), and floors 1 to 4 are free. The outdoor terrace and the city view are free. Come at sunset and stay for the lights, then ride back down for dinner in Myeongdong.
+Take the cable car up from Myeongdong (the line is part of the walk: do your shopping and snacking first, then ride up). The cable car runs 10:00 to 23:00 daily (last ride 22:30 round trip, per VISITKOREA, checked Dec 2026), and weather can stop it. The observatory is {{< pr "29,000 KRW" >}} for adults and {{< pr "23,000 KRW" >}} for children on the official site. Hours are 10:00 to 22:30 on weekdays and 10:00 to 23:00 on weekends and holidays (checked Dec 2026), and floors 1 to 4 are free. The outdoor terrace and the city view are free. Come at sunset and stay for the lights, then ride back down for dinner in Myeongdong.
 
 One warning: the cable car line at sunset can eat 40 minutes. The plaza view is almost as good as the paid observatory, and it costs nothing.
 
