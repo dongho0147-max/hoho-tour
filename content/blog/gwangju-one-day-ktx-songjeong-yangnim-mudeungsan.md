@@ -133,6 +133,8 @@ The old provincial office building itself reopened on May 18, 2026 after a full 
 
 🔥 Local tip: Never plan Gwangju downtown for a Monday. The old provincial office and the Asia Culture Center both close on Mondays, and the square itself is at its quietest then.
 
+{{< collage "images/photos/gwangju-s5-may18-clock-tower-01.webp|The May 18 clock tower at the Democracy Square|Photo: Naver blog" "images/photos/gwangju-s5-may18-fountain-01.webp|The fountain plaza at May 18 Democracy Square|Photo: Naver blog" >}}
+
 ## 🏛️ The ACC and the Dongmyeong-dong cafe lanes
 
 Next to the square, the Asia Culture Center is a vast cultural complex built into the slope where the old provincial office stood. The indoor halls are open 10:00 to 18:00 and closed on Mondays. The Culture Information Center and Culture Creation Center stay open until 20:00 on Wednesdays and Saturdays, and the outdoor grounds are open 06:00 to 22:00. Admission to the main halls is free, with charges for special exhibitions.
@@ -140,6 +142,8 @@ Next to the square, the Asia Culture Center is a vast cultural complex built int
 If you want the downtown story told properly, with the square, the old office, and the old town alleys, the Gwangju Soul Walk runs a 6.5-hour English tour that covers them in one afternoon.
 
 Cross the main road east and the grid turns into Dongmyeong-dong, the cafe quarter locals call Dongmyeong-dong, a grid of low houses, book cafes, and roasteries that is at its best in the late afternoon.
+
+{{< collage "images/photos/gwangju-s5-acc-garden-01.webp|The ACC rooftop garden and the downtown skyline|Photo: Naver blog" "images/photos/gwangju-s5-dongmyeong-cup-01.webp|The coffee-cup signpost on the Dongmyeong-dong cafe street|Photo: Naver blog" "images/photos/gwangju-s5-dongmyeong-night-01.webp|A cafe alley in Dongmyeong-dong at night|Photo: Naver blog" >}}
 
 ## 🐧 Late afternoon: the Yangnim-dong lanes
 
@@ -153,6 +157,8 @@ Start at the **Yangnim Village** Story Center, the tourist information point, op
 
 {{< collage "images/photos/gwangju-naver-yangnim-missionary-house-01.webp|An old red-brick missionary house covered in ivy in Yangnim-dong|Photo: Naver blog @lhyang22" "images/photos/gwangju-naver-penguin-mural-01.webp|A penguin with a boombox painted on a brick wall in Penguin Village|Photo: Naver blog @shimky815, digitally edited" >}}
 
+{{< figure src="images/photos/gwangju-s5-yangnim-hanok-01.webp" alt="A traditional wooden hanok house in the Yangnim-dong lanes" caption="A traditional wooden hanok house in the Yangnim-dong lanes. Photo: Naver blog" >}}
+
 ## ⛰️ If you have half a day more: Mudeungsan
 
 Mudeungsan is the mountain that stands over every Gwangju skyline, a national park since 2013 and a UNESCO Global Geopark. The Jeungsimsa course from the temple of the same name is the classic route to Seoseokdae, the columnar rock ridge, and it takes about three hours up and two down (unconfirmed in part).
@@ -164,6 +170,8 @@ Mudeungsan is the mountain that stands over every Gwangju skyline, a national pa
 Cheonwangbong, the 1,187-meter summit, sits inside a military zone and is not a casual add-on, so plan it as a separate half day, not as an evening after the square.
 
 If you would rather not deal with buses at all, or you want to fold in Damyang's bamboo forest or another southwest stop, the private taxi tour from Gwangju covers Damyang, Gochang, Suncheon, and Yeosu in a day.
+
+{{< collage "images/photos/gwangju-s5-mudeungsan-rocks-01.webp|The columnar rock peaks of Mudeungsan in winter|Photo: gary4now, CC BY 3.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now_(1).jpg)" "images/photos/gwangju-s5-jeungsimsa-hall-01.webp|The main hall of Jeungsimsa temple under Mudeungsan|Photo: Naver blog" >}}
 
 ## 🍚 What Gwangju tastes like
 

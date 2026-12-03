@@ -157,6 +157,8 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 
 **옛 전남도청은 복원 공사를 마치고 2026년 5월 18일에 정식으로 개관했어요.** 운영 시간은 화~일 **10:00~18:00**(입장 마감 17:30)이고, 월요일은 쉬어요(월요일이 공휴일이면 다음 날). {{< mk "입장은 무료예요" >}}. 해설 프로그램은 회차가 정해져 있으니 공식 사이트에서 확인하세요.
 
+{{< collage "images/photos/gwangju-s5-may18-clock-tower-01.webp|5·18민주광장의 시계탑|Photo: 네이버 블로그" "images/photos/gwangju-s5-may18-fountain-01.webp|5·18민주광장 분수대 광장|Photo: 네이버 블로그" >}}
+
 ## 🏛️ 국립아시아문화전당과 동명동 카페 거리
 
 **옛 도청 옆의 국립아시아문화전당은 큰 복합 문화 공간이에요.** 내부 시설은 **10:00~18:00**에 열고, 문화정보원과 문화창조원은 수요일과 토요일에 20:00까지 열어요. 야외 공간은 **06:00~22:00**이에요.
@@ -164,6 +166,8 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 **월요일과 1월 1일은 쉬어요.** 전시에 따라 일부 전시관은 쉬거나 시간이 바뀔 수 있어요. 주요 전시실은 무료이고 특별전은 유료일 수 있으니 공식 사이트를 확인하세요.
 
 전당 근처의 동명동은 카페 거리로 알려진 동네예요. 낮은 집과 작은 카페가 모여 있고, 늦은 오후에 걷기 좋아요.
+
+{{< collage "images/photos/gwangju-s5-acc-garden-01.webp|국립아시아문화전당 옥상 정원과 도심 전경|Photo: 네이버 블로그" "images/photos/gwangju-s5-dongmyeong-cup-01.webp|동명동 카페 거리의 커피잔 표지판|Photo: 네이버 블로그" "images/photos/gwangju-s5-dongmyeong-night-01.webp|동명동 카페 골목의 밤|Photo: 네이버 블로그" >}}
 
 ## 🐧 늦은 오후: 양림동 골목
 
@@ -181,6 +185,8 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 
 {{< collage "images/photos/gwangju-naver-yangnim-missionary-house-01.webp|담쟁이덩굴로 덮인 양림동 옛 붉은 벽돌 선교사 사택|사진: 네이버 블로그 @lhyang22" "images/photos/gwangju-naver-penguin-mural-01.webp|펭귄마을 벽돌 담에 그려진 붐박스 든 펭귄 벽화|사진: 네이버 블로그 @shimky815, 디지털 보정" >}}
 
+{{< figure src="images/photos/gwangju-s5-yangnim-hanok-01.webp" alt="양림동 골목의 전통 목조 한옥" caption="양림동 골목의 전통 목조 한옥. Photo: 네이버 블로그" >}}
+
 ## ⛰️ 반나절 더 있으면: 무등산
 
 **무등산은 광주 하늘 아래 늘 서 있는 산이에요.** **국립공원**이고 유네스코 **세계지질공원**이에요.
@@ -192,6 +198,8 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 증심사 코스는 입석대와 서석대에 오르는 대표 코스예요. 국립공원공단 안내로 6.8km이고 편도 약 3시간 30분이 걸려요. 반나절 따로 잡으세요.
 
 **국립공원공단은 11월 15일부터 12월 15일까지 전국 일부 탐방로를 통제하고, 무등산도 일부 구간이 대상이에요.** 가기 전에 국립공원공단 탐방로 안내에서 통제 구간과 겨울철 입산·하산 시간을 확인하세요.
+
+{{< collage "images/photos/gwangju-s5-mudeungsan-rocks-01.webp|겨울 무등산의 기둥 모양 바위봉우리|Photo: gary4now, CC BY 3.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now_(1).jpg)" "images/photos/gwangju-s5-jeungsimsa-hall-01.webp|무등산 아래 증심사 본당|Photo: 네이버 블로그" >}}
 
 ## 🍚 광주 맛
 

@@ -1111,3 +1111,14 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - photos/yeosu-dolsan-bridge-dusk-01.webp: Yeosu City tourism photo "돌산대교 야경 파노라마", KOGL Type 1. Resized only.
 - photos/yeosu-hyangiram-dawn-01.webp: Yeosu City tourism photo "향일암 일출광장", KOGL Type 1. Resized only.
 - photos/yeosu-hyangiram-plaza-01.webp: Yeosu City tourism photo "향일암 일출광장" (viewing deck), KOGL Type 1. Resized only.
+
+## Gwangju guide additions (2026-12-03)
+- photos/gwangju-s5-may18-clock-tower-01.webp: May 18 Democracy Square clock tower. Naver blog photo (blogfiles.naver.net source), used under the owner-approved blog-photo policy; credit in caption.
+- photos/gwangju-s5-may18-fountain-01.webp: May 18 Democracy Square fountain plaza. Naver blog photo; credit in caption.
+- photos/gwangju-s5-acc-garden-01.webp: ACC rooftop garden and skyline. Naver blog photo; credit in caption.
+- photos/gwangju-s5-dongmyeong-cup-01.webp: Dongmyeong-dong cafe street cup signpost. Naver blog photo; credit in caption.
+- photos/gwangju-s5-dongmyeong-night-01.webp: Dongmyeong-dong cafe alley at night. Naver blog photo; credit in caption.
+- photos/gwangju-s5-yangnim-hanok-01.webp: Hanok in Yangnim-dong. Naver blog photo; credit in caption.
+- photos/gwangju-s5-mudeungsan-rocks-01.webp: gary4now, CC BY 3.0, commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now_(1).jpg. Resized only.
+- photos/gwangju-s5-jeungsimsa-hall-01.webp: Jeungsimsa main hall. Naver blog photo; credit in caption.
+Excluded: asia-culture-center-03 (burned-in blog watermark), dongmyeong-dong-cafe-street-01 (corner watermark), -05 (400x303 too soft), all imgnews.naver.net-sourced files (press photos, not covered by the blog-photo policy), 06-gwangju-1913-songjeong-* (no source info).
