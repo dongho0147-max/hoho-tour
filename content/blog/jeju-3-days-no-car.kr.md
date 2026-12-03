@@ -127,6 +127,8 @@ faq:
 
 {{< collage "images/photos/jeju-s5-hallasan-national-park-01.webp|한라산국립공원 초록 능선 사이의 푸른 분화구 호수|사진: 네이버 블로그" "images/photos/jeju-s5-hallasan-national-park-03.webp|한라산 겨울 산행로의 눈꽃 상고대|사진: 네이버 블로그" "images/photos/jeju-s5-hallasan-national-park-04.webp|한라산 정상 부근에서 본 눈 덮인 분화구|사진: 네이버 블로그" >}}
 
+{{< collage "images/photos/jeju-s5-hallasan-national-park-02.webp|뒤로 바위 봉우리가 솟은 한라산 비탈|사진: 네이버 블로그" "images/photos/jeju-s5-hallasan-national-park-05.webp|바위 봉우리 쪽으로 이어진 풀밭 위 나무 데크길|사진: 네이버 블로그" >}}
+
 ## 🛏️ 어디에 묵을까요?
 
 **세 밤 모두 제주시에 묵으세요.** 숙소를 옮기면 버스가 교통수단인 섬에서 반나절이 날아가요. 제주시는 모든 방향으로 버스 연결이 가장 좋아요.

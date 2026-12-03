@@ -107,6 +107,8 @@ Option B is an Olle Trail section, and it is the better pick if your legs are ti
 
 {{< collage "images/photos/jeju-s5-hallasan-national-park-01.webp|A blue crater lake among green slopes in Hallasan National Park|Photo: Naver blog" "images/photos/jeju-s5-hallasan-national-park-03.webp|Snow-covered rime formations on a Hallasan winter trail|Photo: Naver blog" "images/photos/jeju-s5-hallasan-national-park-04.webp|A snowy crater seen from the Hallasan summit area|Photo: Naver blog" >}}
 
+{{< collage "images/photos/jeju-s5-hallasan-national-park-02.webp|Hallasan slopes with a rocky dome behind|Photo: Naver blog" "images/photos/jeju-s5-hallasan-national-park-05.webp|A wooden walkway across grassy hills toward a rock dome|Photo: Naver blog" >}}
+
 ## 🛏️ Where should you stay?
 
 Stay in Jeju City for all three nights. Moving hotels eats half a day on an island where the bus is your transport, and Jeju City has the best bus connections in every direction. Pick a place within a 10-minute walk of a trunk bus stop, and check that before you book, not after.

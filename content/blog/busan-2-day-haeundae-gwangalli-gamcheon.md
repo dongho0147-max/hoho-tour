@@ -75,6 +75,8 @@ If you want the capsule, the temple, and Gamcheon done for you in one day, the g
 
 {{< collage "images/photos/busan-s5-haeundae-beach-01.webp|Orange sun low over the sea beside a headland at Haeundae Beach|Photo: Naver blog" "images/photos/busan-s5-haeundae-beach-02.webp|Haeundae towers and the sea under a pink and blue sky at dusk|Photo: Naver blog" "images/photos/busan-s5-haeundae-beach-04.webp|Waves on the rocks and sand at Haeundae with towers behind|Photo: Naver blog" >}}
 
+{{< collage "images/photos/busan-s5-haeundae-beach-03.webp|Sun going down over the water at Haeundae with a jetty|Photo: Naver blog" "images/photos/busan-s5-haeundae-beach-05.webp|The Haeundae shoreline and a tall tower at sunrise|Photo: Naver blog" >}}
+
 ## 🌉 Day 1 evening: Gwangalli Beach and the bridge
 
 Take the subway or a short taxi to **Gwangalli Beach** for the evening. The beach curves around the bay, and the **Gwangan Bridge** lights up over the water after dark. Busan City lists the bridge at 7,420 m long (source: busan.go.kr, The Seven Bridges of Busan, checked Dec 2026). Walk the beachfront, pick a cafe with a second-floor window, and stay for the light show. The bridge puts on a light display on weekend evenings, and the beachfront is at its best then.
@@ -93,6 +95,8 @@ Dinner here is easy: raw fish restaurants line the beach road, and the cafes sta
 
 {{< collage "images/photos/busan-s5-gwangalli-beach-01.webp|Gwangan Bridge lit up at night over the bay at Gwangalli|Photo: Naver blog" "images/photos/busan-s5-gwangalli-beach-03.webp|Gwangan Bridge lights reflected on the water with small boats|Photo: Naver blog" "images/photos/busan-s5-gwangalli-beach-04.webp|The lit Gwangan Bridge stretching across the night sea|Photo: Naver blog" >}}
 
+{{< collage "images/photos/busan-s5-gwangalli-beach-02.webp|Gwangan Bridge lit up above the bay at dusk|Photo: Naver blog" "images/photos/busan-s5-gwangalli-beach-05.webp|The lit Gwangan Bridge from the beach at night|Photo: Naver blog" >}}
+
 ## 🏘️ Day 2: Gamcheon Culture Village in the morning
 
 Start day 2 at **Gamcheon Culture Village**, the hillside neighborhood of colorful houses, murals, and steep alleys. Entry is free. Busan has made the village a Special Management Zone, and tourist visits to the residential area are limited to 09:00 to 18:00, so do not plan an evening visit. Go in the morning, before the tour groups arrive, and give it 2 hours. The village was a refugee settlement during the Korean War, and the art came later, so walk it with that in mind: people live here, and the lanes are their streets, not a theme park.
@@ -110,6 +114,8 @@ Wear proper shoes. The alleys are steep, the steps are uneven, and the loop up t
 {{< figure src="images/photos/busan-naver-gamcheon-sign-01.webp" alt="A heart-shaped letter sign in front of a colorful hillside town" caption="A heart-shaped letter sign in front of a colorful hillside town. Photo: Naver blog dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
 
 {{< collage "images/photos/busan-s5-gamcheon-culture-village-01.webp|Colorful Gamcheon Culture Village houses on the hillside at dusk|Photo: Naver blog" "images/photos/busan-s5-gamcheon-culture-village-03.webp|Pastel houses stacked up the slope of Gamcheon Culture Village|Photo: Naver blog" "images/photos/busan-s5-gamcheon-culture-village-04.webp|Gamcheon Culture Village houses and the sea under a blue sky with clouds|Photo: Naver blog" >}}
+
+{{< collage "images/photos/busan-s5-gamcheon-culture-village-02.webp|Colorful houses and a sculpture on the hillside of Gamcheon|Photo: Naver blog" "images/photos/busan-s5-gamcheon-culture-village-05.webp|Gamcheon rooftops glowing at dusk|Photo: Naver blog" >}}
 
 ## 🍜 Day 2 lunch: Jagalchi Market and milmyeon
 
@@ -149,6 +155,8 @@ Finish at BIFF Square, the street-food square a short walk from Jagalchi. It is 
 {{< aff href="https://www.klook.com/en-US/activity/13011-skywalk-haedong-yonggungsa-temple-tour-busan/?aid=145455" text="Book the Busan full-day tour with Haedong Yonggungsa Temple on Klook" >}}
 
 {{< collage "images/photos/busan-s5-biff-square-01.webp|Arches over BIFF Square street at night with stalls|Photo: Naver blog" "images/photos/busan-s5-biff-square-02.webp|The BIFF Square arch and pedestrians on a sunny day|Photo: Naver blog" "images/photos/busan-s5-biff-square-05.webp|Street food stalls with red and yellow umbrellas at BIFF Square|Photo: Naver blog" >}}
+
+{{< collage "images/photos/busan-s5-biff-square-03.webp|Pedestrians under the BIFF Square arches|Photo: Naver blog" "images/photos/busan-s5-biff-square-04.webp|A BIFF Square arch against a blue sky|Photo: Naver blog" >}}
 
 ## 🛏️ Where to stay
 

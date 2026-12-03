@@ -93,6 +93,8 @@ faq:
 
 {{< collage "images/photos/busan-s5-haeundae-beach-01.webp|해운대 해변 곶 옆 바다 위로 낮게 걸린 주황빛 해|사진: 네이버 블로그" "images/photos/busan-s5-haeundae-beach-02.webp|분홍빛과 푸른빛 하늘 아래 해운대 고층 건물과 바다|사진: 네이버 블로그" "images/photos/busan-s5-haeundae-beach-04.webp|해운대 바위와 모래 위로 파도가 닿고 뒤로 고층 건물이 보이는 풍경|사진: 네이버 블로그" >}}
 
+{{< collage "images/photos/busan-s5-haeundae-beach-03.webp|방파제가 보이는 해운대 바다 위로 지는 해|사진: 네이버 블로그" "images/photos/busan-s5-haeundae-beach-05.webp|일출 무렵 해운대 해안선과 고층 건물|사진: 네이버 블로그" >}}
+
 ## 🌉 첫째 날 저녁: 광안리 해변과 광안대교
 
 **지하철이나 짧은 택시로 광안리 해변에 가서 저녁을 보내세요.** 해변이 만을 따라 둥글게 이어지고, 해가 지면 **광안대교**가 물 위에서 불을 밝혀요. 부산시는 광안대교 길이를 7,420m로 안내해요(출처: busan.go.kr 부산의 7개 다리, 2026년 12월 확인). 해변을 걷다가 2층 창가 자리가 있는 카페를 골라 야경을 보며 쉬어 가세요.
@@ -115,6 +117,8 @@ faq:
 
 {{< collage "images/photos/busan-s5-gwangalli-beach-01.webp|밤에 불 밝힌 광안리 바다 위의 광안대교|사진: 네이버 블로그" "images/photos/busan-s5-gwangalli-beach-03.webp|작은 배와 함께 물에 비치는 광안대교 불빛|사진: 네이버 블로그" "images/photos/busan-s5-gwangalli-beach-04.webp|밤바다를 가로지르는 광안대교 조명|사진: 네이버 블로그" >}}
 
+{{< collage "images/photos/busan-s5-gwangalli-beach-02.webp|해 질 녘 만 위로 불 밝힌 광안대교|사진: 네이버 블로그" "images/photos/busan-s5-gwangalli-beach-05.webp|밤 해변에서 본 불 밝힌 광안대교|사진: 네이버 블로그" >}}
+
 ## 🏘️ 둘째 날: 오전의 감천문화마을
 
 **둘째 날은 감천문화마을에서 시작하세요.** 알록달록한 집, 벽화, 가파른 골목이 있는 언덕 마을이에요. 입장은 무료예요. 부산시가 마을을 특별관리구역으로 지정해 주거지역 관광객 방문을 **09:00~18:00**로 제한하니 저녁 방문은 계획하지 마세요.
@@ -136,6 +140,8 @@ faq:
 {{< figure src="images/photos/busan-naver-gamcheon-sign-01.webp" alt="A heart-shaped letter sign in front of a colorful hillside town" caption="알록달록한 언덕 마을 앞의 하트 글자 조형물이에요. 사진: 네이버 블로그 dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
 
 {{< collage "images/photos/busan-s5-gamcheon-culture-village-01.webp|해 질 녘 언덕을 덮은 감천문화마을의 알록달록한 집들|사진: 네이버 블로그" "images/photos/busan-s5-gamcheon-culture-village-03.webp|감천문화마을 비탈을 따라 층층이 이어진 파스텔빛 집들|사진: 네이버 블로그" "images/photos/busan-s5-gamcheon-culture-village-04.webp|구름 낀 푸른 하늘 아래 바다와 감천문화마을 집들|사진: 네이버 블로그" >}}
+
+{{< collage "images/photos/busan-s5-gamcheon-culture-village-02.webp|조형물과 알록달록한 집이 있는 감천문화마을 언덕|사진: 네이버 블로그" "images/photos/busan-s5-gamcheon-culture-village-05.webp|해 질 무렵 불이 켜진 감천마을 지붕|사진: 네이버 블로그" >}}
 
 ## 🍜 둘째 날 점심: 자갈치시장과 밀면
 
@@ -171,6 +177,8 @@ faq:
 > **🔥 현지 팁:** 첫째 날 밤은 해운대에서 자고 둘째 날 밤은 남포나 서면으로 옮기거나, 아니면 두 밤 모두 해운대에서 묵고 둘째 날 지하철로 남쪽으로 내려가세요. 해운대에서 자갈치까지는 **2호선**에서 서면으로 가서 **1호선**으로 갈아타는 길이에요. 지하철 요금은 교통카드 기준 구간에 따라 {{< pr "1,600원" >}} 또는 {{< pr "1,800원" >}}이에요(부산시 안내).
 
 {{< collage "images/photos/busan-s5-biff-square-01.webp|밤에 노점과 아치가 이어진 BIFF 광장 거리|사진: 네이버 블로그" "images/photos/busan-s5-biff-square-02.webp|맑은 날 BIFF 광장 아치와 거리의 사람들|사진: 네이버 블로그" "images/photos/busan-s5-biff-square-05.webp|빨강·노랑 파라솔이 펼쳐진 BIFF 광장 노점|사진: 네이버 블로그" >}}
+
+{{< collage "images/photos/busan-s5-biff-square-03.webp|BIFF 광장 아치 아래를 걷는 사람들|사진: 네이버 블로그" "images/photos/busan-s5-biff-square-04.webp|푸른 하늘을 배경으로 선 BIFF 광장 아치|사진: 네이버 블로그" >}}
 
 ## 🛏️ 숙소: 해운대에 잡으세요
 

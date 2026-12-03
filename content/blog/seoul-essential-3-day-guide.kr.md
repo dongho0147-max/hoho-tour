@@ -208,6 +208,8 @@ faq:
 
 {{< collage "images/photos/seoul-s5-gyeongbokgung-palace-02.webp|푸른 하늘 아래 단청 처마가 보이는 궁궐 전각 지붕 모서리|사진: 네이버 블로그" "images/photos/seoul-s5-gyeongbokgung-palace-04.webp|근정전의 단청 처마와 현판|사진: 네이버 블로그" >}}
 
+{{< collage "images/photos/seoul-s5-gyeongbokgung-palace-03.webp|경복궁 전각 안의 단청 천장과 붉은 기둥|사진: 네이버 블로그" "images/photos/seoul-s5-gyeongbokgung-palace-05.webp|푸른 하늘 아래 겹지붕을 얹은 경복궁 전각 정면|사진: 네이버 블로그" "images/photos/seoul-s5-gyeongbokgung-palace-01.webp|맑은 날 넓은 돌마당 너머로 보이는 궁궐 전각|사진: 네이버 블로그" >}}
+
 ### 🍱 점심은 통인시장 도시락으로
 
 경복궁 서쪽 서촌에 있는 오래된 시장이에요. **도시락을 직접 꾸려 먹을 수 있어요.**
@@ -241,6 +243,8 @@ faq:
 
 {{< collage "images/photos/seoul-s5-bukchon-hanok-village-02.webp|저녁빛이 닿은 북촌 한옥 골목과 기와지붕|사진: 네이버 블로그" "images/photos/seoul-s5-bukchon-hanok-village-03.webp|돌담 사이로 도심 풍경이 보이는 북촌 골목|사진: 네이버 블로그" "images/photos/seoul-s5-insadong-01.webp|가게가 늘어선 인사동 거리|사진: 네이버 블로그" "images/photos/seoul-s5-insadong-03.webp|파랑과 빨강 등이 걸린 인사동 거리|사진: 네이버 블로그" >}}
 
+{{< collage "images/photos/seoul-s5-bukchon-hanok-village-01.webp|푸른 하늘 아래 한옥 처마가 보이는 북촌 골목|사진: 네이버 블로그" "images/photos/seoul-s5-bukchon-hanok-village-04.webp|짙푸른 하늘 아래 이어진 북촌 좁은 골목|사진: 네이버 블로그" "images/photos/seoul-s5-bukchon-hanok-village-05.webp|한옥 담장 사이로 난 북촌 골목|사진: 네이버 블로그" "images/photos/seoul-s5-insadong-02.webp|도자기와 가게가 모인 인사동 마당|사진: 네이버 블로그" "images/photos/seoul-s5-insadong-04.webp|가게 간판과 방문객이 이어지는 인사동 거리|사진: 네이버 블로그" >}}
+
 ### 청계천에서 하루 마무리
 
 도심을 가로지르는 복원 하천을 따라 걸어 보세요. **저녁에 20분쯤** 산책하기 좋고, 밤에는 조명이 켜져요. 입장료도 없어요.
@@ -252,6 +256,8 @@ faq:
 {{< aff href="https://www.klook.com/ko/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="클룩에서 경복궁 근처 한복 대여 예약하기" rel="sponsored noopener" >}}
 
 {{< collage "images/photos/seoul-s5-cheonggyecheon-03.webp|초록 둔치와 산책로가 이어진 청계천|사진: 네이버 블로그" "images/photos/seoul-s5-cheonggyecheon-05.webp|도심 불빛이 비치는 밤의 청계천|사진: 네이버 블로그" >}}
+
+{{< collage "images/photos/seoul-s5-cheonggyecheon-01.webp|불 밝힌 나무와 조형물이 있는 밤의 청계광장|사진: 네이버 블로그" "images/photos/seoul-s5-cheonggyecheon-02.webp|청계천의 작은 보와 푸른 수풀|사진: 네이버 블로그" "images/photos/seoul-s5-cheonggyecheon-04.webp|빌딩 사이로 이어진 청계천 산책로|사진: 네이버 블로그" >}}
 
 ## 🎨 둘째 날: 궁궐 밖, 지금의 서울
 
@@ -274,6 +280,8 @@ faq:
 
 {{< collage "images/photos/seoul-s5-hongdae-02.webp|알록달록 바닥이 칠해진 홍대 쇼핑 거리|사진: 네이버 블로그" "images/photos/seoul-s5-hongdae-04.webp|가게와 행인이 이어지는 홍대 거리|사진: 네이버 블로그" >}}
 
+{{< collage "images/photos/seoul-s5-hongdae-01.webp|네온 간판과 노점이 켜진 밤의 홍대 거리|사진: 네이버 블로그" "images/photos/seoul-s5-hongdae-03.webp|햇살이 비치는 홍대 상점 골목|사진: 네이버 블로그" "images/photos/seoul-s5-hongdae-05.webp|무늬 바닥과 유리 건물이 보이는 홍대 광장|사진: 네이버 블로그" >}}
+
 ### 🚲 오후에는 한강으로
 
 지하철로 **여의도한강공원**에 가세요. 홍대에서 가장 가까운 큰 한강공원이에요(직선거리 약 2.9km. 반포는 약 7.6km에 강 건너라 이 일정에서는 뺐어요). 강변을 걸어도 좋아요.
@@ -287,6 +295,8 @@ faq:
 {{< aff href="https://www.klook.com/en-US/destination/c13-seoul/?aid=145455" text="클룩에서 서울 투어·티켓 둘러보기" >}}
 
 {{< collage "images/photos/seoul-s5-yeouido-hangang-park-01.webp|해 질 녘 피크닉 매트가 깔린 여의도한강공원 잔디밭과 멀리 롯데월드타워|사진: 네이버 블로그" "images/photos/seoul-s5-yeouido-hangang-park-03.webp|강가 여의도한강공원 잔디밭과 뒤편의 고층 아파트|사진: 네이버 블로그" >}}
+
+{{< collage "images/photos/seoul-s5-yeouido-hangang-park-02.webp|한강을 따라 휘어지는 여의도 강변 산책로|사진: 네이버 블로그" "images/photos/seoul-s5-yeouido-hangang-park-05.webp|유람선이 보이는 여의도한강공원의 넓은 광장|사진: 네이버 블로그" >}}
 
 ## 🍜 셋째 날: 하루 종일 먹는 날
 
@@ -343,6 +353,8 @@ faq:
 
 {{< collage "images/photos/seoul-s5-myeongdong-01.webp|간판이 줄지어 선 명동 쇼핑 거리|사진: 네이버 블로그" "images/photos/seoul-s5-myeongdong-04.webp|노점과 유리 빌딩이 보이는 명동 거리|사진: 네이버 블로그" >}}
 
+{{< collage "images/photos/seoul-s5-myeongdong-03.webp|붉은 간판이 걸린 명동 좁은 거리|사진: 네이버 블로그" "images/photos/seoul-s5-myeongdong-05.webp|나무와 가게가 이어진 명동 보행자 거리|사진: 네이버 블로그" >}}
+
 ### 🌇 N서울타워에서 일몰 보기
 
 명동에서 쇼핑과 간식을 먼저 즐기고, **해 질 무렵 올라가서** 도시에 불빛이 켜질 때까지 머물러 보세요. 내려와서는 명동에서 저녁을 먹으면 돼요. 명동역 **3번 출구**에서 걸어서 10분쯤 가면 **남산케이블카** 승강장이 나와요.
@@ -363,6 +375,8 @@ faq:
 {{< figure src="images/photos/seoul-namsan-ig-locks-tower-01.webp" alt="사랑의 자물쇠가 가득 달린 울타리 너머로 보이는 밤의 N서울타워" caption="자물쇠 울타리 너머로 보이는 밤의 N서울타워예요. Photo: Instagram @asyem.t (instagram.com/p/Db8O-TOk1O-/)" >}}
 
 {{< collage "images/photos/seoul-s5-n-seoul-tower-01.webp|가을 나무 사이로 파랗게 불 밝힌 N서울타워 야경|사진: 네이버 블로그" "images/photos/seoul-s5-n-seoul-tower-05.webp|해 질 녘 성곽 위로 초록빛으로 선 N서울타워|사진: 네이버 블로그" >}}
+
+{{< collage "images/photos/seoul-s5-n-seoul-tower-03.webp|밤에 나무 사이로 파랗게 빛나는 N서울타워|사진: 네이버 블로그" "images/photos/seoul-s5-n-seoul-tower-04.webp|파란 조명이 켜진 N서울타워 근접 모습|사진: 네이버 블로그" >}}
 
 ### 마지막 저녁 식사로 마무리
 

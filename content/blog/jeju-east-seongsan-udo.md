@@ -63,6 +63,8 @@ The free part is worth your time too. A coastal path drops to Umutgae Coast, whe
 
 {{< collage "images/photos/jeju-s5-seongsan-ilchulbong-01.webp|Seongsan Ilchulbong crater from above with the turquoise sea around it|Photo: Naver blog" "images/photos/jeju-s5-seongsan-ilchulbong-03.webp|Seongsan Ilchulbong across a rocky shore under a blue sky|Photo: Naver blog" "images/photos/jeju-s5-seongsan-ilchulbong-05.webp|Seongsan Ilchulbong at dusk beyond a stone breakwater|Photo: Naver blog" >}}
 
+{{< collage "images/photos/jeju-s5-seongsan-ilchulbong-02.webp|Seongsan Ilchulbong cliff and the green slope beside the sea|Photo: Naver blog" "images/photos/jeju-s5-seongsan-ilchulbong-04.webp|Seongsan Ilchulbong across tall grass and the sea|Photo: Naver blog" >}}
+
 ## ⛴️ Take the ferry to Udo Island
 
 From the peak, walk 10 minutes to Seongsan Port. Ferries to Udo leave about every 30 minutes, and the crossing takes about 15 minutes. Bring your passport: you show it when you buy the ticket and when you board. In November, boats from Seongsan run only until about 17:00, and the last boat back leaves Udo around 17:00 as well, so do not cut it close.
@@ -87,6 +89,8 @@ There is also a private version of the same loop, which suits a group that wants
 
 {{< collage "images/photos/jeju-s5-udo-island-02.webp|A wind turbine and a small red building on the shore of Udo|Photo: Naver blog" "images/photos/jeju-s5-udo-island-03.webp|A green cliff and calm cove on Udo Island|Photo: Naver blog" "images/photos/jeju-s5-udo-island-04.webp|Yellow canola flowers beside a stone wall on Udo with village roofs behind|Photo: Naver blog" >}}
 
+{{< collage "images/photos/jeju-s5-udo-island-01.webp|Green fields and a yellow canola strip on Udo under a blue sky|Photo: Naver blog" "images/photos/jeju-s5-udo-island-05.webp|A green headland and calm water seen from a boat off Udo|Photo: Naver blog" >}}
+
 ## 🌅 Finish at Seopjikoji and Gwangchigi Beach
 
 Come back on the ferry by mid-afternoon and walk or take a short taxi ride to Seopjikoji, the cliff coast just east of the peak. It is a dramatic stretch of basalt cliff with a small lighthouse, and it is at its best in the late afternoon light. On the grassland you can also see Hyeopja Yeondae, a Joseon-era coastal signal station of stacked stone about 4 m high, and offshore Seondolbawi Rock (source: Visit Jeju, Seopjikoji page, visitjeju.net, checked Dec 2026). Give it about an hour, including the walk out to the point.
@@ -100,6 +104,8 @@ Come back on the ferry by mid-afternoon and walk or take a short taxi ride to Se
 Then end at **Gwangchigi Beach**, the black-sand beach that faces Seongsan Ilchulbong across the water. It is the classic photo of the east coast: dark sand in front, the cone behind. It is not a swimming beach for most of the year, so treat it as a viewpoint and a walk, not a place to lay out a towel.
 
 {{< collage "images/photos/jeju-s5-seopjikoji-01.webp|Seopjikoji headland with a white lighthouse and blue sea|Photo: Naver blog" "images/photos/jeju-s5-seopjikoji-03.webp|A boardwalk stairway across the green Seopjikoji headland|Photo: Naver blog" "images/photos/jeju-s5-gwangchigi-beach-01.webp|Seongsan Ilchulbong seen across a mossy rock shore at Gwangchigi Beach|Photo: Naver blog" "images/photos/jeju-s5-gwangchigi-beach-04.webp|Green grass and the sea at Gwangchigi Beach with Seongsan in the distance|Photo: Naver blog" >}}
+
+{{< collage "images/photos/jeju-s5-seopjikoji-02.webp|The Seopjikoji lighthouse hill with rock stacks in the sea|Photo: Naver blog" "images/photos/jeju-s5-seopjikoji-05.webp|A fenced path along the Seopjikoji coast|Photo: Naver blog" "images/photos/jeju-s5-gwangchigi-beach-02.webp|Mossy rocks at Gwangchigi Beach at low tide|Photo: Naver blog" "images/photos/jeju-s5-gwangchigi-beach-03.webp|Yellow-green moss on black rocks at Gwangchigi Beach with Seongsan beyond|Photo: Naver blog" >}}
 
 ## 🛏️ Where to stay in the east
 

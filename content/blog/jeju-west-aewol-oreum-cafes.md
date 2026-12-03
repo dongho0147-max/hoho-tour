@@ -74,6 +74,8 @@ Next door is **Hallim Park**, a garden park built on old lava fields, with palm 
 
 {{< collage "images/photos/jeju-s5-hyeopjae-beach-01.webp|Clear turquoise water and white sand at Hyeopjae Beach|Photo: Naver blog" "images/photos/jeju-s5-hyeopjae-beach-04.webp|A sandbar at Hyeopjae with Biyangdo island beyond|Photo: Naver blog" "images/photos/jeju-s5-hallim-park-01.webp|A palm-lined path in Hallim Park|Photo: Naver blog" "images/photos/jeju-s5-hallim-park-04.webp|Pink flower beds in Hallim Park|Photo: Naver blog" >}}
 
+{{< collage "images/photos/jeju-s5-hyeopjae-beach-02.webp|Hyeopjae Beach waves and Biyangdo island beyond|Photo: Naver blog" "images/photos/jeju-s5-hyeopjae-beach-03.webp|Clear shallow water over rocks at Hyeopjae Beach|Photo: Naver blog" "images/photos/jeju-s5-hyeopjae-beach-05.webp|White sand curving along the Hyeopjae shoreline|Photo: Naver blog" "images/photos/jeju-s5-hallim-park-03.webp|A small waterfall and statue in Hallim Park|Photo: Naver blog" >}}
+
 ## 🍵 After lunch: tea fields at O'sulloc
 
 Drive or take the bus inland to **O'sulloc Tea Museum**, about 30 to 40 minutes from Hyeopjae. The museum sits beside wide rows of green tea, and the building itself is worth a slow lap even if you skip the exhibits.
@@ -85,6 +87,8 @@ Two things to know before you go. First, the tea fields are a working farm, so s
 {{< aff href="https://www.klook.com/en-US/activity/18608-private-car-charter-jeju/?aid=145455" text="Book a private car charter with a driver in Jeju on Klook" >}}
 
 {{< collage "images/photos/jeju-s5-osulloc-tea-museum-01.webp|Green tea rows with a hill behind at the O'sulloc tea fields|Photo: Naver blog" "images/photos/jeju-s5-osulloc-tea-museum-03.webp|Neat rows of tea bushes under a blue sky|Photo: Naver blog" "images/photos/jeju-s5-osulloc-tea-museum-04.webp|Tea field rows and a line of trees at O'sulloc|Photo: Naver blog" >}}
+
+{{< collage "images/photos/jeju-s5-osulloc-tea-museum-02.webp|Tea field rows with the O'sulloc building behind|Photo: Naver blog" "images/photos/jeju-s5-osulloc-tea-museum-05.webp|Wide green tea fields at O'sulloc|Photo: Naver blog" >}}
 
 ## ☕️ Which cafe stop is right for you?
 
@@ -117,6 +121,8 @@ Time it so you reach the top about 30 minutes before sunset. Bring a layer: the 
 {{< aff href="https://www.klook.com/en-US/activity/198295-mt-halla-aewol-cafe-street-full-day-unesco-tour/?aid=145455" text="Book a Mt. Halla and Aewol cafe street day tour" >}}
 
 {{< collage "images/photos/jeju-s5-saebyeol-oreum-02.webp|Green fields and hills seen from the Saebyeol Oreum trail|Photo: Naver blog" "images/photos/jeju-s5-saebyeol-oreum-03.webp|A wooden stair path on Saebyeol Oreum above the plain|Photo: Naver blog" "images/photos/jeju-s5-saebyeol-oreum-05.webp|The Saebyeol Oreum stone sign beside the road with the hill behind|Photo: Naver blog" >}}
+
+{{< collage "images/photos/jeju-s5-saebyeol-oreum-01.webp|Fields and hills seen from the Saebyeol Oreum trail|Photo: Naver blog" "images/photos/jeju-s5-saebyeol-oreum-04.webp|The brown slope of Saebyeol Oreum beside the road|Photo: Naver blog" >}}
 
 ## 🌙 Finish on the Aewol cafe street
 
