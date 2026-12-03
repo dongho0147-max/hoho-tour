@@ -98,6 +98,8 @@ It runs 09:30 to 21:30, and the last ticket is sold at 21:00. A standard cabin (
 
 Go in the late afternoon and you can see the harbor in daylight and then in evening light. Weather and maintenance can stop service. The operator's notice for December 2026 says the cable car starts at 14:00 on December 2 and December 16 for safety checks, so look at its page for your date.
 
+{{< figure src="images/photos/yeosu-cablecar-cabins-01.webp" alt="Red cable car cabins crossing above the bay toward Dolsan island" caption="Red cable car cabins crossing above the bay toward Dolsan island. Photo: Yeosu City (KOGL Type 1)" >}}
+
 ## 🌙 Night Sea: Nangman Pocha Street
 
 Yeosu calls its evening waterfront the "night sea". Nangman Pocha Street is part of it, in the plaza under Geobukseon Bridge. It has 18 food stalls, open 18:00 to 01:00 all year, and card payment is the standard.
@@ -109,6 +111,8 @@ It closes on the first Wednesday of each month (not in April to June or August t
 {{< aff href="https://www.klook.com/en-US/activity/166245-hyangiram-hermitage-yeosu-cable-car-dolsan-station-one-day-city-highlights-sightseeing-tour/?aid=145455" text="See the Yeosu city highlights private tour on Klook" >}}
 
 {{< collage "images/photos/yeosu-naver-nangmanpocha-dusk-01.webp|Nangman Pocha tent stalls lit at dusk|Photo: Naver blog @ontheroad_gh" "images/photos/yeosu-naver-turtleship-night-01.webp|The turtle ship replica at night|Photo: Naver blog @ontheroad_gh" "images/photos/yeosu-naver-hamel-lighthouse-01.webp|The red Hamel Lighthouse at sunset|Photo: Naver blog @ontheroad_gh" >}}
+
+{{< figure src="images/photos/yeosu-dolsan-bridge-dusk-01.webp" alt="Dolsan Bridge and Yeosu harbor at dusk, panoramic view" caption="Dolsan Bridge and Yeosu harbor at dusk, panoramic view. Photo: Yeosu City (KOGL Type 1)" >}}
 
 ## 🦀 What Yeosu tastes like
 
@@ -129,6 +133,8 @@ Hyangiram is a temple on a cliff at the southern end of Dolsan island, and its n
 It is a long way south of the station, so plan a taxi or a tour. I could not confirm a bus schedule. The Klook private tour listed above includes Hyangiram in its title, so check what it covers before you book.
 
 🔥 Local tip: Sunrise times shift through the year, and the walk up from the car park includes steep steps. Check the sunrise time for your date and bring a light for the dark start.
+
+{{< collage "images/photos/yeosu-hyangiram-dawn-01.webp|Dawn colors over the sea seen from Hyangiram|Photo: Yeosu City (KOGL Type 1)" "images/photos/yeosu-hyangiram-plaza-01.webp|The sunrise plaza viewing deck at Hyangiram in the blue hour|Photo: Yeosu City (KOGL Type 1)" >}}
 
 ## ✅ Your Yeosu trip at a glance
 

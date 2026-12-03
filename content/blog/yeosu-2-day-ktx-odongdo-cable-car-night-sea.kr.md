@@ -98,6 +98,8 @@ map_note: "Yongsan Station is the Seoul departure point and stays off the map. H
 
 늦은 오후에 타면 낮의 항구와 저녁빛의 항구를 모두 볼 수 있어요. 날씨나 점검 때문에 운행이 멈출 수 있어요. 운영사의 2026년 12월 안내에 따르면 12월 2일과 16일은 안전점검으로 14:00부터 운행해요. 가는 날짜의 공지를 꼭 확인하세요.
 
+{{< figure src="images/photos/yeosu-cablecar-cabins-01.webp" alt="바다 위를 지나 돌산도로 향하는 빨간 케이블카 캐빈" caption="바다 위를 지나 돌산도로 향하는 빨간 케이블카 캐빈. Photo: 여수시청 (공공누리 제1유형)" >}}
+
 ## 🌙 여수 밤바다: 낭만포차거리
 
 여수는 저녁 바닷가를 '밤바다'라고 불러요. 거북선대교 아래 광장에 있는 낭만포차거리도 그 일부예요. 포장마차 18곳이 연중 18:00부터 다음 날 01:00까지 열고, 결제는 카드가 기본이에요.
@@ -109,6 +111,8 @@ map_note: "Yongsan Station is the Seoul departure point and stays off the map. H
 {{< aff href="https://www.klook.com/en-US/activity/166245-hyangiram-hermitage-yeosu-cable-car-dolsan-station-one-day-city-highlights-sightseeing-tour/?aid=145455" text="Klook에서 여수 시티 하이라이트 프라이빗 투어 보기" >}}
 
 {{< collage "images/photos/yeosu-naver-nangmanpocha-dusk-01.webp|해 질 녘 불이 켜진 낭만포차 노점들|사진: 네이버 블로그 @ontheroad_gh" "images/photos/yeosu-naver-turtleship-night-01.webp|밤의 거북선 모형|사진: 네이버 블로그 @ontheroad_gh" "images/photos/yeosu-naver-hamel-lighthouse-01.webp|해 질 녘 붉은 하멜등대|사진: 네이버 블로그 @ontheroad_gh" >}}
+
+{{< figure src="images/photos/yeosu-dolsan-bridge-dusk-01.webp" alt="해 질 녘 돌산대교와 여수 항구의 파노라마" caption="해 질 녘 돌산대교와 여수 항구의 파노라마. Photo: 여수시청 (공공누리 제1유형)" >}}
 
 ## 🦀 여수의 맛
 
@@ -129,6 +133,8 @@ map_note: "Yongsan Station is the Seoul departure point and stays off the map. H
 역에서 한참 남쪽이라 택시나 투어를 계획해야 해요. 버스 시간표는 확인하지 못했어요. 위에 소개한 Klook 프라이빗 투어는 제목에 향일암이 들어 있으니, 예약하기 전에 구성을 확인하세요.
 
 🔥 현지 팁: 해 뜨는 시각은 계절마다 달라요. 주차장에서 올라가는 길에 가파른 계단이 있으니, 날짜별 일출 시각을 확인하고 어두운 새벽에 쓸 손전등을 챙기세요.
+
+{{< collage "images/photos/yeosu-hyangiram-dawn-01.webp|향일암에서 바라본 새벽 바다와 보랏빛 하늘|Photo: 여수시청 (공공누리 제1유형)" "images/photos/yeosu-hyangiram-plaza-01.webp|일출 전 파란 시간대의 향일암 일출광장 전망 데크|Photo: 여수시청 (공공누리 제1유형)" >}}
 
 ## ✅ 여수 1박 2일 한눈에 보기
 

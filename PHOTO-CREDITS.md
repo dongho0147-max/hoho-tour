@@ -1105,3 +1105,9 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - videos/loops/anmok-loop-01: [세모]_gangneung_anmok_01_small.mp4 10-15s, channel 그린티동네방네미디어. Credit: Video: 그린티동네방네미디어 (YouTube). In gangneung-one-night-ktx-coffee-gyeongpo.
 - videos/loops/gyeongpo-loop-01: [세모]_gangneung_gyeongpo_01.mp4 50-55s, channel MongDdang Film. Credit: Video: MongDdang Film (YouTube). In gangneung-one-night-ktx-coffee-gyeongpo.
 - videos/loops/ojukheon-loop-01: [세모]_gangneung_ojukheon_01.mp4 15-20s, channel The 쉼, 여행. Credit: Video: The 쉼, 여행 (YouTube). In gangneung-one-night-ktx-coffee-gyeongpo.
+
+## Yeosu guide additions (2026-12-03)
+- photos/yeosu-cablecar-cabins-01.webp: Yeosu City tourism photo "해상케이블카" (yeosu.go.kr/tour/operation_guide/photo_download), KOGL Type 1 (credit: Yeosu City). Resized only.
+- photos/yeosu-dolsan-bridge-dusk-01.webp: Yeosu City tourism photo "돌산대교 야경 파노라마", KOGL Type 1. Resized only.
+- photos/yeosu-hyangiram-dawn-01.webp: Yeosu City tourism photo "향일암 일출광장", KOGL Type 1. Resized only.
+- photos/yeosu-hyangiram-plaza-01.webp: Yeosu City tourism photo "향일암 일출광장" (viewing deck), KOGL Type 1. Resized only.
