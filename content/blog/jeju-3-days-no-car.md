@@ -89,6 +89,8 @@ End the day at Seongsan Ilchulbong, the tuff cone on the eastern tip. The stair 
 
 {{< sticker kind="photo-spot" >}}
 
+{{< collage "images/photos/jeju-s5-seongsan-ilchulbong-02.webp|Seongsan Ilchulbong cliff and the green slope beside the sea|Photo: Naver blog" "images/photos/jeju-s5-seongsan-ilchulbong-04.webp|Seongsan Ilchulbong across tall grass and the sea|Photo: Naver blog" >}}
+
 ## ⛰️ Day 3: one mountain, or one coastal walk
 
 Day 3 is a choice, and you should pick one. Option A is Hallasan, the mountain in the middle of the island. Bus 240 runs from the Jeju bus terminal to the Eorimok trail entrance in under an hour, and the stop is a 10-15 minute walk from the trail. In winter (October to March) the Eorimok trail entrance closes to new hikers at 12:00 and you must start down from Witseoreum by 15:00, so take an early bus. The Eorimok trail is a steady uphill walk of about 5 km each way, and most people take 4 to 5 hours return. It does not reach the summit, but it gives you the forest and the high meadow, which is the point for most walkers.
@@ -102,6 +104,8 @@ Option B is an Olle Trail section, and it is the better pick if your legs are ti
 {{< figure src="images/photos/jeju-naver-turbine-coast-01.webp" alt="A turquoise lagoon, black lava rocks and a wind turbine on the Jeju coast" caption="A turquoise lagoon, black lava rocks and a wind turbine on the Jeju coast. Photo: Naver blog jmoqo5 (blog.naver.com/jmoqo5/224409171180)" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/18608-private-car-charter-jeju/?aid=145455" text="Book a private car charter with a driver in Jeju on Klook" >}}
+
+{{< collage "images/photos/jeju-s5-hallasan-national-park-01.webp|A blue crater lake among green slopes in Hallasan National Park|Photo: Naver blog" "images/photos/jeju-s5-hallasan-national-park-03.webp|Snow-covered rime formations on a Hallasan winter trail|Photo: Naver blog" "images/photos/jeju-s5-hallasan-national-park-04.webp|A snowy crater seen from the Hallasan summit area|Photo: Naver blog" >}}
 
 ## 🛏️ Where should you stay?
 

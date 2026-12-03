@@ -78,6 +78,8 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 
 {{< aff href="https://www.klook.com/en-IN/activity/108459-jeju-island-charms-join-in-day-tour/?aid=145455" text="클룩에서 제주 3코스 데이투어(서부 패키지) 예약하기" >}}
 
+{{< collage "images/photos/jeju-s5-hyeopjae-beach-01.webp|맑은 청록빛 물과 흰 모래가 있는 협재해변|사진: 네이버 블로그" "images/photos/jeju-s5-hyeopjae-beach-04.webp|비양도가 보이는 협재해변 모래톱|사진: 네이버 블로그" "images/photos/jeju-s5-hallim-park-01.webp|야자수가 늘어선 한림공원 산책길|사진: 네이버 블로그" "images/photos/jeju-s5-hallim-park-04.webp|분홍 꽃이 핀 한림공원 꽃밭|사진: 네이버 블로그" >}}
+
 ## 🍵 점심 후: 오설록 차밭
 
 **차나 버스로 내륙의 오설록 티뮤지엄으로 이동해요.** 지도 앱으로 당일 이동 시간을 확인하세요. 차나무가 줄지어 선 차밭 곁에 뮤지엄이 있어요.
@@ -91,6 +93,8 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 > **🔥 현지 팁:** {{< mk "관광객이 몰리는 낮 시간대를 피하려면 문을 열 때 바로 가거나 늦은 오후에 가세요." >}} 카페에서는 자리부터 잡고 주문하세요.
 
 {{< aff href="https://www.klook.com/en-US/activity/18608-private-car-charter-jeju/?aid=145455" text="클룩에서 제주 기사 포함 프라이빗 차량 예약하기" >}}
+
+{{< collage "images/photos/jeju-s5-osulloc-tea-museum-01.webp|언덕을 배경으로 줄지어 선 오설록 녹차밭|사진: 네이버 블로그" "images/photos/jeju-s5-osulloc-tea-museum-03.webp|푸른 하늘 아래 가지런한 차나무 이랑|사진: 네이버 블로그" "images/photos/jeju-s5-osulloc-tea-museum-04.webp|오설록 녹차밭 이랑과 나무 줄|사진: 네이버 블로그" >}}
 
 ## ☕️ 어떤 카페가 취향에 맞을까?
 
@@ -121,6 +125,8 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 {{< aff href="https://www.klook.com/en-US/activity/198295-mt-halla-aewol-cafe-street-full-day-unesco-tour/?aid=145455" text="한라산·애월 카페거리 당일투어 예약하기" >}}
 
 {{< sticker kind="photo-spot" >}}
+
+{{< collage "images/photos/jeju-s5-saebyeol-oreum-02.webp|새별오름 길에서 내려다본 초록 들판과 능선|사진: 네이버 블로그" "images/photos/jeju-s5-saebyeol-oreum-03.webp|들판 위 새별오름의 나무 계단길|사진: 네이버 블로그" "images/photos/jeju-s5-saebyeol-oreum-05.webp|도로 옆 새별오름 표지석과 뒤편 오름|사진: 네이버 블로그" >}}
 
 ## 🌙 애월 한담해안산책로에서 마무리하기
 

@@ -101,6 +101,8 @@ faq:
 
 {{< figure src="images/photos/jeju3-p13-01.webp" alt="빨간 등대가 있는 방파제와 뒤로 솟은 성산일출봉" caption="빨간 등대가 있는 방파제와 뒤로 솟은 성산일출봉이에요. 사진: Pexels" >}}
 
+{{< collage "images/photos/jeju-s5-seongsan-ilchulbong-02.webp|바다 옆 푸른 비탈과 성산일출봉 절벽|사진: 네이버 블로그" "images/photos/jeju-s5-seongsan-ilchulbong-04.webp|억새 너머 바다와 성산일출봉|사진: 네이버 블로그" >}}
+
 ## ⛰️ 3일차: 산 하나, 아니면 해안 걷기 하나
 
 3일차는 선택이에요. 하나만 고르세요. A안은 섬 한가운데 있는 한라산이에요. 제주시 시외버스터미널에서 240번 버스를 타면 약 35분 만에 어리목 입구에 닿고, 정류장에서 탐방로까지는 10분쯤 걸어요. 어리목 코스는 윗세오름까지 4.7km이고 편도 약 2시간이에요. 정상(백록담)까지는 가지 않지만, 숲과 높은 초원을 볼 수 있어요.
@@ -122,6 +124,8 @@ faq:
 {{< figure src="images/photos/jeju-naver-turbine-coast-01.webp" alt="제주 해안의 청록빛 바다, 검은 현무암, 풍력발전기예요" caption="제주 해안의 청록빛 바다, 검은 현무암, 풍력발전기예요. 사진: 네이버 블로그 jmoqo5 (blog.naver.com/jmoqo5/224409171180)" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/18608-private-car-charter-jeju/?aid=145455" text="클룩에서 제주 기사 포함 프라이빗 차량 예약하기" >}}
+
+{{< collage "images/photos/jeju-s5-hallasan-national-park-01.webp|한라산국립공원 초록 능선 사이의 푸른 분화구 호수|사진: 네이버 블로그" "images/photos/jeju-s5-hallasan-national-park-03.webp|한라산 겨울 산행로의 눈꽃 상고대|사진: 네이버 블로그" "images/photos/jeju-s5-hallasan-national-park-04.webp|한라산 정상 부근에서 본 눈 덮인 분화구|사진: 네이버 블로그" >}}
 
 ## 🛏️ 어디에 묵을까요?
 

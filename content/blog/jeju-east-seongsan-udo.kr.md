@@ -67,6 +67,8 @@ stops:
 
 {{< figure src="images/photos/jeju-seongsan-sunrise-commons-01.webp" alt="수평선에 성산일출봉이 보이는 일출 하늘" caption="수평선에 성산일출봉이 보이는 일출 하늘. 사진: Sukkim1996, CC BY-SA 4.0 (위키미디어 커먼즈)" >}}
 
+{{< collage "images/photos/jeju-s5-seongsan-ilchulbong-01.webp|주변 바다가 청록빛으로 둘러싼 성산일출봉 분화구 항공 풍경|사진: 네이버 블로그" "images/photos/jeju-s5-seongsan-ilchulbong-03.webp|푸른 하늘 아래 바위 해안 너머로 보이는 성산일출봉|사진: 네이버 블로그" "images/photos/jeju-s5-seongsan-ilchulbong-05.webp|돌 방파제 너머로 해 질 녘에 보이는 성산일출봉|사진: 네이버 블로그" >}}
+
 ## ⛴️ 우도행 배를 타세요
 
 **우도행 배는 성산항과 종달항에서 떠나고, 건너는 데 10~15분쯤 걸려요.** 성산항 배는 천진항이나 하우목동항에 닿아요. 표는 예약 없이 터미널 매표소에서 사고, 신분증을 가져가세요.
@@ -95,6 +97,8 @@ stops:
 
 {{< aff href="https://www.klook.com/en-US/activity/237266-jeju-udo-east-jeju-full-day-tour-with-tangerine-picking/?aid=145455" text="클룩에서 우도·제주 동부 종일 투어 예약하기" >}}
 
+{{< collage "images/photos/jeju-s5-udo-island-02.webp|우도 해안의 풍력발전기와 작은 붉은 건물|사진: 네이버 블로그" "images/photos/jeju-s5-udo-island-03.webp|우도의 푸른 절벽과 잔잔한 포구|사진: 네이버 블로그" "images/photos/jeju-s5-udo-island-04.webp|돌담 옆에 핀 노란 유채꽃과 뒤편 우도 마을 지붕|사진: 네이버 블로그" >}}
+
 ## 🌅 섭지코지와 광치기해변에서 마무리
 
 **배로 돌아와서 성산일출봉 가까이의 절벽 해안인 섭지코지로 가세요.** 입장료는 없고 연중무휴예요. 선돌바위와 등대, 성산일출봉이 보이는 해안 산책로가 이어져요.
@@ -112,6 +116,8 @@ stops:
 앞에는 바다, 뒤에는 분석구예요. 수영하는 해변보다 전망 포인트이자 산책 코스로 생각하세요.
 
 {{< figure src="images/photos/jejue-p13-02.webp" alt="검은 바위 해안과 파란 바다, 멀리 보이는 방파제" caption="검은 바위 해안과 파란 바다, 멀리 보이는 방파제예요. 사진: Pexels" >}}
+
+{{< collage "images/photos/jeju-s5-seopjikoji-01.webp|흰 등대와 푸른 바다가 있는 섭지코지 곶|사진: 네이버 블로그" "images/photos/jeju-s5-seopjikoji-03.webp|푸른 섭지코지 위로 이어진 데크 계단|사진: 네이버 블로그" "images/photos/jeju-s5-gwangchigi-beach-01.webp|이끼 낀 바위 해안 너머로 보이는 광치기해변의 성산일출봉|사진: 네이버 블로그" "images/photos/jeju-s5-gwangchigi-beach-04.webp|멀리 성산이 보이는 광치기해변의 풀밭과 바다|사진: 네이버 블로그" >}}
 
 ## 🛏️ 동쪽에서 어디에 묵을까요?
 
