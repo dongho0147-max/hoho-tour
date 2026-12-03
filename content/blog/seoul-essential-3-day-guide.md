@@ -151,6 +151,8 @@ The honest downside: the courtyard gets packed by 11, and the ceremony draws a c
 
 {{< figure src="images/photos/seoul-naver-gyeongbokgung-hall-01.webp" alt="A large two-roofed palace hall on a wide stone courtyard with mountains behind" caption="A large two-roofed palace hall on a wide stone courtyard with mountains behind. Photo: Naver blog realplan_travel (blog.naver.com/realplan_travel/224334032571)" >}}
 
+{{< collage "images/photos/seoul-s5-gyeongbokgung-palace-02.webp|Corner of a palace hall roof with painted eaves under a blue sky|Photo: Naver blog" "images/photos/seoul-s5-gyeongbokgung-palace-04.webp|Painted eaves and the nameplate of the Geunjeongjeon throne hall|Photo: Naver blog" >}}
+
 ### 🍱 Eat lunch the market way at Tongin Market
 
 A 10-minute walk from the palace. This old market runs a lunchbox system. Buy coins at the entrance, then fill a tray with small dishes from the stalls. It is where office workers eat, which is usually a good sign.
@@ -169,9 +171,13 @@ Insadong sits just south of Bukchon. It is the traditional craft and tea street,
 
 {{< sticker kind="photo-spot" >}}
 
+{{< collage "images/photos/seoul-s5-bukchon-hanok-village-02.webp|Bukchon hanok lane in warm evening light with tiled roofs|Photo: Naver blog" "images/photos/seoul-s5-bukchon-hanok-village-03.webp|A Bukchon alley between stone walls with the city skyline beyond|Photo: Naver blog" "images/photos/seoul-s5-insadong-01.webp|Insadong street lined with shops|Photo: Naver blog" "images/photos/seoul-s5-insadong-03.webp|Insadong street under blue and red paper lanterns|Photo: Naver blog" >}}
+
 ### End the day at Cheonggyecheon Stream
 
 Walk the restored stream that runs through downtown, starting at its west end, Cheonggye Plaza. It is a 20-minute evening stroll, lit up at night, and free. It is the calmest place in central Seoul after a long day.
+
+{{< collage "images/photos/seoul-s5-cheonggyecheon-03.webp|Cheonggyecheon stream with green banks and a walking path|Photo: Naver blog" "images/photos/seoul-s5-cheonggyecheon-05.webp|Cheonggyecheon stream at night with city lights|Photo: Naver blog" >}}
 
 ## 🎨 Day 2: What does Seoul feel like outside the palace walls?
 
@@ -183,6 +189,8 @@ Subway: **Hongik University Station**, **Line 2** / AREX, Exit 9.
 
 If Hongdae cafes are your thing, the [Seoul cafe crawl](/blog/seoul-cafes-seongsu-yeonnam-ikseon/) is the deeper version: Seongsu, Yeonnam, and Ikseon-dong in one day, with the same unhurried pace.
 
+{{< collage "images/photos/seoul-s5-hongdae-02.webp|Hongdae shopping street with a colorful painted pavement|Photo: Naver blog" "images/photos/seoul-s5-hongdae-04.webp|Hongdae street with shops and walkers|Photo: Naver blog" >}}
+
 ### 🚲 Take the afternoon to the Han River
 
 Take the subway to **Yeouido Hangang Park**. It is the nearest big river park to Hongdae, about 2.9 km in a straight line (Banpo is about 7.6 km and across the river, so we skip it on this plan). Rent a bike for about {{< hl "3,000 KRW" >}} per hour, or just walk the riverside path. Banpo Bridge runs a rainbow fountain show from mid-March to October only. The 2026 season ended on October 31, so skip it in winter.
@@ -190,6 +198,8 @@ Take the subway to **Yeouido Hangang Park**. It is the nearest big river park to
 Buy instant noodles and a boiled egg at the park convenience store and eat them on the riverbank. It is a small ritual for Seoulites, and it costs less than {{< pr "5,000 KRW" >}}. The full night version, cruise and all, lives in the [Han River night guide](/blog/seoul-night-han-river-cruise-ramyeon/).
 
 {{< aff href="https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/?aid=145455" text="Book N Seoul Tower observatory tickets on Klook" >}}
+
+{{< collage "images/photos/seoul-s5-yeouido-hangang-park-01.webp|Picnic mats on the lawn at Yeouido Hangang Park at sunset with Lotte World Tower far off|Photo: Naver blog" "images/photos/seoul-s5-yeouido-hangang-park-03.webp|Yeouido Hangang Park lawn beside the river with apartment towers behind|Photo: Naver blog" >}}
 
 ## 🍜 Day 3: How much can you eat in one day?
 
@@ -219,6 +229,8 @@ Myeongdong is a shopping district first and a food street second, but the street
 
 After eating, shop. Skincare and cosmetics are the main draw, and most shops offer tax refunds for tourists. Ask at the counter and bring your passport.
 
+{{< collage "images/photos/seoul-s5-myeongdong-01.webp|Myeongdong shopping street under a row of signs|Photo: Naver blog" "images/photos/seoul-s5-myeongdong-04.webp|Myeongdong street with a stall and glass towers|Photo: Naver blog" >}}
+
 ### 🌇 Watch sunset from N Seoul Tower
 
 Take the cable car up from Myeongdong (the line is part of the walk: do your shopping and snacking first, then ride up). The cable car runs 10:00 to 23:00 daily (last ride 22:30 round trip, per VISITKOREA, checked Dec 2026), and weather can stop it. The observatory is {{< pr "29,000 KRW" >}} for adults and {{< pr "23,000 KRW" >}} for children on the official site. Hours are 10:00 to 22:30 on weekdays and 10:00 to 23:00 on weekends and holidays (checked Dec 2026), and floors 1 to 4 are free. The outdoor terrace and the city view are free. Come at sunset and stay for the lights, then ride back down for dinner in Myeongdong.
@@ -226,6 +238,8 @@ Take the cable car up from Myeongdong (the line is part of the walk: do your sho
 One warning: the cable car line at sunset can eat 40 minutes. The plaza view is almost as good as the paid observatory, and it costs nothing.
 
 {{< figure src="images/photos/seoul-namsan-ig-locks-tower-01.webp" alt="N Seoul Tower at night seen past a fence covered in love-lock padlocks" caption="N Seoul Tower at night beyond a fence of love locks. Photo: Instagram @asyem.t (instagram.com/p/Db8O-TOk1O-/)" >}}
+
+{{< collage "images/photos/seoul-s5-n-seoul-tower-01.webp|N Seoul Tower lit blue among autumn trees at night|Photo: Naver blog" "images/photos/seoul-s5-n-seoul-tower-05.webp|N Seoul Tower lit green above the old city wall at dusk|Photo: Naver blog" >}}
 
 ### End with a farewell dinner
 

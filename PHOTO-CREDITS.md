@@ -926,3 +926,19 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - photos/danyang-dodamsambong-ke-01.webp: Dodamsambong rocks near Danyang. Ken Eckert, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dodamsambong_Rocks,_near_Danyang,_Korea.jpg. Replaces danyang-dodamsambong-nowm-01 in the Danyang guide (photo PM swap, 2026-12-03).
 - photos/danyang-gosu-cave-commons-02.webp: Gosu Cave stalagmites. Steve46814, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Korea-Danyang-Gosu_Cave_3185-07.JPG; resized and converted only. Replaces danyang-v10-04 in the Danyang guide.
 - photos/danyang-naver-suyanggae-tunnel-01.webp: Suyanggae Light Tunnel corridor. Naver blog @fintns (blog.naver.com/fintns/224160774799). Guide body only, not for home or hub cards. Photo PM flagged the place as unconfirmed. Used under the owner-approved blog-photo policy (user messages 2026-12-01 and 2026-12-02).
+- photos/seoul-s5-gyeongbokgung-palace-02.webp: blog (Naver) (Drive set gyeongbokgung-palace-02). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-gyeongbokgung-palace-04.webp: blog (Naver) (Drive set gyeongbokgung-palace-04). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-bukchon-hanok-village-02.webp: blog (Naver) (Drive set bukchon-hanok-village-02). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-bukchon-hanok-village-03.webp: blog (Naver) (Drive set bukchon-hanok-village-03). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-insadong-01.webp: blog (Naver) (Drive set insadong-01). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-insadong-03.webp: blog (Naver) (Drive set insadong-03). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-cheonggyecheon-03.webp: blog (Naver) (Drive set cheonggyecheon-03). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-cheonggyecheon-05.webp: blog (Naver) (Drive set cheonggyecheon-05). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-hongdae-02.webp: blog (Naver) (Drive set hongdae-02). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-hongdae-04.webp: blog (Naver) (Drive set hongdae-04). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-yeouido-hangang-park-01.webp: blog (Naver) (Drive set yeouido-hangang-park-01). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-yeouido-hangang-park-03.webp: blog (Naver) (Drive set yeouido-hangang-park-03). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-myeongdong-01.webp: blog (Naver) (Drive set myeongdong-01). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-myeongdong-04.webp: blog (Naver) (Drive set myeongdong-04). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-n-seoul-tower-01.webp: blog (Naver) (Drive set n-seoul-tower-01). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
+- photos/seoul-s5-n-seoul-tower-05.webp: blog (Naver) (Drive set n-seoul-tower-05). Credit per SOURCES.csv: 사진: 네이버 블로그. Placed in seoul-essential-3-day-guide (2026-12-03).
