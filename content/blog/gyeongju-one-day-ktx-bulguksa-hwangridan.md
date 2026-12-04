@@ -15,6 +15,7 @@ regions: ["gyeongju"]
 themes: ["itineraries", "day-trips"]
 stops:
   - name: "Gyeongju Station"
+    type: transit
     lat: 35.79833
     lng: 129.13889
     note: "KTX arrival; buses 700 and 701 run into town."

@@ -21,11 +21,13 @@ stops:
     lng: 129.20514
     note: "Pine islet at the east end, joined by a short walkway."
   - name: "Songjeong Station"
+    type: transit
     short: "Songjeong Stn"
     lat: 35.18761
     lng: 129.20302
     note: "Donghae Line. 15 to 20 min walk to the sand."
   - name: "The Coolest Hotel"
+    type: lodging
     short: "The Coolest"
     lat: 35.17691
     lng: 129.19724

@@ -677,16 +677,16 @@ article code,article pre{overflow-wrap:anywhere;white-space:pre-wrap;max-width:1
 .tour-legend__dot{width:12px;height:12px;border-radius:50%;background:var(--coral-ink);box-shadow:0 0 0 2px #fff}
 .tour-legend__item--market .tour-legend__dot{background:#E8920C}
 .tour-legend__item--lodging .tour-legend__dot{background:#6D5BD0}
-.tour-legend__item--transit .tour-legend__dot{background:#2E9BD6}
+.tour-legend__item--transit .tour-legend__dot{background:#4B5563}
 .tour-marker__badge--market{background:#E8920C}
 .tour-marker__badge--lodging{background:#6D5BD0;font-size:12px}
-.tour-marker__badge--transit{background:#2E9BD6;font-size:11px;letter-spacing:-.02em}
+.tour-marker__badge--transit{background:#4B5563;font-size:11px;letter-spacing:-.02em}
 .tour-marker__badge--wide{width:34px;border-radius:8px}
 .tour-marker__badge--cluster.tour-marker__badge--wide{width:auto}
 article ol.tour-summary__stops li.stop--lodging,article ol.tour-summary__stops li.stop--transit{counter-increment:none}
 .tour-summary__stops li.stop--market::before{background:#E8920C}
 .tour-summary__stops li.stop--lodging::before{content:"\1F6CF";background:#6D5BD0;font-size:14px}
-.tour-summary__stops li.stop--transit::before{content:attr(data-badge);background:#2E9BD6;font-size:11px;letter-spacing:-.02em;overflow:hidden}
+.tour-summary__stops li.stop--transit::before{content:attr(data-badge);background:#4B5563;font-size:11px;letter-spacing:-.02em;overflow:hidden}
 
 .foot-symbol{display:block;width:36px;height:36px;margin:2px 0 10px;opacity:.9}
 
@@ -1283,3 +1283,9 @@ body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.
 body:has(.home-map--first){--bgph:url(/images/photos/home-bg-lounge-mobile-12.webp)}
 body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.1),rgba(252,249,243,.18)),var(--bgph) center/cover no-repeat}
 }
+
+/* Transit stops: slate grey, distinct from sights (blue), markets (orange) and lodging (purple). Dongho 2026-12-04 */
+.tour-marker__badge--transit{background:#4B5563}
+.tour-legend__item--transit .tour-legend__dot{background:#4B5563}
+.tour-summary__stops li.stop--transit::before{background:#4B5563}
+.tour-title .tour-lab--transit{color:#374151;border-color:#4B5563}

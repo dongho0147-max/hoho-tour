@@ -15,6 +15,7 @@ stops:
     lng: 126.9772916
     note: "무료, 월요일 휴관, 약 3시간"
   - name: "Samgakji Station"
+    type: transit
     name_ko: "삼각지역"
     lat: 37.5355067
     lng: 126.9741107

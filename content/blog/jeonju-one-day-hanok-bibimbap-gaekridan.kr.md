@@ -8,6 +8,7 @@ regions: ["jeonju"]
 themes: ["day-trips", "food-restaurants"]
 stops:
   - name: "Jeonju Station"
+    type: transit
     name_ko: "전주역"
     lat: 35.8500537
     lng: 127.1623649

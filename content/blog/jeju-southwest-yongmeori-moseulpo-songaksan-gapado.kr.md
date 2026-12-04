@@ -29,6 +29,7 @@ stops:
     lng: 126.25101
     note: "방어 철, 식당별 휴무일 확인."
   - name: "운진항(가파도 배)"
+    type: transit
     short: "운진항"
     lat: 33.21133
     lng: 126.25617

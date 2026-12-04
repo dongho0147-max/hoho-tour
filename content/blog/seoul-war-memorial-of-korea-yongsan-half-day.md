@@ -15,6 +15,7 @@ stops:
     lng: 126.9772916
     note: "Free, closed Mondays, about 3 hours"
   - name: "Samgakji Station"
+    type: transit
     name_ko: "삼각지역"
     lat: 37.5355067
     lng: 126.9741107

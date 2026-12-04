@@ -19,6 +19,7 @@ stops:
     lng: 126.942
     note: "Start early for the summit stairs before the crowds."
   - name: "Seongsan Port"
+    type: transit
     lat: 33.4733
     lng: 126.93454
     note: "Ferry terminal for Udo Island, a 10-minute walk from the peak."

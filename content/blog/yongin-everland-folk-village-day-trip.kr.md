@@ -13,6 +13,7 @@ stops:
     lng: 127.2020
     note: "놀이공원 정문."
   - name: "Jeondae-Everland Station"
+    type: transit
     name_ko: "전대·에버랜드역"
     lat: 37.2926
     lng: 127.1989

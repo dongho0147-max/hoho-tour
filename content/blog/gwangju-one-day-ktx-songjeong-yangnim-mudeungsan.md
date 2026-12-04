@@ -8,6 +8,7 @@ regions: ["gwangju"]
 themes: ["itineraries", "food-restaurants", "day-trips"]
 stops:
   - name: "Gwangju-Songjeong Station"
+    type: transit
     short: "Songjeong Station"
     short_ko: "송정역"
     name_ko: "광주송정역"

@@ -8,6 +8,7 @@ regions: ["seoul"]
 themes: ["day-trips", "itineraries", "museums"]
 stops:
   - name: "Ichon Station (Exit 2)"
+    type: transit
     name_ko: "이촌역 2번 출구"
     lat: 37.5222
     lng: 126.9738

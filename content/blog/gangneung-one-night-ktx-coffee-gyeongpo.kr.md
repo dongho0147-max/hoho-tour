@@ -8,6 +8,7 @@ regions: ["gangwon"]
 themes: ["itineraries", "cafes", "day-trips"]
 stops:
   - name: "Gangneung Station"
+    type: transit
     lat: 37.76376
     lng: 128.89909
     note: "KTX 도착, 버스나 택시로 해변으로"

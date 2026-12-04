@@ -29,6 +29,7 @@ stops:
     lng: 126.25101
     note: "Yellowtail season, check each closing day."
   - name: "Unjin Port (Gapado ferry)"
+    type: transit
     short: "Unjin Port"
     lat: 33.21133
     lng: 126.25617

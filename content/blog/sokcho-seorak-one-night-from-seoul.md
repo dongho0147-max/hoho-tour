@@ -8,6 +8,7 @@ regions: ["gangwon"]
 themes: ["day-trips", "itineraries"]
 stops:
   - name: "Sokcho Express Bus Terminal"
+    type: transit
     short: "Sokcho Bus Terminal"
     short_ko: "속초터미널"
     name_ko: "속초고속버스터미널"

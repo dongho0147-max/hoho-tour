@@ -17,6 +17,7 @@ regions: ["daegu"]
 themes: ["itineraries", "food-restaurants", "day-trips"]
 stops:
   - name: "Dongdaegu Station"
+    type: transit
     short: "Dongdaegu"
     short_ko: "동대구"
     name_ko: "동대구역"

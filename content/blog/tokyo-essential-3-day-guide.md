@@ -8,12 +8,14 @@ regions: ["tokyo"]
 themes: ["itineraries", "transit-tips"]
 stops:
   - name: "Haneda Airport Terminal 3"
+    type: transit
     short: "Haneda Airport"
     name_ko: "하네다공항 제3터미널"
     lat: 35.5494
     lng: 139.7798
     note: "Closest airport to the city"
   - name: "Tokyo Station"
+    type: transit
     name_ko: "도쿄역"
     lat: 35.6812
     lng: 139.7671

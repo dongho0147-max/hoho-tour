@@ -8,6 +8,7 @@ regions: ["jeju"]
 themes: ["itineraries", "day-trips"]
 stops:
   - name: "Jeju International Airport"
+    type: transit
     lat: 33.50707
     lng: 126.49164
     note: "Fly in; check the bus stop for your route at the airport."

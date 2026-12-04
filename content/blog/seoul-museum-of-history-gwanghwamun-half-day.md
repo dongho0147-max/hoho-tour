@@ -20,6 +20,7 @@ stops:
     lng: 126.9688
     note: "Lunch on Saemunan-ro 3-gil (approximate pin)"
   - name: "Koreana Hotel"
+    type: lodging
     name_ko: "코리아나 호텔"
     lat: 37.5715
     lng: 126.9764

@@ -8,6 +8,7 @@ regions: ["yeosu"]
 themes: ["itineraries", "food-restaurants", "day-trips"]
 stops:
   - name: "Yeosu-Expo Station"
+    type: transit
     short: "Yeosu-Expo"
     short_ko: "여수엑스포역"
     name_ko: "여수엑스포역"

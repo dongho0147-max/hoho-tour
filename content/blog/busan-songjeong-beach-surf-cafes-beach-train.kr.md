@@ -21,11 +21,13 @@ stops:
     lng: 129.20514
     note: "동쪽 끝 소나무 섬. 짧은 보행로로 연결."
   - name: "송정역"
+    type: transit
     short: "송정역"
     lat: 35.18761
     lng: 129.20302
     note: "동해선. 해변까지 도보 15~20분."
   - name: "더 쿨리스트 호텔"
+    type: lodging
     short: "쿨리스트"
     lat: 35.17691
     lng: 129.19724

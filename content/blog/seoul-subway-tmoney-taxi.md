@@ -8,6 +8,7 @@ regions: ["seoul"]
 themes: ["transit-tips"]
 stops:
   - name: "Seoul Station"
+    type: transit
     lat: 37.5538871
     lng: 126.9698806
     note: "AREX terminus"
@@ -16,10 +17,12 @@ stops:
     lng: 126.981912
     note: "Jongno example: lanterns"
   - name: "Hongik Univ. Station"
+    type: transit
     lat: 37.5503552
     lng: 126.9254349
     note: "Exit 9: Hongdae streets"
   - name: "Myeongdong Station"
+    type: transit
     lat: 37.5612
     lng: 126.98802
     note: "Food street by the gates"

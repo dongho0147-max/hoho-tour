@@ -402,7 +402,7 @@
         pane: "tourTitlePane",
         interactive: false,
         icon: L.divIcon({ className: "tour-title",
-          html: '<span class="tour-marker__label tour-lab--' + (s.type === "market" || s.type === "lodging" ? s.type : "attraction") + '">' + esc(labelName(s)) + '</span>' })
+          html: '<span class="tour-marker__label tour-lab--' + (s.type === "market" || s.type === "lodging" || s.type === "transit" ? s.type : "attraction") + '">' + esc(labelName(s)) + '</span>' })
       }).addTo(map);
       titleRecs.push({ marker: tm, stopIdx: si, badgeRec: br, full: labelName(s), short: shortName(s), wFull: 0, wShort: 0, h: 0, usedShort: false, usedGap: 4 });
     });
@@ -661,7 +661,7 @@
         tr.usedShort = pick.name.isShort;
         tr.usedGap = pick.gap;
         tr.marker.setIcon(L.divIcon({ className: "tour-title",
-          html: '<span class="tour-marker__label tour-lab--' + (stops[tr.stopIdx].type === "market" || stops[tr.stopIdx].type === "lodging" ? stops[tr.stopIdx].type : "attraction") + '">' + esc(pick.name.text) + '</span>',
+          html: '<span class="tour-marker__label tour-lab--' + (stops[tr.stopIdx].type === "market" || stops[tr.stopIdx].type === "lodging" || stops[tr.stopIdx].type === "transit" ? stops[tr.stopIdx].type : "attraction") + '">' + esc(pick.name.text) + '</span>',
           iconAnchor: pick.anchor }));
         placed.push(pick.box);
         if (pick.leader) {

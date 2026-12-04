@@ -8,6 +8,7 @@ regions: ["gyeonggi-south"]
 themes: ["day-trips", "itineraries"]
 stops:
   - name: "Suwon Station"
+    type: transit
     name_ko: "수원역"
     lat: 37.2655058
     lng: 127.000215

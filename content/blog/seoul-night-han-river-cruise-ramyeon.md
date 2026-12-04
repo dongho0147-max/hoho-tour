@@ -8,6 +8,7 @@ regions: ["seoul"]
 themes: ["nightlife", "itineraries"]
 stops:
   - name: "Yeouinaru Station (Line 5, Exit 3)"
+    type: transit
     short: "Yeouinaru Station"
     lat: 37.5268526
     lng: 126.9325288

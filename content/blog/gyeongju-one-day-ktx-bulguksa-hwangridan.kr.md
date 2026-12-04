@@ -15,6 +15,7 @@ regions: ["gyeongju"]
 themes: ["itineraries", "day-trips"]
 stops:
   - name: "Singyeongju Station"
+    type: transit
     lat: 35.79833
     lng: 129.13889
     note: "KTX arrival; bus 700 runs toward town and Bulguksa."

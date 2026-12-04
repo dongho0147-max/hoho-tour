@@ -8,6 +8,7 @@ regions: ["seoul"]
 themes: ["cafes", "food-restaurants"]
 stops:
   - name: "Seongsu Station area"
+    type: transit
     lat: 37.54541
     lng: 127.05359
     note: "OSM node named Seongsu Station (bus stop at the station); station-area point"
