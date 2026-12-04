@@ -303,3 +303,11 @@ taean-blue-sea-pension:
   href: "https://www.klook.com/en-US/hotels/detail/1020889-taean-anmyeondo-blue-sea-and-pension/?aid=145455"
   image: "images/photos/stay-blue-sea-pension-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+staz-premier-dongtan:
+  name: "Staz Hotel Premier Dongtan"
+  name_ko: "스타즈호텔 프리미어 동탄"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/913685-staz-hotel-premier-dongtan/?aid=145455"
+  image: "images/photos/stay-staz-premier-dongtan-klook.webp"
+  credit: "Photo: Klook hotel listing"

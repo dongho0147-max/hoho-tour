@@ -81,6 +81,10 @@ groups:
         guides: [namhansanseong-fortress-gwangju-half-day]
         reason: "A hotel in Pangyo, Seongnam, as a base for Namhansanseong. Check the route and current rates on Klook."
         reason_ko: "성남 판교의 호텔로, 남한산성 가는 길의 숙소 후보예요. 경로와 현재 요금은 클룩에서 확인하세요."
+      - id: staz-premier-dongtan
+        guides: [yungneung-geolleung-hwaseong-royal-tombs-half-day]
+        reason: "A mid-range hotel in Dongtan. Check the route to the tombs and current rates on Klook."
+        reason_ko: "동탄의 중급 호텔이에요. 능까지 가는 경로와 현재 요금은 클룩에서 확인하세요."
   - id: gangwon
     name: "Gangwon"
     name_ko: "강원"

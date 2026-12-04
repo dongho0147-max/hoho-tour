@@ -1269,3 +1269,5 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - stay-blue-sea-pension-klook.webp: Klook hotel listing photo (Klook 1020889), premium stay card only.
 - jeju-sw-gapado-01: Naver blog @igong__ (https://blog.naver.com/igong__/224420059971), also -02, -03, -04; Nov 2026, rights unverified (credited top right); resized only.
 - home-bg-gallery-g6.webp: Pexels photo 5793642 by Yan Krukau (https://www.pexels.com/photo/5793642/), Pexels License; resized only. Home background (replaces eaves E3).
+- yungneung-royal-tombs-01, -02, -03, -07.webp: Naver blog @ryustar_1 (https://blog.naver.com/ryustar_1/224464483798); yungneung-royal-tombs-04, -05, -06.webp: Naver blog @sikmmulier (https://blog.naver.com/sikmmulier/224482309520); Nov 2026, rights unverified (credited top right); resized only.
+- stay-staz-premier-dongtan-klook.webp: Klook hotel listing photo (Klook 913685), premium stay card only.

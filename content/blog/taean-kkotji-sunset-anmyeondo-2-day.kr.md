@@ -72,7 +72,7 @@ map_note: "해변만 표시했습니다. 다른 장소는 확인된 좌표가 �
 
 ## 🧭 더 보기
 
-[태안 안면도 계국지와 노을](/blog/taean-anmyeondo-gyeguk-ji-ssukkumi-sunset/)도 보세요.
+[태안 안면도 계국지와 노을](/kr/blog/taean-anmyeondo-gyeguk-ji-ssukkumi-sunset/)도 보세요.
 
 ## 출처
 
