@@ -1259,9 +1259,6 @@ seoul-gbg-snow-ed-02:
 seoul-forest-ed-01:
   width: 1600
   height: 716
-seoul-lotte-morning-dusk-01:
-  width: 1400
-  height: 995
 busan-naver-milmyeon-bowl-01:
   width: 900
   height: 1200
@@ -1995,3 +1992,8 @@ busan-pc-ssiat-hotteok-01:
 busan-pc-eomuk-skewers-01:
   width: 750
   height: 750
+seoul-lotte-bluehour-hero-01: {width: 1400, height: 934}
+seoul-lotte-bluehour-lights-01: {width: 1300, height: 867}
+seoul-hongdae-blue-sky-01: {width: 1200, height: 900}
+seoul-yeonnam-autumn-street-01: {width: 1200, height: 800}
+seoul-yeonnam-alley-01: {width: 1200, height: 900}

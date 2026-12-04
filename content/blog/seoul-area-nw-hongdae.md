@@ -45,7 +45,9 @@ faq:
 
 {{< figure src="images/photos/seoul-cafe-04.webp" alt="Gyeongui Line Forest Park in Yeonnam-dong with trees and a path" caption="Gyeongui Line Forest Park in Yeonnam-dong with trees and a path. Photo: Korea Tourism Organization, Lee Bumsu, KOGL Type 1" >}}
 
-{{< figure src="images/photos/seoul-hongdae-street-01.webp" alt="Neon-lit shopping street in Hongdae" caption="Neon-lit shopping street in Hongdae. Photo: lumoplank, CC0" >}}
+{{< figure src="images/photos/seoul-hongdae-blue-sky-01.webp" alt="A busy Hongdae shopping street under a blue sky" caption="A busy Hongdae shopping street under a blue sky. Photo: Naver blog" >}}
+
+{{< collage "images/photos/seoul-yeonnam-autumn-street-01.webp|Autumn trees along a Yeonnam-dong street|Photo: Naver blog" "images/photos/seoul-yeonnam-alley-01.webp|A quiet Yeonnam-dong side street with small cafes|Photo: Naver blog" >}}
 
 {{< figure src="images/photos/seoul-yeonnam-blue-cafe-01.webp" alt="A cafe with a blue swirl mural wall and a sign reading Yeon-Nam" caption="A cafe with a blue swirl mural wall and a sign reading Yeon-Nam. Photo: Naver blog motion_amilie (blog.naver.com/motion_amilie/224491724307)" >}}
 
