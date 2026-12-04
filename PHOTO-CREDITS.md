@@ -1304,3 +1304,10 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/chuncheon-kimyujeong-pond-pavilion-01.webp: Photo: Naver blog @soopsaem (blog.naver.com/soopsaem/224430389712), rights unverified, resized
 - photos/chuncheon-kimyujeong-hall-01.webp: Photo: Naver blog @ifnotnow_thenwhen (blog.naver.com/ifnotnow_thenwhen/223808250081), rights unverified, resized
 - photos/chuncheon-kimyujeong-garden-01.webp: Photo: Naver blog @soopsaem (blog.naver.com/soopsaem/224430389712), rights unverified, resized
+- photos/chuncheon-soyang-lake-boat-01.webp: Photo: Naver blog @dalbun_bbu (blog.naver.com/dalbun_bbu/224439423399), rights unverified, resized
+- photos/chuncheon-soyang-lake-hill-01.webp: Photo: Naver blog @dalbun_bbu (blog.naver.com/dalbun_bbu/224439423399), rights unverified, resized
+- photos/chuncheon-soyang-valley-01.webp: Photo: Naver blog @dalbun_bbu (blog.naver.com/dalbun_bbu/224439423399), rights unverified, resized
+- photos/chuncheon-cheongpyeongsa-halls-01.webp: Photo: Naver blog @mykongstory (blog.naver.com/mykongstory/224407051473), rights unverified, resized
+- photos/chuncheon-cheongpyeongsa-pavilions-01.webp: Photo: Naver blog @mykongstory (blog.naver.com/mykongstory/224407051473), rights unverified, resized
+- photos/chuncheon-forest-waterfall-01.webp: Photo: Naver blog @mykongstory (blog.naver.com/mykongstory/224407051473), rights unverified, resized
+- photos/chuncheon-soyang-ferry-dock-01.webp: Photo: Naver blog @mykongstory (blog.naver.com/mykongstory/224407051473), rights unverified, resized
