@@ -1,0 +1,18 @@
+{{/* premium-stay.html: one premium stay card per route guide (2026-12-04).
+   Data lives in data/premium_stays.yaml so the booking provider can change
+   (Klook now, Agoda / Trip.com later) without editing guide bodies.
+   Usage: {{< premium-stay id="gwangju-holiday-inn" reason="..." >}} */}}
+{{ $s := index site.Data.premium_stays (.Get "id") }}
+{{ $ko := in (slice "ko" "kr") .Page.Language.Lang }}
+{{ $name := cond (and $ko $s.name_ko) $s.name_ko $s.name }}
+{{ $final := partial "aff-link.html" (dict "href" $s.href) }}
+<div class="premium-stay">
+<img src="{{ $s.image | relURL }}" alt="{{ $name }}" loading="lazy">
+<div class="premium-stay__body">
+<p class="premium-stay__tag">{{ cond $ko "프리미엄 픽" "Premium pick" }}</p>
+<p class="premium-stay__name">{{ $name }}</p>
+<p class="premium-stay__reason">{{ .Get "reason" }}</p>
+<p class="premium-stay__cta"><a href="{{ $final }}" target="_blank" rel="sponsored noopener">{{ cond $ko (printf "%s에서 요금 보기" $s.provider) (printf "See rates on %s" $s.provider) }} &rarr;</a></p>
+<p class="premium-stay__credit">{{ $s.credit }}</p>
+</div>
+</div>

@@ -1169,3 +1169,5 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/gwangju-dam-meta-green-01.webp: Metasequoia Land sign. Naver blog youngsea_peaple, https://blog.naver.com/youngsea_peaple/224489163109 (178).
 - photos/gwangju-bos-tea-tree-01.webp, -tea-rows-01.webp: Boseong tea fields. Naver blog freeboysy, https://blog.naver.com/freeboysy/224443602198 (103, 104). Watermarked yeohee__ set not used.
 - photos/jeonju-imsil-cheese-flowers-01/hill-01/garden-01.webp: Imsil Cheese Theme Park, Oct 2026. Naver blog plusidea_, https://blog.naver.com/plusidea_/224438109317 (009, 019, 006).
+
+- photos/stay-holidayinn-gwangju-01.webp: Holiday Inn Gwangju exterior, premium stay card (Gwangju guide). Naver blog inforvill, https://blog.naver.com/inforvill/224371241684 (holidayinn-gwangju-exterior, shot 2026-07-25, resized).

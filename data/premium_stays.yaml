@@ -1,0 +1,9 @@
+# One premium stay per route guide. Provider is a variable: change `provider`
+# and `href` here to swap Klook for Agoda/Trip.com without touching guide bodies.
+gwangju-holiday-inn:
+  name: "Holiday Inn Gwangju"
+  name_ko: "홀리데이 인 광주"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/505651-holiday-inn-gwangju-by-ihg/?aid=145455"
+  image: "images/photos/stay-holidayinn-gwangju-01.webp"
+  credit: "Photo: Naver blog inforvill"
