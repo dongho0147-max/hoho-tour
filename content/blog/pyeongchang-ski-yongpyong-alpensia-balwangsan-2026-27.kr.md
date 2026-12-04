@@ -139,7 +139,7 @@ faq:
 
 {{< premium-stay id="pyeongchang-holiday-inn-alpensia" reason="알펜시아 리프트까지 도보 3분인 리조트 호텔이고 스키 보관, 대여, 강습이 숙소 안에 있어요. 요금과 객실은 클룩에서 확인하세요." >}}
 
-클룩 페이지에서 쓸 만한 1박 요금을 얻지 못했어요. 날짜를 넣어 확인하세요. 모나 용평에서 자고 싶다면 [겨울 허브 가이드](/kr/blog/korea-winter-ski-sledding-from-seoul-2026-27/)를 보세요.
+클룩 페이지에서 쓸 만한 1박 요금을 얻지 못했어요. 날짜를 넣어 확인하세요. **이 숙소는 알펜시아에서 타는 분께 맞아요.** 모나 용평에서 탄다면 모나 용평 리조트 호텔에서 주무세요 ([겨울 허브 가이드](/kr/blog/korea-winter-ski-sledding-from-seoul-2026-27/) 참고).
 
 ## 🧥 아쉬운 점
 

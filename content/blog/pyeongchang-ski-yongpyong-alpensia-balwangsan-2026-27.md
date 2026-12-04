@@ -139,7 +139,7 @@ The **Holiday Inn Resort Alpensia Pyeongchang** has 214 rooms and sits about a *
 
 {{< premium-stay id="pyeongchang-holiday-inn-alpensia" reason="A resort hotel about a 3-minute walk from the Alpensia lifts, with ski storage, rental and lessons on site. Check current rates and rooms on Klook." >}}
 
-I did not get a usable nightly rate from the Klook page, so enter your dates there. For a night at Mona Yongpyong instead, see our [winter hub guide](/blog/korea-winter-ski-sledding-from-seoul-2026-27/).
+I did not get a usable nightly rate from the Klook page, so enter your dates there. **This stay is for Alpensia skiers.** If you ski Mona Yongpyong, sleep at the Mona Yongpyong resort hotel instead (see our [winter hub guide](/blog/korea-winter-ski-sledding-from-seoul-2026-27/)).
 
 ## 🧥 Honest downsides
 
