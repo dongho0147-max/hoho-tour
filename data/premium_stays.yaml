@@ -353,3 +353,10 @@ seoul-skypark-kingstown-dongdaemun:
   href: "https://www.klook.com/en-US/hotels/detail/427637-hotel-skypark-kingstown-dongdaemun/?aid=145455"
   image: "images/photos/stay-skypark-kingstown-klook.webp"
   credit: "Photo: Klook hotel listing"
+seoul-orakai-insadong-suites:
+  name: "Orakai Insadong Suites"
+  name_ko: "오라카이 인사동 스위트"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/268388-orakai-insadong-suites/?aid=145455"
+  image: "images/photos/stay-orakai-insadong-klook.webp"
+  credit: "Photo: Klook hotel listing"
