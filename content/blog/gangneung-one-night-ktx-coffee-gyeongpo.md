@@ -79,7 +79,7 @@ From Anmok, walk or take a short taxi to **Gyeongpo Beach**, the main beach of G
 
 {{< figure src="images/photos/gangneung-01.webp" alt="The GYEONGPO photo frame on Gyeongpo Beach" caption="The GYEONGPO photo frame on Gyeongpo Beach. Photo: Sergiy Galyonkin, CC BY-SA 4.0" >}}
 
-Behind the beach sits Gyeongpo Lake, with the Gyeongpodae Pavilion on its edge. Walk the lake path as the light fades. The loop takes about 40 minutes, and the pavilion is the quiet end to the day. In spring the lake path is lined with cherry blossoms, and in autumn the leaves turn, but the walk works in any season.
+Behind the beach sits Gyeongpo Lake, with the Gyeongpodae Pavilion on its edge. Walk the lake path as the light fades. The loop takes about 40 minutes, and the pavilion is the quiet end to the day. In spring the lake path is lined with cherry blossoms, and in autumn the leaves turn, but the walk works in any season. Gyeongpodae is free and open every day. The heritage listing says 09:00 to 18:00 and the Korea Tourism Organization says always open, so plan a daytime visit and check the hours for the pavilion interior (phone 033-640-4471).
 
 {{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="Book the Gangneung day tour from Seoul on Klook" >}}
 
@@ -126,7 +126,7 @@ Start the second day at **Jumunjin Beach**, about 20 minutes north by taxi, or a
 
 If you have time before your train, skip **Jeongdongjin Station** in this route. It is the other direction, about 15 minutes south of Gangneung Station by train, and famous as the station closest to the sea in Korea. Do it on the two-night version, for the sunrise.
 
-End the morning at Ojukheon, the historic house in town where the scholar Yulgok was born. The house and its museum take about an hour, and the black bamboo grove behind it is the part to walk slowly.
+End the morning at Ojukheon, the historic house in town where the scholar Yulgok was born. The house and its museum take about an hour, and the black bamboo grove behind it is the part to walk slowly. Ojukheon and the City Museum are open 09:00 to 18:00, with entry until 17:00, all year. On 1 January, Seollal and Chuseok only the house is open and the indoor halls are closed. Adults pay 3,000 KRW, teens and soldiers 2,000 KRW, children 1,000 KRW. It is free for ages 65 and over, ages 6 and under, and Gangneung residents with ID. Parking is free, but check if it is full. An older city page still shows 1,000 KRW for adults, so confirm at the ticket window. If you also want Seonggyojang, the old manor house nearby, check its hours first: its operator says 09:00 to 17:00 in winter, another page says last ticket 17:30 (ticket office 033-648-5303). In winter, plan both stops to be done before 16:00.
 
 {{< collage "images/photos/gangneung-s5-jumunjin-beach-03.webp|The famous beach bus stop on Jumunjin Beach|Photo: Naver blog" "images/photos/gangneung-s5-jumunjin-beach-04.webp|A pine tree and ship wheel sculpture by the sea at Jumunjin Beach|Photo: Naver blog" "images/photos/gangneung-s5-ojukheon-house-03.webp|The main hall of Ojukheon House|Photo: Naver blog" "images/photos/gangneung-s5-ojukheon-house-04.webp|Stone steps up to the gate at Ojukheon|Photo: Naver blog" >}}
 
