@@ -105,6 +105,10 @@ groups:
         guides: [gangneung-one-night-ktx-coffee-gyeongpo]
         reason: "A beachfront hotel for a comfortable night in Gangneung. Check current rates and rooms on Klook."
         reason_ko: "강릉에서 편하게 하룻밤 묵을 수 있는 해변 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: donggang-cistar
+        guides: [yeongwol-danjong-jangneung-cheongnyeongpo-one-night]
+        reason: "A hotel in Yeongwol-eup with a county-listed restaurant at the same address. Check current rates on Klook."
+        reason_ko: "영월읍의 호텔이고 같은 주소에 군 공식 모범음식점이 있어요. 현재 요금은 클룩에서 확인하세요."
   - id: chungcheong
     name: "Chungcheong"
     name_ko: "충청"

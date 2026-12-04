@@ -311,3 +311,10 @@ staz-premier-dongtan:
   href: "https://www.klook.com/en-US/hotels/detail/913685-staz-hotel-premier-dongtan/?aid=145455"
   image: "images/photos/stay-staz-premier-dongtan-klook.webp"
   credit: "Photo: Klook hotel listing"
+donggang-cistar:
+  name: "Donggang Cistar"
+  name_ko: "동강시스타"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/329894-donggang-cistar/?aid=145455"
+  image: "images/photos/stay-donggang-cistar-klook.webp"
+  credit: "Photo: Klook hotel listing"
