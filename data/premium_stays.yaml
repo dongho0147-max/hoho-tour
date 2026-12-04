@@ -346,3 +346,10 @@ seoul-koreana-hotel:
   href: "https://www.klook.com/en-US/hotels/detail/262965-koreana-hotel/?aid=145455"
   image: "images/photos/stay-koreana-klook.webp"
   credit: "Photo: Klook hotel listing"
+seoul-skypark-kingstown-dongdaemun:
+  name: "Hotel Skypark Kingstown Dongdaemun"
+  name_ko: "호텔 스카이파크 킹스타운 동대문"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/427637-hotel-skypark-kingstown-dongdaemun/?aid=145455"
+  image: "images/photos/stay-skypark-kingstown-klook.webp"
+  credit: "Photo: Klook hotel listing"
