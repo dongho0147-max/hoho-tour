@@ -41,7 +41,7 @@ stops:
     note: "Day 2 afternoon street food near Jagalchi."
 faq:
   - q: "How much is the Sky Capsule?"
-    a: "The price is per capsule, one way: 40,000 KRW for 2 seats, 45,000 KRW for 3 and 50,000 KRW for 4. The average speed is 4 km/h and one trip takes about 30 minutes. To get back, buy a one-way ticket from the other end or take the Beach Train. A one-way Sky Capsule plus Beach Train package costs 65,000 KRW (2 people), 78,000 KRW (3) or 94,000 KRW (4). Source: Haeundae Blueline Park fares (Korean)."
+    a: "The price is per capsule, one way, since the fare change on 1 May 2026: 50,000 KRW for 2 seats, 55,000 KRW for 3 and 60,000 KRW for 4. The average speed is 4 km/h and one trip takes about 30 minutes. To get back, buy a one-way ticket from the other end or take the Beach Train (10,000 KRW for one ride from Mipo, 16,000 KRW for all stations). Source: Haeundae Blueline Park official fare page, as read by KoreanKorea on 1 December 2026."
   - q: "What are Gamcheon Culture Village's hours?"
     a: "The tourist information center at 203 Gamnae 2-ro, Saha-gu, has guides and baggage storage. It is open 09:00 to 18:00 from March to October and 09:00 to 17:00 from November to February (phone 051-204-1444). Tourist visits to the residential area are limited to 09:00 to 18:00. Sources: Visit Busan, VISITKOREA."
   - q: "When is Jagalchi Market open?"
@@ -63,11 +63,11 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 Start at **Haeundae Beach**, the wide sand beach with the promenade and the seafront towers. Walk the full length of the beach in the morning, when it is quiet, and keep going to **Dongbaekseom Island**, the small pine-covered island at the western end. The island loop takes about 40 minutes, and the Nurimaru APEC House sits on it, free to look at from outside.
 
-Then ride the **Haeundae Blueline Park**, a 4.8 km redevelopment of the old Donghae Nambu railway line (source: VISITKOREA, checked Dec 2026). The [Sky Capsule](https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455) is the slow one: private capsules for up to four people roll along an elevated rail 7 to 10 m above the shoreline between Mipo and Cheongsapo, 2 km in about 30 minutes. Tickets are one way and priced per capsule, not per person: {{< pr "40,000 KRW" >}} for a 2-seat capsule, 45,000 for 3 seats, and 50,000 for 4 seats, per the official fare page (checked November 2026). The Beach Train runs the same coastal line at ground level, about 8,000 to {{< pr "10,000 KRW" >}} per person for a single ride. A one-way Sky Capsule plus Beach Train package (all stations) is 65,000 KRW for 2 people, 78,000 for 3, and 94,000 for 4.
+Then ride the **Haeundae Blueline Park**, a 4.8 km redevelopment of the old Donghae Nambu railway line (source: VISITKOREA, checked Dec 2026). The [Sky Capsule](https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455) is the slow one: private capsules for up to four people roll along an elevated rail 7 to 10 m above the shoreline between Mipo and Cheongsapo, 2 km in about 30 minutes. Tickets are one way and priced per capsule, not per person: {{< pr "50,000 KRW" >}} for a 2-seat capsule, 55,000 for 3 seats, and 60,000 for 4 seats. Those are the fares in force since 1 May 2026, so ignore older pages that show 40,000 to 50,000. The Beach Train runs the same coastal line at ground level, {{< pr "10,000 KRW" >}} per person for one ride from Mipo (8,000 KRW from Cheongsapo) or 16,000 KRW for all stations.
 
 {{< aff href="https://www.klook.com/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455" text="Book the Haeundae Sky Capsule and Beach Train voucher on Klook" >}}
 
-Book the capsule at least a week ahead. Sunset slots sell out 2 to 4 weeks ahead, and the capsule runs 08:30 to about 18:00 in winter. A Klook voucher covers the capsule or the train, but read the fine print: you still redeem the voucher on the **Blueline Park** site to pick a time slot, and Klook does not offer refunds on it.
+Book the capsule at least a week ahead. Sunset slots sell out 2 to 4 weeks ahead, and in winter (November to February) the capsule runs 08:30 to 18:00 and the Beach Train 09:00 to 19:00. A Klook voucher covers the capsule or the train, but read the fine print: you still redeem the voucher on the **Blueline Park** site to pick a time slot, and Klook does not offer refunds on it.
 
 > **🔥 Local tip:** The official site releases each date every Tuesday at 07:00 Korea time, 4 weeks ahead, and sunset and weekend slots go in minutes. If Mipo to Cheongsapo is sold out, try the reverse direction, Cheongsapo to Mipo: it is less in demand, and the sunset light over Haeundae is just as good from that side.
 
@@ -112,6 +112,8 @@ Start day 2 at **Gamcheon Culture Village**, the hillside neighborhood of colorf
 Wear proper shoes. The alleys are steep, the steps are uneven, and the loop up to the viewpoints and back down is a real walk. Bring water in summer. The Little Prince statue and the main viewpoint draw the longest lines, so see them first and then wander the quieter lanes behind them.
 
 > **🔥 Local tip:** Arrive between 09:00 and 10:00 on a weekday, before the tour buses cluster from around 10:00 to 14:00. Pick up the stamp map at the information center and follow its route downhill: it spreads out the foot traffic and ends at the cafe street. At peak hours the Little Prince photo queue runs 20 to 30 minutes. Some small stalls do not take cards, so carry small bills.
+
+**New in 2026:** Since 1 August 2026 the village is a special management zone, and residential alleys are open to tourists only from 09:00 to 18:00. The Little Prince House opened on 18 March 2026 in the old Gamnae Eoulteo building. It is the only permanent facility in Korea endorsed by the Saint-Exupery foundation, with a rose garden and a rooftop view. Adult tickets were {{< pr "14,000 KRW" >}} at the door and 12,000 KRW online (ticket listings), and the hours are 09:00 to 18:00 by the city or 09:30 to 18:30 by the operator, so go before 17:30. If you still have energy, the new free Cheonmasan Observatory is a steep walk above the village, open 10:00 to 17:00 and closed Sundays and Mondays while it is in temporary opening (Seo-gu, November 2026). For a full day on that side of town, read Busan's New West Side.
 
 {{< figure src="images/photos/busan-pc-gamcheon-prince-01.webp" alt="The Little Prince and fox statues looking over the colorful houses of Gamcheon Culture Village" caption="The Little Prince and the fox looking over Gamcheon Culture Village. Photo: Naver blog" >}}
 
@@ -193,8 +195,9 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 {{< aff href="https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455" text="Get Haeundae Sky Capsule and Beach Train tickets" >}}
 
-{{< premium-stay id="busan-signiel" reason="A high-end hotel as a comfortable base in Busan. Check current rates and rooms on Klook." >}}
+{{< premium-stay id="busan-signiel" reason="A high-end hotel on the Dalmaji-gil hill above Haeundae, close to the Blueline Park start at Mipo. Check current rates for your dates." >}}
 
 ## 🍜 Keep eating in Busan
 
 Two days of beach walks work up an appetite. For the full bowl-by-bowl version of this trip, read [Busan in Two Bowls: Dwaeji Gukbap and Milmyeon](/blog/busan-pork-soup-milmyeon/): the 24-hour soup alley in Seomyeon, beef soup by Haeundae Beach, and the birthplace of milmyeon in Uam-dong.
+
