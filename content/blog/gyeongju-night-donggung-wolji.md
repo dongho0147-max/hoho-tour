@@ -38,11 +38,11 @@ faq:
   - q: "Can I walk the whole route in one evening?"
     a: "The plan above is about three hours. Bomun Lake is a separate ride, so the three downtown sights plus Hwangridan-gil make the realistic evening."
   - q: "Is there a late train back to Seoul?"
-    a: "The last KTX from Singyeongju to Seoul leaves around 22:34, according to the city."
+    a: "Gyeongju City lists the last up train around 22:34. A November 2026 Korail timetable summary shows trains at 20:13, 21:35 and 22:03, so check Korail before you rely on the late one. The station was renamed from Singyeongju to Gyeongju Station in December 2023."
 ---
 Gyeongju is a different city after dark. The tombs turn into dark hills on the grass, the palace lights come on over the pond, and the wooden bridge glows over the stream. If you only have one evening here, this walk is the one to take. It needs no ticket planning, no car, and about three hours.
 
-This guide was put together from recent listings, reviews, and official pages, checked November 2026. Light-up times shift with the sunset, so arrive before dusk and let the lights come to you.
+This guide was put together from recent listings, reviews, and official pages, checked November 2026. Light-up times shift with the sunset (around 17:10 in December, about 17:20 in late November), so arrive before dusk and let the lights come to you.
 
 {{< sticker kind="lets-go" >}}
 
@@ -122,12 +122,12 @@ The tomb park is free, but Cheonmachong, the only tomb you can step inside, cost
 
 | Time | Stop | How long |
 |---|---|---|
-| 17:30 | Arrive Donggung Palace and Wolji Pond | 40 to 50 minutes |
-| 18:30 | Walk to Woljeonggyo Bridge | 15 minutes on foot |
-| 18:45 | Woljeonggyo Bridge | 30 minutes |
-| 19:30 | Walk to Cheomseongdae | 10 minutes on foot |
-| 19:45 | Cheomseongdae under lights | 15 to 20 minutes |
-| 20:15 | Hwangridan-gil cafes and snacks | As long as you like |
+| 16:45 | Arrive Donggung Palace and Wolji Pond (December sunset is about 17:10) | 40 to 50 minutes |
+| 17:45 | Walk to Woljeonggyo Bridge | 15 minutes on foot |
+| 18:00 | Woljeonggyo Bridge | 30 minutes |
+| 18:45 | Walk to Cheomseongdae | 10 minutes on foot |
+| 19:00 | Cheomseongdae under lights | 15 to 20 minutes |
+| 19:30 | Hwangridan-gil cafes and snacks (10-won bread is now about 3,500 to 4,000 KRW) | As long as you like |
 
 {{< sticker kind="checklist" >}}
 
@@ -137,8 +137,9 @@ Sono Calm Gyeongju sits by Bomun Lake, away from the lit sites in town, so plan 
 
 ## 🚄 Getting back: plan around the last train
 
-The KTX from Seoul Station to Singyeongju Station takes about 2 hours 10 minutes. Down trains run about hourly from 07:37 to 00:07, and up trains to Seoul run about hourly from 05:59 to 22:34, according to Gyeongju City. The lights go off around 22:00, so a day trip from Seoul means taking a train earlier than the 22:34 last one. Singyeongju Station is outside the downtown, so leave time to get back. Sources: Gyeongju City, Directions and VISITKOREA.
+The KTX from Seoul Station to Gyeongju Station (called Singyeongju until December 2023) takes about 2 hours, and a one-way adult ticket is about 44,500 KRW (national rail timetable data, November 2026). Down trains run about hourly from 07:37 to 00:07, and up trains to Seoul run about hourly from 05:59 to 22:34, according to Gyeongju City. The lights go off around 22:00, so a day trip from Seoul means taking a train earlier than the 22:34 last one. Gyeongju Station is outside the downtown, so leave time to get back. Sources: Gyeongju City, Directions and VISITKOREA.
 
 ## ☀️ See Gyeongju by day
 
 The night walk is only half the city. For **Bulguksa Temple**, the tombs in daylight, and the Hwangridan-gil snack crawl, read [Gyeongju in One Day by KTX: Bulguksa, Tombs, and Hwangridan-gil](/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/).
+

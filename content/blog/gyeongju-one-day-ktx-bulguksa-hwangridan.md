@@ -4,6 +4,13 @@ description: "A one-day Gyeongju route by KTX from Seoul or Busan: Bulguksa Temp
 date: 2026-11-19
 image: "images/photos/gyeongju-bulguksa-daeungjeon-ed-01.webp"
 image_alt: "The pond and stone bridge at Bulguksa Temple"
+faq:
+  - q: "Is Bulguksa free?"
+    a: "Yes. Bulguksa and Seokguram have been free since 4 May 2023. You pay only for parking: 2,000 KRW for a car. From November to January the last entry is 17:00."
+  - q: "How much is the KTX from Seoul to Gyeongju?"
+    a: "About 44,500 KRW one way for an adult and about 2 hours (national rail timetable data, November 2026). The station is now called Gyeongju Station, not Singyeongju."
+  - q: "Do I pay to enter Daereungwon and Cheomseongdae?"
+    a: "Daereungwon and Cheomseongdae are free. Going inside the Cheonmachong tomb costs 3,000 KRW for adults. In winter Cheomseongdae closes at 21:00."
 regions: ["gyeongju"]
 themes: ["itineraries", "day-trips"]
 stops:
@@ -43,7 +50,7 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 ## 🚄 How do you get to Gyeongju?
 
-By KTX from **Seoul Station**, the trip to Gyeongju Station takes about 2 hours. **From Busan Station**, it takes about 30 minutes. Book your train a few days ahead, because weekend morning trains sell out.
+By KTX from **Seoul Station**, the trip to Gyeongju Station takes about 2 hours (1 hour 57 minutes on the fastest trains) and a standard adult ticket is about {{< pr "44,500 KRW" >}} (national rail timetable data, November 2026). **From Busan Station**, it takes about 30 minutes. Book your train a few days ahead, because weekend morning trains sell out.
 
 Gyeongju Station sits outside town, about 25 minutes by bus from the center. Buses 700 and 701 run from the station into town and on to Bulguksa. Buy a T-money card before you leave Seoul or Busan, and it works on Gyeongju buses too.
 
@@ -61,7 +68,7 @@ Go to Bulguksa first, while the light is good and the tour buses are still arriv
 
 {{< figure src="images/photos/gyeongju-naver-autumn-stairs-01.webp" alt="Stone stairs up to a traditional hall, framed by an orange autumn tree" caption="Stone stairs up to a traditional hall, framed by an orange autumn tree. Photo: Naver blog tkfkdgo83180 (blog.naver.com/tkfkdgo83180/224482482749)" >}}
 
-{{< mk "Admission is free" >}} - the temple stopped charging on May 4, 2023, under the revised Cultural Heritage Protection Act (checked November 2026). Parking runs {{< pr "2,000 KRW" >}} for a car and {{< pr "4,000 KRW" >}} for a bus. If you have time and legs, the walk up to Seokguram Grotto takes about 1.5 hours each way on a forest path, and a bus runs part of the way. The grotto holds a stone Buddha carved in the 8th century, and it is the quieter half of the UNESCO listing.
+{{< mk "Admission is free" >}} - the temple stopped charging on May 4, 2023, under the revised Cultural Heritage Protection Act (checked November 2026). Parking runs {{< pr "2,000 KRW" >}} for a car and {{< pr "4,000 KRW" >}} for a bus. If you have time and legs, the walk up to Seokguram Grotto takes about 1.5 hours each way on a forest path, and bus 12 from the Bulguksa stop takes you up the mountain. The grotto holds a stone Buddha carved in the 8th century, and it is the quieter half of the UNESCO listing.
 
 {{< figure src="images/photos/gyeongju-06.webp" alt="Sugwangjeon hall at Seokguram Grotto" caption="Sugwangjeon hall at Seokguram Grotto. Photo: Bernard Gagnon, CC0" >}}
 
@@ -75,11 +82,11 @@ Go to Bulguksa first, while the light is good and the tour buses are still arriv
 
 ## 🪦 Afternoon: tombs and the observatory
 
-Come back into town for the afternoon, and walk the Daereungwon Tomb Complex. It is a park of huge grass-covered mounds, and each one is a royal tomb from the Silla dynasty. The park is free to enter, and Cheonmachong, the one tomb you can walk inside, shows the gold crown and goods found in it. Give the park about an hour, and walk slowly: the mounds are best seen from the paths between them, not from the gate.
+Come back into town for the afternoon, and walk the Daereungwon Tomb Complex. It is a park of huge grass-covered mounds, and each one is a royal tomb from the Silla dynasty. The park is free to enter and open 09:00 to 22:00. Cheonmachong, the one tomb you can walk inside, shows the gold crown and goods found in it, and it costs {{< pr "3,000 KRW" >}} for adults (Gyeongju city tourism page, November 2026). Give the park about an hour, and walk slowly: the mounds are best seen from the paths between them, not from the gate.
 
 {{< figure src="images/photos/gyeongju-cheomseongdae-ed-01.webp" alt="Cheomseongdae Observatory standing in a green field under a blue sky" caption="Cheomseongdae Observatory standing in a green field under a blue sky. Photo: Basile Morin, CC BY-SA 4.0 (Wikimedia Commons), digitally enhanced" >}}
 
-Right next to the tombs stands Cheomseongdae, the oldest surviving observatory in East Asia. It is a stone tower from the 7th century, and it is smaller than most visitors expect, which is part of its charm. You look at it from the grass, take your photo, and move on. Ten minutes is enough, and that is fine.
+Right next to the tombs stands Cheomseongdae, the oldest surviving observatory in East Asia. It is a stone tower from the 7th century, and it is smaller than most visitors expect, which is part of its charm. It is free, and in winter it closes at 21:00. You look at it from the grass, take your photo, and move on. Ten minutes is enough, and that is fine.
 
 {{< collage "images/photos/gyeongju-naver-daereungwon-02.webp|Two big trees between grassy royal tomb mounds at Daereungwon|Photo: Naver blog @1220me" "images/photos/gyeongju-naver-cheomseongdae-day-01.webp|Cheomseongdae stone observatory under a blue sky|Photo: Naver blog @1220me" >}}
 
@@ -89,11 +96,11 @@ Right next to the tombs stands Cheomseongdae, the oldest surviving observatory i
 
 ## 🍞 Late afternoon: Hwangridan-gil
 
-End the day on Hwangridan-gil, the cafe and snack street that runs past the tombs. It is where Gyeongju eats and shops now: hanok cafes, small restaurants, and street stalls in a row. The street food is the point. Try the 10-won bread, a sweet pancake stamped to look like the old 10-won coin, for about {{< pr "3,000 KRW" >}}. Try the cheese coin pancakes and the soft-serve too. A full snack crawl runs about 10,000 to {{< pr "15,000 KRW" >}} per person.
+End the day on Hwangridan-gil, the cafe and snack street that runs past the tombs. It is where Gyeongju eats and shops now: hanok cafes, small restaurants, and street stalls in a row. The street food is the point. Try the 10-won bread, a sweet pancake stamped to look like the old 10-won coin, for about {{< pr "3,500 KRW" >}} to 4,000 (prices rose a little in 2026). Try the cheese coin pancakes and the soft-serve too. A full snack crawl runs about 10,000 to {{< pr "15,000 KRW" >}} per person.
 
 {{< figure src="images/photos/gyeongju-naver-hwangnam-bread-01.webp" alt="Hwangnam bread with red bean filling, one cut open" caption="Hwangnam bread with red bean filling, one cut open. Photo: Naver blog baemju (blog.naver.com/baemju/222533749146)" >}}
 
-> **🔥 Local tip:** Buy Hwangnam-ppang warm from the original shops on the street: a bag of 10 runs about {{< pr "6,000 KRW" >}}, and the thin-skinned red-bean cakes are best the same day. Then walk on to **Gyochon Traditional Village**: the hanok lanes have no gate and no fixed hours, and **Woljeonggyo Bridge** at its edge stays open and lit until 22:00.
+> **🔥 Local tip:** Buy Hwangnam-ppang warm from the original shops on the street: a box of 20 is {{< pr "28,000 KRW" >}} at the main shop, about 1,400 KRW each (official shop price, October 2026), and the thin-skinned red-bean cakes are best the same day. Then walk on to **Gyochon Traditional Village**: the hanok lanes have no gate and no fixed hours, and **Woljeonggyo Bridge** at its edge stays open and lit until 22:00.
 
 {{< sticker kind="yum" >}}
 
@@ -139,10 +146,11 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 | 14:30 | Cheomseongdae Observatory | 15 minutes | Next to the tombs |
 | 15:00 | Gyochon Traditional Village | 1 hour | 10-minute walk |
 | 16:30 | Hwangridan-gil | 2 hours | Eat, shop, cafe |
-| 19:00 | Bus to Gyeongju Station, KTX home | - | Last trains run late |
+| 19:00 | Bus to Gyeongju Station, KTX home | - | Trains to Seoul at 20:13, 21:35 and 22:03 (Nov 2026 timetable, check Korail) |
 
-{{< premium-stay id="gyeongju-lahan-select" reason="A hotel for a comfortable night in Gyeongju. Check current rates and rooms on Klook." >}}
+{{< premium-stay id="gyeongju-lahan-select" reason="A hotel for a night in Gyeongju, so you can see Woljeonggyo and the tombs lit after dark instead of rushing to a late KTX. Check current rates on Klook." >}}
 
 ## 🌙 Keep going after dark
 
 One day is enough for the sights, but Gyeongju changes after sunset. For the pond lights, the lit wooden bridge, and the late snack street, read [Gyeongju at Night: Donggung Palace, Wolji Pond, and Woljeonggyo](/blog/gyeongju-night-donggung-wolji/).
+
