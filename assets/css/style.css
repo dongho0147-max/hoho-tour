@@ -1264,3 +1264,8 @@ body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.
 body:has(.home-map--first) .home-map--first,body:has(.home-map--first) .feature,body:has(.home-map--first) .latest{background:rgba(255,253,249,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.6);border-radius:20px;padding:12px 12px 10px;box-shadow:0 8px 24px -16px rgba(60,48,30,.25)}
 body:has(.home-map--first) .feature,body:has(.home-map--first) .latest{padding:14px 12px 12px;margin-top:14px}
 body:has(.home-map--first) .home-map__intro .home-map__hint,body:has(.home-map--first) .home-map__intro h2{text-shadow:0 0 12px rgba(255,253,249,.9)}
+
+/* home v9: eaves backdrop (Pexels, Ruby Huang), thin frosted panels */
+body:has(.home-map--first){--bgph:url(/images/photos/home-bg-eaves-03.webp)}
+body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.08),rgba(252,249,243,.16)),var(--bgph) center top/cover no-repeat}
+body:has(.home-map--first) .home-map--first,body:has(.home-map--first) .feature,body:has(.home-map--first) .latest{background:rgba(255,253,249,.68)}

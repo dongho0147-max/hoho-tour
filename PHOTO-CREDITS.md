@@ -1262,3 +1262,4 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - stay-shilla-stay-cheonan-klook.webp: Klook hotel listing photo (Shilla Stay Cheonan, Klook 499321), premium stay card only.
 - namhansanseong-nov-02.webp: Naver blog @elogstory (https://blog.naver.com/elogstory/224489113405), Nov 2026; namhansanseong-nov-01, -03, -04, -05.webp: Naver blog @brad6678 (https://blog.naver.com/brad6678/224499653532), Dec 2026. Rights unverified (credited top right); resized only.
 - stay-hwangnamkwan-gyeongju-klook.webp, stay-gravity-josun-pangyo-klook.webp, stay-hilton-gyeongju-klook.webp: Klook hotel listing photos (Klook 75768, 942398, 274072), premium stay cards only.
+- home-bg-eaves-03.webp: Pexels photo 33085059 by Ruby Huang (https://www.pexels.com/photo/33085059/), Pexels License; resized only. Home background.
