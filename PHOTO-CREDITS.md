@@ -1291,3 +1291,10 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - yongin-folk-village-photo-a..d: AnbyG, CC BY-SA 4.0 (File:Equestrian_Performance.jpg, Equestrian_Performance2.jpg, Keum-Ryeon-Sa_(Buddist_Temple)6.jpg, (Buddist_Temple)8.jpg), 2019, cropped and resized; no faces recognisable (performers small and far).
 - stay-ramada-jeju-city-hall-klook.webp: Klook hotel listing 427743 (Ramada Jeju City Hall; title matched on en-US page).
 - photos/stay-utop-marina-yeosu-klook.webp: premium stay card, photo from the hotel's own Klook listing (klook.com hotel 279965), uncropped.
+- photos/chuncheon-sairo248-bridge-wide-01.webp: Photo: Naver blog @bylove8514 (blog.naver.com/bylove8514/224119473071), rights unverified, resized (Chuncheon night guide)
+- photos/chuncheon-uiam-riverside-lights-01.webp: Photo: Naver blog @chuncheon_go (blog.naver.com/chuncheon_go/223330290344), rights unverified, resized (Chuncheon night guide)
+- photos/chuncheon-uiam-light-arch-01.webp: Photo: Naver blog @chuncheon_go (blog.naver.com/chuncheon_go/223297634374), rights unverified, resized (Chuncheon night guide)
+- photos/chuncheon-sairo248-bridge-side-01.webp: Photo: Naver blog @sojeong0816- (blog.naver.com/sojeong0816-/224100832931), rights unverified, resized (Chuncheon night guide)
+- photos/chuncheon-uiam-green-path-01.webp: Photo: Naver blog @chuncheon_go (blog.naver.com/chuncheon_go/223330290344), rights unverified, resized (Chuncheon night guide)
+- photos/chuncheon-uiam-lit-bridge-night-01.webp: Photo: Naver blog @chuncheon_go (blog.naver.com/chuncheon_go/223330290344), rights unverified, resized (Chuncheon night guide)
+- photos/chuncheon-uiam-sign-night-01.webp: Photo: Naver blog @chuncheon_go (blog.naver.com/chuncheon_go/223330290344), rights unverified, resized (Chuncheon night guide)
