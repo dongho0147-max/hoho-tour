@@ -50,7 +50,7 @@ var n=0;[].slice.call(body.querySelectorAll('h2,h3')).forEach(function(h){
  var b=document.createElement('div');b.className='spot-body';
  var txt='';
  nodes.forEach(function(x){if(x===host){x.remove();return;}b.appendChild(x);});
- var emptyFig=host&&host.parentNode;if(emptyFig&&host.classList.contains('collage-item')&&!host.parentNode.querySelector('.collage-item')){host.parentNode.remove();}
+ if(host.classList&&host.classList.contains('collage-item')){var grid=host.parentNode;if(grid&&grid.classList&&grid.classList.contains('collage-grid')){host.remove();var left=grid.querySelectorAll('.collage-item').length;grid.classList.remove('collage-n2','collage-n3','collage-n4');if(left>1){grid.classList.add('collage-n'+left);}else if(left===1){var lone=grid.querySelector('.collage-item');lone.classList.remove('collage-item');lone.classList.add('shortcode-figure');grid.parentNode.insertBefore(lone,grid);grid.remove();}else{grid.remove();}}}
  txt=b.textContent;var facts=[];
  var cl=txt.match(/closed every (\w+)/i);if(cl)facts.push('Closed '+cl[1]+'s');
  var kc=txt.match(/매주 (.)요일[^.]{0,12}휴/);if(kc)facts.push(kc[1]+'요일 휴무');
