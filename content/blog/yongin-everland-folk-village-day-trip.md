@@ -4,7 +4,7 @@ description: "How to do Everland or the Korean Folk Village as a day trip from S
 date: 2026-12-04
 image: "images/photos/yongin-everland-square-tree-01.webp"
 image_alt: "A decorated tree on the plaza inside the Everland main gate"
-regions: ["gyeonggi-yongin"]
+regions: ["gyeonggi-south"]
 themes: ["day-trips", "itineraries"]
 stops:
   - name: "Everland"

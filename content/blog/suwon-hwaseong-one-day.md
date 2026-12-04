@@ -4,7 +4,7 @@ description: "A one-day trip from Seoul to Suwon: the Hwaseong Fortress wall wal
 date: 2026-11-19
 image: "images/photos/suwon-hwaseong-pavilion-pond-01.webp"
 image_alt: "Banghwasuryujeong pavilion on the Hwaseong Fortress wall above a pond"
-regions: ["gyeonggi-suwon"]
+regions: ["gyeonggi-south"]
 themes: ["day-trips", "itineraries"]
 stops:
   - name: "Suwon Station"
@@ -52,8 +52,6 @@ Suwon is the easiest history day trip from Seoul, and it is the only one where y
 {{< sticker kind="lets-go" >}}
 
 This guide is written from research, not from a single visit. Routes, times, and prices below come from recent listings and reviews, checked November 2026. Treat prices as ranges, not promises, and check train times before you go.
-
-{{< figure src="images/photos/suwon-hwaseong-pavilion-pond-01.webp" alt="Banghwasuryujeong pavilion on the Hwaseong Fortress wall above a pond" caption="Banghwasuryujeong pavilion on the Hwaseong Fortress wall, seen across the pond. Photo: Richard Mortel, CC BY 2.0 (Wikimedia Commons)" >}}
 
 {{< figure src="images/photos/suwon-02.webp" alt="Hwaseong Haenggung Palace in Suwon with traditional buildings" caption="Hwaseong Haenggung Palace in Suwon with traditional buildings. Photo: Adil, CC BY-SA 4.0" >}}
 

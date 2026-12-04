@@ -145,36 +145,35 @@ regions:
     card_image: images/cards/gwangju-card-yangnim-alley-01.webp
     blurb: "KTX in, Songjeong Station, Yangnim's old houses, and Mudeungsan in a day."
     blurb_ko: "KTX로 들어와 하루에 송정역, 양림동 옛집, 무등산."
-  - slug: gyeonggi-suwon
-    name: Gyeonggi - Suwon
-    name_ko: 수원
+  - slug: gyeonggi-south
+    name: Gyeonggi South
+    name_ko: 경기 남부
     status: active
-    center: { lat: 37.2636, lng: 127.0286 }
+    center: { lat: 37.2500, lng: 127.1000 }
     path_id: gyeonggi
-    cities: [Suwon]
-    cities_ko: [수원]
+    cities: [Suwon, Yongin]
+    cities_ko: [수원, 용인]
     subthemes: [itineraries, day-trips]
     image: images/hubs/gyeonggi-suwon-mood-hub-01.webp
     image_alt: "A lit Hwaseong Fortress pavilion at night in Suwon"
     image_alt_ko: "밤에 조명이 켜진 수원 화성의 누각"
     card_image: images/cards/suwon-card-hub-01.webp
-    blurb: "Hwaseong Fortress, a day trip from Seoul."
-    blurb_ko: "화성, 서울에서 당일 여행."
-  - slug: gyeonggi-yongin
-    name: Gyeonggi - Yongin
-    name_ko: 용인
-    status: active
-    center: { lat: 37.2411, lng: 127.1776 }
+    blurb: "Hwaseong Fortress in Suwon, Everland and the Folk Village in Yongin, day trips from Seoul."
+    blurb_ko: "수원 화성, 용인 에버랜드와 민속촌, 서울에서 당일 여행."
+  - slug: gyeonggi-north
+    name: Gyeonggi North
+    name_ko: 경기 북부
+    status: coming-soon
+    center: { lat: 37.8000, lng: 126.9500 }
     path_id: gyeonggi
-    cities: [Yongin]
-    cities_ko: [용인]
+    cities: [Paju, Gapyeong]
+    cities_ko: [파주, 가평]
     subthemes: [itineraries, day-trips]
-    image: images/hubs/gyeonggi-yongin-mood-hub-01.webp
-    image_alt: "A decorated tree on the plaza inside the Everland main gate in Yongin"
-    image_alt_ko: "용인 에버랜드 정문 안쪽 광장의 장식된 나무"
-    card_image: images/cards/yongin-card-hub-01.webp
-    blurb: "Everland or the Korean Folk Village, a day trip from Seoul."
-    blurb_ko: "에버랜드나 한국민속촌, 서울에서 당일 여행."
+    image: images/hubs/gyeonggi-suwon-mood-hub-01.webp
+    image_alt: "A lit Hwaseong Fortress pavilion at night in Suwon"
+    image_alt_ko: "밤에 조명이 켜진 수원 화성의 누각"
+    blurb: "Paju and Gapyeong guides are being written."
+    blurb_ko: "파주와 가평 가이드를 준비 중입니다."
   - slug: daejeon
     name: Daejeon
     name_ko: 대전

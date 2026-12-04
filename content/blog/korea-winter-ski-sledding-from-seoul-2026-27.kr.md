@@ -4,6 +4,8 @@ description: "2026-27 겨울 시즌에 열린 스키장과 눈썰매장, 서울�
 date: 2026-12-04
 lastmod: 2026-12-04
 image: "images/photos/winter-ski-hub-yongpyong-01.webp"
+image_caption: "우리나라 첫 스키장 모나 용평은 11월 22일에 열었어요."
+image_credit: "DangTungDuong, CC BY-SA 4.0 (위키미디어 커먼즈)"
 image_alt: "평창 모나 용평의 넓은 눈 슬로프를 타는 스키어들"
 regions: ["gangwon"]
 themes: ["seasonal", "itineraries"]
@@ -58,8 +60,6 @@ faq:
 날짜와 가격은 2026년 12월 4일에 리조트와 관광공사 공식 페이지에서 읽은 내용이에요. 공식 페이지가 불분명한 부분은 그렇다고 적었어요. 직접 다녀온 후기는 아니에요.
 
 {{< sticker kind="lets-go" >}}
-
-{{< figure src="images/photos/winter-ski-hub-yongpyong-01.webp" alt="모나 용평 슬로프의 스키어들" caption="우리나라 첫 스키장 모나 용평은 11월 22일에 열었어요. 사진: DangTungDuong, CC BY-SA 4.0 (위키미디어 커먼즈)" >}}
 
 ## ⛷️ 스키장 한눈에 비교
 

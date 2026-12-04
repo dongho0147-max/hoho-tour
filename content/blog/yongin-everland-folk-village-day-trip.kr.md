@@ -4,7 +4,7 @@ description: "2026년 12월 기준 서울에서 에버랜드나 한국민속촌 
 date: 2026-12-04
 image: "images/photos/yongin-everland-square-tree-01.webp"
 image_alt: "에버랜드 정문 안쪽 광장의 장식된 나무"
-regions: ["gyeonggi-yongin"]
+regions: ["gyeonggi-south"]
 themes: ["day-trips", "itineraries"]
 stops:
   - name: "Everland"

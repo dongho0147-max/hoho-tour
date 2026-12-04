@@ -4,7 +4,7 @@ description: "서울에서 수원으로 떠나는 당일 여행: 화성 성곽�
 date: 2026-11-19
 image: "images/photos/suwon-hwaseong-pavilion-pond-01.webp"
 image_alt: "연못 너머로 보이는 화성 성곽 위의 방화수류정"
-regions: ["gyeonggi-suwon"]
+regions: ["gyeonggi-south"]
 themes: ["day-trips", "itineraries"]
 stops:
   - name: "Suwon Station"
@@ -52,8 +52,6 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 {{< sticker kind="lets-go" >}}
 
 **이 글은 수원시와 수원문화재단 공식 안내를 바탕으로 2026년 11월에 정리했어요.** 열차 시간과 운영 시간은 바뀔 수 있으니 출발 전에 확인하세요.
-
-{{< figure src="images/photos/suwon-hwaseong-pavilion-pond-01.webp" alt="연못 너머로 보이는 화성 성곽 위의 방화수류정" caption="연못 너머로 보이는 화성 성곽과 방화수류정이에요. 사진: Richard Mortel, CC BY 2.0 (위키미디어 커먼즈)" >}}
 
 {{< figure src="images/photos/suwon-02.webp" alt="전통 건물이 있는 수원 화성행궁" caption="전통 건물이 있는 수원 화성행궁이에요. 사진: Adil, CC BY-SA 4.0" >}}
 

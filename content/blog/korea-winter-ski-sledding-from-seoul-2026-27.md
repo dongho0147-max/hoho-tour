@@ -4,6 +4,8 @@ description: "Which Korean ski resorts and sledding parks are open in winter 202
 date: 2026-12-04
 lastmod: 2026-12-04
 image: "images/photos/winter-ski-hub-yongpyong-01.webp"
+image_caption: "Mona Yongpyong, Korea's first ski resort, opened 22 November."
+image_credit: "DangTungDuong, CC BY-SA 4.0 (Wikimedia Commons)"
 image_alt: "Skiers on a wide snowy slope at Mona Yongpyong in Pyeongchang"
 regions: ["gangwon"]
 themes: ["seasonal", "itineraries"]
@@ -58,8 +60,6 @@ This is the hub guide. It tells you which resort suits you, how to get there fro
 All dates and prices below were read from official resort or tourism pages on 4 December 2026. Where an official page was unclear, the line says so. Nothing here is from a personal visit.
 
 {{< sticker kind="lets-go" >}}
-
-{{< figure src="images/photos/winter-ski-hub-yongpyong-01.webp" alt="Skiers on the slopes of Mona Yongpyong" caption="Mona Yongpyong, Korea's first ski resort, opened 22 November. Photo: DangTungDuong, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
 ## ⛷️ Which resort, in one table
 
