@@ -150,6 +150,10 @@ groups:
     name: "Jeolla"
     name_ko: "전라"
     stays:
+      - id: yeosu-utop-marina
+        guides: [yeosu-2-day-ktx-odongdo-cable-car-night-sea]
+        reason: "A seafront hotel near Odongdo and the Expo area as a base for the night in Yeosu. Check current rates and rooms on Klook."
+        reason_ko: "오동도와 엑스포 일대 가까이에 있는 바닷가 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
       - id: jeonju-lahan
         guides: [jeonju-one-day-hanok-bibimbap-gaekridan]
         reason: "A hotel as a comfortable base for the night in Jeonju. Check current rates and rooms on Klook."

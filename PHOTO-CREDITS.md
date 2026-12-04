@@ -1290,3 +1290,4 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - jeju-april3-01..07 (Naver blog @jjw3004u, blog.naver.com/jjw3004u/224460790784): rights unverified (credited top right); resized only. No premium stay card yet (Klook id 246625 mismatch).
 - yongin-folk-village-photo-a..d: AnbyG, CC BY-SA 4.0 (File:Equestrian_Performance.jpg, Equestrian_Performance2.jpg, Keum-Ryeon-Sa_(Buddist_Temple)6.jpg, (Buddist_Temple)8.jpg), 2019, cropped and resized; no faces recognisable (performers small and far).
 - stay-ramada-jeju-city-hall-klook.webp: Klook hotel listing 427743 (Ramada Jeju City Hall; title matched on en-US page).
+- photos/stay-utop-marina-yeosu-klook.webp: premium stay card, photo from the hotel's own Klook listing (klook.com hotel 279965), uncropped.
