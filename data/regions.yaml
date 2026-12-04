@@ -36,7 +36,7 @@ regions:
     image: images/hubs/busan-mood-card-01.webp
     image_alt: "An orange fox statue above the colorful hillside houses of Gamcheon Culture Village"
     image_alt_ko: "감천문화마을 알록달록한 언덕 집들 위의 주황색 여우 조형물"
-    card_image: images/cards/busan-card-v3.webp
+    card_image: images/cards/busan-card-gamcheon-lp-01.webp
     blurb: "Pork soup and milmyeon, Haeundae to Gwangalli, Gamcheon in a day or two."
     blurb_ko: "돼지국밥과 밀면, 해운대에서 광안리까지, 감천은 하루나 이틀."
   - slug: incheon
@@ -142,7 +142,7 @@ regions:
     image: images/hubs/gwangju-mood-hub-01.webp
     image_alt: "Aerial view of the Asia Culture Center and downtown Gwangju"
     image_alt_ko: "광주 국립아시아문화전당과 도심을 내려다본 전경"
-    card_image: images/cards/gwangju-card-hub-01.webp
+    card_image: images/cards/gwangju-card-yangnim-hanok-01.webp
     blurb: "KTX in, Songjeong Station, Yangnim's old houses, and Mudeungsan in a day."
     blurb_ko: "KTX로 들어와 하루에 송정역, 양림동 옛집, 무등산."
   - slug: gyeonggi-suwon
@@ -173,7 +173,7 @@ regions:
     image: images/hubs/daejeon-mood-card-01.webp
     image_alt: "The Seongsimdang bakery storefront in Daejeon, with rye bread and German bread signs"
     image_alt_ko: "대전 성심당 매장, 호밀빵과 독일빵 안내판이 보이는 모습"
-    card_image: images/cards/daejeon-card-ssd-night-1.webp
+    card_image: images/cards/daejeon-card-bridge-night-01.webp
     blurb: "Seongsimdang bread run, Soje-dong cafes, and the Expo Bridge at night."
     blurb_ko: "성심당 빵 순례, 소제동 카페, 밤의 엑스포다리."
   - slug: chungcheong

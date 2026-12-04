@@ -82,3 +82,22 @@ and keep the old one working; never silently break an indexed link.
 changes a photo does NOT move a page's lastmod, because the Markdown
 file is untouched. When a guide's substance changes, update its front
 matter `lastmod:` as well. Never bulk-set lastmod to the build date.
+
+## Photos and collages
+
+- **Collages: never more than 2 photos across, on any screen** (Dongho,
+  2026-12-04: "어떠한 경우에도 콜라주는 가로에 2장을 넘기지 말 것"). 3+ photo
+  collages re-flow to 2 columns; an odd last photo spans the full width.
+  Enforced in CSS (appended by ops: loopcss.sh), so it holds for every
+  existing and future collage. Applies to all new guides and photo swaps.
+
+## Premium stay in every route guide
+
+- **Every route guide includes one good premium (high-end) stay pick**
+  (Dongho, 2026-12-04). Conditions: only stays with a verified working
+  affiliate link (Agoda / Trip.com spec via the affiliate platform agent);
+  a pretty stay photo with source/credit. Being rolled out across live
+  guides; required item in the new-guide checklist.
+- Outbound-link rule expansion (Dongho, 2026-12-04, via main): besides
+  klook.com (aid=145455) and licence credit links, verified Agoda /
+  Trip.com affiliate links are allowed for the premium stay pick only.

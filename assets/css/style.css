@@ -1172,3 +1172,8 @@ html:not(.is-touch) .home-map--first .map-pin[data-href]:hover text,.home-map--f
 .loop-figure video{width:100%;height:auto;display:block;border-radius:10px;background:#000}
 .loop-figure figcaption{font-size:12px;line-height:1.45;color:var(--ink-3);text-align:center;margin-top:6px}
 .loop-figure figcaption .cap-credit{position:static;display:inline;margin-left:6px;padding:0;background:none;color:var(--ink-3);font-size:inherit;letter-spacing:0}
+
+/* collage-cap-2col (2026-12-04, Dongho): never more than 2 photos across in a collage, any screen */
+.collage-n3,.collage-n4,.collage-n5,.collage-n6{grid-template-columns:repeat(2,minmax(0,1fr))}
+.collage-n3 .collage-item:nth-child(3),.collage-n5 .collage-item:nth-child(5){grid-column:1/-1}
+.collage-n3 .collage-item:nth-child(3) img,.collage-n5 .collage-item:nth-child(5) img{aspect-ratio:16/9}
