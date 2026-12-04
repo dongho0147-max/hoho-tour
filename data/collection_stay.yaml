@@ -77,6 +77,10 @@ groups:
         guides: [suwon-hwaseong-one-day]
         reason: "A hotel as a comfortable base in Suwon. Check current rates and rooms on Klook."
         reason_ko: "수원에서 편하게 머물 수 있는 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: gravity-josun-seoul-pangyo
+        guides: [namhansanseong-fortress-gwangju-half-day]
+        reason: "A hotel in Pangyo, Seongnam, as a base for Namhansanseong. Check the route and current rates on Klook."
+        reason_ko: "성남 판교의 호텔로, 남한산성 가는 길의 숙소 후보예요. 경로와 현재 요금은 클룩에서 확인하세요."
   - id: gangwon
     name: "Gangwon"
     name_ko: "강원"
@@ -141,6 +145,14 @@ groups:
         guides: [gyeongju-one-day-ktx-bulguksa-hwangridan, gyeongju-night-donggung-wolji]
         reason: "A hotel for a comfortable night in Gyeongju. Check current rates and rooms on Klook."
         reason_ko: "경주에서 편하게 하룻밤 묵을 수 있는 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: gyeongju-hwangnamkwan-hanok
+        guides: [gyeongju-national-museum-bunhwangsa-hwangnyongsa-silla-half-day]
+        reason: "A hanok hotel in the old city, close to the sights in this route. Check current rates on Klook."
+        reason_ko: "구시가지의 한옥 호텔로, 이 코스의 명소와 가까워요. 현재 요금은 클룩에서 확인하세요."
+      - id: gyeongju-hilton
+        guides: [gyeongju-world-winter-day-tickets-rides-bomun]
+        reason: "A hotel by Bomun Lake, close to the park. Check current rates on Klook."
+        reason_ko: "보문호 옆, 공원과 가까운 호텔이에요. 현재 요금은 클룩에서 확인하세요."
   - id: jeju
     name: "Jeju"
     name_ko: "제주"

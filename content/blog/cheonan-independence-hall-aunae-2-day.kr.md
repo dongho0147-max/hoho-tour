@@ -7,7 +7,7 @@ image_alt: "11월 푸른 하늘 아래 독립기념관 겨레의탑"
 image_caption: "11월의 독립기념관 겨레의탑."
 image_credit: "네이버 블로그 @nsjin6500 (blog.naver.com/nsjin6500/224479433745)"
 regions: ["chungcheong"]
-themes: ["itineraries", "history", "museums", "winter"]
+themes: ["itineraries", "history", "museums", "seasonal"]
 stops:
   - name: "Independence Hall of Korea"
     short: "Independence Hall"

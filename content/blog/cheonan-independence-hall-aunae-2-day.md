@@ -7,7 +7,7 @@ image_alt: "The Tower of the Nation at the Independence Hall of Korea under a bl
 image_caption: "The Tower of the Nation at the Independence Hall of Korea in November."
 image_credit: "Naver blog @nsjin6500 (blog.naver.com/nsjin6500/224479433745)"
 regions: ["chungcheong"]
-themes: ["itineraries", "history", "museums", "winter"]
+themes: ["itineraries", "history", "museums", "seasonal"]
 stops:
   - name: "Independence Hall of Korea"
     short: "Independence Hall"

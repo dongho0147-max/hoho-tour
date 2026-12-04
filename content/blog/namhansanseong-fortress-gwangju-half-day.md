@@ -71,6 +71,12 @@ Pavilions, steps and wall sections inside the fortress, photographed in late Nov
 
 The Gyeonggi provincial magazine writes about **Yongmaru**, a third-generation chicken baeksuk house on the Baeksuk street, reached by turning left at the roundabout toward Gukcheongsa (Gyeonggi-do magazine vol. 163). It cooks to order, so expect a wait. The magazine gave no price or hours in the text I read, so call before you go or ask at the palace. I did not verify other restaurants.
 
+## 🛏️ Where to stay
+
+This is a day trip from Seoul, so you do not need a hotel. If you want a night nearby, GRAVITY JOSUN Seoul Pangyo is in Seongnam, the same side of Seoul as the fortress. Check the route to the fortress before you book.
+
+{{< premium-stay id="gravity-josun-seoul-pangyo" reason="A hotel in Pangyo, Seongnam, as a base for Namhansanseong. Check the route and current rates on Klook." >}}
+
 ## 🚫 When should you skip it?
 
 Skip it on Monday if the palace is your main goal. Skip it on an icy or snowy day. Skip a car trip on a weekend. Skip it in the dark: the palace closes at 17:00 from November to March.

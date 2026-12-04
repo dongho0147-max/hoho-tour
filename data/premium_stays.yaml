@@ -263,3 +263,27 @@ shilla-stay-cheonan:
   href: "https://www.klook.com/en-US/hotels/detail/499321-shilla-stay-cheonan/?aid=145455"
   image: "images/photos/stay-shilla-stay-cheonan-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+gyeongju-hwangnamkwan-hanok:
+  name: "Gyeongju Hwangnamkwan Hanok Hotel"
+  name_ko: "경주 황남관 한옥호텔"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/75768-gyeongju-hwangnamkwan-hanok-hotel/?aid=145455"
+  image: "images/photos/stay-hwangnamkwan-gyeongju-klook.webp"
+  credit: "Photo: Klook hotel listing"
+
+gyeongju-hilton:
+  name: "Hilton Gyeongju"
+  name_ko: "힐튼 경주"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/274072-hilton-gyeongju/?aid=145455"
+  image: "images/photos/stay-hilton-gyeongju-klook.webp"
+  credit: "Photo: Klook hotel listing"
+
+gravity-josun-seoul-pangyo:
+  name: "GRAVITY JOSUN Seoul Pangyo, Autograph Collection"
+  name_ko: "그래비티 조선 서울 판교 오토그래프 컬렉션"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/942398-gravity-josun-seoul-pangyo-autograph-collection/?aid=145455"
+  image: "images/photos/stay-gravity-josun-pangyo-klook.webp"
+  credit: "Photo: Klook hotel listing"
