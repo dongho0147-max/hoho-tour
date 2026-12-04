@@ -1,5 +1,5 @@
 ---
-title: "LEGOLAND Korea in Winter: What Actually Runs and How to Plan the Day"
+title: "LEGOLAND Korea: What Actually Runs and How to Plan the Day"
 description: "LEGOLAND Korea on Hajungdo island runs a reduced winter schedule with closed weekdays and weather-limited rides. Official ticket prices, winter hours, the 0-degree rule, and the theme hotel next door."
 date: 2026-12-05
 image: "images/photos/chuncheon-legoland-castle-plaza-01.webp"

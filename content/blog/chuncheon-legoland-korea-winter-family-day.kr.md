@@ -1,5 +1,5 @@
 ---
-title: "겨울 레고랜드 코리아: 실제로 뭐가 열리고, 하루를 어떻게 짤까"
+title: "레고랜드 코리아: 실제로 뭐가 열리고, 하루를 어떻게 짤까"
 description: "하중도 섬의 레고랜드 코리아는 겨울에 단축 운영하고 평일 휴장일이 있다. 공식 티켓 가격, 겨울 운영시간, 영하 기온 규정, 공원 바로 옆 테마 호텔까지 정리했다."
 date: 2026-12-05
 image: "images/photos/chuncheon-legoland-castle-plaza-01.webp"
