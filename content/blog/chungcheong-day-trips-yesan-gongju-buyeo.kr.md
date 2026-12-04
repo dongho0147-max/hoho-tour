@@ -5,7 +5,7 @@ description: "현실적인 충청 당일치기 두 코스: 예산 예당호 402m
 date: 2026-12-04
 image: "images/photos/chung-yesan-bridge-wide-01.webp"
 image_alt: "구름 낀 푸른 하늘 아래 예당호를 가로지르는 흰 출렁다리"
-regions: ["daejeon"]
+regions: ["chungcheong"]
 themes: ["day-trips", "itineraries"]
 stops:
   - name: "Yedangho Suspension Bridge, Yesan"

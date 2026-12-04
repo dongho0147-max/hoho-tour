@@ -5,7 +5,7 @@ description: "Two realistic Chungcheong day trips from Seoul: Yesan's 402 m Yeda
 date: 2026-12-04
 image: "images/photos/chung-yesan-bridge-wide-01.webp"
 image_alt: "A white suspension bridge across Yedang Lake under a blue sky with clouds"
-regions: ["daejeon"]
+regions: ["chungcheong"]
 themes: ["day-trips", "itineraries"]
 stops:
   - name: "Yedangho Suspension Bridge, Yesan"

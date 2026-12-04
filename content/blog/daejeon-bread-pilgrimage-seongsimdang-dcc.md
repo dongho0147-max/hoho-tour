@@ -188,4 +188,6 @@ Skip the main store queue at noon on a weekend if you only want the famous bread
 
 If you stay the night, stay near Daejeon Station or in Dunsan. The station side keeps your morning short, and Dunsan puts you near the arboretum and DCC.
 
+{{< premium-stay id="daejeon-onoma" reason="A high-end hotel as a comfortable base in Daejeon. Check current rates and rooms on Klook." >}}
+
 One last thing: eat the soboro on the day you buy it. It is fried, it is best warm, and tomorrow it is just a bun. The train home is the right place for the last one.
