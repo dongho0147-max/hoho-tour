@@ -1241,3 +1241,8 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/winter-ski-hub-elysian-01.webp: Naver blog @choee93 (https://blog.naver.com/choee93/224142779641), rights unverified, resized.
 - photos/stay-mona-yongpyong-klook.webp: premium stay card, photo from the hotel's own Klook listing (klook.com hotel 278343), uncropped.
 - photos/suwon-hwaseong-pavilion-pond-01.webp: Richard Mortel from Riyadh, Saudi Arabia, CC BY 2.0 (Wikimedia Commons, File:Fortifications of Suwon, late 18th century (29) (41090332882).jpg), resized. Suwon guide hero/card.
+- photos/pyeongchang-ski-alpensia-01.webp: Naver blog @tmtm2travel (https://blog.naver.com/tmtm2travel/222981157528), rights unverified, resized.
+- photos/pyeongchang-alpensia-slope-02.webp: Naver blog @precise159951 (https://blog.naver.com/precise159951/223322236820), rights unverified, resized.
+- photos/pyeongchang-balwangsan-01.webp: Naver blog @dookbee (https://blog.naver.com/dookbee/224131126423), rights unverified, resized.
+- photos/pyeongchang-yongpyong-slope-01.webp: Kalatpadai, CC0 (File:Ski slopes of YongPyong Resort, 2013-03-10.jpg), resized.
+- photos/stay-holiday-inn-alpensia-klook.webp: premium stay card, photo from the hotel's own Klook listing (klook.com hotel 485243), uncropped.

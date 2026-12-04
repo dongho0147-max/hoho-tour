@@ -73,6 +73,10 @@ groups:
     name: "Gangwon"
     name_ko: "강원"
     stays:
+      - id: pyeongchang-holiday-inn-alpensia
+        guides: [pyeongchang-ski-yongpyong-alpensia-balwangsan-2026-27]
+        reason: "A resort hotel close to the Alpensia lifts in Pyeongchang. Check current rates and rooms on Klook."
+        reason_ko: "평창 알펜시아 리프트와 가까운 리조트 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
       - id: pyeongchang-mona-yongpyong
         guides: [korea-winter-ski-sledding-from-seoul-2026-27]
         reason: "A large ski resort hotel a short walk from the lifts in Pyeongchang. Check current rates and rooms on Klook."

@@ -231,3 +231,11 @@ pyeongchang-mona-yongpyong:
   href: "https://www.klook.com/en-US/hotels/detail/278343-mona-yongpyong/?aid=145455"
   image: "images/photos/stay-mona-yongpyong-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+pyeongchang-holiday-inn-alpensia:
+  name: "Holiday Inn Resort Alpensia Pyeongchang"
+  name_ko: "홀리데이 인 리조트 알펜시아 평창"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/485243-holiday-inn-resort-alpensia-pyeongchang-by-ihg/?aid=145455"
+  image: "images/photos/stay-holiday-inn-alpensia-klook.webp"
+  credit: "Photo: Klook hotel listing"
