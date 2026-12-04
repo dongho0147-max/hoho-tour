@@ -247,3 +247,11 @@ konjiam-resort:
   href: "https://www.klook.com/en-US/hotels/detail/294241-konjiam-resort/?aid=145455"
   image: "images/photos/stay-konjiam-resort-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+seoul-novotel-ambassador-yongsan:
+  name: "Novotel Ambassador Seoul Yongsan"
+  name_ko: "노보텔 앰배서더 서울 용산"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/393913-novotel-ambassador-seoul-yongsan--seoul-dragon-city/?aid=145455"
+  image: "images/photos/stay-novotel-yongsan-klook.webp"
+  credit: "Photo: Klook hotel listing"

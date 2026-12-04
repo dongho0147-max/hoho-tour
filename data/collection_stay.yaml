@@ -53,6 +53,10 @@ groups:
         guides: [seoul-old-restaurants-baekban-bbq]
         reason: "A high-end hotel on Dongho-ro in Jung-gu, central Seoul. Check current rates and rooms on Klook."
         reason_ko: "서울 중구 동호로의 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: seoul-novotel-ambassador-yongsan
+        guides: [seoul-war-memorial-of-korea-yongsan-half-day]
+        reason: "A hotel in Yongsan near Yongsan Station, a good base for a museum day. Check current rates and rooms on Klook."
+        reason_ko: "용산역 가까이에 있어 박물관 하루를 보내기 좋은 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
   - id: gyeonggi
     name: "Incheon and Gyeonggi"
     name_ko: "인천·경기"

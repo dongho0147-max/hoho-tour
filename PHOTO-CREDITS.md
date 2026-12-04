@@ -1253,3 +1253,6 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - hwadamsup-wide-01.webp: Naver blog @neulpoom119 (https://blog.naver.com/neulpoom119/224501962036), autumn 2026, rights unverified (credited top right).
 - hwadamsup-monorail-01.webp, hwadamsup-pines-01.webp, hwadamsup-pines-02.webp: Naver blog @winzcom (https://blog.naver.com/winzcom/224490581977), autumn 2026, rights unverified; resized only.
 - stay-konjiam-resort-klook.webp: Klook hotel listing photo (Konjiam Resort, Klook 294241), used on the premium stay card only.
+
+- warmemorial-hero-01, -pool-01, -statue-01, -ship-01, -bomber-01.webp: Naver blog @kslee0691 (https://blog.naver.com/kslee0691/224489235555), Nov 2026, rights unverified (credited top right); resized only.
+- stay-novotel-yongsan-klook.webp: Klook hotel listing photo (Novotel Ambassador Seoul Yongsan, Klook 393913), premium stay card only.
