@@ -1360,3 +1360,14 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/soswaewon-bridge-path-01.webp: Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972), rights unverified, resized
 - photos/soswaewon-jewolldang-01.webp: Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972), rights unverified, resized
 - photos/soswaewon-pavilion-bamboo-01.webp: Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972), rights unverified, resized
+- photos/baekryeonsa-camellia-path-01.webp: Photo: Naver blog @shumi2329 (blog.naver.com/shumi2329/224321929683), rights unverified, resized
+- photos/baekryeonsa-entrance-gate-01.webp: Photo: Naver blog @shumi2329 (blog.naver.com/shumi2329/224321929683), rights unverified, resized
+- photos/baekryeonsa-forest-road-01.webp: Photo: Naver blog @shumi2329 (blog.naver.com/shumi2329/224321929683), rights unverified, resized
+- photos/baekryeonsa-temple-gate-01.webp: Photo: Naver blog @shumi2329 (blog.naver.com/shumi2329/224321929683), rights unverified, resized
+- photos/baekryeonsa-tea-bushes-01.webp: Photo: Naver blog @shumi2329 (blog.naver.com/shumi2329/224321929683), rights unverified, resized
+- photos/baekryeonsa-stone-wall-01.webp: Photo: Naver blog @shumi2329 (blog.naver.com/shumi2329/224321929683), rights unverified, resized
+- photos/baekryeonsa-hanok-01.webp: Photo: Naver blog @shumi2329 (blog.naver.com/shumi2329/224321929683), rights unverified, resized
+- photos/baekryeonsa-bay-view-01.webp: Photo: Naver blog @shumi2329 (blog.naver.com/shumi2329/224321929683), rights unverified, resized
+- photos/baekryeonsa-main-hall-01.webp: Photo: Naver blog @shumi2329 (blog.naver.com/shumi2329/224321929683), rights unverified, resized
+- photos/baekryeonsa-bell-pavilion-01.webp: Photo: Naver blog @shumi2329 (blog.naver.com/shumi2329/224321929683), rights unverified, resized
+- photos/baekryeonsa-courtyard-panorama-01.webp: Photo: Naver blog @shumi2329 (blog.naver.com/shumi2329/224321929683), rights unverified, resized
