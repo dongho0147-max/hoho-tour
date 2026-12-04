@@ -5,24 +5,24 @@ gwangju-holiday-inn:
   name_ko: "홀리데이 인 광주"
   provider: "Klook"
   href: "https://www.klook.com/en-US/hotels/detail/505651-holiday-inn-gwangju-by-ihg/?aid=145455"
-  image: "images/photos/stay-holidayinn-gwangju-01.webp"
-  credit: "Photo: Naver blog inforvill"
+  image: "images/photos/stay-holidayinn-gwangju-klook.webp"
+  credit: "Photo: Klook hotel listing"
 
 sokcho-lotte-resort:
   name: "Lotte Resort Sokcho"
   name_ko: "롯데리조트 속초"
   provider: "Klook"
   href: "https://www.klook.com/en-US/hotels/detail/250618-lotte-resort-sokcho/?aid=145455"
-  image: "images/photos/stay-lotte-sokcho-01.webp"
-  credit: "Photo: Naver blog"
+  image: "images/photos/stay-lotte-sokcho-klook.webp"
+  credit: "Photo: Klook hotel listing"
 
 gangneung-seamarq:
   name: "SEAMARQ Hotel"
   name_ko: "씨마크 호텔"
   provider: "Klook"
   href: "https://www.klook.com/en-US/hotels/detail/428476-seamarq-hotel/?aid=145455"
-  image: "images/photos/stay-seamarq-01.webp"
-  credit: "Photo: Naver blog"
+  image: "images/photos/stay-seamarq-klook.webp"
+  credit: "Photo: Klook hotel listing"
 
 incheon-paradise-city:
   name: "Paradise City"
@@ -37,69 +37,69 @@ tokyo-peninsula:
   name_ko: "더 페닌슐라 도쿄"
   provider: "Klook"
   href: "https://www.klook.com/en-US/hotels/detail/103243-the-peninsula-tokyo/?aid=145455"
-  image: "images/photos/stay-peninsula-tokyo-01.webp"
-  credit: "Photo: Naver blog"
+  image: "images/photos/stay-peninsula-tokyo-klook.webp"
+  credit: "Photo: Klook hotel listing"
 
 gyeongju-lahan-select:
   name: "Lahan Select Gyeongju"
   name_ko: "라한셀렉트 경주"
   provider: "Klook"
   href: "https://www.klook.com/en-US/hotels/detail/564073-lahan-select-gyeongju/?aid=145455"
-  image: "images/photos/stay-lahan-gyeongju-01.webp"
-  credit: "Photo: Naver blog"
+  image: "images/photos/stay-lahan-gyeongju-klook.webp"
+  credit: "Photo: Klook hotel listing"
 
 daejeon-onoma:
   name: "Hotel Onoma Daejeon"
   name_ko: "호텔 오노마 대전"
   provider: "Klook"
   href: "https://www.klook.com/en-US/hotels/detail/656637-hotel-onoma-daejeon-autograph-collection/?aid=145455"
-  image: "images/photos/stay-onoma-daejeon-01.webp"
-  credit: "Photo: Naver blog"
+  image: "images/photos/stay-onoma-daejeon-klook.webp"
+  credit: "Photo: Klook hotel listing"
 
 seoul-signiel:
   name: "SIGNIEL SEOUL"
   name_ko: "시그니엘 서울"
   provider: "Klook"
   href: "https://www.klook.com/en-US/hotels/detail/558233-signiel-seoul/?aid=145455"
-  image: "images/photos/stay-signiel-seoul-01.webp"
-  credit: "Photo: Naver blog"
+  image: "images/photos/stay-signiel-seoul-klook.webp"
+  credit: "Photo: Klook hotel listing"
 
 busan-signiel:
   name: "Signiel Busan"
   name_ko: "시그니엘 부산"
   provider: "Klook"
   href: "https://www.klook.com/en-US/hotels/detail/574485-signiel-busan/?aid=145455"
-  image: "images/photos/stay-signiel-busan-01.webp"
-  credit: "Photo: Naver blog"
+  image: "images/photos/stay-signiel-busan-klook.webp"
+  credit: "Photo: Klook hotel listing"
 
 suwon-novotel:
   name: "Novotel Ambassador Suwon"
   name_ko: "노보텔 앰배서더 수원"
   provider: "Klook"
   href: "https://www.klook.com/en-US/hotels/detail/430554-novotel-ambassador-suwon/?aid=145455"
-  image: "images/photos/stay-novotel-suwon-01.webp"
-  credit: "Photo: Naver blog"
+  image: "images/photos/stay-novotel-suwon-klook.webp"
+  credit: "Photo: Klook hotel listing"
 
 jeonju-lahan:
   name: "Lahan Hotel Jeonju"
   name_ko: "라한호텔 전주"
   provider: "Klook"
   href: "https://www.klook.com/en-US/hotels/detail/913626-lahan-hotel-jeonju/?aid=145455"
-  image: "images/photos/stay-lahan-jeonju-01.webp"
-  credit: "Photo: Naver blog"
+  image: "images/photos/stay-lahan-jeonju-klook.webp"
+  credit: "Photo: Klook hotel listing"
 
 daegu-novotel:
   name: "Novotel Ambassador Daegu"
   name_ko: "노보텔 앰배서더 대구"
   provider: "Klook"
   href: "https://www.klook.com/en-US/hotels/detail/88856-novotel-ambassador-daegu/?aid=145455"
-  image: "images/photos/stay-novotel-daegu-01.webp"
-  credit: "Photo: Naver blog"
+  image: "images/photos/stay-novotel-daegu-klook.webp"
+  credit: "Photo: Klook hotel listing"
 
 jeju-jw:
   name: "JW Marriott Jeju Resort & Spa"
   name_ko: "제주 JW 메리어트 리조트 앤 스파"
   provider: "Klook"
   href: "https://www.klook.com/en-US/hotels/detail/1247643-jw-marriott-jeju-resort--spa/?aid=145455"
-  image: "images/photos/stay-jw-jeju-01.webp"
-  credit: "Photo: Naver blog"
+  image: "images/photos/stay-jw-jeju-klook.webp"
+  credit: "Photo: Klook hotel listing"
