@@ -1179,3 +1179,10 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/stay-lahan-gyeongju-01.webp: premium stay card, Lahan Select Gyeongju (lahan-select-gyeongju-evening.jpg from photo PM hotel folder, Naver blog photo, post URL not captured, resized, cropped).
 
 - photos/stay-paradise-city-02.webp: Paradise City outdoor pool, sunny, premium stay card (replaces stay-paradise-city-01). Naver blog dkstn802, https://blog.naver.com/dkstn802/224489726749 (upload 2026-11-24, cropped 4:3, resized).
+
+- photos/chung-yesan-bridge-{wide,aerial,walk,down}-01.webp: Yedang Lake bridge, Naver blog ddoksugi, https://blog.naver.com/ddoksugi/224498760126 (yesan-yedang-bridge-034, 041, 049, 053; upload 2026-11-30).
+- photos/chung-gongju-{pavilion,river}-01.webp: Gongsanseong, Naver blog arrongida, https://blog.naver.com/arrongida/224497385581 (110, 113; upload 2026-11-29).
+- photos/chung-buyeo-{pavilion,pond}-01.webp: Gungnamji, Naver blog paran-0930, https://blog.naver.com/paran-0930/224432422760 (131, 126).
+- photos/chung-buyeo-{lily,lotus}-01.webp: Gungnamji, Naver blog dahyebyul, https://blog.naver.com/dahyebyul/224485019535 (064, 063).
+- photos/chung-taean-{castle-01,castle-02,swans-01,curve-01,windmill-01,pink-01}.webp: Taean Korea Flower Park, Naver blog bliss_we, https://blog.naver.com/bliss_we/224259387023 (001, 021, 011, 019, 010, 020; April 2026).
+- photos/stay-onoma-daejeon-01.webp: Hotel Onoma Daejeon room view, Naver blog photo (image-search, post URL not captured), from the photo PM hotel folder.

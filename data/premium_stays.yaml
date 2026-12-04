@@ -47,3 +47,11 @@ gyeongju-lahan-select:
   href: "https://www.klook.com/en-US/hotels/detail/564073-lahan-select-gyeongju/?aid=145455"
   image: "images/photos/stay-lahan-gyeongju-01.webp"
   credit: "Photo: Naver blog"
+
+daejeon-onoma:
+  name: "Hotel Onoma Daejeon"
+  name_ko: "호텔 오노마 대전"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/656637-hotel-onoma-daejeon-autograph-collection/?aid=145455"
+  image: "images/photos/stay-onoma-daejeon-01.webp"
+  credit: "Photo: Naver blog"
