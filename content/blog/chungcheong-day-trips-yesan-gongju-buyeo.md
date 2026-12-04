@@ -1,6 +1,7 @@
 ---
-title: "Chungcheong Day Trips from Seoul: Yesan, Gongju, Buyeo and Taean"
-description: "Four day trips in Chungcheong, picked by season: Yesan's 402 m Yedang Lake bridge, the Gongju fortress, Buyeo's Gungnamji pond, and Taean's tulip park."
+aliases: ["/blog/chungcheong-day-trips-yesan-gongju-buyeo-taean/"]
+title: "Chungcheong Day Trips from Seoul: Yesan, and Gongju with Buyeo"
+description: "Two realistic Chungcheong day trips from Seoul: Yesan's 402 m Yedang Lake bridge, and a Baekje day in Gongju and Buyeo."
 date: 2026-12-04
 image: "images/photos/chung-yesan-bridge-wide-01.webp"
 image_alt: "A white suspension bridge across Yedang Lake under a blue sky with clouds"
@@ -28,27 +29,11 @@ stops:
     lat: 36.2696047
     lng: 126.912228
     note: "Oldest artificial pond in Korea, free, always open"
-  - name: "Korea Flower Park (Nature World), Taean"
-    short: "Korea Flower Park"
-    short_ko: "코리아플라워파크"
-    name_ko: "코리아플라워파크 (네이처월드)"
-    lat: 36.6157616
-    lng: 126.3008238
-    note: "Tulip exhibition in April, autumn flower exhibition"
-  - name: "Daejeon Station"
-    short: "Daejeon"
-    short_ko: "대전"
-    name_ko: "대전역"
-    lat: 36.332326
-    lng: 127.434211
-    note: "Hub for this region; see the Daejeon bread guide"
-map_note: "Four separate day trips, not one route. Pick one, or two on a car or taxi day."
+map_note: "Two separate day trips: Yesan on its own, and Gongju with Buyeo on the Baekje route."
 ---
-Chungcheong sits between Seoul and the south, and most of it is easy to reach in a day. This guide covers four places that look their best in different seasons, so you can pick by the month you travel, not by distance. For the region's bread city, see the [Daejeon bread guide](/blog/daejeon-bread-pilgrimage-seongsimdang-dcc/).
+Chungcheong sits between Seoul and the south. These are two separate day trips, not one route: Yesan is in the northwest, and Gongju and Buyeo are the two old Baekje capitals, so they pair up. Taean and Anmyeondo on the west coast have [their own guide](/blog/taean-anmyeondo-gyeguk-ji-ssukkumi-sunset/) because they do not fit a day with these. If you also want the bread city, see the [Daejeon bread guide](/blog/daejeon-bread-pilgrimage-seongsimdang-dcc/) as a separate trip.
 
-Prices and hours come from the county and park pages, checked December 2026. Anything marked (unconfirmed) we could not verify. These are four separate trips, so do one, or two if you have a car.
-
-**Pick by season:** Yesan bridge, all year. Gongju fortress, spring and autumn. Buyeo's Gungnamji, July for lotus. Taean flower park, April for tulips.
+Prices and hours come from the county pages, checked December 2026. Anything marked (unconfirmed) we could not verify.
 
 ## 🌉 Yesan: Korea's longest suspension bridge
 
@@ -78,22 +63,4 @@ Gungnamji is the oldest artificial pond in Korea, dug in the Baekje period (Buye
 
 {{< collage "images/photos/chung-buyeo-lily-01.webp|Giant lily pads with a duck resting on one|Photo: Naver blog dahyebyul (blog.naver.com/dahyebyul/224485019535)" "images/photos/chung-buyeo-lotus-01.webp|A purple water lily among round leaves|Photo: Naver blog dahyebyul (blog.naver.com/dahyebyul/224485019535)" >}}
 
-**Getting there.** We could not confirm a direct Seoul to Buyeo train. Check the bus timetable, and ask whether to combine it with Gongju on one car day (unconfirmed).
-
-## 🌷 Taean: tulips at Korea Flower Park
-
-Korea Flower Park is at Nature World, 200 Maegeompo-gil, Namyeon-myeon, Taean (not at Kkotji Beach). The 2026 tulip exhibition ran April 1 to May 6 with gates open from 09:00, entry until 17:00 and closing at 18:00. Adult tickets for the tulip exhibition were 14,000 won. The autumn flower exhibition ran September 17 to November 1, 2026 at 10,000 won for adults (park site). Dates for 2027 are not out yet (unconfirmed).
-
-{{< collage "images/photos/chung-taean-castle-01.webp|Tulip beds in red and yellow patterns in front of a small castle gate|Photo: Naver blog bliss_we (blog.naver.com/bliss_we/224259387023)" "images/photos/chung-taean-castle-02.webp|A castle gate behind red, yellow and purple tulips|Photo: Naver blog bliss_we (blog.naver.com/bliss_we/224259387023)" >}}
-
-{{< collage "images/photos/chung-taean-swans-01.webp|Yellow tulips with swan statues under cherry blossoms|Photo: Naver blog bliss_we (blog.naver.com/bliss_we/224259387023)" "images/photos/chung-taean-curve-01.webp|Curving rows of red and yellow tulips along a stream|Photo: Naver blog bliss_we (blog.naver.com/bliss_we/224259387023)" >}}
-
-{{< collage "images/photos/chung-taean-windmill-01.webp|A windmill above red tulips and cherry blossoms|Photo: Naver blog bliss_we (blog.naver.com/bliss_we/224259387023)" "images/photos/chung-taean-pink-01.webp|Pink tulips with cherry trees behind|Photo: Naver blog bliss_we (blog.naver.com/bliss_we/224259387023)" >}}
-
-These photos were taken in April 2026. **Getting there.** We could not confirm public transport from Seoul to Nature World (unconfirmed), so check the park site before you plan without a car.
-
-## 🛏️ Where to stay
-
-The base for this region is Daejeon, on the KTX line, with the Seongsimdang bakery and Soje-dong cafes close to the station.
-
-{{< premium-stay id="daejeon-onoma" reason="A high-end hotel as a comfortable base in Daejeon. Check current rates and rooms on Klook." >}}
+**Getting there.** Gongju and Buyeo are the two old Baekje capitals and are usually paired on one trip. We could not confirm a direct Seoul to Buyeo train or the bus time between Gongju and Buyeo, so check the bus timetable before you plan the day without a car (unconfirmed).
