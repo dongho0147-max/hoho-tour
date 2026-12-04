@@ -204,6 +204,8 @@ The other strong windows are late November for autumn leaves and winter for clea
 
 Skip the Skytree on a cloudy day, because the whole point is the view and the window surcharge is real money. Skip teamLab if you hate timed tickets, because the whole visit runs on a slot you booked a week ago. And skip Golden Gai with a big group, because the bars seat six people and the table charge punishes a crowd.
 
+{{< premium-stay id="tokyo-peninsula" reason="A high-end hotel as a comfortable base in Tokyo. Check current rates and rooms on Klook." >}}
+
 ## 🗺️ Your 3-day route at a glance
 
 | When | Where | What to do |

@@ -180,6 +180,8 @@ landmarks:
 
 {{< sticker kind="warning" >}}
 
+{{< premium-stay id="sokcho-lotte-resort" reason="속초에서 편하게 하룻밤 묵을 수 있는 바닷가 리조트 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요." >}}
+
 ## 🗺️ 속초 1박 2일 시간대별 코스
 
 아래는 제안 일정이에요.

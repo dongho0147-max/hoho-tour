@@ -7,3 +7,43 @@ gwangju-holiday-inn:
   href: "https://www.klook.com/en-US/hotels/detail/505651-holiday-inn-gwangju-by-ihg/?aid=145455"
   image: "images/photos/stay-holidayinn-gwangju-01.webp"
   credit: "Photo: Naver blog inforvill"
+
+sokcho-lotte-resort:
+  name: "Lotte Resort Sokcho"
+  name_ko: "롯데리조트 속초"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/250618-lotte-resort-sokcho/?aid=145455"
+  image: "images/photos/stay-lotte-sokcho-01.webp"
+  credit: "Photo: Naver blog"
+
+gangneung-seamarq:
+  name: "SEAMARQ Hotel"
+  name_ko: "씨마크 호텔"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/428476-seamarq-hotel/?aid=145455"
+  image: "images/photos/stay-seamarq-01.webp"
+  credit: "Photo: Naver blog"
+
+incheon-paradise-city:
+  name: "Paradise City"
+  name_ko: "파라다이스 시티"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/272152-paradise-city/?aid=145455"
+  image: "images/photos/stay-paradise-city-01.webp"
+  credit: "Photo: Naver blog"
+
+tokyo-peninsula:
+  name: "The Peninsula Tokyo"
+  name_ko: "더 페닌슐라 도쿄"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/103243-the-peninsula-tokyo/?aid=145455"
+  image: "images/photos/stay-peninsula-tokyo-01.webp"
+  credit: "Photo: Naver blog"
+
+gyeongju-lahan-select:
+  name: "Lahan Select Gyeongju"
+  name_ko: "라한셀렉트 경주"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/564073-lahan-select-gyeongju/?aid=145455"
+  image: "images/photos/stay-lahan-gyeongju-01.webp"
+  credit: "Photo: Naver blog"

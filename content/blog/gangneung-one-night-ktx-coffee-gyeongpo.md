@@ -164,6 +164,8 @@ For a mid-range stay near the beach, Skybay Hotel Gyeongpo is about 224,000 won 
 | Next 11:00 | Ojukheon House | 1 hour |
 | Next 13:00 | KTX back to Seoul | 2 hours |
 
+{{< premium-stay id="gangneung-seamarq" reason="A beachfront hotel for a comfortable night in Gangneung. Check current rates and rooms on Klook." >}}
+
 ## 🍽️ Keep eating around Gangneung
 
 - [Sokcho and Seoraksan in one night from Seoul](/blog/sokcho-seorak-one-night-from-seoul/) - the next stop up the east coast, with the mountain, the beach, and the same overnight rhythm.

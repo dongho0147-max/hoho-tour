@@ -141,6 +141,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 | 16:30 | Hwangridan-gil | 2 hours | Eat, shop, cafe |
 | 19:00 | Bus to Gyeongju Station, KTX home | - | Last trains run late |
 
+{{< premium-stay id="gyeongju-lahan-select" reason="A hotel for a comfortable night in Gyeongju. Check current rates and rooms on Klook." >}}
+
 ## 🌙 Keep going after dark
 
 One day is enough for the sights, but Gyeongju changes after sunset. For the pond lights, the lit wooden bridge, and the late snack street, read [Gyeongju at Night: Donggung Palace, Wolji Pond, and Woljeonggyo](/blog/gyeongju-night-donggung-wolji/).

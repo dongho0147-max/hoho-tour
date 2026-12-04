@@ -149,6 +149,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 | 15:00-17:00 | Wolmido | Sea Train or promenade walk |
 | 17:00 onward | Line 1 back to Seoul | Dinner back in the city |
 
+{{< premium-stay id="incheon-paradise-city" reason="A resort hotel as a comfortable base for the night in Incheon. Check current rates and rooms on Klook." >}}
+
 ## 🍜 Keep eating back in Seoul
 
 One day of noodles and sea wind works up an appetite for the next one. Back in the city, walk the stalls with [Seoul Market Food Walk](/blog/seoul-market-food-walk/), sit down to the old restaurants in [Seoul Old Restaurants: Baekban and BBQ](/blog/seoul-old-restaurants-baekban-bbq/), or slow down in the cafes of [Seoul Cafe Crawl: Seongsu, Yeonnam, Ikseon](/blog/seoul-cafes-seongsu-yeonnam-ikseon/).

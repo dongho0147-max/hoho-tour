@@ -1171,3 +1171,9 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/jeonju-imsil-cheese-flowers-01/hill-01/garden-01.webp: Imsil Cheese Theme Park, Oct 2026. Naver blog plusidea_, https://blog.naver.com/plusidea_/224438109317 (009, 019, 006).
 
 - photos/stay-holidayinn-gwangju-01.webp: Holiday Inn Gwangju exterior, premium stay card (Gwangju guide). Naver blog inforvill, https://blog.naver.com/inforvill/224371241684 (holidayinn-gwangju-exterior, shot 2026-07-25, resized).
+
+- photos/stay-lotte-sokcho-01.webp: premium stay card, Lotte Resort Sokcho (lotte-resort-sokcho-aerial.jpg from photo PM hotel folder, Naver blog photo, post URL not captured, resized).
+- photos/stay-seamarq-01.webp: premium stay card, SEAMARQ Hotel (seamarq-exterior-beach.jpg from photo PM hotel folder, Naver blog photo, post URL not captured, resized).
+- photos/stay-paradise-city-01.webp: premium stay card, Paradise City (paradise-city-terrace.jpg from photo PM hotel folder, Naver blog photo, post URL not captured, resized).
+- photos/stay-peninsula-tokyo-01.webp: premium stay card, The Peninsula Tokyo (peninsula-tokyo-room.jpg from photo PM hotel folder, Naver blog photo, post URL not captured, resized).
+- photos/stay-lahan-gyeongju-01.webp: premium stay card, Lahan Select Gyeongju (lahan-select-gyeongju-evening.jpg from photo PM hotel folder, Naver blog photo, post URL not captured, resized, cropped).

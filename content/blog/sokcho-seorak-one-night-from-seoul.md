@@ -171,6 +171,8 @@ Skip the overnight plan if you only want the mountain and nothing else. A day to
 
 {{< sticker kind="warning" >}}
 
+{{< premium-stay id="sokcho-lotte-resort" reason="A seaside resort hotel for a comfortable night in Sokcho. Check current rates and rooms on Klook." >}}
+
 ## 🗺️ Your one-night route, hour by hour
 
 | When | Where | What to do |
