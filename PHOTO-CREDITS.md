@@ -1273,3 +1273,4 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - stay-staz-premier-dongtan-klook.webp: Klook hotel listing photo (Klook 913685), premium stay card only.
 - yeongwol-jangneung-01, -05, -07.webp: Naver blog @myhee0831 (https://blog.naver.com/myhee0831/224492900262); -02, -03, -04, -06: Naver blog @heri_tale (https://blog.naver.com/heri_tale/224499092045); -08, -09: Naver blog @heri_tale (https://blog.naver.com/heri_tale/224498485308); Nov-Dec 2026, rights unverified (credited top right); resized only (04 auto-rotated).
 - stay-donggang-cistar-klook.webp: Klook hotel listing photo (Klook 329894), premium stay card only.
+- home-bg-lounge-11.webp: AI 편집 파생 이미지 (AI-edited derivative), 기준 원본 Pexels 7412599 (https://www.pexels.com/photo/7412599/), 1920px web version. Home background (replaces gallery G6).

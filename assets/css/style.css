@@ -1273,3 +1273,7 @@ body:has(.home-map--first) .home-map--first,body:has(.home-map--first) .feature,
 /* home v10: gallery G6 backdrop (Pexels, Yan Krukau) */
 body:has(.home-map--first){--bgph:url(/images/photos/home-bg-gallery-g6.webp)}
 body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.06),rgba(252,249,243,.12)),var(--bgph) center/cover no-repeat}
+
+/* home v11: lounge backdrop (AI-edited derivative of Pexels 7412599), thin frosted panels as v8 */
+body:has(.home-map--first){--bgph:url(/images/photos/home-bg-lounge-11.webp)}
+body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.1),rgba(252,249,243,.18)),var(--bgph) center/cover no-repeat}

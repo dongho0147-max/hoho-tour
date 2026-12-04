@@ -75,7 +75,7 @@ Yeongwol County lists model restaurants on its tourism site. Three are on street
 
 **Donggang Cistar** (160 Sajimak-gil, Yeongwol-eup) is a hotel listed on Klook (checked 4 Dec 2026). Check current rates there. The county also lists a Korean restaurant under the same address, "Donggang Cistar Korean Restaurant", as a model restaurant, so you can eat at the hotel. By the map it is about 6 km north-east of Jangneung in a straight line. I did not verify the room types or a shuttle.
 
-{{< premium-stay id="donggang-cistar" reason="A well-reviewed hotel with a county-listed restaurant at the same address. Check current rates on Klook." >}}
+{{< premium-stay id="donggang-cistar" reason="A hotel with a county-listed restaurant at the same address. Check current rates on Klook." >}}
 
 {{< collage "images/photos/yeongwol-jangneung-08.webp|River and mountains in the Yeongwol area|Photo: Naver blog @heri_tale (blog.naver.com/heri_tale/224498485308)" "images/photos/yeongwol-jangneung-09.webp|A river bend seen from above|Photo: Naver blog @heri_tale (blog.naver.com/heri_tale/224498485308)" >}}
 
