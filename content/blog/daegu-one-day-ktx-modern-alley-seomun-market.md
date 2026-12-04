@@ -169,6 +169,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 - 20:00 Seomun Night Market (Fri to Sun only), 1.5 hours, **Line 3**, **Seomun Market Station**
 - 22:00 KTX home from Dongdaegu, -, Check the last train the day before (unconfirmed)
 
+{{< premium-stay id="daegu-novotel" reason="A hotel as a comfortable base for the night in Daegu. Check current rates and rooms on Klook." >}}
+
 ## 🧭 Keep going from Daegu
 
 Daegu sits on the same KTX line as two of our other favorite trips. North toward Seoul, [Gyeongju in One Day by KTX](/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/) pairs **Bulguksa Temple** with the tomb park an hour away. South, [Busan in Two Bowls](/blog/busan-pork-soup-milmyeon/) keeps the food theme going with pork soup and milmyeon at the end of the line.

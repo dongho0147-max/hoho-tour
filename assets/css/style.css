@@ -1207,3 +1207,16 @@ html:not(.is-touch) .home-map--first .map-pin[data-href]:hover text,.home-map--f
 .premium-stay__cta a{display:inline-block;background:#1f1f1f;color:#fff!important;border-radius:8px;padding:9px 16px;font-weight:600;text-decoration:none}
 .premium-stay__credit{font-size:11px;color:#888}
 @media(max-width:640px){.premium-stay{grid-template-columns:1fr}.premium-stay img{min-height:0;aspect-ratio:4/3}}
+
+/* collection pages (2026-12-04): region jump bar + cards */
+.coll-jump{position:sticky;top:0;z-index:5;display:flex;gap:8px;flex-wrap:wrap;padding:10px 0;margin:0 0 18px;background:#fff;border-bottom:1px solid #eee}
+.coll-jump a{font-size:13px;font-weight:600;padding:6px 12px;border:1px solid #ddd;border-radius:999px;text-decoration:none;color:inherit}
+.coll-jump a:hover{background:#f4f4f4}
+.coll-region{margin:0 0 36px;scroll-margin-top:70px}
+.coll-region h2{margin:0 0 12px}
+.coll-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.coll-grid .premium-stay{margin:0}
+.premium-stay--v{grid-template-columns:1fr}
+.premium-stay--v img{aspect-ratio:4/3;min-height:0}
+.premium-stay__guides{font-size:13px}
+@media(max-width:700px){.coll-grid{grid-template-columns:1fr}}

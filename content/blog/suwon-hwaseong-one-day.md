@@ -160,6 +160,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 {{< collage "images/photos/suwon-gabojung-galbi-naver-01.webp|Kabojung, dish 1|Photo: Naver blog" "images/photos/suwon-gabojung-galbi-naver-03.webp|Kabojung, dish 2|Photo: Naver blog" >}}
 
+{{< premium-stay id="suwon-novotel" reason="A hotel as a comfortable base in Suwon. Check current rates and rooms on Klook." >}}
+
 ## 🗺️ Your one-day route, hour by hour
 
 | When | Where | What to do |

@@ -172,6 +172,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 {{< collage "images/photos/jeonju-sambaekjip-kongnamul-naver-01.webp|Sambaek-jip, dish 1|Photo: Naver blog" "images/photos/jeonju-sambaekjip-kongnamul-naver-03.webp|Sambaek-jip, dish 2|Photo: Naver blog" >}}
 
+{{< premium-stay id="jeonju-lahan" reason="A hotel as a comfortable base for the night in Jeonju. Check current rates and rooms on Klook." >}}
+
 ## 🗺️ Your one-day route, hour by hour
 
 | When | Where | What to do |

@@ -194,6 +194,8 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 {{< collage "images/photos/jeonju-sambaekjip-kongnamul-naver-01.webp|삼백집 음식 사진 1|사진: 네이버 블로그" "images/photos/jeonju-sambaekjip-kongnamul-naver-03.webp|삼백집 음식 사진 2|사진: 네이버 블로그" >}}
 
+{{< premium-stay id="jeonju-lahan" reason="전주에서 편하게 하룻밤 묵을 수 있는 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요." >}}
+
 ## 🗺️ 시간별 하루 경로
 
 아래는 제안 일정이에요.

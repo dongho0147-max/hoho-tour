@@ -55,3 +55,51 @@ daejeon-onoma:
   href: "https://www.klook.com/en-US/hotels/detail/656637-hotel-onoma-daejeon-autograph-collection/?aid=145455"
   image: "images/photos/stay-onoma-daejeon-01.webp"
   credit: "Photo: Naver blog"
+
+seoul-signiel:
+  name: "SIGNIEL SEOUL"
+  name_ko: "시그니엘 서울"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/558233-signiel-seoul/?aid=145455"
+  image: "images/photos/stay-signiel-seoul-01.webp"
+  credit: "Photo: Naver blog"
+
+busan-signiel:
+  name: "Signiel Busan"
+  name_ko: "시그니엘 부산"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/574485-signiel-busan/?aid=145455"
+  image: "images/photos/stay-signiel-busan-01.webp"
+  credit: "Photo: Naver blog"
+
+suwon-novotel:
+  name: "Novotel Ambassador Suwon"
+  name_ko: "노보텔 앰배서더 수원"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/430554-novotel-ambassador-suwon/?aid=145455"
+  image: "images/photos/stay-novotel-suwon-01.webp"
+  credit: "Photo: Naver blog"
+
+jeonju-lahan:
+  name: "Lahan Hotel Jeonju"
+  name_ko: "라한호텔 전주"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/913626-lahan-hotel-jeonju/?aid=145455"
+  image: "images/photos/stay-lahan-jeonju-01.webp"
+  credit: "Photo: Naver blog"
+
+daegu-novotel:
+  name: "Novotel Ambassador Daegu"
+  name_ko: "노보텔 앰배서더 대구"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/88856-novotel-ambassador-daegu/?aid=145455"
+  image: "images/photos/stay-novotel-daegu-01.webp"
+  credit: "Photo: Naver blog"
+
+jeju-jw:
+  name: "JW Marriott Jeju Resort & Spa"
+  name_ko: "제주 JW 메리어트 리조트 앤 스파"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/1247643-jw-marriott-jeju-resort--spa/?aid=145455"
+  image: "images/photos/stay-jw-jeju-01.webp"
+  credit: "Photo: Naver blog"

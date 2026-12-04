@@ -1,0 +1,87 @@
+# /stay/ collection page. One premium stay per region group; `guides` are blog slugs.
+# Stay data (name, Klook link, photo, credit) lives in data/premium_stays.yaml.
+groups:
+  - id: seoul
+    name: "Seoul"
+    name_ko: "서울"
+    stays:
+      - id: seoul-signiel
+        guides: [seoul-essential-3-day-guide]
+        reason: "A high-end hotel as a comfortable base in Seoul. Check current rates and rooms on Klook."
+        reason_ko: "서울에서 편하게 머물 수 있는 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+  - id: gyeonggi
+    name: "Incheon and Gyeonggi"
+    name_ko: "인천·경기"
+    stays:
+      - id: incheon-paradise-city
+        guides: [incheon-day-trip-from-seoul]
+        reason: "A resort hotel as a comfortable base for the night in Incheon. Check current rates and rooms on Klook."
+        reason_ko: "인천에서 편하게 묵을 수 있는 리조트 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: suwon-novotel
+        guides: [suwon-hwaseong-one-day]
+        reason: "A hotel as a comfortable base in Suwon. Check current rates and rooms on Klook."
+        reason_ko: "수원에서 편하게 머물 수 있는 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+  - id: gangwon
+    name: "Gangwon"
+    name_ko: "강원"
+    stays:
+      - id: sokcho-lotte-resort
+        guides: [sokcho-seorak-one-night-from-seoul]
+        reason: "A seaside resort hotel for a comfortable night in Sokcho. Check current rates and rooms on Klook."
+        reason_ko: "속초에서 편하게 하룻밤 묵을 수 있는 바닷가 리조트 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: gangneung-seamarq
+        guides: [gangneung-one-night-ktx-coffee-gyeongpo]
+        reason: "A beachfront hotel for a comfortable night in Gangneung. Check current rates and rooms on Klook."
+        reason_ko: "강릉에서 편하게 하룻밤 묵을 수 있는 해변 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+  - id: chungcheong
+    name: "Chungcheong"
+    name_ko: "충청"
+    stays:
+      - id: daejeon-onoma
+        guides: [chungcheong-day-trips-yesan-gongju-buyeo-taean, daejeon-bread-pilgrimage-seongsimdang-dcc]
+        reason: "A high-end hotel as a comfortable base in Daejeon. Check current rates and rooms on Klook."
+        reason_ko: "대전에서 편하게 머물 수 있는 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+  - id: jeolla
+    name: "Jeolla"
+    name_ko: "전라"
+    stays:
+      - id: jeonju-lahan
+        guides: [jeonju-one-day-hanok-bibimbap-gaekridan]
+        reason: "A hotel as a comfortable base for the night in Jeonju. Check current rates and rooms on Klook."
+        reason_ko: "전주에서 편하게 하룻밤 묵을 수 있는 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: gwangju-holiday-inn
+        guides: [gwangju-one-day-ktx-songjeong-yangnim-mudeungsan]
+        reason: "A big-brand hotel as a comfortable base for the night in Gwangju. Check current rates and rooms on Klook."
+        reason_ko: "광주에서 하룻밤 편하게 묵을 수 있는 글로벌 브랜드 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+  - id: gyeongsang
+    name: "Gyeongsang"
+    name_ko: "경상"
+    stays:
+      - id: busan-signiel
+        guides: [busan-2-day-haeundae-gwangalli-gamcheon]
+        reason: "A high-end hotel as a comfortable base in Busan. Check current rates and rooms on Klook."
+        reason_ko: "부산에서 편하게 머물 수 있는 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: daegu-novotel
+        guides: [daegu-one-day-ktx-modern-alley-seomun-market]
+        reason: "A hotel as a comfortable base for the night in Daegu. Check current rates and rooms on Klook."
+        reason_ko: "대구에서 편하게 하룻밤 묵을 수 있는 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: gyeongju-lahan-select
+        guides: [gyeongju-one-day-ktx-bulguksa-hwangridan, gyeongju-night-donggung-wolji]
+        reason: "A hotel for a comfortable night in Gyeongju. Check current rates and rooms on Klook."
+        reason_ko: "경주에서 편하게 하룻밤 묵을 수 있는 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+  - id: jeju
+    name: "Jeju"
+    name_ko: "제주"
+    stays:
+      - id: jeju-jw
+        guides: [jeju-3-days-no-car]
+        reason: "A resort hotel as a comfortable base on Jeju. Check current rates and rooms on Klook."
+        reason_ko: "제주에서 편하게 머물 수 있는 리조트 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+  - id: tokyo
+    name: "Tokyo"
+    name_ko: "도쿄"
+    stays:
+      - id: tokyo-peninsula
+        guides: [tokyo-essential-3-day-guide]
+        reason: "A high-end hotel as a comfortable base in Tokyo. Check current rates and rooms on Klook."
+        reason_ko: "도쿄에서 편하게 머물 수 있는 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."

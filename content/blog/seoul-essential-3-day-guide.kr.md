@@ -403,6 +403,8 @@ faq:
 
 {{< figure src="images/photos/seoul-naver-lake-tower-01.webp" alt="단풍 든 나무가 둘러싼 호수 위로 솟은 유리 고층 건물" caption="노을 속 단풍 든 호수와 고층 건물이에요. 사진: 네이버 블로그 picnu (blog.naver.com/picnu/223621377400)" >}}
 
+{{< premium-stay id="seoul-signiel" reason="서울에서 편하게 머물 수 있는 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요." >}}
+
 ## 🗺️ 3일 일정 요약
 
 | 날짜 | 오전 | 오후 | 저녁 |

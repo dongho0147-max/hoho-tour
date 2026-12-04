@@ -193,6 +193,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 {{< aff href="https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455" text="Get Haeundae Sky Capsule and Beach Train tickets" >}}
 
+{{< premium-stay id="busan-signiel" reason="A high-end hotel as a comfortable base in Busan. Check current rates and rooms on Klook." >}}
+
 ## 🍜 Keep eating in Busan
 
 Two days of beach walks work up an appetite. For the full bowl-by-bowl version of this trip, read [Busan in Two Bowls: Dwaeji Gukbap and Milmyeon](/blog/busan-pork-soup-milmyeon/): the 24-hour soup alley in Seomyeon, beef soup by Haeundae Beach, and the birthplace of milmyeon in Uam-dong.

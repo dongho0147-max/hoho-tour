@@ -1186,3 +1186,10 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/chung-buyeo-{lily,lotus}-01.webp: Gungnamji, Naver blog dahyebyul, https://blog.naver.com/dahyebyul/224485019535 (064, 063).
 - photos/chung-taean-{castle-01,castle-02,swans-01,curve-01,windmill-01,pink-01}.webp: Taean Korea Flower Park, Naver blog bliss_we, https://blog.naver.com/bliss_we/224259387023 (001, 021, 011, 019, 010, 020; April 2026).
 - photos/stay-onoma-daejeon-01.webp: Hotel Onoma Daejeon room view, Naver blog photo (image-search, post URL not captured), from the photo PM hotel folder.
+
+- photos/stay-signiel-seoul-01.webp: premium stay card, SIGNIEL SEOUL (signiel-seoul-room-nightview.jpg from photo PM hotel folder, Naver blog photo via image search, post URL not captured, cropped 4:3, resized).
+- photos/stay-signiel-busan-01.webp: premium stay card, Signiel Busan (signiel-busan-room.jpg from photo PM hotel folder, Naver blog photo via image search, post URL not captured, cropped 4:3, resized).
+- photos/stay-novotel-suwon-01.webp: premium stay card, Novotel Ambassador Suwon (novotel-suwon-room.jpg from photo PM hotel folder, Naver blog photo via image search, post URL not captured, cropped 4:3, resized).
+- photos/stay-lahan-jeonju-01.webp: premium stay card, Lahan Hotel Jeonju (lahan-jeonju-lounge-hanok-view.jpg from photo PM hotel folder, Naver blog photo via image search, post URL not captured, cropped 4:3, resized).
+- photos/stay-novotel-daegu-01.webp: premium stay card, Novotel Ambassador Daegu (novotel-daegu-room.jpg from photo PM hotel folder, Naver blog photo via image search, post URL not captured, cropped 4:3, resized).
+- photos/stay-jw-jeju-01.webp: premium stay card, JW Marriott Jeju Resort & Spa (jw-marriott-jeju-entrance.jpg from photo PM hotel folder, Naver blog photo via image search, post URL not captured, cropped 4:3, resized).

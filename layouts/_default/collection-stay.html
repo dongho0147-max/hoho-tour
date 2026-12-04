@@ -1,0 +1,36 @@
+{{ define "main" }}
+{{ $ko := eq site.Language.Lang "kr" }}
+<div class="page-head">
+<p class="eyebrow">{{ cond $ko "모아보기" "Collection" }}</p>
+<h1>{{ .Title }}</h1>
+{{ with .Content }}<div class="intro">{{ . }}</div>{{ end }}
+</div>
+{{ $groups := site.Data.collection_stay.groups }}
+<nav class="coll-jump" aria-label="{{ cond $ko "권역" "Regions" }}">
+{{ range $groups }}<a href="#{{ .id }}">{{ cond $ko .name_ko .name }}</a>{{ end }}
+</nav>
+{{ range $groups }}
+<section class="coll-region" id="{{ .id }}">
+<h2>{{ cond $ko .name_ko .name }}</h2>
+<div class="coll-grid">
+{{ range .stays }}
+{{ $s := index site.Data.premium_stays .id }}
+{{ $name := cond (and $ko $s.name_ko) $s.name_ko $s.name }}
+{{ $final := partial "aff-link.html" (dict "href" $s.href) }}
+<div class="premium-stay premium-stay--v">
+<img src="{{ $s.image | relURL }}" alt="{{ $name }}" loading="lazy">
+<div class="premium-stay__body">
+<p class="premium-stay__tag">{{ cond $ko "프리미엄 픽" "Premium pick" }}</p>
+<p class="premium-stay__name">{{ $name }}</p>
+<p class="premium-stay__reason">{{ cond $ko .reason_ko .reason }}</p>
+<p class="premium-stay__cta"><a href="{{ $final }}" target="_blank" rel="sponsored noopener">{{ cond $ko (printf "%s에서 요금 보기" $s.provider) (printf "See rates on %s" $s.provider) }} &rarr;</a></p>
+<p class="premium-stay__guides">{{ cond $ko "가이드:" "In the guide:" }}
+{{ range $i, $g := .guides }}{{ with site.GetPage (printf "/blog/%s" $g) }}{{ if $i }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}</p>
+<p class="premium-stay__credit">{{ $s.credit }}</p>
+</div>
+</div>
+{{ end }}
+</div>
+</section>
+{{ end }}
+{{ end }}

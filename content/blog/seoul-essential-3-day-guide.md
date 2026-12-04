@@ -274,6 +274,8 @@ The old-school version of that dinner, beef soup at dawn and barbecue at night, 
 
 {{< aff href="https://www.klook.com/en-US/destination/c13-seoul/?aid=145455" text="Explore Seoul tours and tickets on Klook" >}}
 
+{{< premium-stay id="seoul-signiel" reason="A high-end hotel as a comfortable base in Seoul. Check current rates and rooms on Klook." >}}
+
 ## 🗺️ Your 3 days at a glance
 
 | Day | Morning | Afternoon | Evening |

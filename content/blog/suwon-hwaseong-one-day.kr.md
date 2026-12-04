@@ -166,6 +166,8 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 {{< collage "images/photos/suwon-gabojung-galbi-naver-01.webp|가보정 음식 사진 1|사진: 네이버 블로그" "images/photos/suwon-gabojung-galbi-naver-03.webp|가보정 음식 사진 2|사진: 네이버 블로그" >}}
 
+{{< premium-stay id="suwon-novotel" reason="수원에서 편하게 머물 수 있는 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요." >}}
+
 ## 🗺️ 시간대별 하루 경로
 
 아래는 제안 일정이에요.
