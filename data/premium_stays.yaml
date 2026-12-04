@@ -127,3 +127,51 @@ seoul-park-hyatt:
   href: "https://www.klook.com/en-US/hotels/detail/338840-park-hyatt-seoul/?aid=145455"
   image: "images/photos/stay-park-hyatt-seoul-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+seoul-mercure-hongdae:
+  name: "Mercure Ambassador Seoul Hongdae"
+  name_ko: "머큐어 앰배서더 서울 홍대"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/862331-mercure-ambassador-seoul-hongdae/?aid=145455"
+  image: "images/photos/stay-mercure-hongdae-klook.webp"
+  credit: "Photo: Klook hotel listing"
+
+seoul-conrad:
+  name: "Conrad Seoul"
+  name_ko: "콘래드 서울"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/433214-conrad-seoul/?aid=145455"
+  image: "images/photos/stay-conrad-seoul-klook.webp"
+  credit: "Photo: Klook hotel listing"
+
+seoul-lotte-world:
+  name: "Lotte Hotel World"
+  name_ko: "롯데호텔 월드"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/261206-lotte-hotel-world/?aid=145455"
+  image: "images/photos/stay-lotte-hotel-world-klook.webp"
+  credit: "Photo: Klook hotel listing"
+
+seoul-josun-palace:
+  name: "Josun Palace, a Luxury Collection Hotel, Seoul Gangnam"
+  name_ko: "조선 팰리스 서울 강남"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/862847-josun-palace-a-luxury-collection-hotel-seoul-gangnam/?aid=145455"
+  image: "images/photos/stay-josun-palace-gangnam-klook.webp"
+  credit: "Photo: Klook hotel listing"
+
+seoul-westin-josun:
+  name: "The Westin Josun Seoul"
+  name_ko: "웨스틴 조선 서울"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/249706-the-westin-josun-seoul/?aid=145455"
+  image: "images/photos/stay-westin-josun-seoul-klook.webp"
+  credit: "Photo: Klook hotel listing"
+
+seoul-shilla:
+  name: "The Shilla Seoul"
+  name_ko: "서울 신라호텔"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/391863-the-shilla-seoul/?aid=145455"
+  image: "images/photos/stay-shilla-seoul-klook.webp"
+  credit: "Photo: Klook hotel listing"

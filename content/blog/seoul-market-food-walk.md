@@ -108,3 +108,5 @@ A few practical things worth knowing before you go. Eat a small breakfast before
 {{< sticker kind="checklist" >}}
 
 Still hungry after the market? [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/) runs beef soup at dawn, baekban at noon, and barbecue at night, and the [Seoul cafe crawl](/blog/seoul-cafes-seongsu-yeonnam-ikseon/) ends the day in the hanok lanes of Ikseon-dong.
+
+{{< premium-stay id="seoul-westin-josun" reason="A hotel on Sogong-ro in Jung-gu, central Seoul. Check current rates and rooms on Klook." >}}

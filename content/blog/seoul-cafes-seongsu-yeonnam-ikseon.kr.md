@@ -136,3 +136,5 @@ stops:
 카페 크롤 후에도 배가 고픈가요? [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 **광장시장**에서 빈대떡과 마약김밥으로 시작하고, [서울의 오래된 식당](/kr/blog/seoul-old-restaurants-baekban-bbq/)은 새벽 소고기 국물, 낮 삼계탕, 밤 바비큐로 이어져요.
 
 {{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="클룩에서 광장시장 먹거리·성곽 워킹투어 보기" >}}
+
+{{< premium-stay id="seoul-mercure-hongdae" reason="마포구 양화로의 호텔로 연남동과 가까워요. 현재 요금과 객실은 클룩에서 확인하세요." >}}

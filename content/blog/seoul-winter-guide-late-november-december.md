@@ -144,3 +144,5 @@ Three things that work in December.
 - [Seoul market food walk: Gwangjang and the old markets](/blog/seoul-market-food-walk/) - the hot bowls that finish a cold market morning.
 - [Han River at night: cruise and ramyeon](/blog/seoul-night-han-river-cruise-ramyeon/) - the river after dark, when the lights double on black water.
 - [Seoul in 3 days: the essential route](/blog/seoul-essential-3-day-guide/) - the full Seoul base plan, if this winter guide is one stop on a longer trip.
+
+{{< premium-stay id="seoul-lotte-world" reason="A hotel on Olympic-ro in Songpa-gu. Check current rates and rooms on Klook." >}}

@@ -142,3 +142,5 @@ stops:
 | 늦은 저녁 | 반포 또는 뚝섬한강공원 | 편의점 한강 라면 |
 
 서울의 저녁을 이어 가세요. [서울 카페 크롤](/kr/blog/seoul-cafes-seongsu-yeonnam-ikseon/)은 낮엔 창고 카페, 해 진 뒤엔 한옥 골목을 돌고, [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 다음 날 아침 **광장시장**에서 시작해요.
+
+{{< premium-stay id="seoul-conrad" reason="영등포구 여의도 국제금융로, 한강 가까이에 있는 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요." >}}

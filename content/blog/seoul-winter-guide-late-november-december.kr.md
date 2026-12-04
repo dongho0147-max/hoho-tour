@@ -168,3 +168,5 @@ stops:
 - [서울 시장 먹거리 투어: 광장시장과 오래된 시장](/kr/blog/seoul-market-food-walk/) - 추운 시장 아침을 마무리하는 뜨거운 그릇들이에요.
 - [밤의 한강: 크루즈와 라면](/kr/blog/seoul-night-han-river-cruise-ramyeon/) - 불빛이 검은 물 위에 비치는 해 진 뒤의 강이에요.
 - [서울 3일: 필수 코스](/kr/blog/seoul-essential-3-day-guide/) - 이 겨울 가이드가 더 긴 여행의 한 정거장이라면 보는 서울 전체 기본 계획이에요.
+
+{{< premium-stay id="seoul-lotte-world" reason="송파구 올림픽로에 있는 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요." >}}

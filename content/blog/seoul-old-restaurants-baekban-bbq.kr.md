@@ -129,3 +129,5 @@ image_alt: "Seolleongtang, milky ox-bone soup with sliced beef and scallions"
 {{< figure src="images/photos/seoul-commons-gwangjang-gate-01.webp" alt="파란 하늘 아래 광장시장 입구" caption="광장시장 입구예요. 사진: Bgag, CC0, 출처 위키미디어 커먼즈 (commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_01.jpg)" >}}
 
 이 먹거리 하루의 시장 버전이 궁금하세요? [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 **광장시장**에서 빈대떡, 마약김밥, 생선 가게로 시작해요.
+
+{{< premium-stay id="seoul-shilla" reason="서울 중구 동호로의 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요." >}}

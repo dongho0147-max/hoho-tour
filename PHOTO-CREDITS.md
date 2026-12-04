@@ -1211,3 +1211,9 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/stay-l7-hongdae-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/108390-l7-hongdae-by-lotte-hotels/), uncropped.
 - photos/stay-four-seasons-seoul-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/436182-four-seasons-hotel-seoul/), uncropped.
 - photos/stay-park-hyatt-seoul-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/338840-park-hyatt-seoul/), uncropped.
+- photos/stay-mercure-hongdae-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/862331-mercure-ambassador-seoul-hongdae/), uncropped.
+- photos/stay-conrad-seoul-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/433214-conrad-seoul/), uncropped.
+- photos/stay-lotte-hotel-world-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/261206-lotte-hotel-world/), uncropped.
+- photos/stay-josun-palace-gangnam-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/862847-josun-palace-a-luxury-collection-hotel-seoul-gangnam/), uncropped.
+- photos/stay-westin-josun-seoul-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/249706-the-westin-josun-seoul/), uncropped.
+- photos/stay-shilla-seoul-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/391863-the-shilla-seoul/), uncropped.

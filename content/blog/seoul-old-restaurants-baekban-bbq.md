@@ -134,3 +134,5 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 {{< figure src="images/photos/seoul-commons-gwangjang-gate-01.webp" alt="The entrance gate of Gwangjang Market under a blue sky" caption="The entrance gate of Gwangjang Market. Photo: Bgag, CC0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_01.jpg)" >}}
 
 Want the market version of this food day? The [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts at **Gwangjang Market** with bindaetteok, mayak gimbap, and the fish stalls.
+
+{{< premium-stay id="seoul-shilla" reason="A high-end hotel on Dongho-ro in Jung-gu, central Seoul. Check current rates and rooms on Klook." >}}
