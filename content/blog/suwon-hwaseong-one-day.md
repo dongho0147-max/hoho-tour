@@ -2,8 +2,8 @@
 title: "Suwon in One Day: Walking the Hwaseong Fortress Wall from Seoul"
 description: "A one-day trip from Seoul to Suwon: the Hwaseong Fortress wall walk, Hwaseong Haenggung Palace, the four gates, and Suwon galbi for dinner."
 date: 2026-11-19
-image: "images/photos/suwon-naver-pavilion-night-01.webp"
-image_alt: "A gate of Hwaseong Fortress in Suwon"
+image: "images/photos/suwon-hwaseong-pavilion-pond-01.webp"
+image_alt: "Banghwasuryujeong pavilion on the Hwaseong Fortress wall above a pond"
 regions: ["gyeonggi-suwon"]
 themes: ["day-trips", "itineraries"]
 stops:
@@ -52,6 +52,8 @@ Suwon is the easiest history day trip from Seoul, and it is the only one where y
 {{< sticker kind="lets-go" >}}
 
 This guide is written from research, not from a single visit. Routes, times, and prices below come from recent listings and reviews, checked November 2026. Treat prices as ranges, not promises, and check train times before you go.
+
+{{< figure src="images/photos/suwon-hwaseong-pavilion-pond-01.webp" alt="Banghwasuryujeong pavilion on the Hwaseong Fortress wall above a pond" caption="Banghwasuryujeong pavilion on the Hwaseong Fortress wall, seen across the pond. Photo: Richard Mortel, CC BY 2.0 (Wikimedia Commons)" >}}
 
 {{< figure src="images/photos/suwon-02.webp" alt="Hwaseong Haenggung Palace in Suwon with traditional buildings" caption="Hwaseong Haenggung Palace in Suwon with traditional buildings. Photo: Adil, CC BY-SA 4.0" >}}
 

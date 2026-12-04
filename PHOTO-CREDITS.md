@@ -1240,3 +1240,4 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/winter-ski-hub-snowy-land-01.webp: Naver blog @6first (https://blog.naver.com/6first/222965384061), rights unverified, resized.
 - photos/winter-ski-hub-elysian-01.webp: Naver blog @choee93 (https://blog.naver.com/choee93/224142779641), rights unverified, resized.
 - photos/stay-mona-yongpyong-klook.webp: premium stay card, photo from the hotel's own Klook listing (klook.com hotel 278343), uncropped.
+- photos/suwon-hwaseong-pavilion-pond-01.webp: Richard Mortel from Riyadh, Saudi Arabia, CC BY 2.0 (Wikimedia Commons, File:Fortifications of Suwon, late 18th century (29) (41090332882).jpg), resized. Suwon guide hero/card.
