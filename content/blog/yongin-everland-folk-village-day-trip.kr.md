@@ -82,9 +82,14 @@ faq:
 
 {{< collage "images/photos/yongin-folk-village-pavilion-01.webp|한국민속촌 연못가의 전통 정자|사진: AnbyG, Wikimedia Commons, CC BY-SA 4.0" "images/photos/yongin-folk-village-fabric-strips-01.webp|정자 옆 나무에 걸린 색색의 천 띠|사진: AnbyG, Wikimedia Commons, CC BY-SA 4.0" >}}
 
+{{< collage "images/photos/yongin-folk-village-photo-a.webp|한국민속촌 공연장에서 펼쳐지는 마상 공연|사진: AnbyG, Wikimedia Commons, CC BY-SA 4.0" "images/photos/yongin-folk-village-photo-b.webp|말 위에서 펼치는 마상 묘기|사진: AnbyG, Wikimedia Commons, CC BY-SA 4.0" >}}
+
 차 없이 가려면 공식 페이지가 지정한 가장 가까운 역이 신갈역이 아니라 수인분당선 상갈역이에요. 3번 출구에서 37번이나 10-5번 버스를 타면 약 15분 걸려요. 강남역(1560번), 서울역(4101번), 신논현역(5001-1번)에서 가는 직행버스도 있어요. 37번은 주말 배차가 뜸하니 앱으로 확인하세요.
 
 사극 촬영지로도 유명해요. 작품과 장면은 이 사이트의 촬영지 가이드에서 따로 정리할게요.
+
+
+{{< collage "images/photos/yongin-folk-village-photo-c.webp|마당에 서 있는 정자와 돌탑|사진: AnbyG, Wikimedia Commons, CC BY-SA 4.0" "images/photos/yongin-folk-village-photo-d.webp|봄꽃 사이의 작은 돌탑|사진: AnbyG, Wikimedia Commons, CC BY-SA 4.0" >}}
 
 ## 🎫 투어는 어떨까
 

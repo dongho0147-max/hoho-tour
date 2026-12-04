@@ -82,9 +82,14 @@ In winter the half-day afternoon ticket is cheaper: {{< pr "25,000 KRW" >}} for 
 
 {{< collage "images/photos/yongin-folk-village-pavilion-01.webp|A traditional pavilion by a pond in the Korean Folk Village|Photo: AnbyG, Wikimedia Commons, CC BY-SA 4.0" "images/photos/yongin-folk-village-fabric-strips-01.webp|Colored fabric strips hanging from a tree beside a pavilion|Photo: AnbyG, Wikimedia Commons, CC BY-SA 4.0" >}}
 
+{{< collage "images/photos/yongin-folk-village-photo-a.webp|Performers on the stage of a riding show in the Korean Folk Village|Photo: AnbyG, Wikimedia Commons, CC BY-SA 4.0" "images/photos/yongin-folk-village-photo-b.webp|Riders performing an acrobatic show on horseback|Photo: AnbyG, Wikimedia Commons, CC BY-SA 4.0" >}}
+
 To get there without a car, the official page says the nearest station is Sanggal on the Suin-Bundang Line (not Singal). From Exit 3, take bus 37 or 10-5 to the Korean Folk Village stop, about 15 minutes. Direct buses also run from Gangnam (1560), Seoul Station (4101) and Sinnonhyeon (5001-1). Bus 37 runs far apart on weekends, so check the app.
 
 The village is also a drama set. Many period dramas shoot here, so you will recognize the lanes. For named shows and scenes, see the film-location guide on this site.
+
+
+{{< collage "images/photos/yongin-folk-village-photo-c.webp|A pavilion and a stone pagoda in a village courtyard|Photo: AnbyG, Wikimedia Commons, CC BY-SA 4.0" "images/photos/yongin-folk-village-photo-d.webp|A small stone tower among spring flowers|Photo: AnbyG, Wikimedia Commons, CC BY-SA 4.0" >}}
 
 ## 🎫 Tours: worth it?
 
