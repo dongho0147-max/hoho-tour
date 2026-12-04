@@ -1132,3 +1132,7 @@ Per user instruction 2026-12-04 10:26 (via main): apply the Busan photocard phot
 - photos/busan-pc-ssiat-hotteok-01.webp: Naver blog photo (post "부산명물 씨앗호떡"). Same policy. Native 550px.
 - photos/busan-pc-eomuk-skewers-01.webp: Naver blog photo (post "꼬치어묵 후기"). Same policy. Native 750px.
 Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 batch; a-03 sky capsule duplicates two existing capsule shots; a-01 fireworks, a-05 taejongdae, a-06 songdo cable car, b-01 kkangtong, b-07 komjangeo have no matching section in this guide; b-02 Bonjeon and b-03 Choryang are restaurants the food guide does not cover.
+- photos/daegu-kgs-street-01.webp: Guitarist statue on Kim Gwang-seok Street, Daegu. Naver blog (blogfiles.naver.net direct, no post URL in SOURCES), resized and converted.
+- photos/daegu-kgs-street-02.webp: Guitar sculpture at Kim Gwang-seok Street entrance, Daegu. Naver blog (blogfiles.naver.net direct, no post URL in SOURCES), resized and converted.
+- photos/daegu-apsan-cablecar-04.webp: Apsan cable car cabin over the ridge at dusk, Daegu. Naver blog jangdongsu7 (blogfiles.naver.net/jangdongsu7), resized and converted.
+- photos/daegu-palgongsan-cablecar-02.webp: Palgongsan cable car gondola over autumn foliage, Daegu. Naver blog (blogfiles.naver.net direct, no post URL in SOURCES), resized and converted.

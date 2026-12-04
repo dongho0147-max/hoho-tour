@@ -108,11 +108,15 @@ On Friday, Saturday, and Sunday evenings the market becomes the **Seomun Night M
 
 Ride or walk east to Kim Gwang-seok Street, a 350-meter mural lane beside **Bangcheon Market** dedicated to the folk singer who grew up here. It is free, always open, and best taken slowly: the walls carry his lyrics, buskers play his songs on weekends, and the cafes along the lane are the kind you sit in for an hour without meaning to. The nearest station is Kyungpook National University Hospital on **Line 2**, per secondary sources; the exact walking time from the platform is (unconfirmed), so give yourself fifteen minutes.
 
+{{< collage "images/photos/daegu-kgs-street-02.webp|Guitar sculpture at the entrance to Kim Gwang-seok Street|Photo: Naver blog" "images/photos/daegu-kgs-street-01.webp|Guitarist statue on the small stage along the mural lane|Photo: Naver blog" >}}
+
 ## 🚡 Before dark: pick a cable car
 
 Daegu has two cable cars, and one of them fits the end of this day. Apsan Cable Car is the city one, a 15-minute ride from downtown by car. The round trip is {{< pr "14,000 KRW" >}} for adults and {{< pr "10,000 KRW" >}} for children, and the cabin climbs 180 m to 510 m in about 5 minutes. In November the first ride up is 10:30, and the last departure from the top is 18:30 Monday to Thursday and 20:30 on Fridays, weekends, and holidays, with ticket sales closing 30 minutes before the end. On a Friday or weekend evening, the 20:30 last car makes Apsan the best night view in the city.
 
 Palgongsan Cable Car is the mountain one, an hour northeast at 820 m, and it pairs with the temples on Palgongsan rather than the downtown route. The round trip is {{< pr "14,000 KRW" >}} for adults per the city tourism page, and the November hours are 09:30 to 17:10, with seasonal weekend extensions. The operator posts fares and the timetable as images, which we could not read, so both numbers are worth re-checking on the operator's site (unconfirmed) before you build a day around them.
+
+{{< collage "images/photos/daegu-apsan-cablecar-04.webp|Apsan cable car cabin over the ridge at dusk|Photo: Naver blog jangdongsu7" "images/photos/daegu-palgongsan-cablecar-02.webp|Palgongsan cable car gondola over autumn foliage|Photo: Naver blog" >}}
 
 {{< aff href="https://www.klook.com/en-US/activity/194467-daegu-one-day-tour-palgongsan-cable-car-e-world-night-view/?aid=145455" text="Book the Daegu one-day tour with Palgongsan Cable Car and E-World night view on Klook" >}}
 
