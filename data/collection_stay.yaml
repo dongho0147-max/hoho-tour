@@ -105,6 +105,10 @@ groups:
     name: "Chungcheong"
     name_ko: "충청"
     stays:
+      - id: taean-blue-sea-pension
+        guides: [taean-kkotji-sunset-anmyeondo-2-day]
+        reason: "A small pension on Anmyeondo. Check the room, heating and distance to Kkotji on Klook."
+        reason_ko: "안면도의 작은 펜션이에요. 객실, 난방, 꽃지까지 거리는 클룩에서 확인하세요."
       - id: daejeon-onoma
         guides: [daejeon-bread-pilgrimage-seongsimdang-dcc]
         reason: "A high-end hotel as a comfortable base in Daejeon. Check current rates and rooms on Klook."

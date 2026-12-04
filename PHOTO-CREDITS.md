@@ -1265,3 +1265,5 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - home-bg-eaves-03.webp: Pexels photo 33085059 by Ruby Huang (https://www.pexels.com/photo/33085059/), Pexels License; resized only. Home background.
 - jeju-sw-songaksan-01..05.webp: Naver blog @yangcheongo (https://blog.naver.com/yangcheongo/224440174166); jeju-sw-cliff-01, -02.webp: Naver blog @kst0712 (https://blog.naver.com/kst0712/224477312478); Nov 2026, rights unverified (credited top right); resized only.
 - stay-marriott-shinhwa-klook.webp: Klook hotel listing photo (Marriott Jeju Shinhwa World, Klook 266955), premium stay card only.
+- kkotji-sunset-01..05.webp: Naver blog @yoloveya (https://blog.naver.com/yoloveya/224440602173), Nov 2026, rights unverified (credited top right); resized only.
+- stay-blue-sea-pension-klook.webp: Klook hotel listing photo (Klook 1020889), premium stay card only.

@@ -295,3 +295,11 @@ jeju-marriott-shinhwa:
   href: "https://www.klook.com/en-US/hotels/detail/266955-marriott-jeju-shinhwa-world-hotels--resorts/?aid=145455"
   image: "images/photos/stay-marriott-shinhwa-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+taean-blue-sea-pension:
+  name: "Taean (Anmyeondo) Blue Sea and Pension"
+  name_ko: "블루씨펜션 (태안 안면도)"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/1020889-taean-anmyeondo-blue-sea-and-pension/?aid=145455"
+  image: "images/photos/stay-blue-sea-pension-klook.webp"
+  credit: "Photo: Klook hotel listing"
