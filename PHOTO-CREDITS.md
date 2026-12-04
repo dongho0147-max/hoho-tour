@@ -1268,3 +1268,4 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - kkotji-sunset-01..05.webp: Naver blog @yoloveya (https://blog.naver.com/yoloveya/224440602173), Nov 2026, rights unverified (credited top right); resized only.
 - stay-blue-sea-pension-klook.webp: Klook hotel listing photo (Klook 1020889), premium stay card only.
 - jeju-sw-gapado-01: Naver blog @igong__ (https://blog.naver.com/igong__/224420059971), also -02, -03, -04; Nov 2026, rights unverified (credited top right); resized only.
+- home-bg-gallery-g6.webp: Pexels photo 5793642 by Yan Krukau (https://www.pexels.com/photo/5793642/), Pexels License; resized only. Home background (replaces eaves E3).

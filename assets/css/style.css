@@ -1269,3 +1269,7 @@ body:has(.home-map--first) .home-map__intro .home-map__hint,body:has(.home-map--
 body:has(.home-map--first){--bgph:url(/images/photos/home-bg-eaves-03.webp)}
 body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.08),rgba(252,249,243,.16)),var(--bgph) center top/cover no-repeat}
 body:has(.home-map--first) .home-map--first,body:has(.home-map--first) .feature,body:has(.home-map--first) .latest{background:rgba(255,253,249,.68)}
+
+/* home v10: gallery G6 backdrop (Pexels, Yan Krukau) */
+body:has(.home-map--first){--bgph:url(/images/photos/home-bg-gallery-g6.webp)}
+body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.06),rgba(252,249,243,.12)),var(--bgph) center/cover no-repeat}
