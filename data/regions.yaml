@@ -20,7 +20,7 @@ regions:
     image: images/hubs/seoul-mood-hub-01.webp
     image_alt: "Gyeongbokgung Gwanghwamun-side gate and palace wall lit at blue hour"
     image_alt_ko: "푸른 저녁 하늘 아래 조명이 켜진 경복궁 문과 궁궐 담"
-    card_image: images/cards/seoul-card-hub-01.webp
+    card_image: images/photos/seoul-gyeonghoeru-01.webp
     blurb: "Three days, the subway, markets, old restaurants, winter lights, cafes, and the Han at night."
     blurb_ko: "3일 일정, 지하철, 시장, 오래된 식당, 겨울 불빛, 카페, 밤의 한강."
   - slug: busan
@@ -126,7 +126,7 @@ regions:
     image: images/hubs/daegu-mood-card-01.webp
     image_alt: "The E-World tower in Daegu with sky lanterns at dusk"
     image_alt_ko: "저녁 하늘에 소원 풍등이 떠 있는 대구 이월드 타워"
-    card_image: images/cards/daegu-card-home-1.webp
+    card_image: images/cards/daegu-card-iconic-1.webp
     blurb: "KTX in, modern alleys and Seomun Market in a day."
     blurb_ko: "KTX로 들어와 하루에 근대골목과 서문시장."
   - slug: gwangju
@@ -157,7 +157,7 @@ regions:
     image: images/hubs/gyeonggi-suwon-mood-hub-01.webp
     image_alt: "A lit Hwaseong Fortress pavilion at night in Suwon"
     image_alt_ko: "밤에 조명이 켜진 수원 화성의 누각"
-    card_image: images/cards/suwon-card-hub-01.webp
+    card_image: images/photos/suwon-hwaseong-pavilion-pond-01.webp
     blurb: "Hwaseong Fortress in Suwon, Everland and the Folk Village in Yongin, day trips from Seoul."
     blurb_ko: "수원 화성, 용인 에버랜드와 민속촌, 서울에서 당일 여행."
   - slug: gyeonggi-north
