@@ -9,6 +9,18 @@ groups:
         guides: [seoul-essential-3-day-guide]
         reason: "A high-end hotel as a comfortable base in Seoul. Check current rates and rooms on Klook."
         reason_ko: "서울에서 편하게 머물 수 있는 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: seoul-l7-hongdae
+        guides: [seoul-area-nw-hongdae]
+        reason: "Sleep by the Hongdae streets: a hotel with a rooftop pool. Check current rates and rooms on Klook."
+        reason_ko: "홍대 거리 바로 옆, 옥상 수영장이 있는 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: seoul-four-seasons
+        guides: [seoul-area-central-jongno]
+        reason: "A high-end hotel on Saemunan-ro in Jongno-gu, central Seoul. Check current rates and rooms on Klook."
+        reason_ko: "서울 도심 종로구 새문안로의 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: seoul-park-hyatt
+        guides: [seoul-area-southeast-seongsu-gangnam]
+        reason: "A high-end hotel on Teheran-ro in Gangnam-gu. Check current rates and rooms on Klook."
+        reason_ko: "강남구 테헤란로의 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
   - id: gyeonggi
     name: "Incheon and Gyeonggi"
     name_ko: "인천·경기"

@@ -114,4 +114,6 @@ stops:
 
 다음: [남동권, 2일](/kr/blog/seoul-area-southeast-seongsu-gangnam/).
 
+{{< premium-stay id="seoul-four-seasons" reason="서울 도심 종로구 새문안로의 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요." >}}
+
 {{< sticker kind="tired-rest" >}}

@@ -114,4 +114,6 @@ stops:
 
 Next: [southeast, 2 days](/blog/seoul-area-southeast-seongsu-gangnam/).
 
+{{< premium-stay id="seoul-four-seasons" reason="A high-end hotel on Saemunan-ro in Jongno-gu, central Seoul. Check current rates and rooms on Klook." >}}
+
 {{< sticker kind="tired-rest" >}}

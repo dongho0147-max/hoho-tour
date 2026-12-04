@@ -103,3 +103,27 @@ jeju-jw:
   href: "https://www.klook.com/en-US/hotels/detail/1247643-jw-marriott-jeju-resort--spa/?aid=145455"
   image: "images/photos/stay-jw-jeju-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+seoul-l7-hongdae:
+  name: "L7 Hongdae by Lotte"
+  name_ko: "L7 홍대 바이 롯데"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/108390-l7-hongdae-by-lotte-hotels/?aid=145455"
+  image: "images/photos/stay-l7-hongdae-klook.webp"
+  credit: "Photo: Klook hotel listing"
+
+seoul-four-seasons:
+  name: "Four Seasons Hotel Seoul"
+  name_ko: "포시즌스 호텔 서울"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/436182-four-seasons-hotel-seoul/?aid=145455"
+  image: "images/photos/stay-four-seasons-seoul-klook.webp"
+  credit: "Photo: Klook hotel listing"
+
+seoul-park-hyatt:
+  name: "Park Hyatt Seoul"
+  name_ko: "파크 하얏트 서울"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/338840-park-hyatt-seoul/?aid=145455"
+  image: "images/photos/stay-park-hyatt-seoul-klook.webp"
+  credit: "Photo: Klook hotel listing"

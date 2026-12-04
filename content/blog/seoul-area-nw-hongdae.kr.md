@@ -75,6 +75,8 @@ faq:
 
 다음: [중앙 종로, 2일](/kr/blog/seoul-area-central-jongno/).
 
+{{< premium-stay id="seoul-l7-hongdae" reason="홍대 거리 바로 옆, 옥상 수영장이 있는 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요." >}}
+
 {{< sticker kind="tired-rest" >}}
 
 ## 🧭 가기 전에 알아두면 좋은 점

@@ -75,6 +75,8 @@ faq:
 
 Next: [central Jongno, 2 days](/blog/seoul-area-central-jongno/).
 
+{{< premium-stay id="seoul-l7-hongdae" reason="Sleep by the Hongdae streets: a hotel with a rooftop pool. Check current rates and rooms on Klook." >}}
+
 {{< sticker kind="tired-rest" >}}
 
 ## 🧭 Good to know before you go

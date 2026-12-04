@@ -100,6 +100,8 @@ faq:
 
 **GLAD Gangnam COEX Center**, 610 Teheran-ro, right outside Samseong Station (Line 2) Exit 1, with a 24-hour gym. Visit Seoul says COEX is a 10-minute walk away. Source: Visit Seoul. Rooms start at about 160,000 won a night (booking-data roundup, June 2026), and sale prices vary a lot by date.
 
+{{< premium-stay id="seoul-park-hyatt" reason="A high-end hotel on Teheran-ro in Gangnam-gu. Check current rates and rooms on Klook." >}}
+
 {{< sticker kind="tired-rest" >}}
 
 ## 🧭 Good to know before you go

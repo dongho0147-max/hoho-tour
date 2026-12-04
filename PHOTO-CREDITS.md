@@ -1207,3 +1207,7 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/stay-seamarq-klook.webp: premium stay card, hotel photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/428476-seamarq-hotel/), uncropped, replaces the earlier card photo; hotel name matches the listing page. Replaced on Dongho's instruction 12/4 15:07 via main.
 - photos/stay-lahan-gyeongju-klook.webp: premium stay card, hotel photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/564073-lahan-select-gyeongju/), uncropped, replaces the earlier card photo; hotel name matches the listing page. Replaced on Dongho's instruction 12/4 15:07 via main.
 - photos/stay-signiel-busan-klook.webp and stay-onoma-daejeon-klook.webp re-picked (Signiel Busan sea-view room, Onoma Daejeon breakfast hall), same Klook listing sources.
+
+- photos/stay-l7-hongdae-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/108390-l7-hongdae-by-lotte-hotels/), uncropped.
+- photos/stay-four-seasons-seoul-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/436182-four-seasons-hotel-seoul/), uncropped.
+- photos/stay-park-hyatt-seoul-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/338840-park-hyatt-seoul/), uncropped.
