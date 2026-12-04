@@ -1,7 +1,11 @@
 ---
-title: "겨울 고창 고인돌 유적: 유네스코 고인돌과 고인돌박물관"
+title: "고창 고인돌 유적: 유네스코 고인돌과 고인돌박물관"
 description: "세계에서 가장 많은 고인돌이 모인 고창 세계유산 고인돌 유적과 고인돌박물관. 겨울 운영(09:00~17:00, 월요일 휴관), 1.8km 탐방로, 닫힌 기획전시실 안내, 클룩 숙소."
 date: 2026-12-05
+image: "images/photos/gochang-dolmen-site-wide-01.webp"
+image_alt: "흐린 하늘 아래 울타리 둘러싸인 고창 고인돌 유적의 커다란 고인돌"
+image_caption: "흐린 날의 고인돌 유적이에요. 10월 초에 찍은 사진이에요."
+image_credit: "Naver blog @docukang (blog.naver.com/docukang/224429758097)"
 regions: ["jeonju"]
 themes: ["itineraries", "history", "seasonal"]
 stops:
@@ -33,6 +37,14 @@ map_note: "탐방로는 박물관에서 약 700m 거리에서 시작합니다. �
 볼거리: 이곳 고인돌은 탁자식부터 도산리의 "장독대 고인돌"까지 모양이 다양해요. 박물관에서 돌을 어떻게 옮겼는지, 무덤 안에 무엇이 있었는지 설명해 주니 박물관을 먼저 보고 걸으세요.
 
 {{< sticker kind="photo-spot" >}}
+
+{{< figure src="images/photos/gochang-dolmen-table-01.webp" alt="가까이서 본 탁자식 고인돌" caption="가까이서 본 탁자식 고인돌이에요. 10월 초에 찍은 사진이에요. Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" >}}
+
+{{< collage "images/photos/gochang-dolmen-capstone-01.webp|받침돌 위에 올려진 큰 덮개돌|Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" "images/photos/gochang-dolmen-hills-01.webp|뒤로 언덕이 보이는 고인돌|Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" >}}
+
+{{< collage "images/photos/gochang-dolmen-boulder-01.webp|커다란 바위 고인돌|Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" "images/photos/gochang-dolmen-flat-stone-01.webp|들판의 넓적한 돌|Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" >}}
+
+{{< collage "images/photos/gochang-dolmen-marker-01.webp|번호 표지석 옆에 기울어 서 있는 돌|Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" "images/photos/gochang-dolmen-trail-01.webp|갈대 사이로 박물관 쪽으로 이어지는 길|Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" >}}
 
 ## 🍴 맛집
 

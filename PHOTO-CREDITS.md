@@ -1371,3 +1371,11 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/baekryeonsa-main-hall-01.webp: Photo: Naver blog @shumi2329 (blog.naver.com/shumi2329/224321929683), rights unverified, resized
 - photos/baekryeonsa-bell-pavilion-01.webp: Photo: Naver blog @shumi2329 (blog.naver.com/shumi2329/224321929683), rights unverified, resized
 - photos/baekryeonsa-courtyard-panorama-01.webp: Photo: Naver blog @shumi2329 (blog.naver.com/shumi2329/224321929683), rights unverified, resized
+- photos/gochang-dolmen-table-01.webp: Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097), rights unverified, resized
+- photos/gochang-dolmen-site-wide-01.webp: Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097), rights unverified, resized
+- photos/gochang-dolmen-capstone-01.webp: Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097), rights unverified, resized
+- photos/gochang-dolmen-hills-01.webp: Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097), rights unverified, resized
+- photos/gochang-dolmen-marker-01.webp: Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097), rights unverified, resized
+- photos/gochang-dolmen-boulder-01.webp: Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097), rights unverified, resized
+- photos/gochang-dolmen-flat-stone-01.webp: Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097), rights unverified, resized
+- photos/gochang-dolmen-trail-01.webp: Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097), rights unverified, resized

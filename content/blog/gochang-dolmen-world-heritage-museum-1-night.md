@@ -1,7 +1,11 @@
 ---
-title: "Gochang Dolmen Site in Winter: UNESCO Dolmens and the Dolmen Museum"
+title: "Gochang Dolmen Site: UNESCO Dolmens and the Dolmen Museum"
 description: "Gochang's World Heritage dolmen site, the largest cluster in the world, with the Dolmen Museum. Winter hours (09:00 to 17:00, closed Mondays), the 1.8 km trail, a note on the closed special exhibition hall, and a hotel on Klook."
 date: 2026-12-05
+image: "images/photos/gochang-dolmen-site-wide-01.webp"
+image_alt: "A wide dolmen on a fenced mound at the Gochang Dolmen Site under an overcast sky"
+image_caption: "The dolmen field on an overcast day. Photo taken in early October."
+image_credit: "Naver blog @docukang (blog.naver.com/docukang/224429758097)"
 regions: ["jeonju"]
 themes: ["itineraries", "history", "seasonal"]
 stops:
@@ -33,6 +37,14 @@ The county's trail guide lists Courses 1 to 5 as a 1.8 km loop in Jukrim-ri and 
 Why it matters: the stones here come in several shapes, from table type to the one locals call the "jar stand" dolmen at Dosan-ri. The museum explains how the stones were moved and what the graves held, so go there first and walk after.
 
 {{< sticker kind="photo-spot" >}}
+
+{{< figure src="images/photos/gochang-dolmen-table-01.webp" alt="A table-type dolmen seen up close" caption="A table-type dolmen seen up close. Photo taken in early October. Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" >}}
+
+{{< collage "images/photos/gochang-dolmen-capstone-01.webp|A capstone balanced on upright stones|Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" "images/photos/gochang-dolmen-hills-01.webp|A dolmen with the hills behind it|Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" >}}
+
+{{< collage "images/photos/gochang-dolmen-boulder-01.webp|A large boulder dolmen|Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" "images/photos/gochang-dolmen-flat-stone-01.webp|A broad flat stone in the field|Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" >}}
+
+{{< collage "images/photos/gochang-dolmen-marker-01.webp|A leaning stone beside its number marker|Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" "images/photos/gochang-dolmen-trail-01.webp|The trail through tall reeds toward the museum|Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" >}}
 
 ## 🍴 Where to eat
 
