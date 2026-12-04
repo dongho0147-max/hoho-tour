@@ -1,0 +1,29 @@
+# data/pairs.yaml (2026-12-04 discussion): curated "next stop" region pairs
+# for the next-stop block above the related guides (layouts/partials/next-stop.html).
+# A pair links one region hub to the next region a traveller would actually
+# go to - not an automatic same-theme match. One line of reason each, EN + KR.
+pairs:
+  - from: seoul
+    to: gyeonggi-suwon
+    reason: "A day trip by subway, about an hour - fortress walls and the palace by night"
+    reason_ko: "지하철로 약 1시간, 화성 당일치기"
+  - from: busan
+    to: gyeongju
+    reason: "KTX in about 30 minutes - tombs by day, old-town lights by night"
+    reason_ko: "KTX로 30분대, 고분군과 야경 하루 코스"
+  - from: gyeongju
+    to: busan
+    reason: "Back to the sea in about 30 minutes by KTX - beach, bridge lights and fish markets"
+    reason_ko: "KTX로 30분이면 다시 바다, 해변과 광안대교"
+  - from: jeonju
+    to: gwangju
+    reason: "Two days in Honam - hanok village first, then the Asia Culture Center"
+    reason_ko: "호남 2일 코스, 한옥마을 다음은 아시아문화전당"
+  - from: daegu
+    to: gyeongju
+    reason: "KTX in about 30 minutes - from the modern alleys to the ancient capital"
+    reason_ko: "KTX로 30분, 근대 골목에서 고도로"
+  - from: incheon
+    to: seoul
+    reason: "Fly into Incheon, start in Seoul - AREX in about an hour"
+    reason_ko: "인천공항에서 서울까지 공항철도 약 1시간"

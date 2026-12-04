@@ -12,9 +12,9 @@
 {{ $map := site.Data.korea_provinces }}
 {{ $regions := site.Data.regions.regions }}
 {{ $labelOff := dict
-  "seoul" (dict "dx" -12 "dy" -14 "anchor" "end" "label" "")
-  "incheon" (dict "dx" -12 "dy" 18 "anchor" "end" "label" "")
-  "gyeonggi-suwon" (dict "dx" 12 "dy" 20 "anchor" "start" "label" "Suwon" "label_ko" "수원")
+  "seoul" (dict "dx" -12 "dy" -18 "anchor" "end" "label" "")
+  "incheon" (dict "dx" -12 "dy" 22 "anchor" "end" "label" "")
+  "gyeonggi-suwon" (dict "dx" 12 "dy" 24 "anchor" "start" "label" "Suwon" "label_ko" "수원")
   "gangwon" (dict "dx" -12 "dy" -14 "anchor" "end" "label" "")
   "daejeon" (dict "dx" -12 "dy" -24 "anchor" "end" "label" "")
   "daegu" (dict "dx" -12 "dy" 30 "anchor" "end" "label" "")
@@ -78,6 +78,9 @@
    their lng would plot far outside the viewBox and they get no pin. */}}
 {{ if or $r.path_id $r.map_inset $r.map_pin }}
 <g class="map-pin{{ if eq $n 0 }} map-pin--soon{{ end }}"{{ if gt $n 0 }} data-region="{{ $r.slug }}" data-href="{{ (printf "/%s/%s/" ($r.country | default $country) $r.slug) | relLangURL }}"{{ end }} transform="translate({{ printf "%.1f" $x }} {{ printf "%.1f" $y }})">
+{{/* 2026-12-04 discussion: invisible hit circle (r=22 viewBox units, ~30px on
+   phones) so the visible pin (~10px) is not the whole touch target. */}}
+<circle class="map-pin__hit" r="22"></circle>
 <circle r="{{ if gt $n 0 }}6{{ else }}4.5{{ end }}"></circle>
 <text x="{{ with $o }}{{ .dx }}{{ else }}{{ if $left }}-12{{ else }}12{{ end }}{{ end }}" y="{{ with $o }}{{ .dy }}{{ else }}0.35em{{ end }}" text-anchor="{{ with $o }}{{ .anchor }}{{ else }}{{ if $left }}end{{ else }}start{{ end }}{{ end }}">{{ $pinLabel }}{{ if gt $n 0 }} {{ $n }}{{ end }}</text>
 </g>

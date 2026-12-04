@@ -253,3 +253,17 @@ other = "가이드 읽기"
 other = "장소 %d곳 표시 중"
 [mapPageReport]
 other = "지도 오류 신고"
+
+# --- 2026-12-04 집단토론 ---
+[startHereLabel]
+other = "서울이 처음이라면 여기서 시작"
+[pricesChecked]
+other = "가격 확인 {{ . }}"
+[bookingChecklistTitle]
+other = "출발 전 예약 체크"
+[nextStopTitle]
+other = "다음 코스"
+[affiliateTag]
+other = "제휴 링크"
+[bookableTag]
+other = "티켓 예약 가능"

@@ -50,6 +50,7 @@
 {{ end }}
 </div>
 <div class="card-body">
+{{ if $p.Params.featured }}<p class="card__flag">{{ i18n "startHereLabel" }}</p>{{ end }}
 {{ if $isFeature }}<h2 class="card__heading"><a class="title" href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h2>{{ else }}<a class="title" href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>{{ end }}
 {{ with $label }}<p class="card__label">{{ . }}</p>{{ end }}
 {{ with $p.Description }}<p class="desc">{{ . }}</p>{{ end }}

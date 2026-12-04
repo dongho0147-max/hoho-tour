@@ -1,0 +1,16 @@
+{{/* booking-checklist.html (2026-12-04 discussion): "before you book" closer.
+   Reads .Params.booking: a list of {text, href}. Renders after the FAQ,
+   before the related guides - the decision moment, when the reader has
+   finished the guide. Links go through aff-link.html so Klook aid=145455
+   is attached exactly once. Only renders when the guide sets booking. */}}
+{{ with .Params.booking }}
+{{ $isKR := eq site.Language.Lang "kr" }}
+<section class="booking-checklist" aria-labelledby="booking-checklist-title">
+<h2 id="booking-checklist-title">{{ i18n "bookingChecklistTitle" }}</h2>
+<ul class="booking-checklist__list">
+{{ range . }}
+<li class="affiliate-cta"><span class="affiliate-cta__tag">{{ i18n "affiliateTag" }}</span><p><a href="{{ partial "aff-link.html" (dict "href" .href) }}" target="_blank" rel="sponsored noopener">{{ .text }}</a></p></li>
+{{ end }}
+</ul>
+</section>
+{{ end }}

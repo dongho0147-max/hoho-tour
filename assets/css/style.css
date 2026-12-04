@@ -1177,3 +1177,21 @@ html:not(.is-touch) .home-map--first .map-pin[data-href]:hover text,.home-map--f
 .collage-n3,.collage-n4,.collage-n5,.collage-n6{grid-template-columns:repeat(2,minmax(0,1fr))}
 .collage-n3 .collage-item:nth-child(3),.collage-n5 .collage-item:nth-child(5){grid-column:1/-1}
 .collage-n3 .collage-item:nth-child(3) img,.collage-n5 .collage-item:nth-child(5) img{aspect-ratio:16/9}
+
+/* 2026-12-04 discussion: pinned feature flag, affiliate tag on CTA boxes,
+   bookable tag on related cards, next-stop block, booking checklist,
+   map pin hit area (visible pin stays small, touch target grows). */
+.card__flag{margin:0 0 6px;font:700 11px/1.4 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--coral-ink)}
+.affiliate-cta__tag{display:block;margin:0 0 6px;font:700 11px/1.4 var(--font-sans);letter-spacing:.18em;text-transform:uppercase;color:var(--coral-ink)}
+.related-card__tag{font:600 11px/1.4 var(--font-sans);color:var(--green)}
+.next-stop{margin:2.4em 0 0;padding:18px 20px;border:1px solid var(--line);border-left:3px solid var(--green);border-radius:var(--r-sm);background:var(--paper)}
+.next-stop__title{margin:0 0 6px;font-size:19px}
+.next-stop__body{margin:0;color:var(--ink-2);font-size:15px;line-height:1.6}
+.next-stop__body a{font-weight:700}
+.booking-checklist{margin:2.4em 0 0}
+.booking-checklist h2{font-size:22px;margin:0 0 12px}
+.booking-checklist__list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.booking-checklist .affiliate-cta{margin:0}
+.map-pin circle.map-pin__hit{fill:rgba(0,0,0,0);stroke:none;filter:none;pointer-events:all;r:22}
+.home-map--first .map-pin circle.map-pin__hit{fill:rgba(0,0,0,0);stroke:none;filter:none;r:22}
+@media(max-width:700px){.home-map--first .map-pins{font-size:21px}}

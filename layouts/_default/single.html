@@ -17,7 +17,7 @@
 {{ partial "breadcrumbs.html" . }}
 {{ with $label }}<p class="card__label">{{ . }}</p>{{ end }}
 <h1>{{ .Title }}</h1>
-{{ if .Date }}<p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ if $isKR }}{{ .Date.Format "2006년 1월 2일" }}{{ else }}{{ .Date.Format "January 2, 2006" }}{{ end }}</time>{{ with .Params.updated }} &middot; {{ i18n "dateUpdated" }} {{ . }}{{ end }} &middot; {{ i18n "minRead" .ReadingTime }}</p>{{ end }}
+{{ if .Date }}<p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ if $isKR }}{{ .Date.Format "2006년 1월 2일" }}{{ else }}{{ .Date.Format "January 2, 2006" }}{{ end }}</time>{{ with .Params.updated }} &middot; {{ i18n "dateUpdated" }} {{ . }}{{ end }}{{ with .Params.prices_checked }} &middot; {{ i18n "pricesChecked" . }}{{ end }} &middot; {{ i18n "minRead" .ReadingTime }}</p>{{ end }}
 </header>
 {{ with .Params.image }}
 {{ $alt := $.Params.image_alt | default $.Title }}
@@ -62,6 +62,10 @@
 </section>
 {{ end }}
 
+{{/* 2026-12-04 discussion: "before you book" closer - the decision moment.
+   FAQ is read, related guides come next; the booking list sits between. */}}
+{{ partial "booking-checklist.html" . }}
+
 {{/* In-article ad slot: after the content, away from navigation and CTAs.
    EN blog posts only; needs params.adsense.client + slot_article AND
    params.ads.enabled (false until the AdSense site review passes). */}}
@@ -89,6 +93,7 @@
 {{ range $themes }}{{ $t := index site.Data.themes .Data.Term }}<a class="chip chip--theme" href="{{ .RelPermalink }}">{{ if and $isKR $t }}{{ $t.name_ko }}{{ else }}{{ .LinkTitle }}{{ end }}</a>{{ end }}
 </p>
 {{ end }}
+{{ partial "next-stop.html" . }}
 {{ partial "related-posts.html" . }}
 {{ if and (eq .Section "blog") $hasAff }}
 <div class="disclosure">{{ partial "aff-disclosure.html" . }}</div>
