@@ -1229,3 +1229,10 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/stay-grand-hyatt-seoul-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/436562-grand-hyatt-seoul/), uncropped.
 - photos/stay-busan-lotte-hotel-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/401332-lotte-hotel-busan/), uncropped.
 - photos/stay-jeju-seongsan-golden-tulip-klook.webp and stay-jeju-hallim-kensington-klook.webp: premium stay cards, photos from each hotel's own Klook listing (klook.com hotels 89000 and 266225), uncropped.
+- photos/seoul-garosugil-sign-01.webp: Naver blog @mthlycorp (https://blog.naver.com/mthlycorp/224404158230), resized.
+- photos/seoul-garosugil-street-01.webp: Naver blog @nobuntu (https://blog.naver.com/nobuntu/224355919256), resized.
+- photos/seoul-garosugil-autumn-01.webp: Naver blog @psyche99 (https://blog.naver.com/psyche99/224076424571), resized.
+- photos/seoul-dosan-cafe-01.webp: Naver blog @mng_d (https://blog.naver.com/mng_d/224354556014), resized.
+- photos/seoul-dosan-park-statue-01.webp: Naver blog @joyandjenny (https://blog.naver.com/joyandjenny/224398856571), resized.
+- photos/seoul-galleria-luxury-hall-01.webp: Naver blog @lch8640 (https://blog.naver.com/lch8640/224444540801), resized.
+- photos/stay-andaz-seoul-gangnam-klook.webp: premium stay card, photo from the hotel's own Klook listing (klook.com hotel 102944), uncropped.

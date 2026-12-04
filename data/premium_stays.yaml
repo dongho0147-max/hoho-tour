@@ -215,3 +215,11 @@ jeju-hallim-kensington:
   href: "https://www.klook.com/hotels/detail/266225-kensington-resort-jeju-hanlim/?aid=145455"
   image: "images/photos/stay-jeju-hallim-kensington-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+seoul-andaz-gangnam:
+  name: "Andaz Seoul Gangnam by Hyatt"
+  name_ko: "안다즈 서울 강남"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/102944-andaz-seoul-gangnam-by-hyatt/?aid=145455"
+  image: "images/photos/stay-andaz-seoul-gangnam-klook.webp"
+  credit: "Photo: Klook hotel listing"

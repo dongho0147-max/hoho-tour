@@ -29,6 +29,10 @@ groups:
         guides: [seoul-national-museum-of-korea-half-day]
         reason: "A high-end hotel on Sowol-ro in Yongsan-gu, near the National Museum of Korea. Check current rates and rooms on Klook."
         reason_ko: "국립중앙박물관과 가까운 용산구 소월로의 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: seoul-andaz-gangnam
+        guides: [seoul-garosu-gil-apgujeong-rodeo-dosan-park-day]
+        reason: "A hotel connected to Apgujeong Station, a short walk from Garosu-gil and Apgujeong Rodeo. Check current rates and rooms on Klook."
+        reason_ko: "압구정역과 연결된 호텔로 가로수길, 압구정로데오와 가까워요. 현재 요금과 객실은 클룩에서 확인하세요."
       - id: seoul-conrad
         guides: [seoul-night-han-river-cruise-ramyeon]
         reason: "A high-end hotel on Gukjegeumyung-ro in Yeouido, Yeongdeungpo-gu, by the Han River. Check current rates and rooms on Klook."
