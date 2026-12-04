@@ -105,6 +105,10 @@ groups:
         guides: [daejeon-bread-pilgrimage-seongsimdang-dcc]
         reason: "A high-end hotel as a comfortable base in Daejeon. Check current rates and rooms on Klook."
         reason_ko: "대전에서 편하게 머물 수 있는 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: shilla-stay-cheonan
+        guides: [cheonan-independence-hall-aunae-2-day]
+        reason: "A hotel in central Cheonan as a base for the Hall and Byeongcheon. Check current rates and rooms on Klook."
+        reason_ko: "독립기념관과 병천으로 가기 좋은 천안 시내의 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
   - id: jeolla
     name: "Jeolla"
     name_ko: "전라"

@@ -255,3 +255,11 @@ seoul-novotel-ambassador-yongsan:
   href: "https://www.klook.com/en-US/hotels/detail/393913-novotel-ambassador-seoul-yongsan--seoul-dragon-city/?aid=145455"
   image: "images/photos/stay-novotel-yongsan-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+shilla-stay-cheonan:
+  name: "Shilla Stay Cheonan"
+  name_ko: "신라스테이 천안"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/499321-shilla-stay-cheonan/?aid=145455"
+  image: "images/photos/stay-shilla-stay-cheonan-klook.webp"
+  credit: "Photo: Klook hotel listing"
