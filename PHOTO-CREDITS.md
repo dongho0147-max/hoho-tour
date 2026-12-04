@@ -1236,3 +1236,7 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/seoul-dosan-park-statue-01.webp: Naver blog @joyandjenny (https://blog.naver.com/joyandjenny/224398856571), resized.
 - photos/seoul-galleria-luxury-hall-01.webp: Naver blog @lch8640 (https://blog.naver.com/lch8640/224444540801), resized.
 - photos/stay-andaz-seoul-gangnam-klook.webp: premium stay card, photo from the hotel's own Klook listing (klook.com hotel 102944), uncropped.
+- photos/winter-ski-hub-yongpyong-01.webp: DangTungDuong, CC BY-SA 4.0 (File:Stages_pyeongchang_Olympics.jpg), resized.
+- photos/winter-ski-hub-snowy-land-01.webp: Naver blog @6first (https://blog.naver.com/6first/222965384061), rights unverified, resized.
+- photos/winter-ski-hub-elysian-01.webp: Naver blog @choee93 (https://blog.naver.com/choee93/224142779641), rights unverified, resized.
+- photos/stay-mona-yongpyong-klook.webp: premium stay card, photo from the hotel's own Klook listing (klook.com hotel 278343), uncropped.

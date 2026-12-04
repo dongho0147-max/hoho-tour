@@ -223,3 +223,11 @@ seoul-andaz-gangnam:
   href: "https://www.klook.com/en-US/hotels/detail/102944-andaz-seoul-gangnam-by-hyatt/?aid=145455"
   image: "images/photos/stay-andaz-seoul-gangnam-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+pyeongchang-mona-yongpyong:
+  name: "Mona Yongpyong"
+  name_ko: "모나 용평"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/278343-mona-yongpyong/?aid=145455"
+  image: "images/photos/stay-mona-yongpyong-klook.webp"
+  credit: "Photo: Klook hotel listing"
