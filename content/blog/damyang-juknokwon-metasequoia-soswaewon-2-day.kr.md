@@ -58,15 +58,15 @@ map_note: "소쇄원은 담양읍 남쪽 가사문학면에 있어 다른 두 �
 
 일찍 가세요. 시간이 남으면 근처 한국가사문학관은 무료이고 겨울에 17:00에 닫습니다(공식 페이지가 아닌 목록 글).
 
-{{< figure src="images/photos/soswaewon-bridge-path-01.webp" alt="계곡 옆의 정자" caption="계곡 옆의 정자예요. 11월 늦가을에 찍은 사진이에요. Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
+{{< figure src="images/photos/soswaewon-bridge-path-01.webp" alt="길에서 본 정자" caption="길에서 본 정자예요. 11월 늦가을에 찍은 사진이에요. Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
 
-{{< collage "images/photos/soswaewon-stream-pavilion-01.webp|정자 아래의 계곡|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" "images/photos/soswaewon-stream-pavilion-02.webp|계곡과 정자로 가는 길|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
+{{< collage "images/photos/soswaewon-stream-pavilion-01.webp|대숲 옆의 잔디 언덕|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" "images/photos/soswaewon-stream-pavilion-02.webp|돌 기단 위의 정자|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
 
-{{< collage "images/photos/soswaewon-pavilion-front-01.webp|돌 기단 위의 정자|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" "images/photos/soswaewon-gwangpunggak-01.webp|가을 햇살 속의 정자|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
+{{< collage "images/photos/soswaewon-pavilion-front-01.webp|계곡과 정자로 가는 길|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" "images/photos/soswaewon-gwangpunggak-01.webp|계곡 위의 나무 다리|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
 
-{{< collage "images/photos/soswaewon-gwangpunggak-02.webp|정자의 다른 모습|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" "images/photos/soswaewon-pavilion-bamboo-01.webp|정자와 대숲|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
+{{< collage "images/photos/soswaewon-gwangpunggak-02.webp|낙엽 속의 정자|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" "images/photos/soswaewon-pavilion-bamboo-01.webp|정자 지붕과 대숲|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
 
-{{< figure src="images/photos/soswaewon-bamboo-slope-01.webp" alt="대숲 옆의 잔디 언덕" caption="대숲 옆의 잔디 언덕이에요. 11월 늦가을에 찍은 사진이에요. Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
+{{< figure src="images/photos/soswaewon-bamboo-slope-01.webp" alt="정자 아래의 계곡" caption="정자 아래의 계곡이에요. 11월 늦가을에 찍은 사진이에요. Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
 
 ## 🍴 맛집
 

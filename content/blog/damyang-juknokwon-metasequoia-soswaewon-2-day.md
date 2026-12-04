@@ -58,15 +58,15 @@ The **Metasequoia Road** is a long avenue of metasequoias. A paid walking sectio
 
 Go early. If you have time after, the Korea Gasa Literature Museum nearby is free and also closes at 17:00 in winter (listing, not an official page).
 
-{{< figure src="images/photos/soswaewon-bridge-path-01.webp" alt="A garden pavilion beside a stream" caption="A pavilion beside a stream. Photo taken in late November. Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
+{{< figure src="images/photos/soswaewon-bridge-path-01.webp" alt="A garden pavilion seen from the path" caption="A garden pavilion seen from the path. Photo taken in late November. Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
 
-{{< collage "images/photos/soswaewon-stream-pavilion-01.webp|A stream below a pavilion|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" "images/photos/soswaewon-stream-pavilion-02.webp|A stream and a path to the pavilion|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
+{{< collage "images/photos/soswaewon-stream-pavilion-01.webp|A grassy slope by the bamboo forest|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" "images/photos/soswaewon-stream-pavilion-02.webp|A pavilion on a stone base|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
 
-{{< collage "images/photos/soswaewon-pavilion-front-01.webp|A pavilion on a stone base|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" "images/photos/soswaewon-gwangpunggak-01.webp|A pavilion in autumn light|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
+{{< collage "images/photos/soswaewon-pavilion-front-01.webp|A stream and a path to the pavilion|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" "images/photos/soswaewon-gwangpunggak-01.webp|A footbridge over the creek|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
 
-{{< collage "images/photos/soswaewon-gwangpunggak-02.webp|Another view of the pavilion|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" "images/photos/soswaewon-pavilion-bamboo-01.webp|A pavilion and the bamboo forest|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
+{{< collage "images/photos/soswaewon-gwangpunggak-02.webp|A pavilion among autumn leaves|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" "images/photos/soswaewon-pavilion-bamboo-01.webp|A pavilion roof and the bamboo forest|Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
 
-{{< figure src="images/photos/soswaewon-bamboo-slope-01.webp" alt="A grassy slope by the bamboo forest" caption="A grassy slope by the bamboo forest. Photo taken in late November. Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
+{{< figure src="images/photos/soswaewon-bamboo-slope-01.webp" alt="A stream below the pavilion" caption="A stream below the pavilion. Photo taken in late November. Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972)" >}}
 
 ## 🍴 Where to eat
 
