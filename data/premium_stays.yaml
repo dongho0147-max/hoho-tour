@@ -287,3 +287,11 @@ gravity-josun-seoul-pangyo:
   href: "https://www.klook.com/en-US/hotels/detail/942398-gravity-josun-seoul-pangyo-autograph-collection/?aid=145455"
   image: "images/photos/stay-gravity-josun-pangyo-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+jeju-marriott-shinhwa:
+  name: "Marriott Jeju Shinhwa World Hotels & Resorts"
+  name_ko: "메리어트관 제주신화월드"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/266955-marriott-jeju-shinhwa-world-hotels--resorts/?aid=145455"
+  image: "images/photos/stay-marriott-shinhwa-klook.webp"
+  credit: "Photo: Klook hotel listing"

@@ -157,6 +157,10 @@ groups:
     name: "Jeju"
     name_ko: "제주"
     stays:
+      - id: jeju-marriott-shinhwa
+        guides: [jeju-southwest-yongmeori-moseulpo-songaksan-gapado]
+        reason: "A resort base on the west side of Jeju. Check current rates on Klook."
+        reason_ko: "제주 서쪽의 리조트 호텔이에요. 현재 요금은 클룩에서 확인하세요."
       - id: jeju-jw
         guides: [jeju-3-days-no-car]
         reason: "A resort hotel as a comfortable base on Jeju. Check current rates and rooms on Klook."
