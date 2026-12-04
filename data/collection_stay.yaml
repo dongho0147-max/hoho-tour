@@ -97,6 +97,10 @@ groups:
         guides: [korea-winter-ski-sledding-from-seoul-2026-27]
         reason: "A large ski resort hotel a short walk from the lifts in Pyeongchang. Check current rates and rooms on Klook."
         reason_ko: "평창 리프트에서 걸어갈 수 있는 대형 스키 리조트 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: oak-valley-valley-village
+        guides: [wonju-sogeumsan-museum-san-one-night]
+        reason: "A resort stay close to Museum SAN, on the city tour bus line. Check current rates on Klook."
+        reason_ko: "뮤지엄산 가까이, 시티투어버스 노선에 있는 리조트 숙소예요. 현재 요금은 클룩에서 확인하세요."
       - id: sokcho-lotte-resort
         guides: [sokcho-seorak-one-night-from-seoul]
         reason: "A seaside resort hotel for a comfortable night in Sokcho. Check current rates and rooms on Klook."

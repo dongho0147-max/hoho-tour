@@ -332,3 +332,10 @@ busan-coolest-songjeong:
   href: "https://www.klook.com/en-US/hotels/detail/1620323-the-coolest-hotel/?aid=145455"
   image: "images/photos/stay-busan-coolest-songjeong-klook.webp"
   credit: "Photo: Klook hotel listing"
+oak-valley-valley-village:
+  name: "Oak Valley Valley Village"
+  name_ko: "오크밸리 밸리빌리지"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/332806-oak-valley-valley-village/?aid=145455"
+  image: "images/photos/stay-oak-valley-klook.webp"
+  credit: "Photo: Klook hotel listing"
