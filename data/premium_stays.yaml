@@ -183,3 +183,11 @@ yongin-golden-tulip:
   href: "https://www.klook.com/en-US/hotels/detail/116124-golden-tulip-ever-yongin/?aid=145455"
   image: "images/photos/stay-golden-tulip-ever-yongin-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+seoul-grand-hyatt:
+  name: "Grand Hyatt Seoul"
+  name_ko: "그랜드 하얏트 서울"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/436562-grand-hyatt-seoul/?aid=145455"
+  image: "images/photos/stay-grand-hyatt-seoul-klook.webp"
+  credit: "Photo: Klook hotel listing"

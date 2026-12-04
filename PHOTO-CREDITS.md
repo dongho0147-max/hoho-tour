@@ -1224,3 +1224,6 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/yongin-folk-village-house-01.webp, yongin-folk-village-pavilion-01.webp, yongin-folk-village-fabric-strips-01.webp: AnbyG, CC BY-SA 4.0 (File:Korean_Folk_House2.jpg, Traditional_Pavilion2.jpg, Colored_Fabric_Strips.jpg), 2019, resized.
 - photos/stay-golden-tulip-ever-yongin-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/116124-golden-tulip-ever-yongin/), uncropped.
 - hubs/gyeonggi-yongin-mood-hub-01.webp and cards/yongin-card-hub-01.webp: derived from yongin-everland-square-tree-01 (crop for the card), digitally edited.
+- photos/nmk-main-building-01.webp: Jinah78, CC BY-SA 3.0 (File:Front_view_of_national_museum_of_korea.jpg), 2010, resized.
+- photos/nmk-pensive-bodhisattva-01.webp: National Museum of Korea, KOGL Type 1 (File:Gilt-bronze_Pensive_Maitreya_Bodhisattva.jpg), 2012, resized.
+- photos/stay-grand-hyatt-seoul-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/436562-grand-hyatt-seoul/), uncropped.
