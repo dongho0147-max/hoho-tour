@@ -64,9 +64,13 @@ A special exhibition, "Beyond the Wounds of the Land, to the Blue Spring of Inde
 
 Food and drink are not allowed inside exhibits. Wheeled vehicles, such as scooters, are not allowed in.
 
+{{< collage "images/photos/independence-hall-nov-05.webp|The main hall building of the Independence Hall|Photo: Naver blog @star8958v (blog.naver.com/star8958v/224466620958)" "images/photos/independence-hall-nov-04.webp|The Tower of the Nation at the Independence Hall|Photo: Naver blog @widy23 (blog.naver.com/widy23/224474814578)" >}}
+
 {{< sticker kind="photo-spot" >}}
 
 {{< collage "images/photos/independence-hall-nov-02.webp|Red maple trees along a path in the Independence Hall grounds|Photo: Naver blog @nsjin6500 (blog.naver.com/nsjin6500/224479433745)" "images/photos/independence-hall-nov-03.webp|Clouds reflected in a pond in the Independence Hall grounds|Photo: Naver blog @nsjin6500 (blog.naver.com/nsjin6500/224479433745)" >}}
+
+{{< collage "images/photos/independence-hall-nov-06.webp|Stone ruins in the Independence Hall grounds in autumn|Photo: Naver blog @crom234 (blog.naver.com/crom234/224452467962)" "images/photos/independence-hall-nov-07.webp|Flag poles on the Independence Hall grounds|Photo: Naver blog @star8958v (blog.naver.com/star8958v/224466620958)" >}}
 
 The grounds in mid-November. Winter looks different, so expect bare trees.
 

@@ -64,9 +64,13 @@ map_note: "아우내독립만세기념공원과 유관순 생가는 병천 순�
 
 전시관 안은 음식물 반입이 안 되고, 킥보드 등 바퀴 달린 탈것도 안 됩니다.
 
+{{< collage "images/photos/independence-hall-nov-05.webp|독립기념관 본관 건물|사진: 네이버 블로그 @star8958v (blog.naver.com/star8958v/224466620958)" "images/photos/independence-hall-nov-04.webp|독립기념관 겨레의 탑|사진: 네이버 블로그 @widy23 (blog.naver.com/widy23/224474814578)" >}}
+
 {{< sticker kind="photo-spot" >}}
 
 {{< collage "images/photos/independence-hall-nov-02.webp|독립기념관 경내 길가의 붉은 단풍|사진: 네이버 블로그 @nsjin6500 (blog.naver.com/nsjin6500/224479433745)" "images/photos/independence-hall-nov-03.webp|독립기념관 경내 연못에 비친 구름|사진: 네이버 블로그 @nsjin6500 (blog.naver.com/nsjin6500/224479433745)" >}}
+
+{{< collage "images/photos/independence-hall-nov-06.webp|가을 독립기념관 경내의 석조 유적|사진: 네이버 블로그 @crom234 (blog.naver.com/crom234/224452467962)" "images/photos/independence-hall-nov-07.webp|독립기념관 경내의 깃대|사진: 네이버 블로그 @star8958v (blog.naver.com/star8958v/224466620958)" >}}
 
 11월 중순의 경내예요. 겨울에는 풍경이 달라서 앙상한 나무를 볼 수 있어요.
 
