@@ -63,4 +63,14 @@ map_note: "따로 가는 두 코스예요: 예산 하나, 공주와 부여를 �
 
 {{< collage "images/photos/chung-buyeo-lily-01.webp|오리가 앉아 쉬는 큰 가시연잎|사진: 네이버 블로그 dahyebyul (blog.naver.com/dahyebyul/224485019535)" "images/photos/chung-buyeo-lotus-01.webp|둥근 잎 사이의 보라색 수련|사진: 네이버 블로그 dahyebyul (blog.naver.com/dahyebyul/224485019535)" >}}
 
+{{< collage "images/photos/buyeo-gungnamji-01.webp|맑은 날 8월의 정자와 다리|사진: Sadopaul (CC BY-SA 4.0, 아래 표기)" "images/photos/buyeo-gungnamji-02.webp|정자로 이어지는 붉은 난간 산책로|사진: Sadopaul (CC BY-SA 4.0, 아래 표기)" >}}
+
+사진: Sadopaul, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [위키미디어 공용](https://commons.wikimedia.org/wiki/File:Gungnamji_in_2026_(9).jpg) · [원본 2](https://commons.wikimedia.org/wiki/File:Gungnamji_in_2026_(19).jpg). 자르고 크기를 줄였어요.
+
+가을에는 연못 주변 길이 국화 조형물로 채워져요.
+
+{{< collage "images/photos/buyeo-gungnamji-03.webp|가을 궁남지의 정자|사진: 네이버 블로그 @richplacefestival (blog.naver.com/richplacefestival/224487453255)" "images/photos/buyeo-gungnamji-04.webp|가을 궁남지, 국화가 놓인 정자|사진: 네이버 블로그 @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615)" >}}
+
+{{< collage "images/photos/buyeo-gungnamji-05.webp|국화로 만든 주황색 아치|사진: 네이버 블로그 @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615)" "images/photos/buyeo-gungnamji-06.webp|국화로 만든 분홍색 아치|사진: 네이버 블로그 @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615)" >}}
+
 **가는 법.** 공주와 부여는 옛 백제의 두 수도라 보통 함께 다녀요. 서울에서 부여로 가는 직통 열차와 공주~부여 버스 시간은 확인하지 못했어요. 차 없이 하루를 짤 때는 버스 시간표를 먼저 확인하세요(확인 필요).

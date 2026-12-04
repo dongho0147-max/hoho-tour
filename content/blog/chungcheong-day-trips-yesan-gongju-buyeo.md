@@ -63,4 +63,14 @@ Gungnamji is the oldest artificial pond in Korea, dug in the Baekje period (Buye
 
 {{< collage "images/photos/chung-buyeo-lily-01.webp|Giant lily pads with a duck resting on one|Photo: Naver blog dahyebyul (blog.naver.com/dahyebyul/224485019535)" "images/photos/chung-buyeo-lotus-01.webp|A purple water lily among round leaves|Photo: Naver blog dahyebyul (blog.naver.com/dahyebyul/224485019535)" >}}
 
+{{< collage "images/photos/buyeo-gungnamji-01.webp|The pavilion and bridge on a clear day in August|Photo: Sadopaul (CC BY-SA 4.0, see credit below)" "images/photos/buyeo-gungnamji-02.webp|The red-railed walkway toward the pavilion|Photo: Sadopaul (CC BY-SA 4.0, see credit below)" >}}
+
+Photos: Sadopaul, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gungnamji_in_2026_(9).jpg) and [a second file](https://commons.wikimedia.org/wiki/File:Gungnamji_in_2026_(19).jpg). Cropped and resized.
+
+In autumn the paths around the pond fill with chrysanthemum displays.
+
+{{< collage "images/photos/buyeo-gungnamji-03.webp|The pavilion at Gungnamji in autumn|Photo: Naver blog @richplacefestival (blog.naver.com/richplacefestival/224487453255)" "images/photos/buyeo-gungnamji-04.webp|A pavilion with chrysanthemums at Gungnamji in autumn|Photo: Naver blog @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615)" >}}
+
+{{< collage "images/photos/buyeo-gungnamji-05.webp|An orange chrysanthemum arch at Gungnamji in autumn|Photo: Naver blog @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615)" "images/photos/buyeo-gungnamji-06.webp|A pink chrysanthemum arch at Gungnamji in autumn|Photo: Naver blog @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615)" >}}
+
 **Getting there.** Gongju and Buyeo are the two old Baekje capitals and are usually paired on one trip. We could not confirm a direct Seoul to Buyeo train or the bus time between Gongju and Buyeo, so check the bus timetable before you plan the day without a car (unconfirmed).
