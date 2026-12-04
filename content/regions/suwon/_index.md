@@ -1,7 +1,8 @@
 ---
-title: "Gyeonggi South"
-url: /korea/gyeonggi-south/
+title: "Suwon"
+url: /korea/suwon/
 aliases:
+  - /korea/gyeonggi-south/
   - /korea/gyeonggi-suwon/
   - /korea/gyeonggi-yongin/
 ---

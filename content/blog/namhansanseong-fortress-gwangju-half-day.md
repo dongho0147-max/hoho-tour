@@ -6,7 +6,7 @@ image: "images/photos/namhansanseong-nov-01.webp"
 image_alt: "Pine trees frame a stone path and the tiled roofs of Namhansanseong on a sunny day"
 image_caption: "Pines and tiled roofs inside Namhansanseong in early winter."
 image_credit: "Naver blog @brad6678 (blog.naver.com/brad6678/224499653532)"
-regions: ["gyeonggi-south"]
+regions: ["suwon"]
 themes: ["history"]
 stops:
   - name: "Sanseong Station"

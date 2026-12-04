@@ -1,7 +1,8 @@
 ---
-title: "경기 남부"
-url: /kr/korea/gyeonggi-south/
+title: "수원"
+url: /kr/korea/suwon/
 aliases:
+  - /kr/korea/gyeonggi-south/
   - /kr/korea/gyeonggi-suwon/
   - /kr/korea/gyeonggi-yongin/
 ---

@@ -99,7 +99,7 @@
     /* Real geographic anchors where the median of a region's stops is not where
        people expect the badge (Daejeon city, and the middle of North/South
        Chungcheong, kept clear of Daejeon). */
-    var ANCHOR = { daejeon: [36.3504, 127.3845], chungcheong: [36.78, 127.05], incheon: [37.46, 126.66], 'gyeonggi-south': [37.25, 127.1], 'gyeonggi-north': [37.8, 126.95], gangwon: [37.72, 128.3] };
+    var ANCHOR = { daejeon: [36.3504, 127.3845], chungcheong: [36.78, 127.05], incheon: [37.46, 126.66], suwon: [37.2636, 127.0286], paju: [37.86, 126.79], boryeong: [36.6, 126.4], gangwon: [37.72, 128.3] };
     order.forEach(function (r) {
       r.center = ANCHOR[r.slug] || [median(r.pts.map(function (p) { return p.lat; })), median(r.pts.map(function (p) { return p.lng; }))];
     });

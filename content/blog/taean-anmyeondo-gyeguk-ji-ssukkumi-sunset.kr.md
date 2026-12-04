@@ -4,7 +4,7 @@ description: "태안·안면도 서해안 여행: 향토음식 게국지, 꽃지
 date: 2026-12-04
 image: "images/photos/chung-taean-castle-01.webp"
 image_alt: "작은 성문 앞의 빨강, 노랑 무늬 튤립 화단"
-regions: ["chungcheong"]
+regions: ["boryeong"]
 themes: ["day-trips", "itineraries"]
 stops:
   - name: "Kkotji Beach and Halmi-Harabi Rocks, Anmyeondo"

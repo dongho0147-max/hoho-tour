@@ -6,7 +6,7 @@ image: "images/photos/hwadamsup-wide-01.webp"
 image_caption: "단풍이 든 화담숲. 2026년 11월 30일부터 휴원입니다."
 image_credit: "네이버 블로그 @neulpoom119 (blog.naver.com/neulpoom119/224501962036)"
 image_alt: "단풍이 든 화담숲 골짜기 전경, 햇빛 아래 언덕과 정원길"
-regions: ["gyeonggi-south"]
+regions: ["suwon"]
 themes: ["day-trips"]
 stops:
   - name: "화담숲"

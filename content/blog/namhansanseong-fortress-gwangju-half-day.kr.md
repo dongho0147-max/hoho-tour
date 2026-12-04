@@ -6,7 +6,7 @@ image: "images/photos/namhansanseong-nov-01.webp"
 image_alt: "소나무가 감싼 돌길과 남한산성의 기와지붕"
 image_caption: "초겨울 남한산성 안의 소나무와 기와지붕."
 image_credit: "네이버 블로그 @brad6678 (blog.naver.com/brad6678/224499653532)"
-regions: ["gyeonggi-south"]
+regions: ["suwon"]
 themes: ["history"]
 stops:
   - name: "산성역"

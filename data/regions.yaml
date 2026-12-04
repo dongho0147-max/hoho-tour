@@ -145,35 +145,63 @@ regions:
     card_image: images/cards/gwangju-card-yangnim-alley-01.webp
     blurb: "KTX in, Songjeong Station, Yangnim's old houses, and Mudeungsan in a day."
     blurb_ko: "KTX로 들어와 하루에 송정역, 양림동 옛집, 무등산."
-  - slug: gyeonggi-south
-    name: Gyeonggi South
-    name_ko: 경기 남부
+  - slug: suwon
+    name: Suwon
+    name_ko: 수원
     status: active
-    center: { lat: 37.2500, lng: 127.1000 }
+    center: { lat: 37.2636, lng: 127.0286 }
     path_id: gyeonggi
-    cities: [Suwon, Yongin]
-    cities_ko: [수원, 용인]
+    cities: [Suwon, Yongin, Gwangju, Icheon]
+    cities_ko: [수원, 용인, 광주, 이천]
     subthemes: [itineraries, day-trips]
     image: images/hubs/gyeonggi-suwon-mood-hub-01.webp
     image_alt: "A lit Hwaseong Fortress pavilion at night in Suwon"
     image_alt_ko: "밤에 조명이 켜진 수원 화성의 누각"
     card_image: images/photos/suwon-hwaseong-pavilion-pond-01.webp
-    blurb: "Hwaseong Fortress in Suwon, Everland and the Folk Village in Yongin, day trips from Seoul."
-    blurb_ko: "수원 화성, 용인 에버랜드와 민속촌, 서울에서 당일 여행."
-  - slug: gyeonggi-north
-    name: Gyeonggi North
-    name_ko: 경기 북부
+    blurb: "Hwaseong Fortress in Suwon, Everland and the Folk Village in Yongin, and Gyeonggi south day trips from Seoul."
+    blurb_ko: "수원 화성, 용인 에버랜드와 민속촌, 서울에서 떠나는 경기 남부 당일 여행."
+  - slug: paju
+    name: Paju
+    name_ko: 파주
     status: coming-soon
-    center: { lat: 37.8000, lng: 126.9500 }
-    path_id: gyeonggi
-    cities: [Paju, Gapyeong]
-    cities_ko: [파주, 가평]
+    center: { lat: 37.8600, lng: 126.7900 }
+    map_pin: true
+    cities: [Paju, Uijeongbu, Yangju, Pocheon]
+    cities_ko: [파주, 의정부, 양주, 포천]
     subthemes: [itineraries, day-trips]
     image: images/hubs/gyeonggi-suwon-mood-hub-01.webp
     image_alt: "A lit Hwaseong Fortress pavilion at night in Suwon"
     image_alt_ko: "밤에 조명이 켜진 수원 화성의 누각"
-    blurb: "Paju and Gapyeong guides are being written."
-    blurb_ko: "파주와 가평 가이드를 준비 중입니다."
+    blurb: "Paju and north Gyeonggi guides, including DMZ security tours, are being written."
+    blurb_ko: "DMZ 안보관광을 포함한 파주와 경기 북부 가이드를 준비 중입니다."
+  - slug: gapyeong
+    name: Gapyeong
+    name_ko: 가평
+    status: coming-soon
+    center: { lat: 37.8315, lng: 127.5095 }
+    map_pin: true
+    cities: [Gapyeong, Paldang, Dumulmeori]
+    cities_ko: [가평, 팔당, 두물머리]
+    subthemes: [itineraries, day-trips]
+    image: images/hubs/gyeonggi-suwon-mood-hub-01.webp
+    image_alt: "A lit Hwaseong Fortress pavilion at night in Suwon"
+    image_alt_ko: "밤에 조명이 켜진 수원 화성의 누각"
+    blurb: "Gapyeong and east Gyeonggi guides are being written."
+    blurb_ko: "가평과 경기 동부 가이드를 준비 중입니다."
+  - slug: chuncheon
+    name: Chuncheon
+    name_ko: 춘천
+    status: coming-soon
+    center: { lat: 37.8813, lng: 127.7300 }
+    map_pin: true
+    cities: [Chuncheon]
+    cities_ko: [춘천]
+    subthemes: [itineraries, day-trips]
+    image: images/hubs/gangwon-mood-card-01.webp
+    image_alt: "Granite ridges of a Gangwon mountain at sunset"
+    image_alt_ko: "해 질 녘 강원 산의 화강암 능선"
+    blurb: "Chuncheon guides, including Nami Island, are being written."
+    blurb_ko: "남이섬을 포함한 춘천 가이드를 준비 중입니다."
   - slug: daejeon
     name: Daejeon
     name_ko: 대전
@@ -191,20 +219,35 @@ regions:
     blurb: "Seongsimdang bread run, Soje-dong cafes, and the Expo Bridge at night."
     blurb_ko: "성심당 빵 순례, 소제동 카페, 밤의 엑스포다리."
   - slug: chungcheong
-    name: Chungcheong
-    name_ko: 충청
+    name: Danyang and Chungcheong
+    name_ko: 단양·충청
     status: active
     center: { lat: 36.9845, lng: 128.3655 }
     path_id: chungcheongbuk
-    cities: [Danyang, Yesan, Gongju, Buyeo, Taean]
-    cities_ko: [단양, 예산, 공주, 부여, 태안]
+    cities: [Danyang, Cheonan, Yesan, Gongju, Buyeo]
+    cities_ko: [단양, 천안, 예산, 공주, 부여]
     subthemes: [itineraries, food-restaurants, day-trips]
     image: images/hubs/chungcheong-mood-card-01.webp
     image_alt: "Dodamsambong rock peaks reflected in the Namhan River, Danyang"
     image_alt_ko: "남한강에 비친 단양 도담삼봉"
     card_image: images/cards/danyang-card-iconic-1.webp
-    blurb: "Danyang river cliffs and caves, Yesan, Gongju and Buyeo, and the Taean coast."
-    blurb_ko: "단양의 강 절벽과 동굴, 예산·공주·부여, 태안 해안."
+    blurb: "Danyang river cliffs and caves first, then Cheonan, Yesan, Gongju and Buyeo."
+    blurb_ko: "단양의 강 절벽과 동굴을 중심으로 천안, 예산, 공주, 부여."
+  - slug: boryeong
+    name: Boryeong
+    name_ko: 보령
+    status: active
+    center: { lat: 36.6000, lng: 126.4000 }
+    map_pin: true
+    cities: [Taean, Boryeong]
+    cities_ko: [태안, 보령]
+    subthemes: [itineraries, day-trips]
+    image: images/hubs/chungcheong-mood-card-01.webp
+    image_alt: "Dodamsambong rock peaks reflected in the Namhan River, Danyang"
+    image_alt_ko: "남한강에 비친 단양 도담삼봉"
+    card_image: images/cards/danyang-card-iconic-1.webp
+    blurb: "West coast guides: Taean, Anmyeondo sunsets and Boryeong."
+    blurb_ko: "서해안 가이드: 태안, 안면도 노을, 보령."
   - slug: yeosu
     name: Yeosu
     name_ko: 여수

@@ -4,7 +4,7 @@ description: "A west-coast trip to Taean and Anmyeondo: gyeguk-ji crab stew, Kko
 date: 2026-12-04
 image: "images/photos/chung-taean-castle-01.webp"
 image_alt: "Tulip beds in red and yellow patterns in front of a small castle gate"
-regions: ["chungcheong"]
+regions: ["boryeong"]
 themes: ["day-trips", "itineraries"]
 stops:
   - name: "Kkotji Beach and Halmi-Harabi Rocks, Anmyeondo"

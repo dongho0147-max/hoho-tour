@@ -6,7 +6,7 @@ image: "images/photos/kkotji-sunset-01.webp"
 image_alt: "The two rocks of Kkotji Beach under an orange sunset sky"
 image_caption: "Sunset at Kkotji Beach."
 image_credit: "Naver blog @yoloveya (blog.naver.com/yoloveya/224440602173)"
-regions: ["chungcheong"]
+regions: ["boryeong"]
 themes: ["itineraries", "seasonal"]
 stops:
   - name: "Kkotji Beach and Halmi-Harabi Rocks"

@@ -6,7 +6,7 @@ image: "images/photos/kkotji-sunset-01.webp"
 image_alt: "노을이 지는 바다 위에 선 꽃지의 두 바위"
 image_caption: "꽃지해수욕장의 일몰."
 image_credit: "네이버 블로그 @yoloveya (blog.naver.com/yoloveya/224440602173)"
-regions: ["chungcheong"]
+regions: ["boryeong"]
 themes: ["itineraries", "seasonal"]
 stops:
   - name: "Kkotji Beach and Halmi-Harabi Rocks"

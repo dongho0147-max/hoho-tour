@@ -6,7 +6,7 @@ image: "images/photos/yungneung-royal-tombs-01.webp"
 image_alt: "A grass-covered tomb mound in front of a pine forest"
 image_caption: "A royal tomb mound in front of the pine forest."
 image_credit: "Naver blog @ryustar_1 (blog.naver.com/ryustar_1/224464483798)"
-regions: ["gyeonggi-south"]
+regions: ["suwon"]
 themes: ["history", "day-trips"]
 stops:
   - name: "Byeongjeom Station"

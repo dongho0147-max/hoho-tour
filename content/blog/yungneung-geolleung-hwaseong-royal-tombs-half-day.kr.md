@@ -6,7 +6,7 @@ image: "images/photos/yungneung-royal-tombs-01.webp"
 image_alt: "소나무 숲 앞에 둥글게 솟은 능의 봉분"
 image_caption: "소나무 숲 앞의 능."
 image_credit: "네이버 블로그 @ryustar_1 (blog.naver.com/ryustar_1/224464483798)"
-regions: ["gyeonggi-south"]
+regions: ["suwon"]
 themes: ["history", "day-trips"]
 stops:
   - name: "병점역"

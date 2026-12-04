@@ -4,7 +4,7 @@
 # go to - not an automatic same-theme match. One line of reason each, EN + KR.
 pairs:
   - from: seoul
-    to: gyeonggi-south
+    to: suwon
     reason: "A day trip by subway, about an hour - fortress walls and the palace by night"
     reason_ko: "지하철로 약 1시간, 화성 당일치기"
   - from: busan

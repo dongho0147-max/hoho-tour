@@ -6,7 +6,7 @@ image: "images/photos/hwadamsup-wide-01.webp"
 image_alt: "Wide view of the Hwadamsup valley in autumn colours, hills and garden paths in the sun"
 image_caption: "Hwadamsup in autumn colours. The garden is closed from 30 November 2026."
 image_credit: "Naver blog @neulpoom119 (blog.naver.com/neulpoom119/224501962036)"
-regions: ["gyeonggi-south"]
+regions: ["suwon"]
 themes: ["day-trips"]
 stops:
   - name: "Hwadamsup"

@@ -4,7 +4,7 @@ description: "A one-day trip from Seoul to Suwon: the Hwaseong Fortress wall wal
 date: 2026-11-19
 image: "images/photos/suwon-hwaseong-pavilion-pond-01.webp"
 image_alt: "Banghwasuryujeong pavilion on the Hwaseong Fortress wall above a pond"
-regions: ["gyeonggi-south"]
+regions: ["suwon"]
 themes: ["day-trips", "itineraries"]
 stops:
   - name: "Suwon Station"

@@ -4,7 +4,7 @@ description: "서울에서 수원으로 떠나는 당일 여행: 화성 성곽�
 date: 2026-11-19
 image: "images/photos/suwon-hwaseong-pavilion-pond-01.webp"
 image_alt: "연못 너머로 보이는 화성 성곽 위의 방화수류정"
-regions: ["gyeonggi-south"]
+regions: ["suwon"]
 themes: ["day-trips", "itineraries"]
 stops:
   - name: "Suwon Station"
