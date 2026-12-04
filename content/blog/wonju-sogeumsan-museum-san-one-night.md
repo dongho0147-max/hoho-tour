@@ -10,7 +10,7 @@ regions: ["gangwon"]
 themes: ["itineraries", "museums"]
 stops:
   - name: "Seowonju Station"
-    type: transport
+    type: transit
     name_ko: "서원주역"
     lat: 37.3485723
     lng: 127.8393338

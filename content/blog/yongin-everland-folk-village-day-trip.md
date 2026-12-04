@@ -13,11 +13,11 @@ stops:
     lng: 127.2020
     note: "Theme park, main gate"
   - name: "Jeondae-Everland Station"
-    type: transit
     name_ko: "전대·에버랜드역"
     lat: 37.2926
     lng: 127.1989
     note: "EverLine terminus, free shuttle to the gate"
+    type: transit
   - name: "Korean Folk Village"
     name_ko: "한국민속촌"
     lat: 37.2587

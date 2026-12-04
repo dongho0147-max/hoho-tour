@@ -20,9 +20,9 @@ stops:
     name_ko: "곤지암리조트"
     lat: 37.3370612
     lng: 127.3026196
-    note: "화담숲 바로 옆 숙소예요. 현재 요금은 클룩에서 확인하세요."
+    note: "현재 요금은 클룩에서 확인하세요."
   - name: "곤지암역"
-    type: transport
+    type: transit
     name_ko: "곤지암역"
     lat: 37.3499838
     lng: 127.341839

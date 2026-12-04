@@ -22,7 +22,7 @@ stops:
     lng: 127.3026196
     note: "Stay next to the garden. Check current rates on Klook."
   - name: "Gonjiam Station"
-    type: transport
+    type: transit
     name_ko: "곤지암역"
     lat: 37.3499838
     lng: 127.341839

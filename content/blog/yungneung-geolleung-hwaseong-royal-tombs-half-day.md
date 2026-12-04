@@ -21,12 +21,6 @@ stops:
     lat: 37.2119224
     lng: 126.9906149
     note: "UNESCO site. Adults 1,000 KRW. Closed Mondays. Nov to Jan 09:00 to 17:30."
-  - name: "Staz Hotel Premier Dongtan"
-    type: lodging
-    name_ko: "스타즈호텔 프리미어 동탄"
-    lat: 37.2041528
-    lng: 127.0705375
-    note: "Optional stay in Dongtan."
 faq:
   - q: "What are the hours in winter?"
     a: "From November to January the royal tombs open 09:00 to 17:30, with last entry at 16:30. From February to May and September to October it is 09:00 to 18:00 (last entry 17:00), and June to August 09:00 to 18:30 (last entry 17:30) (Royal Palaces and Tombs Center). The Hwaseong city page says it is closed on Mondays."

@@ -8,11 +8,11 @@ regions: ["seoul"]
 themes: ["day-trips", "itineraries", "museums"]
 stops:
   - name: "Ichon Station (Exit 2)"
-    type: transit
     name_ko: "이촌역 2번 출구"
     lat: 37.5222
     lng: 126.9738
     note: "Line 4 / Gyeongui-Jungang, about 300 m to the museum"
+    type: transit
   - name: "National Museum of Korea"
     name_ko: "국립중앙박물관"
     lat: 37.5239
