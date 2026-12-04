@@ -318,3 +318,10 @@ donggang-cistar:
   href: "https://www.klook.com/en-US/hotels/detail/329894-donggang-cistar/?aid=145455"
   image: "images/photos/stay-donggang-cistar-klook.webp"
   credit: "Photo: Klook hotel listing"
+busan-paradise:
+  name: "Paradise Hotel Busan"
+  name_ko: "파라다이스호텔 부산"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/439669-paradise-hotel-busan/?aid=145455"
+  image: "images/photos/stay-paradise-busan-klook.webp"
+  credit: "Photo: Klook hotel listing"
