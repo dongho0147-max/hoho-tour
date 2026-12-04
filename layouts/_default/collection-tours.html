@@ -21,7 +21,7 @@
 <h3 class="tour-card__name">{{ cond $ko .name_ko .name }}</h3>
 <p class="tour-card__fact">{{ cond $ko .fact_ko .fact }}</p>
 {{ with $pg }}<p class="tour-card__guide">{{ cond $ko "가이드:" "In the guide:" }} <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ end }}
-<p class="tour-card__credit">{{ cond $ko .credit_ko .credit }}</p>
+<p class="tour-card__credit">{{ partial "credit-links.html" (cond $ko .credit_ko .credit) }}</p>
 </div>
 </article>
 {{ end }}

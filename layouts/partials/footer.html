@@ -17,6 +17,9 @@
 <nav class="foot-col" aria-label="HOHO Tour">
 
 <ul class="foot-links">
+<li><a href="{{ "/stay/" | relLangURL }}">{{ cond $isKR "숙소" "Where to stay" }}</a></li>
+<li><a href="{{ "/tours/" | relLangURL }}">{{ cond $isKR "여행지" "Places to go" }}</a></li>
+<li><a href="{{ "/food/" | relLangURL }}">{{ cond $isKR "먹거리" "What to eat" }}</a></li>
 <li><a href="{{ "/about/" | relLangURL }}">{{ i18n "about" }}</a></li>
 <li><a href="{{ "/privacy/" | relLangURL }}">{{ i18n "privacy" }}</a></li>
 </ul>

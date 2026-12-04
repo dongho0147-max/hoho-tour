@@ -1,0 +1,6 @@
+{{- $c := . | string | htmlEscape -}}
+{{- $c = replace $c "CC BY-SA 4.0" `<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>` -}}
+{{- $c = replace $c "CC BY-SA 2.0" `<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>` -}}
+{{- $c = replace $c "CC BY 2.0" `<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>` -}}
+{{- $c = replace $c "CC BY 4.0" `<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>` -}}
+{{- $c | safeHTML -}}

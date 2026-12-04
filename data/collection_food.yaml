@@ -1,0 +1,121 @@
+groups:
+- id: seoul
+  name: Seoul
+  name_ko: 서울
+  items:
+  - name: Woo Lae Oak
+    name_ko: 우래옥
+    guide: seoul-old-restaurants-baekban-bbq
+    image: images/photos/seoul-uraeok-pyeongyang-naengmyeon-naver-01.webp
+    fact: Pyongyang naengmyeon, on Changgyeonggung-ro, Jung-gu.
+    fact_ko: 평양냉면, 중구 창경궁로.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Samgyetang (ginseng chicken soup)
+    name_ko: 삼계탕
+    guide: seoul-old-restaurants-baekban-bbq
+    image: images/photos/seoul-37.webp
+    fact: A whole chick in ginseng broth, served in a stone pot.
+    fact_ko: 통닭 한 마리를 인삼 국물에 끓여 뚝배기로 내요.
+    credit: 'Photo: karendotcom127, CC BY 2.0'
+    credit_ko: '사진: karendotcom127, CC BY 2.0'
+  - name: Samgyeopsal (grilled pork belly)
+    name_ko: 삼겹살
+    guide: seoul-old-restaurants-baekban-bbq
+    image: images/photos/seoul-34.webp
+    fact: Pork belly slices grilled at the table with kimchi.
+    fact_ko: 테이블에서 구워 김치와 함께 먹는 삼겹살.
+    credit: 'Photo: moso, CC BY 2.0'
+    credit_ko: '사진: moso, CC BY 2.0'
+  - name: Gwangjang Market pancakes
+    name_ko: 광장시장 전
+    guide: seoul-market-food-walk
+    image: images/photos/seoul-gwangjang-jeon-commons-01.webp
+    fact: Trays of pan-fried pancakes at Gwangjang Market.
+    fact_ko: 광장시장의 부침개 좌판.
+    credit: 'Photo: Pfc. Bo Park, 2ID PAO, US Army, public domain (Wikimedia Commons)'
+    credit_ko: '사진: Pfc. Bo Park, 2ID PAO, US Army, 퍼블릭 도메인 (위키미디어 커먼즈)'
+- id: gyeonggi
+  name: Incheon and Gyeonggi
+  name_ko: 인천·경기
+  items:
+  - name: Sinpo International Market
+    name_ko: 신포국제시장
+    guide: incheon-day-trip-from-seoul
+    image: images/photos/incheon-sinpo-dakgangjeong-naver-01.webp
+    fact: Sinpo dakgangjeong (crisp sweet fried chicken), Uhyeon-ro 49beon-gil, Jemulpo-gu.
+    fact_ko: 신포닭강정, 제물포구 우현로49번길.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+- id: chungcheong
+  name: Chungcheong
+  name_ko: 충청
+  items:
+  - name: Gwangcheon Sikdang
+    name_ko: 광천식당
+    guide: daejeon-bread-pilgrimage-seongsimdang-dcc
+    image: images/photos/daejeon-gwangcheon-sikdang-naver-02.webp
+    fact: Tofu duruchigi, on Daejong-ro 505beon-gil, Jung-gu.
+    fact_ko: 두부두루치기, 중구 대종로505번길.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Jangdari Sikdang
+    name_ko: 장다리식당
+    guide: danyang-2-night-3-day-guide
+    image: images/photos/danyang-jangdari-sikdang-naver-02.webp
+    fact: A garlic set-meal restaurant in Danyang.
+    fact_ko: 단양 마늘 정식집.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+- id: jeolla
+  name: Jeolla
+  name_ko: 전라
+  items:
+  - name: Jeonju bibimbap
+    name_ko: 전주비빔밥
+    guide: jeonju-one-day-hanok-bibimbap-gaekridan
+    image: images/photos/jeonju-naver-bibimbap-01.webp
+    fact: Bibimbap in a brass bowl with raw beef and colorful toppings.
+    fact_ko: 놋그릇에 육회와 고명을 올린 비빔밥.
+    credit: 'Photo: Naver blog sasunnyg1 (blog.naver.com/sasunnyg1/223078702263)'
+    credit_ko: '사진: Naver blog sasunnyg1 (blog.naver.com/sasunnyg1/223078702263)'
+- id: gyeongsang
+  name: Gyeongsang
+  name_ko: 경상
+  items:
+  - name: Haeundae Amso Galbijip
+    name_ko: 해운대 암소갈비집
+    guide: busan-2-day-haeundae-gwangalli-gamcheon
+    image: images/photos/busan-haeundae-amso-galbijip-naver-01.webp
+    fact: Hanu grilled beef, by Haeundae Beach, open since 1964.
+    fact_ko: 해운대 해변 옆, 1964년부터 이어온 한우 구이집.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Gyori Gimbap
+    name_ko: 교리김밥
+    guide: gyeongju-one-day-ktx-bulguksa-hwangridan
+    image: images/photos/gyeongju-gyori-gimbap-bonjeom-naver-01.webp
+    fact: A gimbap shop near Oreung, Gyeongju.
+    fact_ko: 경주 오릉 근처 김밥집.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Busan milmyeon
+    name_ko: 부산 밀면
+    guide: busan-pork-soup-milmyeon
+    image: images/photos/busan-naver-bibim-milmyeon-01.webp
+    fact: Spicy mixed milmyeon with a boiled egg.
+    fact_ko: 삶은 달걀을 올린 비빔밀면.
+    credit: 'Photo: Naver blog ghost365 (blog.naver.com/ghost365/224490401675)'
+    credit_ko: '사진: 네이버 블로그 ghost365 (blog.naver.com/ghost365/224490401675)'
+- id: jeju
+  name: Jeju
+  name_ko: 제주
+  items:
+  - name: Ujin Haejangguk
+    name_ko: 우진해장국
+    guide: jeju-3-days-no-car
+    image: images/photos/jeju-ujin-haejangguk-naver-02.webp
+    fact: Bracken yukgaejang, on Seosa-ro, Jeju-si.
+    fact_ko: 고사리 육개장, 제주시 서사로.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'

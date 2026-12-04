@@ -1,0 +1,31 @@
+{{ define "main" }}
+{{ $ko := eq site.Language.Lang "kr" }}
+<div class="page-head">
+<p class="eyebrow">{{ cond $ko "모아보기" "Collection" }}</p>
+<h1>{{ .Title }}</h1>
+{{ with .Content }}<div class="intro">{{ . }}</div>{{ end }}
+</div>
+{{ $groups := site.Data.collection_food.groups }}
+<nav class="coll-jump" aria-label="{{ cond $ko "권역" "Regions" }}">
+{{ range $groups }}<a href="#{{ .id }}">{{ cond $ko .name_ko .name }}</a>{{ end }}
+</nav>
+{{ range $groups }}
+<section class="coll-region" id="{{ .id }}">
+<h2>{{ cond $ko .name_ko .name }}</h2>
+<div class="coll-grid coll-grid--3">
+{{ range .items }}
+{{ $pg := site.GetPage (printf "/blog/%s" .guide) }}
+<article class="tour-card">
+<img src="{{ .image | relURL }}" alt="{{ cond $ko .name_ko .name }}" loading="lazy">
+<div class="tour-card__body">
+<h3 class="tour-card__name">{{ cond $ko .name_ko .name }}</h3>
+<p class="tour-card__fact">{{ cond $ko .fact_ko .fact }}</p>
+{{ with $pg }}<p class="tour-card__guide">{{ cond $ko "가이드:" "In the guide:" }} <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ end }}
+<p class="tour-card__credit">{{ partial "credit-links.html" (cond $ko .credit_ko .credit) }}</p>
+</div>
+</article>
+{{ end }}
+</div>
+</section>
+{{ end }}
+{{ end }}
