@@ -14,13 +14,6 @@ stops:
     lat: 35.5494
     lng: 139.7798
     note: "Closest airport to the city"
-  - name: "Narita Airport Terminal 1"
-    short: "Narita Airport"
-    short_ko: "나리타공항"
-    name_ko: "나리타공항 제1터미널"
-    lat: 35.7720
-    lng: 140.3929
-    note: "Main international airport, farther out"
   - name: "Tokyo Station"
     name_ko: "도쿄역"
     lat: 35.6812

@@ -7,13 +7,6 @@ image_alt: "푸른 하늘 아래 펼쳐진 설악산국립공원의 화강암 �
 regions: ["gangwon"]
 themes: ["day-trips", "itineraries"]
 stops:
-  - name: "Seoul Express Bus Terminal"
-    short: "Express Bus Terminal"
-    short_ko: "고속버스터미널"
-    name_ko: "서울고속버스터미널"
-    lat: 37.5050418
-    lng: 127.0056565
-    note: "출발"
   - name: "Sokcho Express Bus Terminal"
     short: "Sokcho Bus Terminal"
     short_ko: "속초터미널"

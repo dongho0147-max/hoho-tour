@@ -7,13 +7,6 @@ image_alt: "위에서 내려다본 오동도와 방파제 길, 여수 항구와 
 regions: ["yeosu"]
 themes: ["itineraries", "food-restaurants", "day-trips"]
 stops:
-  - name: "Yongsan Station, Seoul"
-    short: "Yongsan"
-    short_ko: "용산"
-    name_ko: "용산역"
-    lat: 37.5298022
-    lng: 126.9646385
-    note: "KTX departure (Seoul departure point, off the map)."
   - name: "Yeosu-Expo Station"
     short: "Yeosu-Expo"
     short_ko: "여수엑스포역"

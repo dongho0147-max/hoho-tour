@@ -7,13 +7,6 @@ image_alt: "Frost-covered rock cliffs on Mudeungsan under a blue sky"
 regions: ["gwangju"]
 themes: ["itineraries", "food-restaurants", "day-trips"]
 stops:
-  - name: "Yongsan Station, Seoul"
-    short: "Yongsan"
-    short_ko: "용산"
-    name_ko: "용산역"
-    lat: 37.5298022
-    lng: 126.9646385
-    note: "KTX departure (Seoul departure point, off the map)."
   - name: "Gwangju-Songjeong Station"
     short: "Songjeong Station"
     short_ko: "송정역"

@@ -7,10 +7,6 @@ image_alt: "Incheon Chinatown gate, red and gold paifang"
 regions: ["incheon"]
 themes: ["day-trips"]
 stops:
-  - name: "Seoul Station"
-    lat: 37.5560719
-    lng: 126.9723599
-    note: "09:00: Line 1 toward Incheon"
   - name: "Incheon Chinatown"
     lat: 37.475536
     lng: 126.6189164

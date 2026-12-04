@@ -7,10 +7,6 @@ image_alt: "서울 지하철 6호선 광흥창역 승강장"
 regions: ["seoul"]
 themes: ["transit-tips"]
 stops:
-  - name: "Incheon Airport T1"
-    lat: 37.4495715
-    lng: 126.4521194
-    note: "Start: buy a T-money card"
   - name: "Seoul Station"
     lat: 37.5538871
     lng: 126.9698806
