@@ -9,6 +9,10 @@ groups:
         guides: [seoul-essential-3-day-guide]
         reason: "A high-end hotel as a comfortable base in Seoul. Check current rates and rooms on Klook."
         reason_ko: "서울에서 편하게 머물 수 있는 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: seoul-koreana-hotel
+        guides: [seoul-museum-of-history-gwanghwamun-half-day]
+        reason: "A hotel 200 m from Gwanghwamun Station, close to the museum and the palaces. Check current rates on Klook."
+        reason_ko: "광화문역에서 200m, 박물관과 궁궐 가까이에 있는 호텔이에요. 현재 요금은 클룩에서 확인하세요."
       - id: seoul-l7-hongdae
         guides: [seoul-area-nw-hongdae]
         reason: "Sleep by the Hongdae streets: a hotel with a rooftop pool. Check current rates and rooms on Klook."

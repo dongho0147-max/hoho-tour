@@ -339,3 +339,10 @@ oak-valley-valley-village:
   href: "https://www.klook.com/en-US/hotels/detail/332806-oak-valley-valley-village/?aid=145455"
   image: "images/photos/stay-oak-valley-klook.webp"
   credit: "Photo: Klook hotel listing"
+seoul-koreana-hotel:
+  name: "Koreana Hotel"
+  name_ko: "코리아나 호텔"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/262965-koreana-hotel/?aid=145455"
+  image: "images/photos/stay-koreana-klook.webp"
+  credit: "Photo: Klook hotel listing"
