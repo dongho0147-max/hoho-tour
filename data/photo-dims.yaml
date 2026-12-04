@@ -1849,9 +1849,7 @@ jeju-s5-seongsan-ilchulbong-04: {width: 900, height: 675}
 jeju-s5-hallasan-national-park-01: {width: 703, height: 334}
 jeju-s5-hallasan-national-park-03: {width: 1050, height: 1400}
 jeju-s5-hallasan-national-park-04: {width: 900, height: 676}
-seoul-s5-gyeongbokgung-palace-03: {width: 900, height: 600}
 seoul-s5-gyeongbokgung-palace-05: {width: 1104, height: 1104}
-seoul-s5-gyeongbokgung-palace-01: {width: 1080, height: 720}
 seoul-s5-bukchon-hanok-village-01: {width: 900, height: 1167}
 seoul-s5-bukchon-hanok-village-04: {width: 631, height: 1400}
 seoul-s5-bukchon-hanok-village-05: {width: 1050, height: 1400}
@@ -1860,9 +1858,7 @@ seoul-s5-insadong-04: {width: 900, height: 900}
 seoul-s5-cheonggyecheon-01: {width: 740, height: 495}
 seoul-s5-cheonggyecheon-02: {width: 740, height: 493}
 seoul-s5-cheonggyecheon-04: {width: 900, height: 1200}
-seoul-s5-hongdae-01: {width: 966, height: 644}
 seoul-s5-hongdae-03: {width: 1050, height: 1400}
-seoul-s5-hongdae-05: {width: 800, height: 1200}
 seoul-s5-yeouido-hangang-park-02: {width: 1400, height: 934}
 seoul-s5-yeouido-hangang-park-05: {width: 900, height: 416}
 seoul-s5-myeongdong-03: {width: 900, height: 1200}
@@ -1877,8 +1873,6 @@ busan-s5-gamcheon-culture-village-02: {width: 1400, height: 788}
 busan-s5-gamcheon-culture-village-05: {width: 900, height: 600}
 busan-s5-biff-square-03: {width: 935, height: 1400}
 busan-s5-biff-square-04: {width: 433, height: 461}
-jeju-s5-seongsan-ilchulbong-02: {width: 1400, height: 631}
-jeju-s5-seongsan-ilchulbong-04: {width: 900, height: 675}
 jeju-s5-udo-island-01: {width: 1400, height: 934}
 jeju-s5-udo-island-05: {width: 1400, height: 1050}
 jeju-s5-seopjikoji-02: {width: 1024, height: 682}
@@ -1916,10 +1910,6 @@ gyeongju-s5-bulguksa-02: {width: 1050, height: 1400}
 gyeongju-s5-daereungwon-01: {width: 900, height: 900}
 gyeongju-s5-daereungwon-03: {width: 900, height: 676}
 gyeongju-s5-daereungwon-04: {width: 1290, height: 860}
-gyeongju-s5-cheomseongdae-01: {width: 1049, height: 1400}
-gyeongju-s5-hwangridan-gil-02: {width: 900, height: 1074}
-gyeongju-s5-hwangridan-gil-03: {width: 1400, height: 934}
-gyeongju-s5-hwangridan-gil-05: {width: 900, height: 676}
 gangneung-s5-anmok-beach-coffee-street-01: {width: 1024, height: 1024}
 gangneung-s5-anmok-beach-coffee-street-03: {width: 900, height: 1200}
 gangneung-s5-anmok-beach-coffee-street-04: {width: 886, height: 591}
@@ -1940,7 +1930,6 @@ sokcho-s5-abai-village-05: {width: 1024, height: 577}
 sokcho-s5-seoraksan-ulsanbawi-blog-02: {width: 787, height: 1400}
 sokcho-s5-seoraksan-ulsanbawi-blog-03: {width: 1400, height: 787}
 sokcho-s5-seoraksan-ulsanbawi-blog-04: {width: 900, height: 1200}
-sokcho-s5-gwongeumseong-cable-car-02: {width: 1147, height: 860}
 yeosu-cablecar-cabins-01:
   width: 1400
   height: 884
