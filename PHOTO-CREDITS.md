@@ -1351,3 +1351,12 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/nagan-eupseong-wall-walk-01.webp: Photo: Naver blog @befox92 (blog.naver.com/befox92/224490532966), rights unverified, resized
 - photos/nagan-eupseong-moat-walk-01.webp: Photo: Naver blog @befox92 (blog.naver.com/befox92/224490532966), rights unverified, resized
 - photos/nagan-eupseong-ginkgo-leaves-01.webp: Photo: Naver blog @befox92 (blog.naver.com/befox92/224490532966), rights unverified, resized
+- photos/soswaewon-bamboo-slope-01.webp: Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972), rights unverified, resized
+- photos/soswaewon-pavilion-front-01.webp: Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972), rights unverified, resized
+- photos/soswaewon-gwangpunggak-01.webp: Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972), rights unverified, resized
+- photos/soswaewon-gwangpunggak-02.webp: Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972), rights unverified, resized
+- photos/soswaewon-stream-pavilion-01.webp: Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972), rights unverified, resized
+- photos/soswaewon-stream-pavilion-02.webp: Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972), rights unverified, resized
+- photos/soswaewon-bridge-path-01.webp: Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972), rights unverified, resized
+- photos/soswaewon-jewolldang-01.webp: Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972), rights unverified, resized
+- photos/soswaewon-pavilion-bamboo-01.webp: Photo: Naver blog @youngsea_peaple (blog.naver.com/youngsea_peaple/224490566972), rights unverified, resized
