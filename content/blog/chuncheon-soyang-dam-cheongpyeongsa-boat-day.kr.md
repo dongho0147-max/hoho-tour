@@ -1,5 +1,5 @@
 ---
-title: "소양강댐과 청평사 뱃길: 겨울 춘천 호수 하루 코스"
+title: "소양강댐과 청평사 뱃길: 춘천 호수 하루 코스"
 description: "국내 최대 다목적댐의 댐정상길 2.5km를 걷고, 소양호를 배로 건너 청평사까지. 춘천역에서 11·12번 버스, 배 요금과 겨울 막배 시간, 무료 명소, 가기 전 확인할 것."
 date: 2026-12-05
 image: "images/photos/chuncheon-soyang-lake-boat-01.webp"

@@ -1,5 +1,5 @@
 ---
-title: "Soyang Dam and Cheongpyeongsa by Boat: A Chuncheon Lake Day in Winter"
+title: "Soyang Dam and Cheongpyeongsa by Boat: A Chuncheon Lake Day"
 description: "Korea's largest dam, a 2.5 km walk on its crest, then a boat across Soyang Lake to Cheongpyeongsa temple. Bus 11 or 12 from Chuncheon Station, boat fares and winter last-boat times, free sites and what to check first."
 date: 2026-12-05
 image: "images/photos/chuncheon-soyang-lake-boat-01.webp"
