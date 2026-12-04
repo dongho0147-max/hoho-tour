@@ -1156,3 +1156,5 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 
 - cards/daejeon-card-ssd-store-01.webp: Home region card (3:4 crop): Seongsimdang main store at night. Naver place business-provided photo (2018 upload; user policy: Naver photos with credit). Credit: Naver (place photo). Source: https://ldb-phinf.pstatic.net/20180413_221/1523606684451FP1va_JPEG/EI2p0GphPlS6XQaMl8hjn4Q1.jpg. Replaces daejeon-card-bridge-night-01 on Dongho's order 2026-12-04. Interim: photo PM asked for a 2026 Seongsimdang shot.
 - cards/gwangju-card-yangnim-alley-01.webp: Home region card: colorful Yangnim-dong alley (Naver blog, shot 2026-05-06, post "광주에서 2박 3일 ①"; blogfiles.naver.net/MjAyNjA2MjJfMjQ2/.../20260506_153604.jpg). Credit: Naver blog. Replaces gwangju-card-yangnim-hanok-01 on Dongho's order 2026-12-04.
+
+- cards/daejeon-card-ssd-queue-01.webp: Home region card: waiting line outside the Seongsimdang main store (copy of photos/daejeon-ssd-main-exterior-01.webp, Naver blog @sin7u, banner dates it to about April 2026; 900x1200). Replaces the 2018 storefront interim card (daejeon-card-ssd-store-01, removed) on Dongho's order 2026-12-04 13:45.
