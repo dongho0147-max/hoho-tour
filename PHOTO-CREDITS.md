@@ -1337,3 +1337,17 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/boseong-tea-rows-forest-01.webp: Photo: Naver blog @kkotgil_official (blog.naver.com/kkotgil_official/224502143559), rights unverified, resized
 - photos/boseong-tea-curves-green-01.webp: Photo: Naver blog @getworld101 (blog.naver.com/getworld101/224455127294), rights unverified, resized
 - photos/boseong-cedar-forest-trail-01.webp: Photo: Naver blog @getworld101 (blog.naver.com/getworld101/224455127294), rights unverified, resized
+- photos/suncheon-bay-sunset-channel-01.webp: Photo: Naver blog @richplacefestival (blog.naver.com/richplacefestival/224495522926), rights unverified, resized
+- photos/suncheon-bay-lookout-deck-01.webp: Photo: Naver blog @richplacefestival (blog.naver.com/richplacefestival/224495522926), rights unverified, resized
+- photos/suncheon-bay-cranes-red-marsh-01.webp: Photo: Naver blog @richplacefestival (blog.naver.com/richplacefestival/224495522926), rights unverified, resized
+- photos/suncheon-bay-ducks-reeds-01.webp: Photo: Naver blog @richplacefestival (blog.naver.com/richplacefestival/224495522926), rights unverified, resized
+- photos/nagan-eupseong-village-overview-01.webp: Photo: Naver blog @befox92 (blog.naver.com/befox92/224490532966), rights unverified, resized
+- photos/nagan-eupseong-wall-flags-ginkgo-01.webp: Photo: Naver blog @befox92 (blog.naver.com/befox92/224490532966), rights unverified, resized
+- photos/nagan-eupseong-gate-01.webp: Photo: Naver blog @befox92 (blog.naver.com/befox92/224490532966), rights unverified, resized
+- photos/nagan-eupseong-garden-thatch-01.webp: Photo: Naver blog @befox92 (blog.naver.com/befox92/224490532966), rights unverified, resized
+- photos/nagan-eupseong-stone-lane-01.webp: Photo: Naver blog @befox92 (blog.naver.com/befox92/224490532966), rights unverified, resized
+- photos/nagan-eupseong-wall-pavilion-01.webp: Photo: Naver blog @befox92 (blog.naver.com/befox92/224490532966), rights unverified, resized
+- photos/nagan-eupseong-wall-stairs-01.webp: Photo: Naver blog @befox92 (blog.naver.com/befox92/224490532966), rights unverified, resized
+- photos/nagan-eupseong-wall-walk-01.webp: Photo: Naver blog @befox92 (blog.naver.com/befox92/224490532966), rights unverified, resized
+- photos/nagan-eupseong-moat-walk-01.webp: Photo: Naver blog @befox92 (blog.naver.com/befox92/224490532966), rights unverified, resized
+- photos/nagan-eupseong-ginkgo-leaves-01.webp: Photo: Naver blog @befox92 (blog.naver.com/befox92/224490532966), rights unverified, resized
