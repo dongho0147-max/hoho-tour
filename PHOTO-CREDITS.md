@@ -1246,3 +1246,4 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/pyeongchang-balwangsan-01.webp: Naver blog @dookbee (https://blog.naver.com/dookbee/224131126423), rights unverified, resized.
 - photos/pyeongchang-yongpyong-slope-01.webp: Kalatpadai, CC0 (File:Ski slopes of YongPyong Resort, 2013-03-10.jpg), resized.
 - photos/stay-holiday-inn-alpensia-klook.webp: premium stay card, photo from the hotel's own Klook listing (klook.com hotel 485243), uncropped.
+- photos/home-bg-lobby-02.webp: Pexels 7412599 (free to use, no credit required), resized to 1920px. Home page backdrop.

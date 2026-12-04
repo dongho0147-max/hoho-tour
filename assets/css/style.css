@@ -1232,3 +1232,7 @@ html:not(.is-touch) .home-map--first .map-pin[data-href]:hover text,.home-map--f
 .tour-card__credit{font-size:11px;color:#777;margin:0;line-height:1.4}
 @media(max-width:900px){.coll-grid--3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.coll-grid--3{grid-template-columns:1fr}}
+
+/* Home backdrop v3 (2026-12-04): marble lobby photo (Pexels), light veil */
+body:has(.home-map--first){--bgph:url(/images/photos/home-bg-lobby-02.webp)}
+body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.3),rgba(252,249,243,.42)),var(--bgph) center/cover no-repeat;filter:none}
