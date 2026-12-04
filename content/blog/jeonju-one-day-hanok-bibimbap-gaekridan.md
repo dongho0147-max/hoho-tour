@@ -7,12 +7,6 @@ image_alt: "Gray-tiled hanok roofs of Jeonju Hanok Village with the city behind"
 regions: ["jeonju"]
 themes: ["day-trips", "food-restaurants"]
 stops:
-  - name: "Yongsan Station, Seoul"
-    short: "Yongsan Station"
-    name_ko: "용산역"
-    lat: 37.5298022
-    lng: 126.9646385
-    note: "KTX departure"
   - name: "Jeonju Station"
     name_ko: "전주역"
     lat: 35.8500537

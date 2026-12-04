@@ -7,12 +7,6 @@ image_alt: "전주 한옥마을의 회색 기와지붕과 뒤로 보이는 도�
 regions: ["jeonju"]
 themes: ["day-trips", "food-restaurants"]
 stops:
-  - name: "Yongsan Station, Seoul"
-    short: "Yongsan Station"
-    name_ko: "용산역"
-    lat: 37.5298022
-    lng: 126.9646385
-    note: "KTX departure"
   - name: "Jeonju Station"
     name_ko: "전주역"
     lat: 35.8500537
@@ -78,7 +72,7 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 ## 🚄 어떻게 가나요?
 
-**용산역에서 KTX를 타세요.** 용산역은 전주행 열차가 서울역보다 자주 있는 편이에요.
+**용산역에서 KTX를 타세요.** 용산역은 전주행 열차가 서울역보다 자주 있는 편이고, 전주역까지 KTX로 약 1시간 40분이 걸려요.
 
 날짜가 정해지면 코레일 앱에서 왕복 시간을 확인하고 바로 예매하세요. 주말 아침 상행과 저녁 하행 열차는 일찍 매진돼요.
 
