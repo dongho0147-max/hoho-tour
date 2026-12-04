@@ -10,28 +10,28 @@ stops:
   - name: "Gangneung Station"
     lat: 37.76376
     lng: 128.89909
-    note: "KTX arrival; buses and taxis to the beach."
+    note: "KTX 도착, 버스나 택시로 해변으로"
   - name: "Anmok Beach Coffee Street"
     short: "Anmok Coffee Street"
     lat: 37.77276
     lng: 128.94758
-    note: "Coffee street along Anmok Beach."
+    note: "안목해변을 따라 이어진 커피거리"
   - name: "Gyeongpo Beach"
     lat: 37.80385
     lng: 128.90991
-    note: "Wide sand beach with the photo frame on the sand."
+    note: "넓은 백사장, 모래 위 포토 프레임"
   - name: "Gyeongpodae Pavilion"
     lat: 37.79475
     lng: 128.89636
-    note: "Pavilion over Gyeongpo Lake."
+    note: "경포호 위의 정자"
   - name: "Jumunjin Beach"
     lat: 37.90942
     lng: 128.82121
-    note: "BTS bus stop and the breakwater, north of town."
+    note: "BTS 버스정류장 포토존과 방파제, 시내 북쪽"
   - name: "Ojukheon House"
     lat: 37.77856
     lng: 128.87778
-    note: "Historic house and museum in town."
+    note: "시내의 고택과 박물관"
 ---
 **강릉은 서울에서 비교적 쉽게 다녀올 수 있는 1박 여행지예요.** [KTX](https://www.klook.com/en-US/activity/127057-seoul-gangneung-ktx-train-ticket/?aid=145455)로 2시간 안팎이고, 해변과 커피거리가 가까이 붙어 있어서 하룻밤이면 둘 다 즐길 수 있어요. 점심때 도착해서 오후는 커피와 모래사장에서 보내고, 다음 날 느긋한 아침을 보낸 뒤 돌아가면 돼요.
 
@@ -75,7 +75,8 @@ stops:
 
 {{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="클룩에서 서울 출발 강릉 당일투어 예약하기" >}}
 
-{{< collage "images/photos/gangneung-s5-anmok-beach-coffee-street-01.webp|안목해변 카페거리 해변 도로의 카페들|사진: 네이버 블로그" "images/photos/gangneung-s5-anmok-beach-coffee-street-03.webp|안목해변 카페 테라스에서 바라본 해변|사진: 네이버 블로그" "images/photos/gangneung-s5-anmok-beach-coffee-street-04.webp|안목해변 카페거리의 하얀 산토리니풍 카페 건물|사진: 네이버 블로그" "images/photos/gangneung-s5-anmok-coffee-street-blog-04.webp|안목해변 모래사장에서 바다로 이어지는 나무 데크 길|사진: 네이버 블로그" >}}
+{{< collage "images/photos/gangneung-s5-anmok-beach-coffee-street-01.webp|안목해변 카페거리 해변 도로의 카페들|사진: 네이버 블로그" "images/photos/gangneung-s5-anmok-beach-coffee-street-03.webp|안목해변 카페 테라스에서 바라본 해변|사진: 네이버 블로그" >}}
+{{< collage "images/photos/gangneung-s5-anmok-beach-coffee-street-04.webp|안목해변 카페거리의 하얀 산토리니풍 카페 건물|사진: 네이버 블로그" "images/photos/gangneung-s5-anmok-coffee-street-blog-04.webp|안목해변 모래사장에서 바다로 이어지는 나무 데크 길|사진: 네이버 블로그" >}}
 
 {{< videoloop src="anmok-loop-01" w="960" h="540" alt="하늘에서 본 안목해변과 카페거리" caption="하늘에서 본 안목해변과 카페거리예요." credit="영상: 그린티동네방네미디어 (YouTube)" >}}
 
@@ -99,7 +100,8 @@ stops:
 
 {{< figure src="images/photos/gangneung-p13-02.webp" alt="해변 뒤로 소나무가 늘어선 강릉 바닷가" caption="해변 뒤로 소나무가 늘어선 강릉 바닷가예요. 사진: Pexels" >}}
 
-{{< collage "images/photos/gangneung-s5-gyeongpo-beach-01.webp|경포해변의 맑은 바다와 백사장|사진: 네이버 블로그" "images/photos/gangneung-s5-gyeongpo-beach-02.webp|소나무 너머 스카이베이 호텔 타워가 보이는 경포해변|사진: 네이버 블로그" "images/photos/gangneung-s5-gyeongpo-beach-04.webp|경포해변 입구의 소나무와 표지석|사진: 네이버 블로그" "images/photos/gangneung-s5-gyeongpodae-pavilion-05.webp|봄 벚꽃에 둘러싸인 경포대|사진: 네이버 블로그" >}}
+{{< collage "images/photos/gangneung-s5-gyeongpo-beach-01.webp|경포해변의 맑은 바다와 백사장|사진: 네이버 블로그" "images/photos/gangneung-s5-gyeongpo-beach-02.webp|소나무 너머 스카이베이 호텔 타워가 보이는 경포해변|사진: 네이버 블로그" >}}
+{{< collage "images/photos/gangneung-s5-gyeongpo-beach-04.webp|경포해변 입구의 소나무와 표지석|사진: 네이버 블로그" "images/photos/gangneung-s5-gyeongpodae-pavilion-05.webp|봄 벚꽃에 둘러싸인 경포대|사진: 네이버 블로그" >}}
 
 {{< videoloop src="gyeongpo-loop-01" w="960" h="540" alt="석양 아래 경포해변에 밀려오는 파도" caption="석양 아래 경포해변에 파도가 밀려와요." credit="영상: MongDdang Film (YouTube)" >}}
 
@@ -108,7 +110,7 @@ stops:
 | 음식 | 어디서 | 메모 |
 | --- | --- | --- |
 | 핸드드립 커피 | 안목 커피거리(견소동 창해로14번길 20-1 일대). 로스터리는 보헤미안 박이추커피(사천면 해안로 1107)도 있어요 | 가게마다 가격이 달라요. 박이추커피는 대한민국 1호 바리스타가 운영하는 곳이에요(한국관광공사) |
-| 닭강정 | 강릉 중앙시장 먹자골목(금성로). 예를 들면 만복래닭강정(중앙시장2길 42) | 점포별로 영업시간이 달라요 |
+| 닭강정 | 강릉 중앙시장 먹자골목(금성로). 예를 들면 만복래닭강정(중앙시장2길 42) | 만복래닭강정은 11:00~19:00, 매주 수요일 휴무(2026년 7월 기준 리뷰·가게 안내, 확인 필요) |
 | 초당두부 | 초당순두부 마을의 동화가든 본점(초당순두부길77번길 15) | 짬뽕순두부가 대표 메뉴예요. 바닷물로 응고시킨 순두부예요(한국관광공사) |
 
 저녁은 강릉 **중앙시장**에서 닭강정을 사거나, 경포해변 근처 식당에서 드세요. **중앙시장**은 장날이 따로 없는 상설시장이고 기본 영업은 08:00~19:00쯤이에요. 가게마다 달라서 가기 전에 확인하세요. 사진 속 만복래닭강정은 11:00~19:00에 열고 매주 수요일은 쉬어요(다이닝코드와 네이버 정보, 2026년 7월 기준, 확인 필요). 전화로 미리 주문할 수 있어요.
@@ -143,7 +145,8 @@ stops:
 
 **입장료는 어른 {{< pr "3,000원" >}}이고 만 65세 이상은 무료예요.** 정월 초하루와 설날, 추석 당일에는 실내 전시실이 쉬어요.
 
-{{< collage "images/photos/gangneung-s5-jumunjin-beach-03.webp|주문진해변의 유명한 해변 버스 정류장|사진: 네이버 블로그" "images/photos/gangneung-s5-jumunjin-beach-04.webp|주문진해변 바다 앞 소나무와 배 조타륜 조형물|사진: 네이버 블로그" "images/photos/gangneung-s5-ojukheon-house-03.webp|오죽헌 본채|사진: 네이버 블로그" "images/photos/gangneung-s5-ojukheon-house-04.webp|오죽헌 문으로 오르는 돌계단|사진: 네이버 블로그" >}}
+{{< collage "images/photos/gangneung-s5-jumunjin-beach-03.webp|주문진해변의 유명한 해변 버스 정류장|사진: 네이버 블로그" "images/photos/gangneung-s5-jumunjin-beach-04.webp|주문진해변 바다 앞 소나무와 배 조타륜 조형물|사진: 네이버 블로그" >}}
+{{< collage "images/photos/gangneung-s5-ojukheon-house-03.webp|오죽헌 본채|사진: 네이버 블로그" "images/photos/gangneung-s5-ojukheon-house-04.webp|오죽헌 문으로 오르는 돌계단|사진: 네이버 블로그" >}}
 
 {{< videoloop src="ojukheon-loop-01" w="960" h="540" alt="오죽헌의 대문" caption="오죽헌의 대문이에요." credit="영상: The 쉼, 여행 (YouTube)" >}}
 
@@ -177,7 +180,7 @@ stops:
 
 ## 🏨 어디에 묵을까요?
 
-**역 근처보다 경포해변이나 안목해변 근처에 묵으세요.** 해변 쪽에 카페와 식당이 모여 있어요. 경포 스카이베이 호텔은 중간 가격대 선택지이고 날짜마다 요금이 달라서 현재 요금을 확인하세요.
+**역 근처보다 경포해변이나 안목해변 근처에 묵으세요.** 해변 쪽에 카페와 식당이 모여 있어요. 경포 스카이베이 호텔도 근처의 다른 선택지예요. 아래 클룩 호텔은 시마크 호텔이에요. 요금은 날짜마다 달라요.
 
 예약 전에 목록이 아니라 지도에서 해변까지의 거리를 확인하세요. 가격은 날짜마다 크게 달라지니 실시간으로 비교하세요.
 

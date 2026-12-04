@@ -105,7 +105,8 @@ landmarks:
 
 > **🔥 현지 팁:** 설악산 고지대 탐방로(오색 대청봉, 천불동, 한계령)는 산불 예방으로 2026년 11월 15일부터 12월 15일까지 통제돼요(연합뉴스, 2026.11.13). 저지대 길인 소공원~비선대, 울산바위, 비룡폭포~토왕성 전망대는 열려 있어요. 가기 전에 설악산 국립공원 사무소에 확인하세요. 12월 중순 일몰은 17시 7분쯤이고 해가 진 뒤 소공원 코스는 통제되니 울산바위는 11시 30분쯤까지 출발하세요. 케이블카 쪽 주차장은 없고 신흥사 유료 주차장(033-636-4050)을 이용해요. 요금은 한국관광공사 목록 기준 약 6,000원이에요(확인 필요).
 
-{{< collage "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-02.webp|소나무 사이로 보이는 설악산 울산바위|사진: 네이버 블로그" "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-03.webp|설악산 국립공원 골짜기의 가을 단풍|사진: 네이버 블로그" "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-04.webp|설악산 울산바위 정상 능선|사진: 네이버 블로그" "images/photos/sokcho-s5-gwongeumseong-cable-car-02.webp|단풍 위를 지나는 설악산 케이블카|사진: 네이버 블로그" >}}
+{{< collage "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-02.webp|소나무 사이로 보이는 설악산 울산바위|사진: 네이버 블로그" "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-03.webp|설악산 국립공원 골짜기의 가을 단풍|사진: 네이버 블로그" >}}
+{{< collage "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-04.webp|설악산 울산바위 정상 능선|사진: 네이버 블로그" "images/photos/sokcho-s5-gwongeumseong-cable-car-02.webp|단풍 위를 지나는 설악산 케이블카|사진: 네이버 블로그" >}}
 
 ## 🥾 등산은 얼마나 힘들까?
 
@@ -165,7 +166,8 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-gaetbae-commons-01.webp" alt="아바이마을 수로를 건너는 갯배" caption="아바이마을 수로를 건너는 갯배. 사진: Mobius6, CC BY-SA 4.0 (위키미디어 커먼즈)" >}}
 
-{{< collage "images/photos/sokcho-s5-abai-village-01.webp|아바이마을 수로의 어선들|사진: 네이버 블로그" "images/photos/sokcho-s5-abai-village-02.webp|아바이마을 수로를 건너는 작은 배들|사진: 네이버 블로그" "images/photos/sokcho-s5-abai-village-03.webp|아바이마을 수로 위 파란 아치교|사진: 네이버 블로그" "images/photos/sokcho-s5-abai-village-05.webp|다리 아래 정박한 아바이마을의 배들|사진: 네이버 블로그" >}}
+{{< collage "images/photos/sokcho-s5-abai-village-01.webp|아바이마을 수로의 어선들|사진: 네이버 블로그" "images/photos/sokcho-s5-abai-village-02.webp|아바이마을 수로를 건너는 작은 배들|사진: 네이버 블로그" >}}
+{{< collage "images/photos/sokcho-s5-abai-village-03.webp|아바이마을 수로 위 파란 아치교|사진: 네이버 블로그" "images/photos/sokcho-s5-abai-village-05.webp|다리 아래 정박한 아바이마을의 배들|사진: 네이버 블로그" >}}
 
 ## 🍽️ 한 끼 더 챙길 만한 곳
 

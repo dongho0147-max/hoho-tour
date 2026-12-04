@@ -14,20 +14,20 @@ stops:
   - name: "Incheon Chinatown"
     lat: 37.475536
     lng: 126.6189164
-    note: "Jajangmyeon lunch"
+    note: "짜장면 점심"
   - name: "Jayu Park"
     lat: 37.4757741
     lng: 126.6215519
-    note: "Harbor view"
+    note: "항구 전망"
   - name: "Fairy Tale Village"
     short: "Fairy Tale"
     lat: 37.4778834
     lng: 126.6207354
-    note: "Painted lanes"
+    note: "벽화 골목"
   - name: "Wolmido"
     lat: 37.4729697
     lng: 126.6028277
-    note: "Sea Train or promenade"
+    note: "바다열차나 산책로"
 ---
 [인천](https://www.klook.com/en-US/destination/c158-incheon/?aid=145455)은 서울에서 가장 쉽게 다녀올 수 있는 당일치기 여행지예요. 예약해야 할 고속열차도, 따라붙어야 할 투어도 없고, 이른 알람도 필요 없어요. 지하철을 타고 종점까지 가서 내리면 다른 시대가 눈앞에 펼쳐져요.
 

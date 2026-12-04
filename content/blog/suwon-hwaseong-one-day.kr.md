@@ -11,27 +11,27 @@ stops:
     name_ko: "수원역"
     lat: 37.2655058
     lng: 127.000215
-    note: "Arrival"
+    note: "도착"
   - name: "Paldalmun Gate"
     name_ko: "팔달문"
     lat: 37.2775815
     lng: 127.0167614
-    note: "South gate, walk start"
+    note: "남문, 성곽 걷기 시작"
   - name: "Hwaseong Haenggung"
     name_ko: "화성행궁"
     lat: 37.2821998
     lng: 127.0143835
-    note: "Palace"
+    note: "행궁"
   - name: "Janganmun Gate"
     name_ko: "장안문"
     lat: 37.2888318
     lng: 127.0142186
-    note: "North gate"
+    note: "북문"
   - name: "Seojangdae"
     name_ko: "서장대"
     lat: 37.2807451
     lng: 127.010225
-    note: "Command post"
+    note: "지휘 장소"
 landmarks:
   - name: "Suwon World Cup Stadium"
     name_ko: "수원월드컵경기장"
@@ -45,7 +45,7 @@ landmarks:
     lng: 127.0318618
     kind: "city-hall"
     symbol: "🏛️"
-map_note: "Banghwasuryujeong is not on the map: no verified coordinates were found for it, so it was left out rather than guessed."
+map_note: "방화수류정은 확인된 좌표를 찾지 못해 추측하지 않고 지도에서 뺐어요."
 ---
 수원은 서울에서 가장 쉽게 다녀오는 역사 당일치기 여행지예요. 성곽 길이는 약 5.7km이고, 성곽을 따라 둘레길이 이어져요. 네 개의 성문과 그 한가운데의 [화성](https://www.klook.com/en-US/activity/29707-suwon-hwaseong-fortress-folk-village-tour/?aid=145455)행궁을 한 번의 산책에 담을 수 있어요.
 
@@ -61,7 +61,7 @@ map_note: "Banghwasuryujeong is not on the map: no verified coordinates were fou
 
 지하철은 교통카드로 바로 탈 수 있어요. 이동 시간이 부담스럽지 않으면 지하철, 아침 시간이 소중하면 열차를 고르세요.
 
-수원역에서 성곽까지는 시내버스나 택시로 이동해요. 노선 번호와 소요 시간은 지도 앱에서 당일 기준으로 확인하세요.
+수원역 9번 출구(매산시장 정류장)에서 11, 13, 35, 400, 400-4번 버스로 팔달문에 갈 수 있어요(수원문화재단 안내). 4번 출구 노보텔 정류장에서 11번이나 13번을 타면 화성행궁 정류장에 가요(수원 화성문화제 안내). 요금은 확인하지 못했어요.
 
 ## 🧱 성곽길은 어디서 시작하나요?
 
