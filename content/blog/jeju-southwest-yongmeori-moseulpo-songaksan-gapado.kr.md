@@ -87,6 +87,10 @@ faq:
 
 **가파도는 운진항에서 10분 거리의 평평한 섬이에요.** 왕복 성인 {{< pr "15,500원" >}}(해상공원 입장료 포함)에 11~12월 유류할증료 2,600원이 따로 붙어요. 섬 한 바퀴는 약 5km, 1~2시간이에요(제주AI허브, 2026-11).
 
+{{< collage "images/photos/jeju-sw-gapado-01.webp|산방산을 뒤로 한 운진항 선착장의 배|사진: 네이버 블로그 @igong__ (blog.naver.com/igong__/224420059971)" "images/photos/jeju-sw-gapado-02.webp|등대가 있는 곶 앞을 지나는 배|사진: 네이버 블로그 @igong__ (blog.naver.com/igong__/224420059971)" >}}
+
+{{< collage "images/photos/jeju-sw-gapado-03.webp|억새 위로 보이는 등대|사진: 네이버 블로그 @igong__ (blog.naver.com/igong__/224420059971)" "images/photos/jeju-sw-gapado-04.webp|억새 너머 바다 건너의 산|사진: 네이버 블로그 @igong__ (blog.naver.com/igong__/224420059971)" >}}
+
 성인은 신분증 원본이 필수예요. 겨울 바람에 결항이 잦으니 064-794-5490으로 먼저 확인하세요. **섬에 내리자마자 돌아오는 배를 정하세요.** 겨울 운항 시간표는 확인하지 못했으니 운영사 사이트에서 보세요. 오후가 하나뿐이면 가파도와 송악산 중 하나만 고르세요.
 
 ## 🌬️ 오후 선택 B: 송악산 둘레길

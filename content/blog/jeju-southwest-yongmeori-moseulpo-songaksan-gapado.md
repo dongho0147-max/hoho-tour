@@ -87,6 +87,10 @@ Yellowtail is priced by weight, so ask for the weight and the number of people b
 
 **Gapado is a flat island 10 minutes from Unjin Port.** Round trip is {{< pr "15,500 won" >}} for adults (marine park fee included), plus a 2,600 won fuel surcharge in Nov and Dec. The walking loop is about 5 km and takes one to two hours (JejuAI Hub, Nov 2026).
 
+{{< collage "images/photos/jeju-sw-gapado-01.webp|A ferry at the Unjin Port pier with Sanbangsan behind|Photo: Naver blog @igong__ (blog.naver.com/igong__/224420059971)" "images/photos/jeju-sw-gapado-02.webp|A boat off a headland with a lighthouse|Photo: Naver blog @igong__ (blog.naver.com/igong__/224420059971)" >}}
+
+{{< collage "images/photos/jeju-sw-gapado-03.webp|A lighthouse above silver grass|Photo: Naver blog @igong__ (blog.naver.com/igong__/224420059971)" "images/photos/jeju-sw-gapado-04.webp|Silver grass with a mountain across the sea|Photo: Naver blog @igong__ (blog.naver.com/igong__/224420059971)" >}}
+
 Every adult needs original photo ID. Winter wind cancels sailings often, so call 064-794-5490 first. **Fix your return boat the moment you land.** I did not get the winter sailing times, so check them on the operator's site. This is a long stop, so pick it or Songaksan, not both, if you have only one afternoon.
 
 ## 🌬️ Afternoon option B: Songaksan loop
