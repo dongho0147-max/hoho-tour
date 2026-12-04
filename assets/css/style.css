@@ -1277,3 +1277,9 @@ body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.
 /* home v11: lounge backdrop (AI-edited derivative of Pexels 7412599), thin frosted panels as v8 */
 body:has(.home-map--first){--bgph:url(/images/photos/home-bg-lounge-11.webp)}
 body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.1),rgba(252,249,243,.18)),var(--bgph) center/cover no-repeat}
+
+/* home v12: portrait lounge backdrop for narrow screens (AI-edited derivative of Pexels 7412599) */
+@media (max-width:768px){
+body:has(.home-map--first){--bgph:url(/images/photos/home-bg-lounge-mobile-12.webp)}
+body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.1),rgba(252,249,243,.18)),var(--bgph) center/cover no-repeat}
+}
