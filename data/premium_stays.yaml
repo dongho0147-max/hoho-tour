@@ -389,3 +389,11 @@ yeosu-utop-marina:
   href: "https://www.klook.com/en-US/hotels/detail/279965-utop-marina-hotel--resort/?aid=145455"
   image: "images/photos/stay-utop-marina-yeosu-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+legoland-korea-resort:
+  name: "LEGOLAND Korea Resort"
+  name_ko: "레고랜드 코리아 리조트"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/958292-legoland-korea-resort/?aid=145455"
+  image: "images/photos/stay-legoland-korea-resort-klook.webp"
+  credit: "Photo: Klook hotel listing"

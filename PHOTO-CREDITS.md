@@ -1311,3 +1311,11 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/chuncheon-cheongpyeongsa-pavilions-01.webp: Photo: Naver blog @mykongstory (blog.naver.com/mykongstory/224407051473), rights unverified, resized
 - photos/chuncheon-forest-waterfall-01.webp: Photo: Naver blog @mykongstory (blog.naver.com/mykongstory/224407051473), rights unverified, resized
 - photos/chuncheon-soyang-ferry-dock-01.webp: Photo: Naver blog @mykongstory (blog.naver.com/mykongstory/224407051473), rights unverified, resized
+- photos/stay-legoland-korea-resort-klook.webp: premium stay card, photo from the hotel's own Klook listing (klook.com hotel 958292), uncropped.
+- photos/chuncheon-legoland-castle-plaza-01.webp: Photo: Naver blog @surom1205 (blog.naver.com/surom1205/224426509184), rights unverified, resized
+- photos/chuncheon-legoland-knight-statue-01.webp: Photo: Naver blog @surom1205 (blog.naver.com/surom1205/224426509184), rights unverified, resized
+- photos/chuncheon-legoland-colorful-bench-01.webp: Photo: Naver blog @surom1205 (blog.naver.com/surom1205/224426509184), rights unverified, resized
+- photos/chuncheon-legoland-miniland-stage-01.webp: Photo: Naver blog @surom1205 (blog.naver.com/surom1205/224426509184), rights unverified, resized
+- photos/chuncheon-legoland-miniland-city-01.webp: Photo: Naver blog @surom1205 (blog.naver.com/surom1205/224426509184), rights unverified, resized
+- photos/chuncheon-legoland-miniland-palace-01.webp: Photo: Naver blog @surom1205 (blog.naver.com/surom1205/224426509184), rights unverified, resized
+- photos/chuncheon-legoland-gate-sunlit-01.webp: Photo: Naver blog @surom1205 (blog.naver.com/surom1205/224426509184), rights unverified, resized

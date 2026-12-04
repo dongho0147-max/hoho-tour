@@ -101,6 +101,10 @@ groups:
     name: "Gangwon"
     name_ko: "강원"
     stays:
+      - id: legoland-korea-resort
+        guides: [chuncheon-legoland-korea-winter-family-day]
+        reason: "The official theme hotel a short drive from the park gates, as the natural overnight for a LEGOLAND day. Check current rates and rooms on Klook."
+        reason_ko: "파크 게이트에서 차로 가까운 공식 테마 호텔로, 레고랜드 일정 뒤에 묵기 좋아요. 현재 요금과 객실은 클룩에서 확인하세요."
       - id: pyeongchang-holiday-inn-alpensia
         guides: [pyeongchang-ski-yongpyong-alpensia-balwangsan-2026-27]
         reason: "A resort hotel close to the Alpensia lifts in Pyeongchang. Check current rates and rooms on Klook."
