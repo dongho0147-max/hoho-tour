@@ -2055,11 +2055,11 @@ stay-peninsula-tokyo-klook: {width: 1000, height: 667}
 stay-jw-jeju-klook: {width: 1000, height: 667}
 stay-novotel-suwon-klook: {width: 1000, height: 750}
 stay-signiel-seoul-klook: {width: 750, height: 500}
-stay-signiel-busan-klook: {width: 1000, height: 667}
-stay-onoma-daejeon-klook: {width: 750, height: 500}
 stay-novotel-daegu-klook: {width: 750, height: 471}
 stay-lahan-jeonju-klook: {width: 750, height: 520}
 stay-holidayinn-gwangju-klook: {width: 1000, height: 667}
 stay-lotte-sokcho-klook: {width: 750, height: 500}
 stay-seamarq-klook: {width: 750, height: 500}
 stay-lahan-gyeongju-klook: {width: 1000, height: 667}
+stay-signiel-busan-klook: {width: 750, height: 500}
+stay-onoma-daejeon-klook: {width: 1000, height: 667}
