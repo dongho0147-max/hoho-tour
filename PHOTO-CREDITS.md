@@ -1298,3 +1298,9 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/chuncheon-uiam-green-path-01.webp: Photo: Naver blog @chuncheon_go (blog.naver.com/chuncheon_go/223330290344), rights unverified, resized (Chuncheon night guide)
 - photos/chuncheon-uiam-lit-bridge-night-01.webp: Photo: Naver blog @chuncheon_go (blog.naver.com/chuncheon_go/223330290344), rights unverified, resized (Chuncheon night guide)
 - photos/chuncheon-uiam-sign-night-01.webp: Photo: Naver blog @chuncheon_go (blog.naver.com/chuncheon_go/223330290344), rights unverified, resized (Chuncheon night guide)
+- photos/chuncheon-kimyujeong-birthplace-01.webp: Photo: Naver blog @modernc23 (blog.naver.com/modernc23/224376493859), rights unverified, resized
+- photos/chuncheon-kimyujeong-lawn-01.webp: Photo: Naver blog @modernc23 (blog.naver.com/modernc23/224376493859), rights unverified, resized
+- photos/chuncheon-kimyujeong-storyhouse-01.webp: Photo: Naver blog @modernc23 (blog.naver.com/modernc23/224376493859), rights unverified, resized
+- photos/chuncheon-kimyujeong-pond-pavilion-01.webp: Photo: Naver blog @soopsaem (blog.naver.com/soopsaem/224430389712), rights unverified, resized
+- photos/chuncheon-kimyujeong-hall-01.webp: Photo: Naver blog @ifnotnow_thenwhen (blog.naver.com/ifnotnow_thenwhen/223808250081), rights unverified, resized
+- photos/chuncheon-kimyujeong-garden-01.webp: Photo: Naver blog @soopsaem (blog.naver.com/soopsaem/224430389712), rights unverified, resized
