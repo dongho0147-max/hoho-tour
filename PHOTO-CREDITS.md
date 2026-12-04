@@ -1319,3 +1319,15 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/chuncheon-legoland-miniland-city-01.webp: Photo: Naver blog @surom1205 (blog.naver.com/surom1205/224426509184), rights unverified, resized
 - photos/chuncheon-legoland-miniland-palace-01.webp: Photo: Naver blog @surom1205 (blog.naver.com/surom1205/224426509184), rights unverified, resized
 - photos/chuncheon-legoland-gate-sunlit-01.webp: Photo: Naver blog @surom1205 (blog.naver.com/surom1205/224426509184), rights unverified, resized
+- photos/chuncheon-gugok-ice-falls-side-01.webp: Photo: Naver blog @hlhhash777 (blog.naver.com/hlhhash777/223752824045), rights unverified, resized
+- photos/chuncheon-gugok-ice-falls-wide-01.webp: Photo: Naver blog @hlhhash777 (blog.naver.com/hlhhash777/223752824045), rights unverified, resized
+- photos/chuncheon-gugok-ice-curtain-01.webp: Photo: Naver blog @hlhhash777 (blog.naver.com/hlhhash777/223752824045), rights unverified, resized
+- photos/chuncheon-gugok-ice-detail-01.webp: Photo: Naver blog @hlhhash777 (blog.naver.com/hlhhash777/223752824045), rights unverified, resized
+- photos/chuncheon-gugok-boardwalk-01.webp: Photo: Naver blog @hlhhash777 (blog.naver.com/hlhhash777/223752824045), rights unverified, resized
+- photos/chuncheon-gugok-pavilion-snow-01.webp: Photo: Naver blog @hlhhash777 (blog.naver.com/hlhhash777/223752824045), rights unverified, resized
+- photos/chuncheon-gugok-entrance-gate-01.webp: Photo: Naver blog @hyehye0406 (blog.naver.com/hyehye0406/224165072631), rights unverified, resized
+- photos/chuncheon-gyeonggang-station-brick-01.webp: Photo: Naver blog @eunwoo_38 (blog.naver.com/eunwoo_38/224483980904), rights unverified, resized
+- photos/chuncheon-dakgalbi-pan-01.webp: Photo: Naver blog @mo_on_jj (blog.naver.com/mo_on_jj/224487943549), rights unverified, resized
+- photos/chuncheon-makguksu-table-01.webp: Photo: Naver blog @thfl0504t (blog.naver.com/thfl0504t/224495966809), rights unverified, resized
+- photos/chuncheon-pyeonyuk-plate-01.webp: Photo: Naver blog @the-boutique-log (blog.naver.com/the-boutique-log/224448314256), rights unverified, resized
+- photos/chuncheon-makguksu-bowl-01.webp: Photo: Naver blog @the-boutique-log (blog.naver.com/the-boutique-log/224448314256), rights unverified, resized
