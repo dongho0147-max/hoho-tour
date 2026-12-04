@@ -1256,3 +1256,5 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 
 - warmemorial-hero-01, -pool-01, -statue-01, -ship-01, -bomber-01.webp: Naver blog @kslee0691 (https://blog.naver.com/kslee0691/224489235555), Nov 2026, rights unverified (credited top right); resized only.
 - stay-novotel-yongsan-klook.webp: Klook hotel listing photo (Novotel Ambassador Seoul Yongsan, Klook 393913), premium stay card only.
+
+- daejeon-ssd-cake-boutique-02.webp, daejeon-ssd-branch-entrance-02.webp: Naver blog @edomain (https://blog.naver.com/edomain/224494893239), Nov 2026, rights unverified; resized only.

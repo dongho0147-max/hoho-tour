@@ -7,7 +7,7 @@ image_caption: "The main building and front plaza, in late autumn."
 image_credit: "Naver blog @kslee0691 (blog.naver.com/kslee0691/224489235555)"
 image_alt: "Wide view of the War Memorial of Korea main building and front plaza in Yongsan, Seoul"
 regions: ["seoul"]
-themes: ["day-trips"]
+themes: ["day-trips", "history", "museums"]
 stops:
   - name: "War Memorial of Korea"
     name_ko: "전쟁기념관"

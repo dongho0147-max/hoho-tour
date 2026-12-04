@@ -23,3 +23,9 @@ cafes:
 nightlife:
   name: Nightlife
   name_ko: 밤문화
+history:
+  name: History
+  name_ko: 역사
+museums:
+  name: Museums
+  name_ko: 박물관

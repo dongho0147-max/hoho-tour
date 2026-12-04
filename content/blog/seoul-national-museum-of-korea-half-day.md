@@ -5,7 +5,7 @@ date: 2026-12-04
 image: "images/photos/nmk-main-building-01.webp"
 image_alt: "The main building of the National Museum of Korea and its front plaza in Yongsan"
 regions: ["seoul"]
-themes: ["day-trips", "itineraries"]
+themes: ["day-trips", "itineraries", "museums"]
 stops:
   - name: "Ichon Station (Exit 2)"
     name_ko: "이촌역 2번 출구"

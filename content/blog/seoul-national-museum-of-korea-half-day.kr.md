@@ -5,7 +5,7 @@ date: 2026-12-04
 image: "images/photos/nmk-main-building-01.webp"
 image_alt: "용산 국립중앙박물관 본관과 앞 광장"
 regions: ["seoul"]
-themes: ["day-trips", "itineraries"]
+themes: ["day-trips", "itineraries", "museums"]
 faq:
   - q: "국립중앙박물관은 무료예요?"
     a: "네. 상설전시관, 어린이박물관, 무료 특별전시는 무료예요. 유료 특별전시는 표가 따로 필요해요. 출처: 국립중앙박물관 관람 안내."

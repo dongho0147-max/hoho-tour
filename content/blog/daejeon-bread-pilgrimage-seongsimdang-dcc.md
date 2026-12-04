@@ -96,6 +96,12 @@ Now the queue game. Arrive at 07:40 to 08:10, right at opening, and you walk in 
 
 {{< collage "images/photos/daejeon-ssd-70th-exhibit-01.webp|A poster for the Seongsimdang 70th anniversary exhibition at the shop front|Photo: Naver blog @sin7u" "images/photos/daejeon-ssd-bread-sculpture-01.webp|A bronze bread-bag sculpture beside the 70th anniversary sign|Photo: Naver blog @sin7u" "images/photos/daejeon-ssd-cake-boutique-01.webp|The brick Cake Boutique building next to the main store, with a cake mural|Photo: Naver blog @l_b_v" >}}
 
+**Other official branch hours (Sungsimdang, checked December 2026).** Cake Boutique, 480 Daejong-ro: Sunday to Thursday 08:00 to 21:30, Friday and Saturday 08:00 to 22:00, open all year. DCC branch, 1st floor of the Daejeon Convention Center: 1F bakery 08:00 to 22:00, 1F cafe 08:00 to 21:00, 2F 08:00 to 20:00, open all year (107 Expo-ro, Yuseong-gu). Lotte Department Store Daejeon branch, 598 Gyeryong-ro, Seo-gu: bakery and Cake Boutique 08:00 to 22:00, B1 Yetmat Solmssi and Little Kitchen 08:00 to 20:00 Monday to Thursday and 08:00 to 20:30 Friday to Sunday.
+
+{{< collage "images/photos/daejeon-ssd-cake-boutique-02.webp|The Seongsimdang Cake Boutique corner building with its 70th anniversary sign|Photo: Naver blog @edomain (blog.naver.com/edomain/224494893239)" "images/photos/daejeon-ssd-branch-entrance-02.webp|The entrance of a Seongsimdang branch|Photo: Naver blog @edomain (blog.naver.com/edomain/224494893239)" >}}
+
+The Daejeon city page (daejeon.go.kr, menuSeq=7834) lists Sungsimdang as locals' top bakery, with fried soboro, chive bread (Pantalon) and pollock roe baguette as signature items. It says the "baked and sold the same day" rule has held for about 70 years and that the fried soboro has sold more than 80 million since 1980. You can eat what you buy at Terrace Chicken on the main store's 2nd floor and at the Sungsimdang Culture House across the alley.
+
 ## 🛒 What to order, and what it costs
 
 Start with the classics. Buchu-ppang runs about {{< pr "2,000 KRW" >}}. The chocolate fried soboro is around {{< pr "2,000 KRW" >}}, and the matcha version is about {{< pr "3,000 KRW" >}}. Prices move with ingredient costs, so treat these as a rough guide.
@@ -164,6 +170,8 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 - **Gwangcheon Sikdang**, 29 Daejong-ro 505beon-gil, Jung-gu, for tofu duruchigi, {{< pr "18,000 KRW" >}} (two servings, blog listing November 2026). Open Tuesday to Sunday 10:30 to 21:30 with a 15:00 to 17:00 break, closed Mondays.
 - **Oh-ssi Kalguksu**, 13 Yetsintanjin-ro, Dong-gu, for clam kalguksu. Open 11:00 to 21:00, closed Mondays, with a short prep break on weekdays 15:00 to 15:30 (Visit Korea). Hand-cut kalguksu about {{< pr "9,000 KRW" >}} (secondary listing).
+- **Ppang Hanmogeum (빵, 한모금)**, 59 Baengnyong-ro 5beon-gil, Dong-gu, 1F, open 08:00 to 21:00 (Daejeon city page). Listed items: green onion salt bread, pollock roe stick, egg pie, meat pie. Prices are not listed.
+- **Yeonigaa (연이가)**, Dunsan-nam-ro 175beon-gil 10, Seo-gu, unit 102. Open Monday to Thursday 11:00 to 20:00, Friday and Saturday 11:00 to 19:00, closed Sundays (Daejeon city page; the shop name is as written there). Listed items: sweet potato financier, egg tart, tiramisu madeleine. Prices are not listed.
 
 {{< collage "images/photos/daejeon-ohssi-kalguksu-naver-01.webp|Oh-ssi Kalguksu, dish 1|Photo: Naver blog" "images/photos/daejeon-ohssi-kalguksu-naver-03.webp|Oh-ssi Kalguksu, dish 2|Photo: Naver blog" >}}
 

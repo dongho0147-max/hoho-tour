@@ -7,7 +7,7 @@ image_caption: "전쟁기념관 본관과 앞마당. 늦가을 모습이에요."
 image_credit: "네이버 블로그 @kslee0691 (blog.naver.com/kslee0691/224489235555)"
 image_alt: "서울 용산 전쟁기념관 본관과 앞마당이 모두 보이는 와이드 외관"
 regions: ["seoul"]
-themes: ["day-trips"]
+themes: ["day-trips", "history", "museums"]
 stops:
   - name: "War Memorial of Korea"
     name_ko: "전쟁기념관"
