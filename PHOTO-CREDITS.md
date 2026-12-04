@@ -1228,3 +1228,4 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/nmk-pensive-bodhisattva-01.webp: National Museum of Korea, KOGL Type 1 (File:Gilt-bronze_Pensive_Maitreya_Bodhisattva.jpg), 2012, resized.
 - photos/stay-grand-hyatt-seoul-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/436562-grand-hyatt-seoul/), uncropped.
 - photos/stay-busan-lotte-hotel-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/401332-lotte-hotel-busan/), uncropped.
+- photos/stay-jeju-seongsan-golden-tulip-klook.webp and stay-jeju-hallim-kensington-klook.webp: premium stay cards, photos from each hotel's own Klook listing (klook.com hotels 89000 and 266225), uncropped.

@@ -125,6 +125,14 @@ groups:
         guides: [jeju-3-days-no-car]
         reason: "A resort hotel as a comfortable base on Jeju. Check current rates and rooms on Klook."
         reason_ko: "제주에서 편하게 머물 수 있는 리조트 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: jeju-seongsan-golden-tulip
+        guides: [jeju-east-seongsan-udo]
+        reason: "A hotel in Seongsan-eup, close to Gwangchigi Beach and Seongsan Ilchulbong. Check current rates and rooms on Klook."
+        reason_ko: "광치기해변과 성산일출봉 가까이 있는 성산읍의 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: jeju-hallim-kensington
+        guides: [jeju-west-aewol-oreum-cafes]
+        reason: "A resort in Hallim, on the west side of Jeju. Check current rates and rooms on Klook."
+        reason_ko: "제주 서쪽 한림에 있는 리조트예요. 현재 요금과 객실은 클룩에서 확인하세요."
   - id: tokyo
     name: "Tokyo"
     name_ko: "도쿄"

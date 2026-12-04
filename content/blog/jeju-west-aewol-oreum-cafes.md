@@ -4,6 +4,13 @@ description: "A slow one-day west Jeju route: Hyeopjae Beach and Hallim Park in 
 date: 2026-11-19
 image: "images/photos/jeju-west-01.webp"
 image_alt: "Hyeopjae Beach in western Jeju"
+faq:
+  - q: "How much is Hallim Park?"
+    a: "Adults 15,000 KRW, seniors 65 and over 12,000, teens 10,000 and children 3 to 12 9,000. Tickets go on sale at 09:00 and stop at 16:30 from November to February."
+  - q: "Is O'sulloc Tea Museum free?"
+    a: "Yes, entry and parking are free, and it is open every day, 09:00 to 18:00 in winter. The Tea Stone premium tea course is a paid, booked extra at 60,000 KRW per person."
+  - q: "When should I climb Saebyeol Oreum for sunset in December?"
+    a: "The mid-December sunset is about 17:27. Start up by 16:50, since the climb takes 20 to 30 minutes. It is free and parking is free."
 regions: ["jeju"]
 themes: ["itineraries", "cafes"]
 stops:
@@ -76,11 +83,15 @@ Next door is **Hallim Park**, a garden park built on old lava fields, with palm 
 
 {{< collage "images/photos/jeju-s5-hyeopjae-beach-02.webp|Hyeopjae Beach waves and Biyangdo island beyond|Photo: Naver blog" "images/photos/jeju-s5-hyeopjae-beach-03.webp|Clear shallow water over rocks at Hyeopjae Beach|Photo: Naver blog" "images/photos/jeju-s5-hyeopjae-beach-05.webp|White sand curving along the Hyeopjae shoreline|Photo: Naver blog" "images/photos/jeju-s5-hallim-park-03.webp|A small waterfall and statue in Hallim Park|Photo: Naver blog" >}}
 
+## 🚌 Without a car
+
+The 202 trunk bus runs along the west coast through Aewol, Hallim and Hyeopjae, so the beach and the park work by bus. O'sulloc and Saebyeol Oreum are inland and hard to reach by bus, so plan a taxi or a tour for those two (taxi fares not checked, ask the driver or use the Kakao T estimate). Bus fares are 1,150 KRW by card for city and regional buses and 2,000 to 3,000 KRW for express buses.
+
 ## 🍵 After lunch: tea fields at O'sulloc
 
 Drive or take the bus inland to **O'sulloc Tea Museum**, about 30 to 40 minutes from Hyeopjae. The museum sits beside wide rows of green tea, and the building itself is worth a slow lap even if you skip the exhibits.
 
-Two things to know before you go. First, the tea fields are a working farm, so stay on the paths and do not walk into the rows for photos. Second, the museum runs booked tea programs that sell out, so if you want one, book ahead and do not count on a walk-in spot.
+Two things to know before you go. Entry is free, and the paid extra is the Tea Stone premium tea course, 60,000 KRW per person for about 80 minutes, ages 10 and up (official base price, via a travel guide, October 2026). First, the tea fields are a working farm, so stay on the paths and do not walk into the rows for photos. Second, the museum runs booked tea programs that sell out, so if you want one, book ahead and do not count on a walk-in spot.
 
 > **🔥 Local tip:** O'sulloc is {{< mk "free to enter" >}} and open 09:00 to 18:00 every day, but the crowd peaks hard between 11:00 and 15:00, when tour buses roll in. Go right at opening or after 16:00 and the whole place breathes again. At the cafe, grab a seat first and order second: one person holds the table while the other queues, or check the mobile order option if the counter line is long.
 
@@ -108,7 +119,7 @@ The big cafes fill up on weekend afternoons, so if you want a window seat, arriv
 
 ## 🌅 Sunset on Saebyeol Oreum
 
-Saebyeol Oreum is a low volcanic cone, and it is the sunset stop on this route. The summit is 519.3 m (source: Visit Jeju, Saebyeol Oreum page, visitjeju.net, checked Dec 2026), and the walk up takes about 20 to 30 minutes on a clear path, and the top gives you a wide view over the fields and the sea. In late November the sun sets around 17:30, so start up by 16:45. It is not a hard climb, but wear proper shoes: the path is dirt and loose stone in places.
+Saebyeol Oreum is a low volcanic cone, and it is the sunset stop on this route. The summit is 519.3 m (source: Visit Jeju, Saebyeol Oreum page, visitjeju.net, checked Dec 2026), and the walk up takes about 20 to 30 minutes on a clear path, and the top gives you a wide view over the fields and the sea. In mid-December the sun sets around 17:26 to 17:29 (Korea Astronomy Institute figures via a Jeju oreum guide), so start up by 16:50 and be back at the car before the light is gone. Entry and parking are free, and the hill is open around the clock. It is not a hard climb, but wear proper shoes: the path is dirt and loose stone in places.
 
 > **🔥 Local tip:** Saebyeol Oreum has two entrances, east and west, and the west trail is the steeper one, so pick by how your legs feel. It is open year-round. Many oreum do not show up well on GPS and some have no parking, so check the Jeju Tourism Information Center (064-740-6000) for current access before you go. Dogs are allowed on a leash of 2 m or shorter, and you must clean up after them. Watch for snakes and ticks. The address is San 59-8, Bongseong-ri, Aewol-eup. Source: Visit Jeju, as of December 2026.
 
@@ -140,6 +151,8 @@ A private car with a driver is the other easy option, and it lets you set your o
 
 {{< sticker kind="tired-rest" >}}
 
+{{< premium-stay id="jeju-hallim-kensington" reason="A resort in Hallim, a short ride from Hyeopjae Beach and Hallim Park, so the west day starts without the drive from Jeju City. Check current rates on Klook." >}}
+
 ## 🗺️ Your west Jeju day at a glance
 
 | Time | Stop | How long | Note |
@@ -148,7 +161,8 @@ A private car with a driver is the other easy option, and it lets you set your o
 | 10:30 | Hallim Park | 1.5 to 2 hours | Palm gardens and lava caves |
 | 13:00 | O'sulloc Tea Museum | 1.5 hours | Tea fields, cafe, stay on paths |
 | 15:30 | Aewol cafe, first stop | 1 hour | Pick a small roastery or bakery |
-| 17:00 | Saebyeol Oreum | 1 hour | 20 to 30 minute climb, sunset |
+| 16:45 | Saebyeol Oreum | 1 hour | 20 to 30 minute climb, December sunset about 17:27 |
 | 18:30 | Handam Coastal Trail | 40 minutes | Flat walk, cafe to finish |
 
 Want more Jeju after this? The [East Jeju one-day route](/blog/jeju-east-seongsan-udo/) covers Seongsan, **Udo Island**, and Seopjikoji on the other coast, and the [Jeju 3-day guide without a rental car](/blog/jeju-3-days-no-car/) strings the whole island together by bus.
+

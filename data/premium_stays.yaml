@@ -199,3 +199,19 @@ busan-lotte-hotel:
   href: "https://www.klook.com/en-US/hotels/detail/401332-lotte-hotel-busan/?aid=145455"
   image: "images/photos/stay-busan-lotte-hotel-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+jeju-seongsan-golden-tulip:
+  name: "Golden Tulip Jeju Seongsan Hotel"
+  name_ko: "골든튤립 제주 성산 호텔"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/89000-golden-tulip-jeju-seongsan-hotel/?aid=145455"
+  image: "images/photos/stay-jeju-seongsan-golden-tulip-klook.webp"
+  credit: "Photo: Klook hotel listing"
+
+jeju-hallim-kensington:
+  name: "Kensington Resort Jeju Hanlim"
+  name_ko: "켄싱턴 리조트 제주 한림"
+  provider: "Klook"
+  href: "https://www.klook.com/hotels/detail/266225-kensington-resort-jeju-hanlim/?aid=145455"
+  image: "images/photos/stay-jeju-hallim-kensington-klook.webp"
+  credit: "Photo: Klook hotel listing"

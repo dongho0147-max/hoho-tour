@@ -4,6 +4,13 @@ description: "A one-day east Jeju route: climb Seongsan Ilchulbong in the mornin
 date: 2026-11-19
 image: "images/photos/jeju-naver-seongsan-coast-01.webp"
 image_alt: "Seongsan Ilchulbong rising from the sea under a clear blue sky"
+faq:
+  - q: "How much is the Udo ferry?"
+    a: "An adult round trip from Seongsan Port is 11,000 KRW, and it includes the Udo park entry fee. You buy at the terminal and show ID. In winter (November to February) the last boat back from Udo is 17:00."
+  - q: "How much is Seongsan Ilchulbong?"
+    a: "Adults pay 5,000 KRW and youths and children 2,500 KRW. From November to February it is open 06:00 to 18:00 with the last ticket at 17:00, and it is closed on the first Monday (7 December in 2026)."
+  - q: "Is Seopjikoji free?"
+    a: "Entry is free. Parking costs 1,000 KRW for the first 30 minutes, then 500 KRW per 15 minutes, up to 3,000 KRW a day."
 regions: ["jeju"]
 themes: ["itineraries", "day-trips"]
 stops:
@@ -49,7 +56,7 @@ Seongsan Ilchulbong is a 180 m tuff cone on the eastern tip of Jeju, and it is t
 
 {{< figure src="images/photos/jeju-seongsan-view-ed-01.webp" alt="A moss-covered rock with Seongsan town and the sea behind" caption="A moss-covered rock with Seongsan town and the sea behind. Photo: Bernard Gagnon, CC0 (Wikimedia Commons), digitally enhanced" >}}
 
-Ticket sales stop an hour before closing, and hours run shorter in winter, roughly 06:00 to 18:00 from November to February. The site closes on the first Monday of each month, and if that Monday is a public holiday, it closes the following day instead.
+Ticket sales stop an hour before closing, and hours run shorter in winter, roughly 06:00 to 18:00 from November to February. The site closes on the first Monday of each month (7 December in 2026), and the December sunrise is at 07:18 to 07:36, so the 06:00 opening gives you plenty of time for a summit sunrise, and if that Monday is a public holiday, it closes the following day instead.
 
 The free part is worth your time too. A coastal path drops to Umutgae Coast, where haenyeo, the women divers of Jeju, give a short show in the shallows when the weather allows. You need no summit ticket to watch it, and the show usually runs in the late morning.
 
@@ -67,11 +74,11 @@ The free part is worth your time too. A coastal path drops to Umutgae Coast, whe
 
 ## ⛴️ Take the ferry to Udo Island
 
-From the peak, walk 10 minutes to Seongsan Port. Ferries to Udo leave about every 30 minutes, and the crossing takes about 15 minutes. Bring your passport: you show it when you buy the ticket and when you board. In November, boats from Seongsan run only until about 17:00, and the last boat back leaves Udo around 17:00 as well, so do not cut it close.
+From the peak, walk 10 minutes to Seongsan Port. Ferries to Udo leave about every 30 minutes, and the crossing takes about 15 minutes. Bring a photo ID (a passport for foreign visitors): you fill in a boarding form and show it at the ticket office. The adult round trip is {{< pr "11,000 KRW" >}} and includes the Udo park entry fee. You buy at the terminal, with no online booking. In November, boats from Seongsan run only until about 17:00, and the last boat back leaves Udo around 17:00 as well, so do not cut it close.
 
 > **🔥 Local tip:** The last boat back from Udo leaves at 17:00 from November to February, 17:30 in March and October, and 18:00 in April and September. Aim for the second-to-last boat, not the last one: if the sea turns rough, a sailing can be cancelled and the last boat is the one you miss. When you buy your ticket, note the return time on the spot, and check the departure board before you leave Udo, because the island has two small ports, Cheonjin and Haumokdong, and the one in use can vary by day.
 
-Udo is about 6 square km, home to around 1,800 people, and shaped like a cow lying down, which is how it got its name. Rental cars are not allowed on the island, so you get around by e-bike, scooter, electric buggy, or the island shuttle bus. E-bikes run about {{< pr "10,000 KRW" >}} for three hours or {{< pr "20,000 KRW" >}} for a full day, and they need no licence. Scooters and buggies are faster, but Korean law requires a valid driving licence, and staff do check.
+Udo is about 6 square km, home to around 1,800 people, and shaped like a cow lying down, which is how it got its name. Rental cars are not allowed on the island, so you get around by e-bike, scooter, electric buggy, or the island shuttle bus. E-bikes run about {{< pr "10,000 KRW" >}} for three hours or {{< pr "20,000 KRW" >}} for a full day, and they need no licence. Scooters and buggies are faster, but Korean law requires a valid driving licence, and staff do check. Since 1 August 2026 and until 31 July 2029, rental cars, charter buses and rental two-wheelers from the Jeju mainland are restricted on Udo, so rent on the island. In winter the island loop bus (about 10,000 KRW for an adult day pass, per 2026 guides) runs its last trip from Haumokdong Port at 16:00, so plan to be at the pier before the 17:00 boat.
 
 {{< figure src="images/photos/jeju-east-02.webp" alt="Udo Island off the east coast of Jeju" caption="Udo Island off the east coast of Jeju. Photo: 제주영상문화산업진흥원, KOGL Type 1" >}}
 
@@ -101,6 +108,8 @@ Come back on the ferry by mid-afternoon and walk or take a short taxi ride to Se
 
 {{< figure src="images/photos/jeju-naver-pavilion-silvergrass-01.webp" alt="A small pavilion on a grassy headland with silvergrass and blue sea beyond" caption="A small pavilion on a grassy headland with silvergrass and blue sea beyond. Photo: Naver blog 49joon (blog.naver.com/49joon/224476906955)" >}}
 
+Seopjikoji is free to enter. Parking costs 1,000 KRW for the first 30 minutes, then 500 KRW per 15 minutes, up to 3,000 KRW a day (Visit Jeju, December 2026).
+
 Then end at **Gwangchigi Beach**, the black-sand beach that faces Seongsan Ilchulbong across the water. It is the classic photo of the east coast: dark sand in front, the cone behind. It is not a swimming beach for most of the year, so treat it as a viewpoint and a walk, not a place to lay out a towel.
 
 {{< collage "images/photos/jeju-s5-seopjikoji-01.webp|Seopjikoji headland with a white lighthouse and blue sea|Photo: Naver blog" "images/photos/jeju-s5-seopjikoji-03.webp|A boardwalk stairway across the green Seopjikoji headland|Photo: Naver blog" "images/photos/jeju-s5-gwangchigi-beach-01.webp|Seongsan Ilchulbong seen across a mossy rock shore at Gwangchigi Beach|Photo: Naver blog" "images/photos/jeju-s5-gwangchigi-beach-04.webp|Green grass and the sea at Gwangchigi Beach with Seongsan in the distance|Photo: Naver blog" >}}
@@ -111,7 +120,9 @@ Then end at **Gwangchigi Beach**, the black-sand beach that faces Seongsan Ilchu
 
 If you are doing this as a day trip from Jeju City, you do not need to move hotels. The trunk bus from Jeju City reaches Seongsan in about 90 minutes, and the first bus leaves early enough to make the 08:00 start work.
 
-If you want the sunrise from the peak, stay one night in Seongsan village instead. Staying over also means you catch the first ferry to Udo before the day crowds arrive. In Seongsan, Blue Mountain Hotel is about 56,000 won a night for two adults and Co-op City Hotel Seongsan about 97,000 won (Agoda rates via Roomrate, late November 2026).
+If you want the sunrise from the peak, stay one night in Seongsan village instead.
+
+{{< premium-stay id="jeju-seongsan-golden-tulip" reason="A 4-star hotel in Seongsan-eup, a 5-minute drive from Gwangchigi Beach and Seongsan Ilchulbong (Klook listing), so the first-boat Udo plan and the summit sunrise both work from the room. Check current rates on Klook." >}} Staying over also means you catch the first ferry to Udo before the day crowds arrive. In Seongsan, Blue Mountain Hotel is about 56,000 won a night for two adults and Co-op City Hotel Seongsan about 97,000 won (Agoda rates via Roomrate, late November 2026).
 
 {{< aff href="https://www.klook.com/en-HK/activity/141274-jeju-udo-island-seongsan-ilchulbong-seopjikoji-day-tour/?aid=145455" text="Book the private Udo, Seongsan, and Seopjikoji day tour on Klook" >}}
 
@@ -144,3 +155,4 @@ The bus option works, but it has one weak point: the last bus from Seongsan to J
 
 - [Jeju in 3 days without a rental car](/blog/jeju-3-days-no-car/) - the no-car base plan for this east-coast day, with bus numbers and fares.
 - [Jeju west coast: Aewol, oreum, and cafes](/blog/jeju-west-aewol-oreum-cafes/) - the other side of the island, for the cafe streets and the sunset oreum walk.
+
