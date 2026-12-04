@@ -65,6 +65,10 @@ groups:
         guides: [yongin-everland-folk-village-day-trip]
         reason: "A hotel on Jeondae-ro, Yongin, near the Everland area. Check current rates and rooms on Klook."
         reason_ko: "에버랜드 가는 길목, 용인시 처인구 전대로의 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: konjiam-resort
+        guides: [hwadamsup-gwangju-day-trip-gonjiam]
+        reason: "A resort hotel in the same complex as the Hwadamsup garden. Check current rates and rooms on Klook."
+        reason_ko: "화담숲과 같은 단지 안에 있는 리조트 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
       - id: suwon-novotel
         guides: [suwon-hwaseong-one-day]
         reason: "A hotel as a comfortable base in Suwon. Check current rates and rooms on Klook."

@@ -1249,3 +1249,7 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/home-bg-lobby-02.webp: Pexels 7412599 (free to use, no credit required), resized to 1920px. Home page backdrop.
 
 - Home background (v5): static/images/photos/home-bg-beige-04.webp, Pexels 4705853 by Kaboompics.com (Pexels licence, no credit required), digitally edited (tone). https://www.pexels.com/photo/4705853/
+
+- hwadamsup-wide-01.webp: Naver blog @neulpoom119 (https://blog.naver.com/neulpoom119/224501962036), autumn 2026, rights unverified (credited top right).
+- hwadamsup-monorail-01.webp, hwadamsup-pines-01.webp, hwadamsup-pines-02.webp: Naver blog @winzcom (https://blog.naver.com/winzcom/224490581977), autumn 2026, rights unverified; resized only.
+- stay-konjiam-resort-klook.webp: Klook hotel listing photo (Konjiam Resort, Klook 294241), used on the premium stay card only.

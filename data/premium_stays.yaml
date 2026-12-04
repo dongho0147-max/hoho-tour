@@ -239,3 +239,11 @@ pyeongchang-holiday-inn-alpensia:
   href: "https://www.klook.com/en-US/hotels/detail/485243-holiday-inn-resort-alpensia-pyeongchang-by-ihg/?aid=145455"
   image: "images/photos/stay-holiday-inn-alpensia-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+konjiam-resort:
+  name: "Konjiam Resort"
+  name_ko: "곤지암리조트"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/294241-konjiam-resort/?aid=145455"
+  image: "images/photos/stay-konjiam-resort-klook.webp"
+  credit: "Photo: Klook hotel listing"
