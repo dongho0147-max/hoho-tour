@@ -1289,3 +1289,8 @@ body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.
 .tour-legend__item--transit .tour-legend__dot{background:#4B5563}
 .tour-summary__stops li.stop--transit::before{background:#4B5563}
 .tour-title .tour-lab--transit{color:#374151;border-color:#4B5563}
+
+/* map labels: no grow-on-select (clipped at edges on phones); smaller on mobile */
+.home-map--first .map-pin.is-selected text{transform:none;font-weight:800}
+@media(max-width:700px){.home-map--first .map-pins{font-size:13px}.home-map--first .map-pin text{stroke-width:4px}}
+html .home-map--first .map-pin.is-selected text,html:not(.is-touch) .home-map--first .map-pin[data-href]:hover text,html .home-map--first .map-pin[data-href].is-hot text{font-size:1em;transform:none;stroke-width:4px;font-weight:800}
