@@ -1236,3 +1236,8 @@ html:not(.is-touch) .home-map--first .map-pin[data-href]:hover text,.home-map--f
 /* Home backdrop v3 (2026-12-04): marble lobby photo (Pexels), light veil */
 body:has(.home-map--first){--bgph:url(/images/photos/home-bg-lobby-02.webp)}
 body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.3),rgba(252,249,243,.42)),var(--bgph) center/cover no-repeat;filter:none}
+
+/* home v4: lighter veil + frosted panels */
+body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.1),rgba(252,249,243,.18)),var(--bgph) center/cover no-repeat;filter:none}
+body:has(.home-map--first) .shelf__details{background:rgba(255,253,248,.78);-webkit-backdrop-filter:blur(14px) saturate(1.05);backdrop-filter:blur(14px) saturate(1.05);border:1px solid rgba(255,255,255,.75);border-radius:22px;padding:16px 18px 14px;margin-top:20px;box-shadow:0 14px 34px -18px rgba(60,48,30,.35)}
+body:has(.home-map--first) .home-map__intro{background:rgba(255,253,248,.7);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-radius:18px;padding:12px 18px;width:fit-content;max-width:calc(100% - 24px);box-shadow:0 10px 26px -18px rgba(60,48,30,.35)}
