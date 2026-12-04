@@ -78,7 +78,9 @@ faq:
 ---
 A 2-night [Danyang](https://www.klook.com/en-US/activity/157939-dynamic-danyang-tour-from-seoul/?aid=145455) trip works if you get the order right, and the wrong order costs you a whole day. The skywalk is closed on Tuesdays, the light tunnel does not open until 2 pm, and some days the last bus to Seoul does not run at all.
 
-{{< aff href="https://www.klook.com/en-US/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="See Sono Belle Danyang rates on Klook" rel="sponsored noopener" >}}
+{{< aff href="https://www.klook.com/en-US/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="See Sono Belle Danyang rates on Klook (hotel closed Dec 2 to 22)" rel="sponsored noopener" >}}
+
+For trips before 23 December, book **Danyang Tourist Hotel Edelweiss** instead (all 80 rooms face the river, per the hotel's page), because Sono Belle is closed until 22 December.
 
 This guide is built for November to March from Seoul. The route is planned to flow without backtracking, and the fares and hours were checked against official pages.
 
@@ -165,6 +167,8 @@ For the water-level view, there is a Dodamsambong cruise. In November and Decemb
 {{< collage "images/photos/danyang-chungdoh-sundae-naver-01.webp|Sundae gukbap with side dishes|Photo: Naver blog" "images/photos/danyang-chungdoh-sundae-naver-02.webp|Close-up of sundae gukbap with sundae and pork|Photo: Naver blog" "images/photos/danyang-chungdoh-sundae-official-04.webp|The Chungcheongdo Sundae sign in the Gugyeong Market alley|Photo: Danyang County Office" >}}
 
 ### Danyang River Jando at night {.stop data-n="3"}
+
+> **⚠️ Check before you go:** Danyang County put an emergency limit on the walkway after rockfall on 8 July 2026 (Chungcheong Shinmun, 9 July). I found no official reopening notice. Late-November travel articles describe it as open, but confirm on the county page (danyang.go.kr/tour/527) or at the tourist office first. If it is closed, spend that evening in Gugyeong Market and skip the walkway.
 
 Jando is the cliffside wooden walkway along the river, about 1.2 km and free. The Danyang geopark page lists hours of 09:00 to 23:00. Hours can change by season, so check the county site first. It is a flat 1-hour walk and the calmest part of the trip.
 

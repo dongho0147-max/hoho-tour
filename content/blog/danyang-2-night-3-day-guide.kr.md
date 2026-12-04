@@ -78,7 +78,9 @@ faq:
 ---
 [단양](https://www.klook.com/en-US/activity/157939-dynamic-danyang-tour-from-seoul/?aid=145455) 2박 3일은 가는 순서만 맞추면 알차고, 틀리면 하루가 통째로 날아가요. 스카이워크는 화요일에 쉬고, 빛터널은 오후 2시에야 열고, 서울행 막차는 요일에 따라 아예 없어요.
 
-{{< aff href="https://www.klook.com/ko/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="클룩에서 소노벨 단양 요금 보기" rel="sponsored noopener" >}}
+{{< aff href="https://www.klook.com/ko/hotels/detail/50002-sono-belle-danyang/?aid=145455" text="클룩에서 소노벨 단양 요금 보기 (12월 2~22일 휴업)" rel="sponsored noopener" >}}
+
+12월 23일 이전 여행이라면 소노벨 단양이 12월 22일까지 쉬니 **단양관광호텔 에델바이스**를 예약하세요(전 객실이 강 쪽이에요, 호텔 안내 기준).
 
 이 글은 서울에서 출발하는 11월~3월 기준이에요. 동선은 한 번에 끝나게 짜고, 바뀌기 쉬운 요금과 시간은 공식 안내로 확인했어요.
 
@@ -165,6 +167,8 @@ faq:
 {{< collage "images/photos/danyang-chungdoh-sundae-naver-01.webp|순대국밥과 반찬|사진: 네이버 블로그" "images/photos/danyang-chungdoh-sundae-naver-02.webp|순대와 고기가 들어간 순대국밥|사진: 네이버 블로그" "images/photos/danyang-chungdoh-sundae-official-04.webp|구경시장 골목의 충청도순대 간판|사진: 단양군청" >}}
 
 ### 밤의 단양강 잔도 {.stop data-n="3"}
+
+> **⚠️ 가기 전에 확인하세요:** 단양군은 2026년 7월 8일 낙석이 생겨 잔도를 긴급 통제했어요(충청신문, 7월 9일). 공식 재개방 공지는 찾지 못했어요. 11월 말 여행 기사에는 열린 것으로 나오지만 단양군 누리집(danyang.go.kr/tour/527)이나 관광안내소에 먼저 확인하세요. 닫혀 있다면 그날 저녁은 구경시장에서 보내고 잔도는 건너뛰세요.
 
 **잔도는 절벽을 따라 놓인 나무 데크길이에요.** 길이 1.2km 안팎에 무료예요. 단양지질공원 안내 페이지에는 운영 시간이 09:00~23:00로 나와 있어요. 계절에 따라 바뀔 수 있으니 가기 전에 단양군 누리집에서 확인하세요. 평탄해서 1시간 정도 걷기 좋아요.
 
