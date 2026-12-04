@@ -2,4 +2,4 @@
 {{ $text := .Get "text" }}
 {{ $rel := .Get "rel" | default "sponsored noopener" }}
 {{ $final := partial "aff-link.html" (dict "href" $href) }}
-<div class="affiliate-cta"><p><a href="{{ $final }}" target="_blank" rel="{{ $rel }}">{{ $text }}</a></p></div>
+<div class="affiliate-cta"><span class="affiliate-cta__tag">{{ i18n "affiliateTag" }}</span><p><a href="{{ $final }}" target="_blank" rel="{{ $rel }}">{{ $text }}</a></p></div>

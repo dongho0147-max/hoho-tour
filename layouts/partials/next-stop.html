@@ -1,0 +1,21 @@
+{{/* next-stop.html (2026-12-04 discussion): "next stop" block above the
+   related guides. data/pairs.yaml curates region pairs (e.g. busan ->
+   gyeongju); no body text is touched, and the link goes to the target
+   region hub. Only renders when a pair starts at this guide's region. */}}
+{{ $isKR := eq site.Language.Lang "kr" }}
+{{ $country := site.Data.regions.country.slug | default "korea" }}
+{{ with .Params.regions }}
+  {{ $from := index . 0 | urlize }}
+  {{ range where site.Data.pairs.pairs "from" $from }}
+    {{ $to := .to }}
+    {{ $r := index (where site.Data.regions.regions "slug" $to) 0 }}
+    {{ if $r }}
+    {{ $name := cond $isKR $r.name_ko $r.name }}
+    {{ $reason := cond $isKR .reason_ko .reason }}
+    <aside class="next-stop" aria-labelledby="next-stop-title">
+    <h2 id="next-stop-title" class="next-stop__title">{{ i18n "nextStopTitle" }}</h2>
+    <p class="next-stop__body"><a href="{{ (printf "/%s/%s/" ($r.country | default $country) $r.slug) | relLangURL }}">{{ $name }}</a>{{ with $reason }} - {{ . }}{{ end }}</p>
+    </aside>
+    {{ end }}
+  {{ end }}
+{{ end }}

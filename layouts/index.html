@@ -16,8 +16,19 @@
 {{ $pages := where .Site.RegularPages "Section" "blog" }}
 {{ if eq (len $pages) 0 }}{{ $pages = where $enSite.RegularPages "Section" "blog" }}{{ end }}
 {{ $sorted := $pages.ByDate.Reverse }}
-{{ $featured := first 2 $sorted }}
-{{ $rest := after 2 $sorted }}
+{{/* 2026-12-04 discussion: one feature slot is pinned to the guide with
+   `featured: true` (Seoul 3-day, the first-timer entry point); the other slot
+   stays the newest guide. No new section, no hero band - the map stays first. */}}
+{{ $featured := slice }}{{ $rest := slice }}
+{{ $pinned := first 1 (where $sorted "Params.featured" true) }}
+{{ if gt (len $pinned) 0 }}
+{{ $newest := first 1 (where $sorted "Params.featured" "ne" true) }}
+{{ $featured = $pinned }}{{ range $newest }}{{ $featured = $featured | append . }}{{ end }}
+{{ range $sorted }}{{ $p := . }}{{ $hit := false }}{{ range $featured }}{{ if eq .RelPermalink $p.RelPermalink }}{{ $hit = true }}{{ end }}{{ end }}{{ if not $hit }}{{ $rest = $rest | append $p }}{{ end }}{{ end }}
+{{ else }}
+{{ $featured = first 2 $sorted }}
+{{ $rest = after 2 $sorted }}
+{{ end }}
 {{ $featuredLabel := i18n "featuredLabel" | default (cond $isKR "새로 올라온 가이드" "Newest guides") }}
 {{ $aboutCta := i18n "aboutBandCta" | default (cond $isKR "HOHO Tour 소개" "About HOHO Tour") }}
 

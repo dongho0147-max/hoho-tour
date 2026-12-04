@@ -12,7 +12,13 @@
 {{ with .Content }}<div class="intro">{{ . }}</div>{{ end }}
 </div>
 <ul class="cards">
-{{ range $pages.ByDate.Reverse }}
+{{/* 2026-12-04 discussion: a guide with `featured: true` (Seoul 3-day) sits
+   pinned at the top of its hub; the rest stays newest-first. */}}
+{{ $byDate := $pages.ByDate.Reverse }}
+{{ $ordered := slice }}
+{{ range where $byDate "Params.featured" true }}{{ $ordered = $ordered | append . }}{{ end }}
+{{ range $byDate }}{{ if not .Params.featured }}{{ $ordered = $ordered | append . }}{{ end }}{{ end }}
+{{ range $ordered }}
 {{ $p := . }}
 {{ $alt := $p.Params.image_alt | default $p.Title }}
 {{ if eq site.Language.Lang "kr" }}{{ with index site.Data.kr_image_alt $p.File.BaseFileName }}{{ $alt = . }}{{ end }}{{ end }}
