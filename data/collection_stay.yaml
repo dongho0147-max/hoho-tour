@@ -125,6 +125,11 @@ groups:
         guides: [yeongwol-danjong-jangneung-cheongnyeongpo-one-night]
         reason: "A hotel in Yeongwol-eup with a county-listed restaurant at the same address. Check current rates on Klook."
         reason_ko: "영월읍의 호텔이고 같은 주소에 군 공식 모범음식점이 있어요. 현재 요금은 클룩에서 확인하세요."
+      - id: del-pino-goseong
+        guides: [goseong-unification-observatory-dmz-museum-day]
+        reason: "A large resort south of the border zone, so you can drive back the same evening. Not next to the observatory. Check current rates on Klook."
+        reason_ko: "국경 지역 남쪽의 큰 리조트라 저녁에 내려와 쉬기 좋습니다. 전망대 바로 옆은 아닙니다. 클룩에서 요금을 확인하세요."
+
   - id: chungcheong
     name: "Chungcheong"
     name_ko: "충청"

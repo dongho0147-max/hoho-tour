@@ -367,3 +367,10 @@ iksan-topcloud-hotel:
   href: "https://www.klook.com/en-US/hotels/detail/977607-topcloud-hotel-iksan/?aid=145455"
   image: "images/photos/stay-topcloud-iksan-klook.webp"
   credit: "Photo: Klook hotel listing"
+del-pino-goseong:
+  name: "Del Pino Resort"
+  name_ko: "델피노"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/268126-del-pino/?aid=145455"
+  image: "images/photos/stay-del-pino-klook.webp"
+  credit: "Photo: Klook hotel listing"
