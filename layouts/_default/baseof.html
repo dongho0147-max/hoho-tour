@@ -46,8 +46,14 @@
 {{ if gt (strings.RuneCount $desc) 160 }}{{ $desc = truncate 155 "…" $desc }}{{ end }}
 
 {{/* ---------- Share image ----------
-   Post `image` > params.ogImage (add a 1200x630 JPG) > home banner. */}}
-{{ $ogImage := .Params.image | default site.Params.ogImage | default "images/banner/home-banner-desktop.webp" }}
+   Post `image` (1200x630 JPG -og derivative when present) > params.ogImage > default illustration.
+   Kakao and other unfurlers cannot render webp, so share images are always JPG. */}}
+{{ $ogImage := "images/og/hoho-og-default.jpg" }}
+{{ with .Params.image | default site.Params.ogImage }}
+  {{ $ogImage = . }}
+  {{ $ogJpg := . | strings.TrimPrefix "/" | replaceRE `\.(webp|jpe?g|png)$` "-og.jpg" }}
+  {{ if os.FileExists (printf "static/%s" $ogJpg) }}{{ $ogImage = $ogJpg }}{{ end }}
+{{ end }}
 {{ $ogImageURL := $ogImage | absURL }}
 {{ $ogImageAlt := .Params.image_alt | default $ogTitle }}
 {{ if and $isKR .Params.image }}{{ with .File }}{{ with index site.Data.kr_image_alt .BaseFileName }}{{ $ogImageAlt = . }}{{ end }}{{ end }}{{ end }}
@@ -62,6 +68,8 @@
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:image" content="{{ $ogImageURL }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{{ $ogImageAlt }}">
 
 {{ if .IsPage }}{{ with .Date }}<meta property="article:published_time" content="{{ .Format "2006-01-02T15:04:05Z07:00" }}">
