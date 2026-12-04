@@ -3,8 +3,8 @@ title: "Jeju April 3 Peace Park and Memorial Hall: A Respectful Half Day"
 description: "A quiet half day at the Jeju April 3 Peace Park and Memorial Hall in Bonggae-dong. Free entry, hours and last entry, the first and third Monday closures with December dates, how to behave, and a local lunch nearby."
 date: 2026-12-04
 prices_checked: "2026-12-04"
-image: "images/photos/jeju-april3-peace-park-01.webp"
-image_alt: "Wide view of the Jeju April 3 Peace Park memorial grounds on a calm winter morning"
+image: "images/photos/jeju-april3-01.webp"
+image_alt: "Wide view of the Jeju April 3 Peace Park memorial grounds on a cloudy day"
 image_caption: "The memorial path and hall at the Jeju April 3 Peace Park."
 image_credit: "Naver blog @jjw3004u (blog.naver.com/jjw3004u/224460790784)"
 regions: ["jeju"]

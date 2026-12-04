@@ -3,8 +3,8 @@ title: "제주4·3평화공원과 평화기념관: 정중한 반나절 코스"
 description: "봉개동 제주4·3평화공원과 평화기념관을 조용히 보는 반나절 코스. 무료 입장, 운영시간과 입장 마감, 첫째·셋째 월요일 휴관과 12월 날짜, 방문 예절, 근처 향토 점심을 정리했어요."
 date: 2026-12-04
 prices_checked: "2026-12-04"
-image: "images/photos/jeju-april3-peace-park-01.webp"
-image_alt: "고요한 겨울 아침 제주4·3평화공원 추모 공간 전경"
+image: "images/photos/jeju-april3-01.webp"
+image_alt: "흐린 날의 제주4·3평화공원 추모 공간 전경"
 image_caption: "제주4·3평화공원의 추모 길과 기념관."
 image_credit: "Naver blog @jjw3004u (blog.naver.com/jjw3004u/224460790784)"
 regions: ["jeju"]
