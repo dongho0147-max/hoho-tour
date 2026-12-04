@@ -325,3 +325,10 @@ busan-paradise:
   href: "https://www.klook.com/en-US/hotels/detail/439669-paradise-hotel-busan/?aid=145455"
   image: "images/photos/stay-paradise-busan-klook.webp"
   credit: "Photo: Klook hotel listing"
+busan-coolest-songjeong:
+  name: "The Coolest Hotel Songjeong"
+  name_ko: "더 쿨리스트 호텔 송정"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/1620323-the-coolest-hotel/?aid=145455"
+  image: "images/photos/stay-busan-coolest-songjeong-klook.webp"
+  credit: "Photo: Klook hotel listing"

@@ -153,6 +153,10 @@ groups:
         guides: [busan-yeongdo-maritime-museum-huinnyeoul-village-day]
         reason: "A five-star beachfront hotel in Haeundae. Plan a transfer to Yeongdo and check current rates on Klook."
         reason_ko: "해운대 해변의 5성급 호텔이에요. 영도까지 이동 계획을 세우고 현재 요금은 클룩에서 확인하세요."
+      - id: busan-coolest-songjeong
+        guides: [busan-songjeong-beach-surf-cafes-beach-train]
+        reason: "A design hotel near the beach, so a dawn surf lesson needs no early train. Check current rates on Klook."
+        reason_ko: "해변 가까운 디자인 호텔이라 새벽 서핑 강습에 이른 열차가 필요 없어요. 현재 요금은 클룩에서 확인하세요."
       - id: daegu-novotel
         guides: [daegu-one-day-ktx-modern-alley-seomun-market]
         reason: "A hotel as a comfortable base for the night in Daegu. Check current rates and rooms on Klook."
