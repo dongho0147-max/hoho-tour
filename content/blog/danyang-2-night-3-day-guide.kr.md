@@ -192,7 +192,7 @@ faq:
 
 {{< figure src="images/photos/danyang-gosu-cave-commons-02.webp" alt="고수동굴 안의 주황빛 석순과 석주" caption="고수동굴 안의 주황빛 석순과 석주예요. 사진: Steve46814, CC BY-SA 3.0 (Wikimedia Commons, commons.wikimedia.org/wiki/File:Korea-Danyang-Gosu_Cave_3185-07.JPG), 크기 조정" >}}
 
-{{< collage "images/photos/danyang-gosu-02.jpg|주황빛 종유석이 늘어진 고수동굴 내부|사진: Olga Lipunova, CC BY-SA 3.0" "images/photos/danyang-gosu-entrance-01.jpg|고수동굴 입구 간판과 계단|사진: 여행을 말하다(Telltrip)" >}}
+{{< collage "images/photos/danyang-gosu-02.jpg|주황빛 종유석이 늘어진 고수동굴 내부|사진: Olga Lipunova, CC BY-SA 3.0" "images/photos/danyang-gosu-kto-01.webp|고수동굴 안의 황금빛 석순 기둥|사진: 한국관광공사, 우창민, KOGL 제1유형" "images/photos/danyang-gosu-entrance-01.jpg|고수동굴 입구 간판과 계단|사진: 여행을 말하다(Telltrip)" >}}
 
 ### 만천하스카이워크(이른 오후) {.stop data-n="5"}
 

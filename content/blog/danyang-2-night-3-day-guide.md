@@ -190,7 +190,7 @@ Jando is the cliffside wooden walkway along the river, about 1.2 km and free. Th
 
 {{< figure src="images/photos/danyang-gosu-cave-commons-02.webp" alt="Orange stalagmites and flowstone inside Gosu Cave" caption="Orange stalagmites and flowstone inside Gosu Cave. Photo: Steve46814, CC BY-SA 3.0 (Wikimedia Commons, commons.wikimedia.org/wiki/File:Korea-Danyang-Gosu_Cave_3185-07.JPG), resized" >}}
 
-{{< collage "images/photos/danyang-gosu-02.jpg|Orange stalactites hanging inside Gosu Cave|Olga Lipunova, CC BY-SA 3.0" "images/photos/danyang-gosu-entrance-01.jpg|Gosu Cave entrance sign and stairs|Telltrip" >}}
+{{< collage "images/photos/danyang-gosu-02.jpg|Orange stalactites hanging inside Gosu Cave|Olga Lipunova, CC BY-SA 3.0" "images/photos/danyang-gosu-kto-01.webp|Tall golden flowstone columns inside Gosu Cave|Korea Tourism Organization, Woo Changmin, KOGL Type 1" "images/photos/danyang-gosu-entrance-01.jpg|Gosu Cave entrance sign and stairs|Telltrip" >}}
 
 ### Mancheonha Skywalk (early afternoon) {.stop data-n="5"}
 
