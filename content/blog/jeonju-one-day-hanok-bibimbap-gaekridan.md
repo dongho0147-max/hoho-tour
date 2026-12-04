@@ -46,6 +46,13 @@ stops:
     lat: 35.8140428
     lng: 127.1541542
     note: "Viewpoint"
+  - name: "Imsil Cheese Theme Park"
+    short: "Imsil Cheese Park"
+    short_ko: "임실치즈테마파크"
+    name_ko: "임실치즈테마파크"
+    lat: 35.632596
+    lng: 127.30144
+    note: "Add-on outside Jeonju, free entry, closed Mondays."
 landmarks:
   - name: "Jeonju Express Bus Terminal"
     name_ko: "전주고속버스터미널"
@@ -136,6 +143,14 @@ The night version of this day, market stalls and makgeolli included, is the [Jeo
 If you are doing Jeonju as part of a longer autumn trip, one more option exists: a combined Naejangsan and Jeonju Hanok Village day tour from Seoul, which pairs the mountain foliage with the village in a single 14 to 15 hour day. It is a long day, so only pick it if you actually want both stops.
 
 {{< aff href="https://www.klook.com/en-US/activity/2999-jeonju-hanok-village-tour-seoul/?aid=145455" text="Book a Jeonju Hanok Village day tour from Seoul" >}}
+
+## 🧀 Add-on: Imsil Cheese Theme Park
+
+Imsil is in North Jeolla like Jeonju, so it fits here better than in the Gwangju guide. From Jeonju bus terminal an intercity bus to Imsil takes about 40 minutes (about 4,300 won on a timetable site, unconfirmed), and the county site gives 34 km, 30 minutes by car from Jeonju Station. The park at 50 Doin 2-gil is free to enter, open 09:00 to 18:00, closed Mondays, January 1, Chuseok and Seollal (official park site). From the Imsil terminal to the park we could not confirm a bus, so plan a taxi (unconfirmed).
+
+{{< collage "images/photos/jeonju-imsil-cheese-flowers-01.webp|A patterned yellow and red flower bed at Imsil Cheese Theme Park|Photo: Naver blog plusidea_ (blog.naver.com/plusidea_/224438109317)" "images/photos/jeonju-imsil-cheese-hill-01.webp|A bridge of red flowers over a garden path at the Imsil park|Photo: Naver blog plusidea_ (blog.naver.com/plusidea_/224438109317)" >}}
+
+{{< figure src="images/photos/jeonju-imsil-cheese-garden-01.webp" alt="A garden of mixed flower beds at Imsil Cheese Theme Park in October" caption="Autumn flower beds at the Imsil park in October 2026. Photo: Naver blog plusidea_ (blog.naver.com/plusidea_/224438109317)" >}}
 
 ## 🚫 Skip this if...
 

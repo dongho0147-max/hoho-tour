@@ -1158,3 +1158,14 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - cards/gwangju-card-yangnim-alley-01.webp: Home region card: colorful Yangnim-dong alley (Naver blog, shot 2026-05-06, post "광주에서 2박 3일 ①"; blogfiles.naver.net/MjAyNjA2MjJfMjQ2/.../20260506_153604.jpg). Credit: Naver blog. Replaces gwangju-card-yangnim-hanok-01 on Dongho's order 2026-12-04.
 
 - cards/daejeon-card-ssd-queue-01.webp: Home region card: waiting line outside the Seongsimdang main store (copy of photos/daejeon-ssd-main-exterior-01.webp, Naver blog @sin7u, banner dates it to about April 2026; 900x1200). Replaces the 2018 storefront interim card (daejeon-card-ssd-store-01, removed) on Dongho's order 2026-12-04 13:45.
+
+- photos/gwangju-sun-bay-sunset-01.webp: Suncheon Bay viewpoint. Naver blog richplacefestival, https://blog.naver.com/richplacefestival/224495522926 (suncheon-bay-wetland-019, resized).
+- photos/gwangju-sun-bay-river-01.webp: Suncheon Bay river sunset. Same post (suncheon-bay-wetland-017, resized).
+- photos/gwangju-sun-garden-glass-01.webp, gwangju-sun-garden-lawn-01.webp: Suncheonman Garden. Naver blog befox92, https://blog.naver.com/befox92/224486829939 (garden-112, -109).
+- photos/gwangju-sun-nagan-village-01.webp, gwangju-sun-nagan-ginkgo-01/02.webp: Naganeupseong. Naver blog befox92, https://blog.naver.com/befox92/224490532966 (nagan-002, -011, -022; ginkgo files unused in text).
+- photos/gwangju-sun-nagan-lotus-01.webp: Naganeupseong pond. Naver blog tjdms921110, https://blog.naver.com/tjdms921110/224459373892 (nagan-119).
+- photos/gwangju-dam-juknokwon-gate-01.webp, -pavilion-01.webp: Juknokwon. Naver blog shyuki52, https://blog.naver.com/shyuki52/224486411870 (juknokwon-054, -055).
+- photos/gwangju-dam-meta-avenue-01.webp, -meta-pond-01.webp: Metasequoia Road. Naver blog pajama6936, https://blog.naver.com/pajama6936/224486926076 (069, 075).
+- photos/gwangju-dam-meta-green-01.webp: Metasequoia Land sign. Naver blog youngsea_peaple, https://blog.naver.com/youngsea_peaple/224489163109 (178).
+- photos/gwangju-bos-tea-tree-01.webp, -tea-rows-01.webp: Boseong tea fields. Naver blog freeboysy, https://blog.naver.com/freeboysy/224443602198 (103, 104). Watermarked yeohee__ set not used.
+- photos/jeonju-imsil-cheese-flowers-01/hill-01/garden-01.webp: Imsil Cheese Theme Park, Oct 2026. Naver blog plusidea_, https://blog.naver.com/plusidea_/224438109317 (009, 019, 006).

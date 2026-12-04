@@ -46,6 +46,13 @@ stops:
     lat: 35.8140428
     lng: 127.1541542
     note: "Viewpoint"
+  - name: "Imsil Cheese Theme Park"
+    short: "Imsil Cheese Park"
+    short_ko: "임실치즈테마파크"
+    name_ko: "임실치즈테마파크"
+    lat: 35.632596
+    lng: 127.30144
+    note: "전주 밖 곁들이기, 입장 무료, 월요일 휴무."
 landmarks:
   - name: "Jeonju Express Bus Terminal"
     name_ko: "전주고속버스터미널"
@@ -156,6 +163,14 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 **가능하다면 네.** 당일치기 손님이 떠나고 등이 켜지는 밤에는 마을이 달라져요. 마을 안에는 한옥 게스트하우스가 있고, 마당 있는 집의 온돌바닥에서 자는 것도 경험의 일부예요.
 
 시장 가판과 막걸리까지 포함한 이 하루의 밤 버전이 [해 진 뒤의 전주 가이드](/kr/blog/jeonju-night-market-cafes/)예요. 그리고 시장 한 끼로 부족하다면 [서울의 옛 시장을 천천히 걷는 먹거리 산책](/kr/blog/seoul-market-food-walk/)이 서울에서의 같은 아이디어예요. 걷고, 가리키고, 먹고, 반복하세요.
+
+## 🧀 곁들이기: 임실치즈테마파크
+
+임실은 전주와 같은 전북이라 광주 가이드보다 여기에 어울려요. 전주 시외버스터미널에서 임실까지 약 40분(시간표 사이트 기준 4,300원, 확인 필요)이고, 임실군 안내로는 전주역에서 자동차로 34km, 30분이에요. 도인2길 50의 파크는 입장 무료, 09:00~18:00, 월요일과 1월 1일, 설, 추석에 쉬어요(파크 공식 사이트). 임실 터미널에서 파크까지 버스는 확인하지 못했어요. 택시를 생각하세요(확인 필요).
+
+{{< collage "images/photos/jeonju-imsil-cheese-flowers-01.webp|임실치즈테마파크의 노랑, 빨강 무늬 꽃 화단|사진: 네이버 블로그 plusidea_ (blog.naver.com/plusidea_/224438109317)" "images/photos/jeonju-imsil-cheese-hill-01.webp|정원길 위로 놓인 붉은 꽃 다리|사진: 네이버 블로그 plusidea_ (blog.naver.com/plusidea_/224438109317)" >}}
+
+{{< figure src="images/photos/jeonju-imsil-cheese-garden-01.webp" alt="10월의 임실치즈테마파크 꽃 화단 정원" caption="2026년 10월 임실치즈테마파크의 가을 꽃 화단이에요. 사진: 네이버 블로그 plusidea_ (blog.naver.com/plusidea_/224438109317)" >}}
 
 ## 🚫 이럴 땐 건너뛰세요
 

@@ -70,6 +70,48 @@ stops:
     lat: 35.128749
     lng: 126.9698984
     note: "Main trailhead for the Seoseokdae course."
+  - name: "Suncheon Bay Wetland Reserve"
+    short: "Suncheon Bay"
+    short_ko: "순천만습지"
+    name_ko: "순천만습지"
+    lat: 34.885679
+    lng: 127.5094304
+    note: "Optional extension: reeds, river bends and sunset view."
+  - name: "Suncheonman National Garden"
+    short: "Suncheon Garden"
+    short_ko: "순천만국가정원"
+    name_ko: "순천만국가정원"
+    lat: 34.9284391
+    lng: 127.4982691
+    note: "Optional extension, next to the wetland."
+  - name: "Naganeupseong Folk Village"
+    short: "Naganeupseong"
+    short_ko: "낙안읍성"
+    name_ko: "낙안읍성"
+    lat: 34.9061342
+    lng: 127.3417659
+    note: "Optional extension: walled village with residents."
+  - name: "Juknokwon"
+    short: "Juknokwon"
+    short_ko: "죽녹원"
+    name_ko: "죽녹원"
+    lat: 35.3266303
+    lng: 126.9853868
+    note: "Optional extension: Damyang bamboo garden."
+  - name: "Damyang Metasequoia Road"
+    short: "Metasequoia Road"
+    short_ko: "메타세쿼이아길"
+    name_ko: "담양 메타세쿼이아길"
+    lat: 35.3244304
+    lng: 127.0065351
+    note: "Optional extension: tree-lined avenue."
+  - name: "Boseong Daehan Dawon"
+    short: "Daehan Dawon"
+    short_ko: "대한다원"
+    name_ko: "보성 대한다원"
+    lat: 34.7156297
+    lng: 127.0787852
+    note: "Light add-on: tea terraces."
 landmarks:
   - name: "U-Square (Gwangju Express Bus Terminal)"
     name_ko: "유·스퀘어"
@@ -174,6 +216,40 @@ Cheonwangbong, the 1,187-meter summit, sits inside a military zone and is not a 
 If you would rather not deal with buses at all, or you want to fold in Damyang's bamboo forest or another southwest stop, the private taxi tour from Gwangju covers Damyang, Gochang, Suncheon, and Yeosu in a day.
 
 {{< collage "images/photos/gwangju-s5-mudeungsan-rocks-01.webp|The columnar rock peaks of Mudeungsan in winter|Photo: gary4now, CC BY 3.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now_(1).jpg)" "images/photos/gwangju-s5-jeungsimsa-hall-01.webp|The main hall of Jeungsimsa temple under Mudeungsan|Photo: Naver blog" >}}
+
+## 🧭 Extend the trip: Suncheon, Damyang and Boseong
+
+Gwangju is a good base for the rest of the southwest. Pick one of these, not all three. Hours and prices below come from the official city, county and park pages, checked December 2026. Anything marked (unconfirmed) we could not verify. Yeosu has its [own guide](/blog/yeosu-2-day-ktx-odongdo-cable-car-night-sea/).
+
+**Route at a glance:** Gwangju, then one of: Damyang (about 1 hour by intercity bus), Boseong tea fields (about 1.5 hours by bus), or Suncheon (bus time unconfirmed; the KTX from Seoul also stops at Suncheon Station).
+
+### Suncheon: bay, garden and a living walled village
+
+Suncheon Bay Wetland Reserve is the reed-and-river landscape with the famous sunset view. Adult entry is 10,000 won, teen 7,000, child 5,000, closed the last Monday of each month. Suncheonman National Garden next door is also 10,000 won for adults, open 09:00 to 20:00 with the last ticket at 19:00, and closed the last Monday of the month as well. The wetland is open 08:00 to 17:00 from November to February (VisitKorea). A joint ticket for 12,000 won is listed on a third-party site (unconfirmed). City bus 66 runs from Suncheon Station to the garden and the bay every 30 to 40 minutes.
+
+{{< collage "images/photos/gwangju-sun-bay-sunset-01.webp|Golden-hour clouds over the Suncheon Bay wetland from the viewpoint|Photo: Naver blog richplacefestival (blog.naver.com/richplacefestival/224495522926)" "images/photos/gwangju-sun-bay-river-01.webp|An orange sun setting over the winding tidal river at Suncheon Bay|Photo: Naver blog richplacefestival (blog.naver.com/richplacefestival/224495522926)" >}}
+
+{{< collage "images/photos/gwangju-sun-garden-glass-01.webp|A white glasshouse with a Garden Party sign among pink autumn flowers in Suncheonman National Garden|Photo: Naver blog befox92 (blog.naver.com/befox92/224486829939)" "images/photos/gwangju-sun-garden-lawn-01.webp|A green lawn with flower beds and autumn trees in Suncheonman National Garden|Photo: Naver blog befox92 (blog.naver.com/befox92/224486829939)" >}}
+
+Naganeupseong is a Joseon-era walled town (first built in 1397) where about 100 households still live. It is open every day: 09:00 to 17:30 for tickets in November to January, 4,000 won for adults. City buses 61, 63 and 68 go from Suncheon Station and the bus terminal.
+
+{{< collage "images/photos/gwangju-sun-nagan-village-01.webp|Thatched roofs of Naganeupseong village below the mountains|Photo: Naver blog befox92 (blog.naver.com/befox92/224490532966)" "images/photos/gwangju-sun-nagan-lotus-01.webp|Thatched houses beside a water-plant pond at Naganeupseong|Photo: Naver blog tjdms921110 (blog.naver.com/tjdms921110/224459373892)" >}}
+
+### Damyang: bamboo and an avenue of redwoods
+
+Juknokwon bamboo garden: adults 3,000 won, open 09:00 to 18:00 from November to February (last entry 17:30), 09:00 to 19:00 from March to October. Metasequoia Road: adults 2,000 won, children 1,000, open 09:00 to 18:00 from September to April, and since March 21, 2026 the fee is refunded as a Damyang local voucher you can spend in town. From Gwangju U-Square, an intercity bus takes about an hour (about 3,200 won on a timetable site, unconfirmed). Walk from Juknokwon to the avenue in a couple of hours.
+
+{{< collage "images/photos/gwangju-dam-juknokwon-gate-01.webp|The red gate and stairs at the entrance of Juknokwon bamboo garden|Photo: Naver blog shyuki52 (blog.naver.com/shyuki52/224486411870)" "images/photos/gwangju-dam-juknokwon-pavilion-01.webp|A hanok pavilion above the bamboo at Juknokwon|Photo: Naver blog shyuki52 (blog.naver.com/shyuki52/224486411870)" >}}
+
+{{< collage "images/photos/gwangju-dam-meta-avenue-01.webp|Rust-red metasequoia trees lining the avenue in Damyang|Photo: Naver blog pajama6936 (blog.naver.com/pajama6936/224486926076)" "images/photos/gwangju-dam-meta-pond-01.webp|Metasequoia trees reflected in a pond in Damyang|Photo: Naver blog pajama6936 (blog.naver.com/pajama6936/224486926076)" >}}
+
+{{< figure src="images/photos/gwangju-dam-meta-green-01.webp" alt="The Damyang Metasequoia Land entrance sign under fresh green trees" caption="The Damyang Metasequoia Land entrance sign under fresh green trees, a spring and summer look. Photo: Naver blog youngsea_peaple (blog.naver.com/youngsea_peaple/224489163109)" >}}
+
+### Boseong: tea terraces, a light add-on
+
+Daehan Dawon is Korea's best-known tea farm. Adults pay 4,000 won, it is open every day, 09:00 to 17:00 from November to February and 09:00 to 18:00 from March to October, and no one is admitted after closing hour. From Gwangju U-Square a bus reaches Boseong in about 1.5 hours (timetable sites, unconfirmed). Some timetables list a stop at the tea fields, but we could not confirm it, so plan to check the Boseong county bus page before you go. Winter looks greyer than spring, so this is the add-on to skip in the cold months unless you like the quiet.
+
+{{< collage "images/photos/gwangju-bos-tea-tree-01.webp|A lone tree among the curving tea rows in Boseong|Photo: Naver blog freeboysy (blog.naver.com/freeboysy/224443602198)" "images/photos/gwangju-bos-tea-rows-01.webp|Terraced tea rows on a hillside in Boseong|Photo: Naver blog freeboysy (blog.naver.com/freeboysy/224443602198)" >}}
 
 ## 🍚 What Gwangju tastes like
 

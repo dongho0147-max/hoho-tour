@@ -70,6 +70,48 @@ stops:
     lat: 35.128749
     lng: 126.9698984
     note: "Main trailhead for the Seoseokdae course."
+  - name: "Suncheon Bay Wetland Reserve"
+    short: "Suncheon Bay"
+    short_ko: "순천만습지"
+    name_ko: "순천만습지"
+    lat: 34.885679
+    lng: 127.5094304
+    note: "선택 확장: 갈대와 물길, 일몰 전망."
+  - name: "Suncheonman National Garden"
+    short: "Suncheon Garden"
+    short_ko: "순천만국가정원"
+    name_ko: "순천만국가정원"
+    lat: 34.9284391
+    lng: 127.4982691
+    note: "선택 확장: 습지 옆 정원."
+  - name: "Naganeupseong Folk Village"
+    short: "Naganeupseong"
+    short_ko: "낙안읍성"
+    name_ko: "낙안읍성"
+    lat: 34.9061342
+    lng: 127.3417659
+    note: "선택 확장: 주민이 사는 읍성."
+  - name: "Juknokwon"
+    short: "Juknokwon"
+    short_ko: "죽녹원"
+    name_ko: "죽녹원"
+    lat: 35.3266303
+    lng: 126.9853868
+    note: "선택 확장: 담양 대나무 정원."
+  - name: "Damyang Metasequoia Road"
+    short: "Metasequoia Road"
+    short_ko: "메타세쿼이아길"
+    name_ko: "담양 메타세쿼이아길"
+    lat: 35.3244304
+    lng: 127.0065351
+    note: "선택 확장: 가로수길."
+  - name: "Boseong Daehan Dawon"
+    short: "Daehan Dawon"
+    short_ko: "대한다원"
+    name_ko: "보성 대한다원"
+    lat: 34.7156297
+    lng: 127.0787852
+    note: "가볍게 곁들이기: 차밭."
 landmarks:
   - name: "U-Square (Gwangju Express Bus Terminal)"
     name_ko: "유·스퀘어"
@@ -202,6 +244,40 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 **국립공원공단은 11월 15일부터 12월 15일까지 전국 일부 탐방로를 통제하고, 무등산도 일부 구간이 대상이에요.** 가기 전에 국립공원공단 탐방로 안내에서 통제 구간과 겨울철 입산·하산 시간을 확인하세요.
 
 {{< collage "images/photos/gwangju-s5-mudeungsan-rocks-01.webp|겨울 무등산의 기둥 모양 바위봉우리|Photo: gary4now, CC BY 3.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now_(1).jpg)" "images/photos/gwangju-s5-jeungsimsa-hall-01.webp|무등산 아래 증심사 본당|Photo: 네이버 블로그" >}}
+
+## 🧭 여행 넓히기: 순천, 담양, 보성
+
+광주는 남서부 여행의 기점으로 좋아요. 세 곳 중 한 곳만 고르세요. 시간과 요금은 시·군·시설 공식 페이지 기준이고 2026년 12월에 확인했어요. (확인 필요)라고 적은 부분은 확인하지 못했어요. 여수는 [별도 가이드](/kr/blog/yeosu-2-day-ktx-odongdo-cable-car-night-sea/)가 있어요.
+
+**동선 한눈에:** 광주에서 담양(시외버스 약 1시간), 보성 차밭(버스 약 1시간 30분), 순천(버스 시간 확인 필요, 서울에서 KTX로도 순천역에 갈 수 있어요) 중 하나로.
+
+### 순천: 갯벌, 정원, 살아 있는 읍성
+
+순천만습지는 갈대와 물길, 일몰 풍경으로 유명해요. 성인 10,000원, 청소년 7,000원, 어린이 5,000원이고 매월 마지막 주 월요일에 쉬어요. 11월부터 2월까지 08:00~17:00예요(한국관광공사). 옆의 순천만국가정원도 성인 10,000원, 관람 09:00~20:00, 입장 마감 19:00, 매월 마지막 주 월요일 휴무예요. 통합입장권 12,000원은 비공식 사이트 정보예요(확인 필요). 순천역에서 66번 시내버스가 정원과 순천만으로 30~40분 간격으로 가요.
+
+{{< collage "images/photos/gwangju-sun-bay-sunset-01.webp|전망대에서 본 순천만 위의 황금빛 구름|사진: 네이버 블로그 richplacefestival (blog.naver.com/richplacefestival/224495522926)" "images/photos/gwangju-sun-bay-river-01.webp|굽이치는 순천만 물길 위로 지는 주황빛 해|사진: 네이버 블로그 richplacefestival (blog.naver.com/richplacefestival/224495522926)" >}}
+
+{{< collage "images/photos/gwangju-sun-garden-glass-01.webp|분홍 가을꽃 사이 순천만국가정원의 흰 유리 온실, 가든 파티 표지|사진: 네이버 블로그 befox92 (blog.naver.com/befox92/224486829939)" "images/photos/gwangju-sun-garden-lawn-01.webp|꽃밭과 가을 나무가 있는 순천만국가정원 잔디밭|사진: 네이버 블로그 befox92 (blog.naver.com/befox92/224486829939)" >}}
+
+낙안읍성은 조선 태조 6년(1397)에 처음 만든 읍성으로 지금도 100여 가구가 살아요. 연중무휴이고 11~1월 매표 09:00~17:30, 성인 4,000원이에요. 순천역과 터미널에서 61, 63, 68번 시내버스가 가요.
+
+{{< collage "images/photos/gwangju-sun-nagan-village-01.webp|산 아래 낙안읍성의 초가지붕들|사진: 네이버 블로그 befox92 (blog.naver.com/befox92/224490532966)" "images/photos/gwangju-sun-nagan-lotus-01.webp|수생식물 연못 옆 낙안읍성의 초가집|사진: 네이버 블로그 tjdms921110 (blog.naver.com/tjdms921110/224459373892)" >}}
+
+### 담양: 대나무숲과 메타세쿼이아길
+
+죽녹원은 성인 3,000원, 11~2월 09:00~18:00(입장 마감 17:30), 3~10월 09:00~19:00예요. 메타세쿼이아 가로수길은 성인 2,000원, 어린이 1,000원, 9~4월 09:00~18:00이고, 2026년 3월 21일부터 입장료를 담양사랑상품권으로 돌려받아요. 광주 유·스퀘어에서 시외버스로 약 1시간(시간표 사이트 기준 3,200원, 확인 필요). 죽녹원에서 가로수길까지 두어 시간 걸어서 이어 갈 수 있어요.
+
+{{< collage "images/photos/gwangju-dam-juknokwon-gate-01.webp|죽녹원 입구의 붉은 문과 계단|사진: 네이버 블로그 shyuki52 (blog.naver.com/shyuki52/224486411870)" "images/photos/gwangju-dam-juknokwon-pavilion-01.webp|죽녹원 대나무 위의 한옥 누각|사진: 네이버 블로그 shyuki52 (blog.naver.com/shyuki52/224486411870)" >}}
+
+{{< collage "images/photos/gwangju-dam-meta-avenue-01.webp|붉은 갈색 메타세쿼이아가 늘어선 담양 길|사진: 네이버 블로그 pajama6936 (blog.naver.com/pajama6936/224486926076)" "images/photos/gwangju-dam-meta-pond-01.webp|연못에 비친 담양 메타세쿼이아|사진: 네이버 블로그 pajama6936 (blog.naver.com/pajama6936/224486926076)" >}}
+
+{{< figure src="images/photos/gwangju-dam-meta-green-01.webp" alt="푸른 나무 아래 담양 메타세쿼이아랜드 입구 표지판" caption="푸른 나무 아래 담양 메타세쿼이아랜드 입구 표지판이에요, 봄여름 모습. 사진: 네이버 블로그 youngsea_peaple (blog.naver.com/youngsea_peaple/224489163109)" >}}
+
+### 보성: 차밭, 가볍게 곁들이기
+
+대한다원은 성인 4,000원, 연중무휴, 11~2월 09:00~17:00, 3~10월 09:00~18:00이고 마감 시간 이후엔 입장할 수 없어요. 광주 유·스퀘어에서 보성까지 버스로 약 1시간 30분(시간표 사이트 기준, 확인 필요). 차밭 정류장을 지나는 시간표도 있지만 확인하지 못했어요. 가기 전에 보성군 버스 안내를 확인하세요. 겨울 차밭은 봄보다 회색빛이라 추운 달엔 건너뛰어도 좋아요.
+
+{{< collage "images/photos/gwangju-bos-tea-tree-01.webp|굽이진 차밭 사이의 나무 한 그루|사진: 네이버 블로그 freeboysy (blog.naver.com/freeboysy/224443602198)" "images/photos/gwangju-bos-tea-rows-01.webp|보성 언덕의 계단식 차밭|사진: 네이버 블로그 freeboysy (blog.naver.com/freeboysy/224443602198)" >}}
 
 ## 🍚 광주 맛
 
