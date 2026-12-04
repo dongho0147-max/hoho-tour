@@ -57,13 +57,13 @@ This guide is written from research, not from a single visit. Routes, times, and
 
 ## 🚆 How do you get there?
 
-You have two good options, and the train wins. **From Seoul Station**, take the ITX-Saemaeul intercity train to Suwon. It takes about 27 minutes and costs about {{< pr "4,800 KRW" >}}. Buy at the station kiosk or through the Korail site. Tickets rarely sell out except on national holidays.
+You have two good options, and the train wins. **From Seoul Station**, take the ITX-Saemaeul intercity train to Suwon. It takes about 30 to 35 minutes and costs about {{< pr "4,800 KRW" >}}. The slower Mugunghwa train costs from {{< pr "2,700 KRW" >}}. Trains run from about 05:54 to 22:24 (timetable sites, December 2026). Buy at the station kiosk or through the Korail site. Tickets rarely sell out except on national holidays.
 
-The cheaper option is subway **Line 1** toward Sinchang. Suwon is 14 stops south of **Seoul Station**, about 58 minutes, and costs about {{< pr "1,950 KRW" >}} on a T-money card. Take the train if you value your morning. Take the subway if you value the fare difference and do not mind the ride.
+The cheaper option is subway **Line 1** toward Sinchang. Suwon is about an hour south of **Seoul Station**, and the fare is charged on your T-money card (check the exact fare in the Seoul Metro app). Take the train if you value your morning. Take the subway if you value the fare difference and do not mind the ride.
 
-**From Suwon Station**, take city bus 11 or 13 from **Exit 4** to the Hwaseong Haenggung stop, then walk about five minutes to the palace. Buses 2-2, 36, 39, 400, and 999 from the Maesan Market stop go to Paldalmun instead. Either way, the bus ride is short and the fortress is easy to find once you are there.
+**From Suwon Station**, take city bus 11 or 13 from **Exit 4** to the Hwaseong Haenggung stop, then walk about five minutes to the palace. Buses 11, 13, 35, 400 and 400-4 from the Maesan Market stop at Suwon Station Exit 9 go to Paldalmun instead (Suwon Cultural Foundation). Either way, the bus ride is short and the fortress is easy to find once you are there.
 
-> **🔥 Local tip:** Coming from Gangnam, skip Seoul Station entirely: express bus 3000 from **Gangnam Station** goes straight to Paldalmun, and from Jamsil, bus 1007 drops you at Hwaseong Haenggung.
+> **🔥 Local tip:** Coming from Gangnam, skip Seoul Station entirely: red express bus 3000 from **Gangnam Station** (about 3,200 KRW) goes straight to Paldalmun, and from Jamsil, bus 1007 drops you at Hwaseong Haenggung.
 
 ## 🧱 Where do you start the wall walk?
 
@@ -99,7 +99,7 @@ Free guided tours with a cultural heritage guide leave from the guide offices at
 
 ## 🏯 What is inside Hwaseong Haenggung?
 
-Hwaseong Haenggung is the temporary palace inside the fortress, built for King Jeongjo when he visited his father's tomb. It opens 09:00 to 18:00 year-round, with last entry at 17:00. Admission is {{< pr "2,000 KRW" >}} for an adult, {{< pr "1,500 KRW" >}} for youth and soldiers, and {{< pr "1,000 KRW" >}} for children, covering the palace and Hwaryeongjeon; a combo ticket for three sites is {{< pr "4,000 KRW" >}} for an adult (official Suwon city page, as of December 2026 - the Cultural Foundation ebook page lists a different {{< pr "3,500 KRW" >}} combo with a museum bundled, so confirm at the gate). {{< mk "Entry is free" >}} in hanbok, for ages 65 and over with ID, and for children 6 and under, and for everyone on the last Wednesday of the month during daytime hours.
+Hwaseong Haenggung is the temporary palace inside the fortress, built for King Jeongjo when he visited his father's tomb. It opens 09:00 to 18:00 year-round, with last entry at 17:00, according to the Suwon Cultural Foundation. One national tourism listing says it closes at 17:00 in winter, so arrive by 16:00 to be safe. Admission is {{< pr "2,000 KRW" >}} for an adult, {{< pr "1,500 KRW" >}} for youth and soldiers, and {{< pr "1,000 KRW" >}} for children, covering the palace and Hwaryeongjeon; a combo ticket for three sites is {{< pr "4,000 KRW" >}} for an adult (official Suwon city page, as of December 2026 - the Cultural Foundation ebook page lists a different {{< pr "3,500 KRW" >}} combo with a museum bundled, so confirm at the gate). {{< mk "Entry is free" >}} in hanbok, for ages 65 and over with ID, and for children 6 and under, and for everyone on the last Wednesday of the month during daytime hours.
 
 The palace is smaller than the palaces in Seoul, and that is its charm. You can see the whole complex in an hour: the main hall, the courtyards, the king's quarters, and the Hwaryeongjeon shrine next door. The martial arts show and the archery experience run on most days, but both stop in rain or snow, and the martial arts show takes Mondays off.
 
@@ -113,7 +113,7 @@ One thing to know about timing: the palace night opening ran on Friday, Saturday
 
 ## 🚋 Should you ride the trolley?
 
-The Hwaseong Eocha trolley is the small train that loops the fortress, and it is worth it if you are short on time or your feet are tired. It runs Tuesday to Sunday, with 20 departures between 09:40 and 17:00, and it does not run on Mondays or in rain or snow. You can book all 36 seats on each run online up to the end of the following month, and unsold seats go on sale at the Yeonmudae ticket office on the day. An online booking alone will not get you on board: swap it for a paper ticket at the Yeonmudae office before your departure time.
+The Hwaseong Eocha trolley is the small train that loops the fortress, and it is worth it if you are short on time or your feet are tired. It runs Tuesday to Sunday, with 20 departures between 09:40 and 17:00, and it does not run on Mondays or in rain or snow. You can book all 36 seats on each run online up to the end of the following month, and unsold seats go on sale at the Yeonmudae ticket office on the day. Tickets are {{< pr "6,000 KRW" >}} for adults, {{< pr "3,500 KRW" >}} for youth and soldiers, and {{< pr "2,000 KRW" >}} for children (Suwon city). All trips start at Yeonmudae, stop at Hwahongmun, Hwaseomun and Maehyang Bridge, and you cannot re-board after getting off. It is closed on Mondays and on Jan 1, Seollal and Chuseok. An online booking alone will not get you on board: swap it for a paper ticket at the Yeonmudae office before your departure time.
 
 The trolley is a ride, not a substitute for walking. It shows you the fortress from the road, while the wall shows it to you from above. If you have the time, walk. If you have the trolley ticket, ride it first for the overview, then walk the best section.
 
@@ -166,7 +166,7 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 | When | Where | What to do |
 |---|---|---|
-| Morning | Seoul Station | ITX to Suwon, about 27 minutes |
+| Morning | Seoul Station | ITX to Suwon, about 30 to 35 minutes |
 | Late morning | Paldalmun and the wall | Start the loop, walk to Janganmun |
 | Midday | Hwaseong Haenggung | Palace courtyards and the shrine |
 | Afternoon | Eastern wall | Banghwasuryujeong pavilion, Seojangdae command post |

@@ -51,8 +51,8 @@ groups:
     stays:
       - id: incheon-paradise-city
         guides: [incheon-day-trip-from-seoul]
-        reason: "A resort hotel as a comfortable base for the night in Incheon. Check current rates and rooms on Klook."
-        reason_ko: "인천에서 편하게 묵을 수 있는 리조트 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+        reason: "An airport-side resort on Yeongjong island, a fit if your trip ends at Incheon Airport. It is far from the Chinatown and Wolmi route. Check current rates and rooms on Klook."
+        reason_ko: "영종도의 공항 쪽 리조트라 여행을 인천공항에서 마무리할 때 어울려요. 차이나타운·월미도 코스와는 멀어요. 현재 요금과 객실은 클룩에서 확인하세요."
       - id: yongin-golden-tulip
         guides: [yongin-everland-folk-village-day-trip]
         reason: "A hotel on Jeondae-ro, Yongin, near the Everland area. Check current rates and rooms on Klook."

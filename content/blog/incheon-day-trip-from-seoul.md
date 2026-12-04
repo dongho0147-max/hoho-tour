@@ -10,7 +10,7 @@ stops:
   - name: "Seoul Station"
     lat: 37.5560719
     lng: 126.9723599
-    note: "09:00: Line 1 express"
+    note: "09:00: Line 1 toward Incheon"
   - name: "Incheon Chinatown"
     lat: 37.475536
     lng: 126.6189164
@@ -37,7 +37,7 @@ The draw is simple: noodles invented in Chinatown, an old port with real history
 
 ## 🚇 How do you get there? The subway does it all
 
-The trip starts at **Seoul Station**, on subway **Line 1**, heading toward [Incheon](https://www.klook.com/en-US/destination/c158-incheon/?aid=145455). Take the express if one comes, because it skips a string of smaller stations and saves you about fifteen minutes, but do not wait for it if a local train is already there. The local takes around an hour and twenty minutes, the express around an hour, and the fare is roughly 2,000 to {{< hl "3,000 KRW" >}} each way on a T-money card. That is less than a coffee and one of the best deals in Korean travel.
+The trip starts at **Seoul Station**, on subway **Line 1**, heading toward [Incheon](https://www.klook.com/en-US/destination/c158-incheon/?aid=145455). Take the Line 1 train marked Incheon from Seoul Station, with no transfer. It takes about an hour and ten to twenty minutes. Do not hunt for an express: the Line 1 express runs only from Yongsan to Dongincheon. The fare is roughly 2,000 to {{< hl "3,000 KRW" >}} each way on a T-money card (check the exact fare in the Seoul Metro app). That is less than a coffee and one of the best deals in Korean travel.
 
 If you have not used the subway much yet, the guide to [the subway, the T-money card, and taxis](/blog/seoul-subway-tmoney-taxi/) covers the card and the transfer halls in detail. The short version is: tap in, sit down, and watch the city thin out through the window.
 
@@ -85,7 +85,7 @@ From Chinatown, walk up to **Jayu Park**, the **Freedom Park** on the hill above
 
 The park is where General MacArthur's statue stands, from the Korean War landing in 1950, and it is one of those places where the history is not in a museum but in the ground under your feet. Sit on one of the benches there for ten minutes and do nothing. The port moves below, slow and industrial, and the city noise drops away.
 
-Right next to the park, down a small slope, is **Songwoldong Fairy Tale Village**, a hillside of houses painted with murals of storybook characters. It sounds like it should be embarrassing, and somehow it is not. The murals are bright and a little chaotic, the lanes are narrow and steep, and the whole place feels like a neighborhood that decided to have fun one year and never stopped. It is a thirty-minute wander at most, and it is best in the late afternoon, when the light comes over the rooftops and the day-trippers start heading home. If you are traveling with children, this is the part of the day they will remember.
+Right next to the park, down a small slope, is **Songwoldong Fairy Tale Village**, a hillside of houses painted with murals of storybook characters. It sounds like it should be embarrassing, and somehow it is not. The murals are bright and a little chaotic, the lanes are narrow and steep, and the whole place feels like a neighborhood that decided to have fun one year and never stopped. It is free and open 24 hours, though indoor attractions such as the trick-art hall and cafes charge separately (Incheon tourism). It is a thirty-minute wander at most, and it is best in the late afternoon, when the light comes over the rooftops and the day-trippers start heading home. If you are traveling with children, this is the part of the day they will remember.
 
 {{< sticker kind="photo-spot" >}}
 
@@ -93,7 +93,7 @@ A guided walk helps here if you want the port history without reading plaques al
 
 ## 🌅 Should you go down to the sea?
 
-If you still have energy after the village, go down to the water. The old port area around **Wolmi Island** is a short bus or taxi ride from Chinatown, and it is where Incheon feels most like a seaside city: a promenade, a few seafood restaurants, the smell of salt, and the slow turning of the harbor. In summer it is lively, almost crowded. In late November and December, when the wind comes off the Yellow Sea, it is empty and cold and beautiful in a completely different way.
+If you still have energy after the village, go down to the water. The old port area around **Wolmi Island** is a short taxi ride from Chinatown, or take bus 2, 10 or 45 from Incheon Station to Wolmi Park (Incheon Jung-gu tourism; fare not checked), and it is where Incheon feels most like a seaside city: a promenade, a few seafood restaurants, the smell of salt, and the slow turning of the harbor. In summer it is lively, almost crowded. In late November and December, when the wind comes off the Yellow Sea, it is empty and cold and beautiful in a completely different way.
 
 {{< figure src="images/photos/incheon-naver-wolmi-building-01.webp" alt="A white curved building by the sea under a deep blue sky, seen from a railed walkway" caption="A white curved building stands by the sea under a deep blue sky. Photo: Naver blog hyung7548 (blog.naver.com/hyung7548/224495174477)" >}}
 
@@ -101,7 +101,7 @@ If you still have energy after the village, go down to the water. The old port a
 
 {{< figure src="images/photos/incheon-naver-ferris-below-01.webp" alt="Looking up at a red ferris wheel and a swing ride against blue sky and clouds" caption="Looking up at a red ferris wheel and a swing ride against blue sky and clouds. Photo: Naver blog onvely8417 (blog.naver.com/onvely8417/223972727622)" >}}
 
-The Wolmi Sea Train loops the island on an elevated track, about 6 km, and it is the easiest way to see the waterfront without walking the whole promenade.
+The Wolmi Sea Train loops the island on an elevated track, about 6 km, and it is the easiest way to see the waterfront without walking the whole promenade. Adult tickets are {{< pr "11,000 KRW" >}} Tuesday to Thursday and {{< pr "14,000 KRW" >}} Friday to Sunday and holidays (youth and 65+ 8,000 / 10,000, child 7,000 / 8,000). Off-season hours are 10:00 to 18:00 and it is closed on Mondays. Source: Wolmi Sea Train site, ictr.or.kr (checked December 2026).
 
 > **🔥 Local tip:** Dress for the sea wind. A winter coat, a scarf, gloves. The wind off the water cuts through a light jacket in minutes, and there is nowhere to hide on a promenade.
 
@@ -143,13 +143,13 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 | Time | Where | What to do |
 |---|---|---|
-| 09:00-10:00 | Seoul Station, Line 1 | Express to Incheon, about 60 min |
+| 09:00-10:00 | Seoul Station, Line 1 | Line 1 to Incheon, about 70 to 80 min |
 | 11:00-13:00 | Chinatown | Jajangmyeon and tangsuyuk lunch |
 | 13:00-15:00 | Jayu Park, Fairy Tale Village | Harbor view, painted lanes |
 | 15:00-17:00 | Wolmido | Sea Train or promenade walk |
 | 17:00 onward | Line 1 back to Seoul | Dinner back in the city |
 
-{{< premium-stay id="incheon-paradise-city" reason="A resort hotel as a comfortable base for the night in Incheon. Check current rates and rooms on Klook." >}}
+{{< premium-stay id="incheon-paradise-city" reason="An airport-side resort on Yeongjong island, a fit if your trip ends at Incheon Airport. It is far from this Chinatown and Wolmi route. Check current rates and rooms on Klook." >}}
 
 ## 🍜 Keep eating back in Seoul
 

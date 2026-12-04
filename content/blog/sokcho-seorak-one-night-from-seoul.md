@@ -92,6 +92,8 @@ A guided day tour from Seoul does the driving for you. The Seoraksan and [Naksan
 | Guided day tour from Seoul | About 12.5 hours, 07:20-19:50 | Low - fixed stops | First-timers who want transport handled |
 | Bus out, tour-style day back | About 2.5 hours each way | Medium | Anyone who wants the mountain without the 07:20 start |
 
+The express bus from Seoul Gyeongbu terminal takes about 2 hours 20 minutes. The standard fare is {{< pr "18,700 KRW" >}}, the "udeung" premium class {{< pr "24,300 KRW" >}} and the top premium class {{< pr "31,500 KRW" >}}. The first bus is about 06:00 and the last about 23:30, and night buses arrive after midnight (timetable sites, 4 December 2026, so check KOBUS for your date).
+
 > **🔥 Local tip:** {{< mk "If you go by bus, leave Seoul early." >}} The mountain deserves your morning energy, and the beach deserves your evening. A late start squeezes both, and Sokcho traffic on weekend afternoons is slow.
 
 ## ⛰️ What does the mountain day actually look like?
@@ -103,6 +105,8 @@ Start at **Seoraksan National Park**, at the Sogongwon entrance on the Sokcho si
 The cable car is the part people remember. It lifts you over the valley in a few minutes, and the granite peaks open up below you. As of December 2026 the official cable car site lists a round trip at {{< pr "16,000 KRW" >}} for adults (middle school and up) and {{< pr "12,000 KRW" >}} for children, with no one-way ticket sold; the day's operating hours are posted on the site the day before, and if wind stops the cars, unused tickets are refunded in full up to 10 minutes before boarding. Go early if you can, because the queue grows fast on clear weekends, and the car can pause in strong wind. If the cable car is closed for weather, the valley walk to Sinheungsa is still worth your time. The temple sits in a quiet clearing with a large bronze Buddha, and the stream beside the path is the kind of place that slows you down without trying.
 
 {{< figure src="images/photos/sokcho-03.webp" alt="Sinheungsa Temple in Seoraksan National Park" caption="Sinheungsa Temple in Seoraksan National Park. Photo: De-Shao Liu, CC BY-SA 4.0" >}}
+
+> **🔥 Local tip:** Seorak's high trails (Daecheongbong from Osaek, Cheonbuldong, Hangyeryeong) are closed from 15 November to 15 December 2026 for wildfire prevention (Yonhap News, 13 November 2026). The low trails stay open: Sogongwon to Biseondae, Ulsanbawi, and Biryong Falls to the Towangseong viewpoint. Check the Seorak National Park office before you go. Sunset is about 17:07 in mid-December, and Sogongwon routes are restricted after dark, so start Ulsanbawi by about 11:30. There is no parking at the cable car, so use the paid Sinheungsa lot (033-636-4050), about 6,000 KRW per a Korea Tourism listing (unconfirmed).
 
 {{< collage "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-02.webp|Ulsanbawi Rock framed by a pine tree in Seoraksan|Photo: Naver blog" "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-03.webp|Autumn colors in the valleys of Seoraksan National Park|Photo: Naver blog" "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-04.webp|The summit ridge of Ulsanbawi in Seoraksan|Photo: Naver blog" "images/photos/sokcho-s5-gwongeumseong-cable-car-02.webp|The Seoraksan cable car over autumn foliage|Photo: Naver blog" >}}
 
