@@ -1220,3 +1220,15 @@ html:not(.is-touch) .home-map--first .map-pin[data-href]:hover text,.home-map--f
 .premium-stay--v img{aspect-ratio:4/3;min-height:0}
 .premium-stay__guides{font-size:13px}
 @media(max-width:700px){.coll-grid{grid-template-columns:1fr}}
+
+/* tours collection (2026-12-04) */
+.coll-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tour-card{border:1px solid #e5e5e5;border-radius:12px;overflow:hidden;background:#fff}
+.tour-card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.tour-card__body{padding:12px 14px}
+.tour-card__name{font-size:17px;margin:0 0 6px;line-height:1.3}
+.tour-card__fact{font-size:14px;line-height:1.5;margin:0 0 8px}
+.tour-card__guide{font-size:13px;margin:0 0 6px}
+.tour-card__credit{font-size:11px;color:#777;margin:0;line-height:1.4}
+@media(max-width:900px){.coll-grid--3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.coll-grid--3{grid-template-columns:1fr}}

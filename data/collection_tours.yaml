@@ -1,0 +1,421 @@
+groups:
+- id: seoul
+  name: Seoul
+  name_ko: 서울
+  items:
+  - name: Gyeongbokgung Palace
+    name_ko: 경복궁
+    guide: seoul-essential-3-day-guide
+    image: images/photos/seoul-s5-gyeongbokgung-palace-01.webp
+    fact: Guard-changing ceremony at 10:00 (see the guide for the day it runs).
+    fact_ko: 10:00 수문장 교대식 (운영 요일은 가이드 참고).
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Bukchon Hanok Village
+    name_ko: 북촌 한옥마을
+    guide: seoul-essential-3-day-guide
+    image: images/photos/bukchon-sunny-01.webp
+    fact: Hillside hanok lanes, best on an afternoon walk.
+    fact_ko: 언덕을 따라 이어지는 한옥 골목, 오후 산책 코스.
+    credit: Basile Morin, CC BY-SA 4.0
+    credit_ko: Basile Morin, CC BY-SA 4.0
+  - name: Yeouido Hangang Park
+    name_ko: 여의도 한강공원
+    guide: seoul-essential-3-day-guide
+    image: images/photos/seoul-s5-yeouido-hangang-park-01.webp
+    fact: Riverside lawn and bike rental on the Han.
+    fact_ko: 한강변 잔디밭과 자전거 대여.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Hongdae
+    name_ko: 홍대
+    guide: seoul-area-nw-hongdae
+    image: images/photos/seoul-hongdae-busking-night-01.webp
+    fact: Busking street and shops.
+    fact_ko: 버스킹 거리와 상점가.
+    credit: 'Photo: Naver blog always087'
+    credit_ko: '사진: 네이버 블로그 always087'
+  - name: Gyeongui Line Forest Park
+    name_ko: 경의선숲길
+    guide: seoul-area-nw-hongdae
+    image: images/photos/seoul-yeonnam-forest-path-01.webp
+    fact: A park path through Yeonnam-dong.
+    fact_ko: 연남동을 지나는 숲길.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Seongsu-dong
+    name_ko: 성수동
+    guide: seoul-area-southeast-seongsu-gangnam
+    image: images/photos/seoul-s5-seongsu-yeonmujang-gil-02.webp
+    fact: Warehouse cafe street.
+    fact_ko: 공장 건물을 개조한 카페 거리.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Seoul Forest
+    name_ko: 서울숲
+    guide: seoul-area-southeast-seongsu-gangnam
+    image: images/photos/seoul-s5-seoul-forest-02.webp
+    fact: A free park, good for an afternoon.
+    fact_ko: 입장 무료 공원, 오후 산책용.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Lotte World Tower
+    name_ko: 롯데월드타워
+    guide: seoul-area-southeast-seongsu-gangnam
+    image: images/photos/seoul-s5-lotte-world-tower-01.webp
+    fact: Seoul Sky observatory (see the guide for tickets).
+    fact_ko: 서울스카이 전망대 (티켓은 가이드 참고).
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Ikseon-dong
+    name_ko: 익선동
+    guide: seoul-area-central-jongno
+    image: images/photos/seoul-s5-ikseon-dong-04.webp
+    fact: Hanok lanes in central Seoul.
+    fact_ko: 서울 도심의 한옥 골목.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: N Seoul Tower
+    name_ko: N서울타워
+    guide: seoul-area-central-jongno
+    image: images/photos/seoul-s5-n-seoul-tower-02.webp
+    fact: Sunset on Namsan.
+    fact_ko: 남산에서 보는 일몰.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+- id: gyeonggi
+  name: Gyeonggi
+  name_ko: 경기
+  items:
+  - name: Hwaseong Fortress, Suwon
+    name_ko: 수원 화성
+    guide: suwon-hwaseong-one-day
+    image: images/photos/suwon-ig-sunset-wall-01.webp
+    fact: Walk the fortress wall past the gates and command post.
+    fact_ko: 성곽을 따라 성문과 지휘소를 지나는 산책.
+    credit: 'Photo: Instagram @seoul.southkorea (instagram.com/p/Ch1pN0WPzKV/)'
+    credit_ko: 'Photo: Instagram @seoul.southkorea (instagram.com/p/Ch1pN0WPzKV/)'
+- id: gangwon
+  name: Gangwon
+  name_ko: 강원
+  items:
+  - name: Seoraksan (Ulsanbawi)
+    name_ko: 설악산 울산바위
+    guide: sokcho-seorak-one-night-from-seoul
+    image: images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-02.webp
+    fact: Sogongwon area and the valley temple.
+    fact_ko: 소공원 일대와 계곡 사찰.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Seoraksan cable car
+    name_ko: 설악산 케이블카
+    guide: sokcho-seorak-one-night-from-seoul
+    image: images/photos/sokcho-s5-gwongeumseong-cable-car-02.webp
+    fact: Aerialway station at Gwongeumseong.
+    fact_ko: 권금성 케이블카 승강장.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Abai Village
+    name_ko: 아바이마을
+    guide: sokcho-seorak-one-night-from-seoul
+    image: images/photos/sokcho-s5-abai-village-01.webp
+    fact: Boats and the channel crossing in Sokcho.
+    fact_ko: 속초의 갯배와 수로.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Anmok Coffee Street
+    name_ko: 안목해변 커피거리
+    guide: gangneung-one-night-ktx-coffee-gyeongpo
+    image: images/photos/gangneung-s5-anmok-beach-coffee-street-01.webp
+    fact: Cafes along Anmok Beach.
+    fact_ko: 안목해변을 따라 늘어선 카페.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Gyeongpodae Pavilion
+    name_ko: 경포대
+    guide: gangneung-one-night-ktx-coffee-gyeongpo
+    image: images/photos/gangneung-s5-gyeongpodae-pavilion-05.webp
+    fact: The pavilion over Gyeongpo Lake.
+    fact_ko: 경포호 위의 누대.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Jumunjin Beach
+    name_ko: 주문진해변
+    guide: gangneung-one-night-ktx-coffee-gyeongpo
+    image: images/photos/gangneung-s5-jumunjin-beach-03.webp
+    fact: The BTS bus stop and the breakwater.
+    fact_ko: BTS 버스정류장과 방파제.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+- id: chungcheong
+  name: Chungcheong
+  name_ko: 충청
+  items:
+  - name: Yedang Lake Suspension Bridge, Yesan
+    name_ko: 예당호 출렁다리
+    guide: chungcheong-day-trips-yesan-gongju-buyeo
+    image: images/photos/chung-yesan-bridge-wide-01.webp
+    fact: 402 m suspension bridge, free to cross (Yesan county).
+    fact_ko: 402m 출렁다리, 무료 (예산군).
+    credit: 'Photo: Naver blog ddoksugi (blog.naver.com/ddoksugi/224498760126)'
+    credit_ko: '사진: 네이버 블로그 ddoksugi (blog.naver.com/ddoksugi/224498760126)'
+  - name: Gongsanseong Fortress, Gongju
+    name_ko: 공주 공산성
+    guide: chungcheong-day-trips-yesan-gongju-buyeo
+    image: images/photos/chung-gongju-pavilion-01.webp
+    fact: UNESCO Baekje fortress above the river.
+    fact_ko: 강 위 언덕의 유네스코 백제 산성.
+    credit: 'Photo: Naver blog arrongida (blog.naver.com/arrongida/224497385581)'
+    credit_ko: '사진: 네이버 블로그 arrongida (blog.naver.com/arrongida/224497385581)'
+  - name: Korea Flower Park, Taean
+    name_ko: 태안 코리아플라워파크
+    guide: taean-anmyeondo-gyeguk-ji-ssukkumi-sunset
+    image: images/photos/chung-taean-castle-01.webp
+    fact: Tulip exhibition in April and an autumn flower show.
+    fact_ko: 4월 튤립꽃박람회와 가을꽃박람회.
+    credit: 'Photo: Naver blog bliss_we (blog.naver.com/bliss_we/224259387023)'
+    credit_ko: '사진: 네이버 블로그 bliss_we (blog.naver.com/bliss_we/224259387023)'
+  - name: Gosu Cave, Danyang
+    name_ko: 단양 고수동굴
+    guide: danyang-2-night-3-day-guide
+    image: images/photos/danyang-gosu-kto-01.webp
+    fact: A limestone cave, best as a morning stop.
+    fact_ko: 석회암 동굴, 오전 일정에 좋아요.
+    credit: Korea Tourism Organization, Woo Changmin, KOGL Type 1
+    credit_ko: '사진: 한국관광공사, 우창민, KOGL 제1유형'
+  - name: Mancheonha Skywalk, Danyang
+    name_ko: 단양 만천하스카이워크
+    guide: danyang-2-night-3-day-guide
+    image: images/photos/danyang-skywalk-02.jpg
+    fact: A viewing platform over the river.
+    fact_ko: 강 위의 전망대.
+    credit: Telltrip
+    credit_ko: '사진: Telltrip'
+  - name: Suyanggae Light Tunnel, Danyang
+    name_ko: 단양 수양개빛터널
+    guide: danyang-2-night-3-day-guide
+    image: images/photos/danyang-blog-07-tunnel.jpg
+    fact: An old tunnel filled with light.
+    fact_ko: 빛으로 채운 옛 터널.
+    credit: Suyanggae Light Tunnel official site
+    credit_ko: '사진: 수양개빛터널 공식 사이트'
+  - name: Seongsimdang Main Store, Daejeon
+    name_ko: 대전 성심당 본점
+    guide: daejeon-bread-pilgrimage-seongsimdang-dcc
+    image: images/photos/daejeon-ssd-main-exterior-01.webp
+    fact: The flagship bakery.
+    fact_ko: 성심당 본점.
+    credit: 'Photo: Naver blog @sin7u'
+    credit_ko: '사진: 네이버 블로그 @sin7u'
+- id: jeolla
+  name: Jeolla
+  name_ko: 전라
+  items:
+  - name: Suncheon Bay
+    name_ko: 순천만
+    guide: gwangju-one-day-ktx-songjeong-yangnim-mudeungsan
+    image: images/photos/gwangju-sun-bay-sunset-01.webp
+    fact: Reeds, river bends and a sunset view.
+    fact_ko: 갈대밭, 물길, 일몰 전망.
+    credit: 'Photo: Naver blog richplacefestival (blog.naver.com/richplacefestival/224495522926)'
+    credit_ko: '사진: 네이버 블로그 richplacefestival (blog.naver.com/richplacefestival/224495522926)'
+  - name: Suncheon Bay National Garden
+    name_ko: 순천만국가정원
+    guide: gwangju-one-day-ktx-songjeong-yangnim-mudeungsan
+    image: images/photos/gwangju-sun-garden-glass-01.webp
+    fact: Next to the wetland.
+    fact_ko: 순천만 습지 바로 옆.
+    credit: 'Photo: Naver blog befox92 (blog.naver.com/befox92/224486829939)'
+    credit_ko: '사진: 네이버 블로그 befox92 (blog.naver.com/befox92/224486829939)'
+  - name: Naganeupseong Folk Village
+    name_ko: 낙안읍성
+    guide: gwangju-one-day-ktx-songjeong-yangnim-mudeungsan
+    image: images/photos/gwangju-sun-nagan-village-01.webp
+    fact: A walled village where residents still live.
+    fact_ko: 주민이 실제로 사는 성곽 마을.
+    credit: 'Photo: Naver blog befox92 (blog.naver.com/befox92/224490532966)'
+    credit_ko: '사진: 네이버 블로그 befox92 (blog.naver.com/befox92/224490532966)'
+  - name: Juknokwon, Damyang
+    name_ko: 담양 죽녹원
+    guide: gwangju-one-day-ktx-songjeong-yangnim-mudeungsan
+    image: images/photos/gwangju-dam-juknokwon-gate-01.webp
+    fact: A bamboo garden.
+    fact_ko: 대나무 정원.
+    credit: 'Photo: Naver blog shyuki52 (blog.naver.com/shyuki52/224486411870)'
+    credit_ko: '사진: 네이버 블로그 shyuki52 (blog.naver.com/shyuki52/224486411870)'
+  - name: Metasequoia Road, Damyang
+    name_ko: 담양 메타세쿼이아길
+    guide: gwangju-one-day-ktx-songjeong-yangnim-mudeungsan
+    image: images/photos/gwangju-dam-meta-avenue-01.webp
+    fact: A tree-lined avenue.
+    fact_ko: 메타세쿼이아 가로수길.
+    credit: 'Photo: Naver blog pajama6936 (blog.naver.com/pajama6936/224486926076)'
+    credit_ko: '사진: 네이버 블로그 pajama6936 (blog.naver.com/pajama6936/224486926076)'
+  - name: Jeonju Hanok Village
+    name_ko: 전주 한옥마을
+    guide: jeonju-one-day-hanok-bibimbap-gaekridan
+    image: images/photos/jeonju-03.webp
+    fact: Village streets and the Gyeonggijeon shrine.
+    fact_ko: 한옥마을 골목과 경기전.
+    credit: 'Photo: ecodallaluna, CC BY-SA 2.0'
+    credit_ko: '사진: ecodallaluna, CC BY-SA 2.0'
+  - name: Imsil Cheese Park
+    name_ko: 임실치즈테마파크
+    guide: jeonju-one-day-hanok-bibimbap-gaekridan
+    image: images/photos/jeonju-imsil-cheese-flowers-01.webp
+    fact: Free entry, closed Mondays.
+    fact_ko: 입장 무료, 월요일 휴무.
+    credit: 'Photo: Naver blog plusidea_ (blog.naver.com/plusidea_/224438109317)'
+    credit_ko: '사진: 네이버 블로그 plusidea_ (blog.naver.com/plusidea_/224438109317)'
+  - name: Odongdo, Yeosu
+    name_ko: 여수 오동도
+    guide: yeosu-2-day-ktx-odongdo-cable-car-night-sea
+    image: images/photos/yeosu-odongdo-fog-01.webp
+    fact: A free island, open at all times.
+    fact_ko: 입장 무료, 상시 개방 섬.
+    credit: 'Photo: Yeosu City (KOGL Type 1)'
+    credit_ko: 'Photo: 여수시청 (공공누리 제1유형)'
+  - name: Hyangiram, Yeosu
+    name_ko: 여수 향일암
+    guide: yeosu-2-day-ktx-odongdo-cable-car-night-sea
+    image: images/photos/yeosu-hyangiram-dawn-01.webp
+    fact: A sunrise temple at the southern tip of Dolsan island.
+    fact_ko: 돌산도 남쪽 끝의 일출 사찰.
+    credit: 'Photo: Yeosu City (KOGL Type 1)'
+    credit_ko: 'Photo: 여수시청 (공공누리 제1유형)'
+  - name: Nangman Pocha, Yeosu
+    name_ko: 여수 낭만포차
+    guide: yeosu-2-day-ktx-odongdo-cable-car-night-sea
+    image: images/photos/yeosu-naver-nangmanpocha-dusk-01.webp
+    fact: Food stalls, 18:00 to 01:00.
+    fact_ko: 포장마차 거리, 18:00~01:00.
+    credit: 'Photo: Naver blog @ontheroad_gh'
+    credit_ko: '사진: 네이버 블로그 @ontheroad_gh'
+- id: gyeongsang
+  name: Gyeongsang
+  name_ko: 경상
+  items:
+  - name: Bulguksa Temple
+    name_ko: 불국사
+    guide: gyeongju-one-day-ktx-bulguksa-hwangridan
+    image: images/photos/gyeongju-s5-bulguksa-01.webp
+    fact: A morning temple visit by bus from the station area.
+    fact_ko: 역 근처에서 버스로 가는 오전 사찰 코스.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Daereungwon Tomb Complex
+    name_ko: 대릉원
+    guide: gyeongju-one-day-ktx-bulguksa-hwangridan
+    image: images/photos/gyeongju-s5-daereungwon-01.webp
+    fact: Royal tombs in the town center.
+    fact_ko: 시내 한가운데의 왕릉.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Cheomseongdae
+    name_ko: 첨성대
+    guide: gyeongju-one-day-ktx-bulguksa-hwangridan
+    image: images/photos/gyeongju-s5-cheomseongdae-01.webp
+    fact: The oldest surviving observatory, next to the tombs.
+    fact_ko: 현존하는 가장 오래된 천문대, 대릉원 옆.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Donggung Palace and Wolji Pond
+    name_ko: 동궁과 월지
+    guide: gyeongju-night-donggung-wolji
+    image: images/photos/gyeongju-s5-donggung-wolji-01.webp
+    fact: The night-view centerpiece; the lights come on at dusk.
+    fact_ko: 야경의 중심, 해질 무렵 조명이 켜져요.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Hwangridan-gil
+    name_ko: 황리단길
+    guide: gyeongju-one-day-ktx-bulguksa-hwangridan
+    image: images/photos/gyeongju-s5-hwangridan-gil-02.webp
+    fact: Cafe and snack street for the late afternoon.
+    fact_ko: 늦은 오후의 카페·간식 거리.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Gamcheon Culture Village
+    name_ko: 감천문화마을
+    guide: busan-2-day-haeundae-gwangalli-gamcheon
+    image: images/photos/busan-s5-gamcheon-culture-village-01.webp
+    fact: Hillside alleys and murals.
+    fact_ko: 언덕 골목과 벽화.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Haeundae Beach
+    name_ko: 해운대해수욕장
+    guide: busan-2-day-haeundae-gwangalli-gamcheon
+    image: images/photos/busan-s5-haeundae-beach-01.webp
+    fact: The main beach and promenade.
+    fact_ko: 해운대 해변과 산책로.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Gwangalli Beach
+    name_ko: 광안리해수욕장
+    guide: busan-2-day-haeundae-gwangalli-gamcheon
+    image: images/photos/busan-s5-gwangalli-beach-01.webp
+    fact: The bridge lights up over the bay in the evening.
+    fact_ko: 저녁이면 광안대교에 불이 켜져요.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Kim Gwang-seok Street, Daegu
+    name_ko: 대구 김광석길
+    guide: daegu-one-day-ktx-modern-alley-seomun-market
+    image: images/photos/daegu-kgs-street-02.webp
+    fact: A mural street near Bangcheon Market.
+    fact_ko: 방천시장 근처 벽화 거리.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+- id: jeju
+  name: Jeju
+  name_ko: 제주
+  items:
+  - name: Seongsan Ilchulbong
+    name_ko: 성산일출봉
+    guide: jeju-east-seongsan-udo
+    image: images/photos/jeju-s5-seongsan-ilchulbong-01.webp
+    fact: Summit stairs and the coastal path; start early.
+    fact_ko: 정상 계단과 해안길, 일찍 출발하세요.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Udo Island
+    name_ko: 우도
+    guide: jeju-east-seongsan-udo
+    image: images/photos/jeju-s5-udo-island-01.webp
+    fact: Ferry from the Seongsan port; e-bikes rent out at the landing.
+    fact_ko: 성산항에서 배로 이동, 선착장에서 전기자전거 대여.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Hyeopjae Beach
+    name_ko: 협재해수욕장
+    guide: jeju-west-aewol-oreum-cafes
+    image: images/photos/jeju-s5-hyeopjae-beach-01.webp
+    fact: Pale sand with Biyangdo island offshore.
+    fact_ko: 연한 모래 해변과 앞바다의 비양도.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Hallim Park
+    name_ko: 한림공원
+    guide: jeju-west-aewol-oreum-cafes
+    image: images/photos/jeju-s5-hallim-park-01.webp
+    fact: Palm gardens and lava caves.
+    fact_ko: 야자수 정원과 용암동굴.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: O'sulloc Tea Museum
+    name_ko: 오설록 티뮤지엄
+    guide: jeju-west-aewol-oreum-cafes
+    image: images/photos/jeju-s5-osulloc-tea-museum-01.webp
+    fact: Tea fields and a museum cafe inland.
+    fact_ko: 내륙의 녹차밭과 박물관 카페.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
+  - name: Hallasan
+    name_ko: 한라산
+    guide: jeju-3-days-no-car
+    image: images/photos/jeju-s5-hallasan-national-park-01.webp
+    fact: Eorimok or Yeongsil trail, by bus 240.
+    fact_ko: 어리목·영실 코스, 240번 버스.
+    credit: 'Photo: Naver blog'
+    credit_ko: '사진: 네이버 블로그'
