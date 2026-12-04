@@ -64,27 +64,6 @@ stops:
     lat: 35.128749
     lng: 126.9698984
     note: "Main trailhead for the Seoseokdae course."
-  - name: "Suncheon Bay Wetland Reserve"
-    short: "Suncheon Bay"
-    short_ko: "순천만습지"
-    name_ko: "순천만습지"
-    lat: 34.885679
-    lng: 127.5094304
-    note: "선택 확장: 갈대와 물길, 일몰 전망."
-  - name: "Suncheonman National Garden"
-    short: "Suncheon Garden"
-    short_ko: "순천만국가정원"
-    name_ko: "순천만국가정원"
-    lat: 34.9284391
-    lng: 127.4982691
-    note: "선택 확장: 습지 옆 정원."
-  - name: "Naganeupseong Folk Village"
-    short: "Naganeupseong"
-    short_ko: "낙안읍성"
-    name_ko: "낙안읍성"
-    lat: 34.9061342
-    lng: 127.3417659
-    note: "선택 확장: 주민이 사는 읍성."
   - name: "Juknokwon"
     short: "Juknokwon"
     short_ko: "죽녹원"
@@ -99,13 +78,6 @@ stops:
     lat: 35.3244304
     lng: 127.0065351
     note: "선택 확장: 가로수길."
-  - name: "Boseong Daehan Dawon"
-    short: "Daehan Dawon"
-    short_ko: "대한다원"
-    name_ko: "보성 대한다원"
-    lat: 34.7156297
-    lng: 127.0787852
-    note: "가볍게 곁들이기: 차밭."
 landmarks:
   - name: "U-Square (Gwangju Express Bus Terminal)"
     name_ko: "유·스퀘어"
