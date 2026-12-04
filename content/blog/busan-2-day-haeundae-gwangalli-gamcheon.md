@@ -2,6 +2,12 @@
 title: "Busan in 2 Days: Haeundae, Gwangalli, and Gamcheon"
 description: "A 2-day Busan route: Haeundae Beach and the Sky Capsule on day 1, Gwangalli Bridge at night, then Gamcheon Culture Village, Jagalchi Market, and BIFF Square on day 2, with fares and food stops."
 date: 2026-11-19
+prices_checked: "2026-12-04"
+booking:
+  - text: "Sky Capsule tickets sell out at popular times - book the capsule and Beach Train voucher"
+    href: "https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/"
+  - text: "Capsule, Gamcheon and the temple in one day? See the full-day tour"
+    href: "https://www.klook.com/en-US/activity/74132-busan-oneday-tour-busan/"
 image: "images/photos/busan-gamcheon-blue-01.webp"
 image_alt: "Colorful hillside houses of Gamcheon Culture Village under a clear blue sky"
 regions: ["busan"]
@@ -47,7 +53,7 @@ faq:
 ---
 Two days is enough for Busan if you split it by coast, not by checklist. Day 1 is Haeundae and the eastern beaches, ending with the lit bridge at Gwangalli. Day 2 is the old town: Gamcheon in the morning, Jagalchi for lunch, and BIFF Square for street food. That is the whole trip, and it works on foot, by subway, and by one short taxi ride.
 
-This guide was put together from recent listings, reviews, and official pages, checked November 2026. Prices and hours change, so treat the numbers below as ranges.
+This guide was put together from recent listings, reviews, and official pages, checked December 2026. Prices and hours change, so treat the numbers below as ranges.
 
 {{< sticker kind="backpack" >}}
 
@@ -168,7 +174,7 @@ Finish at BIFF Square, the street-food square a short walk from Jagalchi. It is 
 
 ## 🛏️ Where to stay
 
-Haeundae is the best base for this route. The beach, the Blueline Park, and the subway are all in one place, and the cafes stay open late. Budget rooms near **Haeundae Station** run about 50,000 to {{< pr "80,000 KRW" >}}. Shilla Stay Haeundae, the hotel linked below, is about 100,000 to 210,000 won a night depending on the date (Korean booking blogs, November 2026), with the low end on quiet weekdays.
+Haeundae is the best base for this route. The beach, the Blueline Park, and the subway are all in one place, and the cafes stay open late. Budget rooms near **Haeundae Station** run about 50,000 to {{< pr "80,000 KRW" >}}. Shilla Stay Haeundae runs about 100,000 to 210,000 won a night depending on the date (Korean booking blogs, November 2026), with the low end on quiet weekdays.
 
 If you want the temple and the coast covered without planning the buses, the full-day guided tour with **Haedong Yonggungsa Temple** is the other booking worth making. It runs the eastern coast, the temple, and Gamcheon in one day.
 
