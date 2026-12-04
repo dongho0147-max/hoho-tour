@@ -252,3 +252,17 @@ other = "Read the guide"
 other = "Showing %d places"
 [mapPageReport]
 other = "Report a map issue"
+
+# --- 2026-12-04 discussion ---
+[startHereLabel]
+other = "First time in Seoul? Start here"
+[pricesChecked]
+other = "Prices checked {{ . }}"
+[bookingChecklistTitle]
+other = "Before you book"
+[nextStopTitle]
+other = "Next stop"
+[affiliateTag]
+other = "Affiliate link"
+[bookableTag]
+other = "Bookable tickets"
