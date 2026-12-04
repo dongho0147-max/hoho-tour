@@ -42,7 +42,8 @@
 
 
 
-<section class="feature" aria-label="{{ $featuredLabel }}">
+<section class="feature" aria-labelledby="featured-guides-heading">
+<div class="section-head section-head--center feature__head"><h2 id="featured-guides-heading" class="latest-title">{{ cond $isKR "추천 가이드" "Featured guides" }}</h2></div>
 <ul class="feature__grid">
 {{ range $i, $p := $featured }}{{ partial "guide-card.html" (dict "page" $p "variant" "feature" "eager" (eq $i 0)) }}{{ end }}
 </ul>
