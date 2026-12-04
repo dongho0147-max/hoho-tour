@@ -105,6 +105,10 @@ groups:
         guides: [busan-2-day-haeundae-gwangalli-gamcheon]
         reason: "A high-end hotel as a comfortable base in Busan. Check current rates and rooms on Klook."
         reason_ko: "부산에서 편하게 머물 수 있는 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: busan-lotte-hotel
+        guides: [busan-pork-soup-milmyeon]
+        reason: "A big city hotel in Seomyeon, where the gukbap alley and two subway lines meet. Check current rates and rooms on Klook."
+        reason_ko: "서면 일대의 대형 시티 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
       - id: daegu-novotel
         guides: [daegu-one-day-ktx-modern-alley-seomun-market]
         reason: "A hotel as a comfortable base for the night in Daegu. Check current rates and rooms on Klook."

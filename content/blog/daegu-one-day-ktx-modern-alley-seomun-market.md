@@ -4,6 +4,15 @@ description: "A one-day Daegu trip by KTX from Seoul: the Modern Alley walk, Seo
 date: 2026-11-19
 image: "images/photos/daegu-naver-twin-spire-church-01.webp"
 image_alt: "Gyesan Cathedral in Daegu, red-brick twin spires with a crucifix in front"
+faq:
+  - q: "How much is the KTX from Seoul to Daegu?"
+    a: "About 37,300 to 39,000 KRW one way for an adult, and about 1 hour 40 minutes to 2 hours (travel site screens for 19 November 2026). Fares vary by train."
+  - q: "When is Seomun Night Market open?"
+    a: "Friday and Saturday 19:00 to 23:30, Sunday 19:00 to 22:30, closed Monday to Thursday. The 2026 season runs from 27 March to December, then rests over winter."
+  - q: "When does the Apsan Cable Car stop?"
+    a: "In December the last car down leaves at 18:30 Monday to Thursday and 20:00 on Friday, weekends and holidays. Adult round trip is 14,000 KRW."
+  - q: "Is the Palgongsan Cable Car open in winter?"
+    a: "Yes, 09:30 to 17:00 from December to March, last ticket at 16:00. Adult round trip is 14,000 KRW."
 regions: ["daegu"]
 themes: ["itineraries", "food-restaurants", "day-trips"]
 stops:
@@ -72,11 +81,11 @@ This guide is written from research, not from a single visit. Times and prices b
 
 ## 🚄 How do you get to Daegu?
 
-By KTX from **Seoul Station** to **Dongdaegu Station**, the trip takes about 1 hour 40 minutes. Since the KTX and SRT systems merged on September 1, 2026, fares vary by train depending on how many stops it makes. A standard one-way adult ticket from Seoul to Dongdaegu runs 32,600 to {{< pr "39,000 KRW" >}}, checked on Korail's own booking site on November 19, 2026. Fares differ by train type and time of day, so the same route can cost quite a bit more or less depending on which departure you pick. Book a few days ahead for weekend mornings.
+By KTX from **Seoul Station** to **Dongdaegu Station**, the trip takes about 1 hour 40 minutes. Since the KTX and SRT systems merged on September 1, 2026, fares vary by train depending on how many stops it makes. A standard one-way adult ticket from Seoul to Dongdaegu runs about 37,300 to {{< pr "39,000 KRW" >}} (screens checked for 19 November 2026 by a travel site). Fares differ by train type and time of day, so the same route can cost quite a bit more or less depending on which departure you pick. Book a few days ahead for weekend mornings.
 
 Dongdaegu Station sits on subway **Line 1**, and the station building connects straight into the platform. Daegu's subway is flat-fare: {{< pr "1,500 KRW" >}} per ride with a transit card, {{< pr "1,700 KRW" >}} for a single ticket, on all three lines. Lines 1 and 2 cross at Banwoldang, and **Line 3** is a monorail that loops through the center and stops right at Seomun Market. Buy a T-money card before you leave Seoul: it works on every Daegu train and bus, but you cannot recharge it in Daegu, so top it up before you board the KTX.
 
-🔥 Local tip: The first and last KTX times for Dongdaegu (listed around 05:57 and 22:57 in secondary sources) are (unconfirmed): we could not confirm them on Korail's official timetable, so check Korail Talk the day before you travel, especially for the last train home.
+🔥 Local tip: The first and last KTX times for Dongdaegu (the first train from Seoul Station leaves around 05:03, and the last around 22:30, per September 2026 timetable summaries) are (unconfirmed): we could not read them on Korail's official timetable, so check Korail Talk the day before you travel, especially for the last train home.
 
 If you would rather have the day organized for you, the Daegu city tour bus leaves from the square in front of Dongdaegu Station. The downtown loop costs {{< hl "10,000 KRW" >}} for adults and {{< pr "8,000 KRW" >}} for teens, with a discount to {{< pr "8,000 KRW" >}} if you hold a same-day train, bus, or plane ticket. It runs Tuesday to Sunday and rests on Mondays, and the operator currently advertises a 30 percent Wednesday discount on its own page. Departure times are hourly from 09:30 to 15:30 in secondary sources, but we could not confirm the timetable on the official page (unconfirmed).
 
@@ -92,9 +101,9 @@ Gyesan Cathedral is the visual anchor of the walk, a red-brick church from the e
 
 ## 🥟 Lunch and afternoon: Seomun Market
 
-Walk ten minutes west to **Seomun Market**, one of the oldest markets in Korea and still the city's pantry. The day market runs 09:00 to 18:00 and rests on the first and third Sundays of each month, with hours varying stall by stall. Daegu's own tourism office points first-time visitors to three snacks here: kalguksu (knife-cut noodle soup), napjak-mandu (flat pan-fried dumplings), and seed hotteok. Eat them standing up, in that order, from whichever stalls have the local lines.
+Walk ten minutes west to **Seomun Market**, one of the oldest markets in Korea and still the city's pantry. The day market runs 09:00 to 18:00 and rests on the first and third Sundays of each month (in December that is the 6th and the 20th), with hours varying stall by stall. Daegu's own tourism office points first-time visitors to three snacks here: kalguksu (knife-cut noodle soup), napjak-mandu (flat pan-fried dumplings), and seed hotteok. Eat them standing up, in that order, from whichever stalls have the local lines.
 
-On Friday, Saturday, and Sunday evenings the market becomes the **Seomun Night Market**. The 2026 season opened on March 27 and runs through December; the exact closing day in December is (unconfirmed), and the market rests for about three months over winter. Hours are 19:00 to 23:30 on Fridays and Saturdays and 19:00 to 22:30 on Sundays, and it is closed Monday to Thursday.
+On Friday, Saturday, and Sunday evenings the market becomes the **Seomun Night Market**. The 2026 season opened on March 27 and runs through December; the exact closing day in December is (unconfirmed), and the market rests for about three months over winter. In December the Fridays are the 4th, 11th, 18th and 25th. Hours are 19:00 to 23:30 on Fridays and Saturdays and 19:00 to 22:30 on Sundays, and it is closed Monday to Thursday.
 
 {{< figure src="images/photos/daegu-02.webp" alt="Seomun Night Market in Daegu" caption="Seomun Night Market in Daegu. Photo: Choi2451, CC BY-SA 3.0" >}}
 
@@ -112,9 +121,9 @@ Ride or walk east to Kim Gwang-seok Street, a 350-meter mural lane beside **Bang
 
 ## 🚡 Before dark: pick a cable car
 
-Daegu has two cable cars, and one of them fits the end of this day. Apsan Cable Car is the city one, a 15-minute ride from downtown by car. The round trip is {{< pr "14,000 KRW" >}} for adults and {{< pr "10,000 KRW" >}} for children, and the cabin climbs 180 m to 510 m in about 5 minutes. In November the first ride up is 10:30, and the last departure from the top is 18:30 Monday to Thursday and 20:30 on Fridays, weekends, and holidays, with ticket sales closing 30 minutes before the end. On a Friday or weekend evening, the 20:30 last car makes Apsan the best night view in the city.
+Daegu has two cable cars, and one of them fits the end of this day. Apsan Cable Car is the city one, a 15-minute ride from downtown by car. The round trip is {{< pr "14,000 KRW" >}} for adults and {{< pr "10,000 KRW" >}} for children, and the cabin climbs 180 m to 510 m in about 5 minutes. The first ride up is 10:30 all year. In December the last departure from the top is 18:30 Monday to Thursday and 20:00 on Fridays, weekends, and holidays (it was 20:30 in November), with ticket sales closing 30 minutes before the end. Check the monthly table on the operator site, since the times change every month. On a Friday or weekend evening, the 20:00 last car makes Apsan the best night view in the city, and in December sunset is around 17:20, so go up by 16:30.
 
-Palgongsan Cable Car is the mountain one, an hour northeast at 820 m, and it pairs with the temples on Palgongsan rather than the downtown route. The round trip is {{< pr "14,000 KRW" >}} for adults per the city tourism page, and the November hours are 09:30 to 17:10, with seasonal weekend extensions. The operator posts fares and the timetable as images, which we could not read, so both numbers are worth re-checking on the operator's site (unconfirmed) before you build a day around them.
+Palgongsan Cable Car is the mountain one, an hour northeast at 820 m, and it pairs with the temples on Palgongsan rather than the downtown route. The round trip is {{< pr "14,000 KRW" >}} for adults per the city tourism page, and from December to March it runs 09:30 to 17:00, with the last ticket sold at 16:00. Round trip is 14,000 KRW for adults, 8,000 for children and 12,000 for seniors (Daegu tourism page and travel sites, November 2026). Tickets are bought on the day, so go in the morning, not as a late add-on.
 
 {{< collage "images/photos/daegu-apsan-cablecar-04.webp|Apsan cable car cabin over the ridge at dusk|Photo: Naver blog jangdongsu7" "images/photos/daegu-palgongsan-cablecar-02.webp|Palgongsan cable car gondola over autumn foliage|Photo: Naver blog" >}}
 
@@ -134,7 +143,7 @@ Approximate prices (Korean listing sites, late November 2026): Dongdongbae is ab
 
 ## 🎡 If you have a second day
 
-E-World and its 83 Tower, the 202 m landmark over **Duryu Park**, is the add-on for families and night views. We could not confirm any current ticket prices on the official site (unconfirmed); secondary listings put an unlimited ride pass around {{< pr "49,000 KRW" >}} and the tower observatory around 15,000 to {{< pr "18,000 KRW" >}}, so verify before you go. Suseongmot Lake is the quieter option: a 2 km loop around the water, open 24 hours and free, with a music fountain that runs April to October, so it is off in winter. In spring, the first week of April is cherry blossom season around Duryu Park, Suseongmot, and the Palgongsan ring road; the 2026 bloom opened on March 26.
+E-World and its 83 Tower, the 202 m landmark over **Duryu Park**, is the add-on for families and night views. We could not confirm any current ticket prices on the official site (unconfirmed); the all-day ride pass is about {{< pr "49,000 KRW" >}} for adults and the evening pass from 17:00 is about 35,000 KRW (travel sites, early December 2026), while the tower observatory is around 15,000 to {{< pr "18,000 KRW" >}} (unconfirmed). December hours are 10:00 to 21:00 on weekdays and to 22:00 on weekends and Christmas Day. The winter lights run from 21 November 2026 to 28 February 2027, which makes the evening pass a good fit for a second day. Suseongmot Lake is the quieter option: a 2 km loop around the water, open 24 hours and free, with a music fountain that runs April to October, so it is off in winter. In spring, the first week of April is cherry blossom season around Duryu Park, Suseongmot, and the Palgongsan ring road; the 2026 bloom opened on March 26.
 
 {{< collage "images/photos/daegu-suseongmot-lake-01.webp|Swan paddle boats on Suseongmot Lake|Daegu City Official / Wikimedia Commons, CC BY-SA 4.0" "images/photos/daegu-suseongmot-autumn-01.webp|Fountain on Suseongmot Lake in autumn|Choi2451 / Wikimedia Commons, CC0" >}}
 
@@ -148,7 +157,7 @@ Skip the night market plan if you are in Daegu Monday to Thursday, because the n
 
 ## 🛏️ Where to stay
 
-It works as a day trip. To stay, Toyoko Inn Daegu Dongseongno is about 88,500 won a night with tax for 2 to 3 December (Expedia Korea listing). Rates change by date.
+It works as a day trip. If you want the Apsan night view and the night market in one go, stay over.  Toyoko Inn Daegu Dongseongno is about 88,500 won a night with tax for 2 to 3 December (Expedia Korea listing). Rates change by date.
 
 ## 🍽️ More places worth a table
 
@@ -169,8 +178,9 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 - 20:00 Seomun Night Market (Fri to Sun only), 1.5 hours, **Line 3**, **Seomun Market Station**
 - 22:00 KTX home from Dongdaegu, -, Check the last train the day before (unconfirmed)
 
-{{< premium-stay id="daegu-novotel" reason="A hotel as a comfortable base for the night in Daegu. Check current rates and rooms on Klook." >}}
+{{< premium-stay id="daegu-novotel" reason="A hotel for a night in Daegu so you can do Apsan at dusk and the Friday or Saturday night market without racing for the last KTX. Check current rates for your dates on Klook." >}}
 
 ## 🧭 Keep going from Daegu
 
 Daegu sits on the same KTX line as two of our other favorite trips. North toward Seoul, [Gyeongju in One Day by KTX](/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/) pairs **Bulguksa Temple** with the tomb park an hour away. South, [Busan in Two Bowls](/blog/busan-pork-soup-milmyeon/) keeps the food theme going with pork soup and milmyeon at the end of the line.
+

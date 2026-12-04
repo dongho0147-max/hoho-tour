@@ -17,7 +17,7 @@ stops:
     short: "Gamcheon Village"
     lat: 35.0963371
     lng: 129.0087897
-    note: "Day 1 sunset"
+    note: "Day 1 afternoon, before 17:00"
   - name: "Haeundae Wonjo Halmae"
     lat: 35.1627301
     lng: 129.1609919
@@ -32,6 +32,13 @@ stops:
     note: "Day 2 evening: market snacks"
 image: "images/photos/busan-naver-milmyeon-bowl-01.webp"
 image_alt: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi"
+faq:
+  - q: "How much is a bowl of dwaeji gukbap in Busan?"
+    a: "At Songjeong Samdae in Seomyeon the standard bowl is 9,500 KRW and the boiled-pork set is 12,000 KRW (Naver Place listing, November 2026). The shop is open 24 hours."
+  - q: "How much is milmyeon?"
+    a: "About 8,000 KRW at Halmae Gaya in Nampo-dong (large +1,000) and about 9,000 to 9,500 KRW at Naeho Naengmyeon in Uam-dong, based on visitor reports from mid-2026. Prices change, so check the menu."
+  - q: "When does Naeho Naengmyeon close?"
+    a: "Hours reported in June 2026 are 10:30 to 19:00, last order 18:30, open every day. One magazine listing shows 20:00, so arrive before 18:30."
 ---
 Busan eats differently from Seoul. The signature meal here is not barbecue or a palace-district soup. It is a bowl of pork and rice soup eaten at eight in the morning, or at midnight after a long night, in a room full of shift workers and fishermen and nobody in a hurry. The bowl tastes the same at both hours. That is the point of it.
 
@@ -74,7 +81,7 @@ The soup is clear and mildly spicy, cooked with bean sprouts and radish, and it 
 
 > **🔥 Local tip:** If the line is long, Haeundae Gaya Milmyeon nearby is the backup bowl: cold wheat noodles from 09:00, about {{< pr "10,000 KRW" >}} a person.
 
-The hours are the one thing that could not be pinned down cleanly. Busan's multilingual menu service lists 08:00 to 21:00 daily, while other listings show near-round-the-clock hours with a Wednesday closure. Treat the hours as unconfirmed and check the map listing before you go. Some visitors have also reported that the shop only took cash, so bring paper money just in case. The food is worth the small fuss. The admin is not.
+Hours are the one thing that could not be pinned down cleanly. A local community listing from late 2026 shows 24 hours with short breaks (15:30 to 16:30 on weekdays) and a closure every Wednesday, while Busan's multilingual menu service lists 08:00 to 21:00 daily. Treat the hours as unconfirmed, check the map listing before you go, and avoid Wednesday if you can. Recent reports put the beef gukbap at about 9,500 KRW, up from 8,500 in 2025. Some visitors have also reported that the shop only took cash, so bring paper money just in case. The food is worth the small fuss. The admin is not.
 
 {{< collage "images/photos/busan-haeundae-wonjo-halmae-gukbap-01.webp|Beef gukbap with scallions at Haeundae Wonjo Halmae|Photo: Naver blog" "images/photos/busan-haeundae-wonjo-halmae-gukbap-02.webp|Bean sprout gukbap at Haeundae Wonjo Halmae|Photo: Naver blog" "images/photos/busan-haeundae-wonjo-halmae-gukbap-03.webp|The red signboard of Haeundae Wonjo Halmae Gukbap main branch|Photo: Naver blog" >}}
 
@@ -86,7 +93,7 @@ Milmyeon needs a different kind of attention from soup. The noodles are wheat an
 
 Halmae Gaya Milmyeon is the easiest first stop. It has been open since 1974 on Gwangbok-ro in Nampo-dong, a few minutes' walk from **Nampo Station** and BIFF Square, close to [Gukje Market](https://www.klook.com/en-US/activity/175722-busan-gukje-market-biff-square-half-day-local-food-experience/?aid=145455) and Jagalchi. It is open 10:30 to 21:30 every day, and the room is big enough that the wait is usually short. The address is 56-14 Gwangbok-ro.
 
-A large milmyeon is {{< hl "9,000 KRW" >}}. The bibim version with spicy sauce is {{< pr "8,000 KRW" >}}. The handmade jumbo mandu, four pieces, are {{< pr "5,000 KRW" >}}, and they are worth ordering. The bibim is the one to try if you like heat, and the plain mul-milmyeon is the one to try first if this is your first bowl. Either way, eat it fast. The noodles go soft as the ice melts, and the shop knows it, which is why nobody lingers.
+Regular milmyeon is {{< pr "8,000 KRW" >}} and the large is 9,000. The bibim version with spicy sauce is also 8,000. The handmade jumbo mandu, four pieces, are about 5,000 to 6,000 KRW (listings differ), and they are worth ordering. You pay when you order. The bibim is the one to try if you like heat, and the plain mul-milmyeon is the one to try first if this is your first bowl. Either way, eat it fast. The noodles go soft as the ice melts, and the shop knows it, which is why nobody lingers.
 
 > **🔥 Local tip:** Find it by the address, not the name: some tourism pages list it as Gaya Milmyeon. Order the handmade king mandu with your noodles: four pieces is the popular combo, and it is the side regulars point to first.
 
@@ -100,7 +107,7 @@ Naeho Naengmyeon is the bowl with the story. The shop sits in a narrow alley of 
 
 {{< collage "images/photos/busan-naeho-naengmyeon-bonjeom-naver-02.webp|Naeho Naengmyeon, photo 1|Photo: Naver blog" "images/photos/busan-naeho-naengmyeon-bonjeom-naver-04.webp|Naeho Naengmyeon, photo 2|Photo: Naver blog" >}}
 
-Getting there takes more effort than the other stops on this list. Uam-dong is not on the tourist loop, and the alley is narrow enough that you will doubt the map once or twice. That is part of it. The room is old and small, and the noodles are the point. Mul-naengmyeon is the main bowl, and bibim-milmyeon is the spicy one. Seasoned skate is there for the brave. No official source lists current prices, so no number is printed here. Look at the menu board when you arrive. A bowl of milmyeon in Busan generally runs 7,000 to {{< pr "10,000 KRW" >}}, and this shop sits in that range.
+Getting there takes more effort than the other stops on this list. Uam-dong is not on the tourist loop, and the alley is narrow enough that you will doubt the map once or twice. That is part of it. The room is old and small, and the noodles are the point. Mul-naengmyeon is the main bowl, and bibim-milmyeon is the spicy one. Seasoned skate is there for the brave. Blog visits in June and September 2026 report {{< pr "9,000 KRW" >}} for a small mul-milmyeon (10,000 large) and 9,500 for a small bibim-milmyeon (10,500 large). The naengmyeon bowls are higher, 12,000 small and 14,000 large. These come from visitor reports, not an official menu, so check the board when you arrive.
 
 > **🔥 Local tip:** Take a bus to the Nambu Jungang KFCC stop (routes 134, 23, 26, 68, 138-1 or 168) and walk 3 minutes into the market alley. Go before 18:30 so you are not turned away at the last order.
 
@@ -110,7 +117,7 @@ The honest trade-off is the trip itself. If you are spending the day around Namp
 
 ## 🌇 What do you see between bowls?
 
-Busan is not only soup. Between meals, the city gives you two views that cost nothing: **Gamcheon Culture Village**, the hillside of colorful houses above the harbor, and Haeundae Beach, the wide sand curve with its promenade and seafront towers. Both are easy to reach by subway or bus from the restaurant areas, and both are worth an hour when your stomach needs a break.
+Busan is not only soup. Between meals, the city gives you two views that cost nothing: **Gamcheon Culture Village**, the hillside of colorful houses above the harbor, and Haeundae Beach, the wide sand curve with its promenade and seafront towers. Since 1 August 2026 the residential alleys at Gamcheon are open to tourists only from 09:00 to 18:00, and the information center closes at 17:00 from November to February, so go in the afternoon, not at dusk. The new Little Prince House there is covered in Busan's New West Side. Both are easy to reach by subway or bus from the restaurant areas, and both are worth an hour when your stomach needs a break.
 
 If you only have one day in Busan and want the sights handled for you, a guided day tour covers Gamcheon, Haeundae, and the Sky Capsule in one loop.
 
@@ -118,9 +125,16 @@ If you only have one day in Busan and want the sights handled for you, a guided 
 
 | Day | Morning | Afternoon | Evening |
 |---|---|---|---|
-| Day 1 | Songjeong Samdae gukbap in Seomyeon | Halmae Gaya milmyeon in Nampo-dong, Gukje Market | Gamcheon Culture Village at sunset |
+| Day 1 | Songjeong Samdae gukbap in Seomyeon | Halmae Gaya milmyeon in Nampo-dong, Gukje Market | Gamcheon Culture Village, before 17:00 |
 | Day 2 | Haeundae beef gukbap after a beach walk | Naeho Naengmyeon in Uam-dong, if you have time | Jagalchi Market and BIFF Square snacks |
+
+## 🛏️ Where to stay for the soup alley
+
+Seomyeon puts the 24-hour gukbap alley and Lines 1 and 2 at your door, which suits an early-bowl plan.
+
+{{< premium-stay id="busan-lotte-hotel" reason="A big city hotel in Seomyeon, where the gukbap alley and two subway lines meet. Check current rates and rooms on Klook." >}}
 
 ## 🗺️ See the bowls on a 2-day route
 
 Soup is only half the trip. For the beaches, the Sky Capsule, Gamcheon, and the markets around these restaurants, read [Busan in 2 Days: Haeundae, Gwangalli, and Gamcheon](/blog/busan-2-day-haeundae-gwangalli-gamcheon/).
+

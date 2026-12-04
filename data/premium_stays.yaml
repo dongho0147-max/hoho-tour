@@ -191,3 +191,11 @@ seoul-grand-hyatt:
   href: "https://www.klook.com/en-US/hotels/detail/436562-grand-hyatt-seoul/?aid=145455"
   image: "images/photos/stay-grand-hyatt-seoul-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+busan-lotte-hotel:
+  name: "Lotte Hotel Busan"
+  name_ko: "롯데호텔 부산"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/401332-lotte-hotel-busan/?aid=145455"
+  image: "images/photos/stay-busan-lotte-hotel-klook.webp"
+  credit: "Photo: Klook hotel listing"
