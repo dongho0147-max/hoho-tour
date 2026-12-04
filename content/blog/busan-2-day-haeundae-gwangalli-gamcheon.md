@@ -67,6 +67,8 @@ Book the capsule at least a week ahead. Sunset slots sell out 2 to 4 weeks ahead
 
 If you want the capsule, the temple, and Gamcheon done for you in one day, the guided day tour covers all three with pickup, and it is the simplest way to fit the Sky Capsule into a short trip.
 
+{{< figure src="images/photos/busan-pc-haeundae-aerial-01.webp" alt="Haeundae Beach from above, with Dongbaek Island and the tower line behind the sand" caption="Haeundae Beach from above, with Dongbaek Island at the far end. Photo: Sung Jin Cho, Unsplash (unsplash.com/photos/a-view-of-a-beach-with-a-city-in-the-background-3v7i8RdszmM)" >}}
+
 {{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="A round white dessert on a bamboo tray held up against a harbor and city skyline" caption="A round white dessert on a bamboo tray held up against a harbor and city skyline. Photo: Naver blog ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
 {{< collage "images/photos/busan-naver-sky-capsule-01.webp|A yellow Sky Capsule car on the rail beside the sea at Haeundae|Photo: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" "images/photos/busan-haeundae-ig-capsule-01.webp|A yellow Sea Capsule Train on its elevated track beside the sea, with towers behind|Photo: Instagram @trazy_korea (instagram.com/p/CWaeGPeNXv_/)" >}}
@@ -105,6 +107,8 @@ Wear proper shoes. The alleys are steep, the steps are uneven, and the loop up t
 
 > **🔥 Local tip:** Arrive between 09:00 and 10:00 on a weekday, before the tour buses cluster from around 10:00 to 14:00. Pick up the stamp map at the information center and follow its route downhill: it spreads out the foot traffic and ends at the cafe street. At peak hours the Little Prince photo queue runs 20 to 30 minutes. Some small stalls do not take cards, so carry small bills.
 
+{{< figure src="images/photos/busan-pc-gamcheon-prince-01.webp" alt="The Little Prince and fox statues looking over the colorful houses of Gamcheon Culture Village" caption="The Little Prince and the fox looking over Gamcheon Culture Village. Photo: Naver blog" >}}
+
 {{< figure src="images/photos/busan-gamcheon-street-01.webp" alt="Shops, a postcard sign and colorful buildings along a Gamcheon Culture Village street" caption="Shops, a postcard sign and colorful buildings along a Gamcheon Culture Village street. Photo: xiquinhosilva, Wikimedia Commons, CC BY 4.0" >}}
 
 {{< figure src="images/photos/busan-naver-gamcheon-view-01.webp" alt="Colorful hillside houses under a blue sky" caption="Colorful hillside houses under a blue sky. Photo: Naver blog dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
@@ -120,6 +124,8 @@ Wear proper shoes. The alleys are steep, the steps are uneven, and the loop up t
 ## 🍜 Day 2 lunch: Jagalchi Market and milmyeon
 
 From Gamcheon, take the bus or subway to **Jagalchi Market**, the big seafood market by the harbor. It is open 05:00 to 22:00 but closed on the 1st and 3rd Tuesday of each month, so check the date before you plan lunch there. The ground floor sells live seafood, and the upper floors have small restaurants that cook what you buy downstairs. If raw fish is not your thing, the market building has cooked options too, and the restaurants around the edge serve grilled fish sets for about 15,000 to {{< pr "25,000 KRW" >}} per person.
+
+{{< figure src="images/photos/busan-pc-jagalchi-sashimi-01.webp" alt="A sashimi platter with side dishes at Jagalchi Market" caption="A sashimi platter upstairs at Jagalchi Market. Photo: Naver blog" >}}
 
 {{< figure src="images/photos/busan-naver-fish-market-01.webp" alt="Fresh squid, fish and shellfish on ice in a market hall" caption="Fresh squid, fish and shellfish on ice in a market hall. Photo: Naver blog rkdms0946 (blog.naver.com/rkdms0946/224484355971)" >}}
 
@@ -143,6 +149,8 @@ Here is the short list, with what to expect at each stop.
 | Dwaeji-gukbap (pork soup) | Shops near Busan Station and Seomyeon | Prices vary by shop |
 | Raw fish | Jagalchi Market | Pick live fish on the ground floor and eat upstairs. Open 05:00 to 22:00 |
 | Street snacks | BIFF Square | Seed hotteok is the classic |
+
+{{< collage "images/photos/busan-pc-ssiat-hotteok-01.webp|Ssiat hotteok filled with seeds and nuts, the BIFF Square classic|Photo: Naver blog" "images/photos/busan-pc-eomuk-skewers-01.webp|Busan eomuk skewers simmering in broth|Photo: Naver blog" >}}
 
 {{< figure src="images/photos/busan-haeundae-amso-galbijip-naver-01.webp" alt="Haeundae Amso Galbijip, dish 1" caption="Haeundae Amso Galbijip, dish 1. Photo: Naver blog" >}}
 

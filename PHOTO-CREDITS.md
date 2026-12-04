@@ -1122,3 +1122,12 @@ Semo tuxedo-cat stickers, extra kinds batch 2 (2026-12-01): stickers/semo-checkl
 - photos/gwangju-s5-mudeungsan-rocks-01.webp: gary4now, CC BY 3.0, commons.wikimedia.org/wiki/File:Mt_Mudeungsan_-_panoramio_-_gary4now_(1).jpg. Resized only.
 - photos/gwangju-s5-jeungsimsa-hall-01.webp: Jeungsimsa main hall. Naver blog photo; credit in caption.
 Excluded: asia-culture-center-03 (burned-in blog watermark), dongmyeong-dong-cafe-street-01 (corner watermark), -05 (400x303 too soft), all imgnews.naver.net-sourced files (press photos, not covered by the blog-photo policy), 06-gwangju-1913-songjeong-* (no source info).
+
+## Busan photocard batch applied to the 2-day guide (2026-12-04)
+Per user instruction 2026-12-04 10:26 (via main): apply the Busan photocard photo picks and their selection criteria to the guide body. Sources per the photo PM's PHOTO-CREDITS-busan-set-a/b-v1.txt.
+- photos/busan-pc-haeundae-aerial-01.webp: Sung Jin Cho (@mbuff), Unsplash License, unsplash.com/photos/a-view-of-a-beach-with-a-city-in-the-background-3v7i8RdszmM. Resized only.
+- photos/busan-pc-gamcheon-prince-01.webp: Naver blog photo (blogfiles.naver.net, post "부산 가볼만한곳 TOP10"), owner-approved blog-photo policy; credit in caption. Resized only.
+- photos/busan-pc-jagalchi-sashimi-01.webp: Naver blog photo (blogfiles ...lovelyosm7). Same policy. Resized only.
+- photos/busan-pc-ssiat-hotteok-01.webp: Naver blog photo (post "부산명물 씨앗호떡"). Same policy. Native 550px.
+- photos/busan-pc-eomuk-skewers-01.webp: Naver blog photo (post "꼬치어묵 후기"). Same policy. Native 750px.
+Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 batch; a-03 sky capsule duplicates two existing capsule shots; a-01 fireworks, a-05 taejongdae, a-06 songdo cable car, b-01 kkangtong, b-07 komjangeo have no matching section in this guide; b-02 Bonjeon and b-03 Choryang are restaurants the food guide does not cover.

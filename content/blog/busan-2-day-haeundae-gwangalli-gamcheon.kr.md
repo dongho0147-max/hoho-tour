@@ -85,6 +85,8 @@ faq:
 
 캡슐, 사찰, 감천을 하루에 맡기고 싶다면 픽업이 포함된 가이드 데이투어가 세 곳을 모두 다뤄요. 짧은 일정에 스카이캡슐을 넣는 가장 간단한 방법이에요. 상품마다 포함 내용과 취소 조건이 다르니 예약 전에 상세 페이지를 읽어 보세요.
 
+{{< figure src="images/photos/busan-pc-haeundae-aerial-01.webp" alt="위에서 본 해운대해수욕장과 동백섬, 고층 타워 라인" caption="위에서 본 해운대해수욕장, 끝자락에 동백섬. Photo: Sung Jin Cho, Unsplash (unsplash.com/photos/a-view-of-a-beach-with-a-city-in-the-background-3v7i8RdszmM)" >}}
+
 {{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="항구와 도시 스카이라인을 배경으로 대나무 쟁반에 올린 둥근 흰색 디저트" caption="항구와 도시 스카이라인을 배경으로 대나무 쟁반에 올린 둥근 흰색 디저트이에요. 사진: 네이버 블로그 ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
 
 {{< collage "images/photos/busan-naver-sky-capsule-01.webp|해운대 바다 옆 레일 위의 노란 스카이캡슐|사진: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" "images/photos/busan-haeundae-ig-capsule-01.webp|바다 옆 고가 선로를 달리는 노란 해변열차와 뒤편 고층 빌딩|Photo: Instagram @trazy_korea (instagram.com/p/CWaeGPeNXv_/)" >}}
@@ -131,6 +133,8 @@ faq:
 
 > **🔥 현지 팁:** 가능하면 평일 오전 일찍 도착하세요. 마을 안내센터에서 지도를 받아 코스를 따라 내려오면 사람이 분산돼요. 카드를 받지 않는 작은 가게도 있을 수 있으니 약간의 현금을 챙기세요.
 
+{{< figure src="images/photos/busan-pc-gamcheon-prince-01.webp" alt="감천문화마을의 알록달록한 집들을 내려다보는 어린왕자와 여우 동상" caption="감천문화마을을 내려다보는 어린왕자와 여우. Photo: 네이버 블로그" >}}
+
 {{< figure src="images/photos/busan-gamcheon-street-01.webp" alt="감천문화마을 거리의 가게와 엽서 간판, 알록달록한 건물들" caption="감천문화마을 거리의 가게와 엽서 간판, 알록달록한 건물들이에요. 사진: xiquinhosilva, Wikimedia Commons, CC BY 4.0" >}}
 
 {{< figure src="images/photos/busan-naver-gamcheon-view-01.webp" alt="Colorful hillside houses under a blue sky" caption="알록달록한 언덕 마을과 파란 하늘이에요. 사진: 네이버 블로그 dmsal587 (blog.naver.com/dmsal587/224484892402)" >}}
@@ -148,6 +152,8 @@ faq:
 **감천에서 버스나 지하철로 자갈치시장에 가세요.** 항구 옆의 큰 **수산시장**이에요. 05:00~22:00에 열지만 매월 첫째·셋째 화요일은 쉬니 점심 계획 전에 날짜를 확인하세요. 1층에서는 활어를 팔고, 위층의 작은 식당들이 아래에서 산 재료를 요리해 줘요.
 
 **운영 시간은 05:00~22:00이고, 첫째·셋째 화요일은 쉬어요.** 회가 부담스럽다면 익힌 메뉴를 내는 식당도 있어요.
+
+{{< figure src="images/photos/busan-pc-jagalchi-sashimi-01.webp" alt="자갈치시장의 회 한 상과 곁들이 반찬" caption="자갈치시장에서 올라가 먹는 회 한 상. Photo: 네이버 블로그" >}}
 
 {{< figure src="images/photos/busan-naver-fish-market-01.webp" alt="Fresh squid, fish and shellfish on ice in a market hall" caption="시장 안 얼음 위의 오징어, 생선, 조개예요. 사진: 네이버 블로그 rkdms0946 (blog.naver.com/rkdms0946/224484355971)" >}}
 
@@ -191,6 +197,8 @@ faq:
 가격과 영업시간은 2026년 12월 기준이고 아래 출처를 따랐어요. 가기 전에 네이버 지도로 한 번 더 확인하세요.
 
 - **해운대암소갈비집**(1964년부터)은 해운대해변 근처 한우구이집이에요. 11:30~22:00, 주말 15:15~16:30 브레이크타임이에요(비짓코리아). 1인 약 {{< pr "70,000원" >}}(2차 추정)이라 특별한 저녁에 어울려요.
+
+{{< collage "images/photos/busan-pc-ssiat-hotteok-01.webp|씨앗과 견과류가 들어간 씨앗호떡, BIFF 광장의 대표 간식|Photo: 네이버 블로그" "images/photos/busan-pc-eomuk-skewers-01.webp|육수에 익어가는 부산 어묵 꼬치|Photo: 네이버 블로그" >}}
 
 {{< figure src="images/photos/busan-haeundae-amso-galbijip-naver-01.webp" alt="해운대암소갈비집 음식 사진 1" caption="해운대암소갈비집 음식 사진 1. 사진: 네이버 블로그" >}}
 
