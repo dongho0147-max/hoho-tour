@@ -1217,3 +1217,10 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/stay-josun-palace-gangnam-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/862847-josun-palace-a-luxury-collection-hotel-seoul-gangnam/), uncropped.
 - photos/stay-westin-josun-seoul-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/249706-the-westin-josun-seoul/), uncropped.
 - photos/stay-shilla-seoul-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/391863-the-shilla-seoul/), uncropped.
+- photos/yongin-everland-square-tree-01.webp: Wikiwater2020, Wikimedia Commons, CC BY-SA 3.0 (File:Everland_Magic_tree.jpg), 2022, resized.
+- photos/yongin-everland-moonlight-parade-01.webp: Kanishk0001, CC BY-SA 4.0 (File:Everland_Moonlight_Magic_Parade.jpg), 2018, resized.
+- photos/yongin-everland-christmas-trees-01.webp: *Youngjin, CC BY-SA 4.0 (File:240115_Everland_etc_01.jpg), 2024, resized.
+- photos/yongin-everland-entrance-01.webp: Christophe95, CC BY-SA 4.0 (File:Entrance_of_Everland.jpg), 2018, resized.
+- photos/yongin-folk-village-house-01.webp, yongin-folk-village-pavilion-01.webp, yongin-folk-village-fabric-strips-01.webp: AnbyG, CC BY-SA 4.0 (File:Korean_Folk_House2.jpg, Traditional_Pavilion2.jpg, Colored_Fabric_Strips.jpg), 2019, resized.
+- photos/stay-golden-tulip-ever-yongin-klook.webp: premium stay card, photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/116124-golden-tulip-ever-yongin/), uncropped.
+- hubs/gyeonggi-yongin-mood-hub-01.webp and cards/yongin-card-hub-01.webp: derived from yongin-everland-square-tree-01 (crop for the card), digitally edited.

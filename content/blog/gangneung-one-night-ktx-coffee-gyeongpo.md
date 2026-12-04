@@ -43,13 +43,13 @@ This guide was put together from recent listings, reviews, and official pages, c
 
 ## 🚄 How do you get to Gangneung?
 
-Take the KTX from **Seoul Station** or **Cheongnyangni Station** to Gangneung Station. Book a few days ahead, because Friday evening and Sunday afternoon trains sell out.
+Take the KTX from **Seoul Station** or **Cheongnyangni Station** to Gangneung Station. The fare is 27,600 KRW from Seoul Station (about 2 hours) and 26,000 KRW from Cheongnyangni (about 1 hour 30). Source: Gangneung city tourism, gn.go.kr (checked December 2026). Book a few days ahead, because Friday evening and Sunday afternoon trains sell out.
 
 {{< aff href="https://www.klook.com/en-US/activity/127057-seoul-gangneung-ktx-train-ticket/?aid=145455" text="Book Seoul to Gangneung KTX tickets" >}}
 
-**From Gangneung Station**, take a bus or a taxi to **Anmok Beach**, about 15 to 20 minutes. A taxi runs about 10,000 to {{< hl "15,000 KRW" >}}. The bus is cheaper but slower, so take the taxi if you are short on time.
+**From Gangneung Station**, take a bus or a taxi to **Anmok Beach**, about 15 to 20 minutes. Bus 212 leaves from the stop in front of the station. Buses 223-1, 225-1, 300-1 and 314-1 leave from the stop across the road. The ride takes about 16 to 20 minutes and costs {{< pr "1,530 KRW" >}} by T-money (unconfirmed on the city's own page, so check bis.gn.go.kr before you go). Bus 202 goes to Gyeongpo, not Anmok. A taxi runs about 10,000 to {{< hl "15,000 KRW" >}}. The bus is cheaper but slower, so take the taxi if you are short on time.
 
-> **🔥 Local tip:** Sit on the right side of the train from Seoul for the mountain views in the second half of the trip. It is a small thing, and it makes the 2 hours feel shorter. From Gangneung Station **Exit 1**, bus 202 runs to Anmok Beach in about 20 minutes, about {{< pr "1,500 KRW" >}} by card, every 15 to 20 minutes.
+> **🔥 Local tip:** Sit on the right side of the train from Seoul for the mountain views in the second half of the trip. It is a small thing, and it makes the 2 hours feel shorter.
 
 If you would rather not plan the transport at all, a day tour from Seoul covers the Gangneung highlights and brings you back the same evening. It is a good option if you cannot stay the night.
 
@@ -97,16 +97,16 @@ Behind the beach sits Gyeongpo Lake, with the Gyeongpodae Pavilion on its edge. 
 
 ## 🍽️ What should you eat in Gangneung?
 
-| Dish | Where | Price range |
+| Dish | Where | Price |
 |---|---|---|
-| Hand drip coffee | Anmok Coffee Street | About 6,000 to 9,000 KRW |
-| Dakgangjeong (sweet fried chicken) | Gangneung Jungang Market | About 10,000 to 15,000 KRW a box |
-| Chodang tofu | Chodang-dong, near Gyeongpo | About 8,000 to 12,000 KRW a set |
-| Seafood stew | Restaurants near Jumunjin | About 15,000 to 25,000 KRW |
+| Hand drip coffee | Anmok Coffee Street | Check the menu board |
+| Dakgangjeong (sweet fried chicken) | Gangneung Jungang Market | Check the menu board |
+| Chodang tofu | Chodang-dong, near Gyeongpo | Check the menu board |
+| Seafood stew | Restaurants near Jumunjin | Check the menu board |
 
-For dinner, walk to **Gangneung Jungang Market** for dakgangjeong, the sweet and spicy fried chicken the city is known for, or eat at a restaurant near Gyeongpo Beach. The market closes in the early evening, so go before 18:00 if you want the full choice.
+For dinner, walk to **Gangneung Jungang Market** for dakgangjeong, the sweet and spicy fried chicken the city is known for, or eat at a restaurant near Gyeongpo Beach. Market hours are roughly 08:00 to 19:00 and many stalls stay open later (Maeil Business trip-food feature), but stall hours vary, so check before you walk over.
 
-> **🔥 Local tip:** The dakgangjeong stalls sell mild, spicy, and half-and-half boxes, and the half-and-half is the safe pick for a first try. **Jungang Market** is closed on Sundays and the stalls close around 18:00, so buy your box before dinner and eat it back at your hotel or on the beach. Chodang-dong, near Gyeongpo, is the place for the soft tofu set: the tofu is made with seawater and comes with rice and side dishes, about 8,000 to {{< pr "12,000 KRW" >}}.
+> **🔥 Local tip:** The dakgangjeong stalls sell mild, spicy, and half-and-half boxes, and the half-and-half is the safe pick for a first try. Manbokrae Dakgangjeong, the shop in the photos above, is open 11:00 to 19:00 and closed every Wednesday (hours from diningcode and Naver listings, July 2026, unconfirmed), and you can phone your order ahead. Buy your box before dinner and eat it back at your hotel or on the beach. Chodang-dong, near Gyeongpo, is the place for the soft tofu set: the tofu is made with seawater and comes with rice and side dishes.
 
 {{< collage "images/photos/gangneung-donghwagarden-bonjeom-01.webp|Jjamppong sundubu, spicy soft tofu stew, at Donghwa Garden|Photo: Naver blog" "images/photos/gangneung-donghwagarden-bonjeom-02.webp|A bowl of spicy soft tofu stew with rice at Donghwa Garden|Photo: Naver blog" >}}
 
@@ -118,13 +118,13 @@ For dinner, walk to **Gangneung Jungang Market** for dakgangjeong, the sweet and
 
 ## 🌊 Next morning: Jumunjin and Ojukheon
 
-Start the second day at **Jumunjin Beach**, about 20 minutes north by bus or taxi. The beach is known for two things: the BTS bus stop, the simple bus shelter from the album photos that fans visit, and the breakwater, a long concrete pier that is good for a walk. The bus stop draws a line on weekends, so go early if you want a photo without a queue.
+Start the second day at **Jumunjin Beach**, about 20 minutes north by taxi, or about 50 minutes by bus 300 from Gangneung Station. The beach is known for two things: the BTS bus stop, the simple bus shelter from the album photos that fans visit, and the breakwater, a long concrete pier that is good for a walk. The bus stop draws a line on weekends, so go early if you want a photo without a queue.
 
-> **🔥 Local tip:** The BTS bus stop stands on **Hyangho Beach**, just south of Jumunjin, and it is a photo spot, not a working bus stop: no real buses stop there. Buses 300 and 302 run from **Gangneung Station** toward Jumunjin in about 45 to 50 minutes, so build in that time for the morning. The stop has a small tripod stand, which solo visitors use for the photo.
+> **🔥 Local tip:** The BTS bus stop is a photo spot on the sand at the north end of Jumunjin Beach (Hyangho-ri, Jumunjin-eup), free and open all day (Gangneung city tourism portal). It is not a working bus stop: no real buses stop there. Bus 300 from **Gangneung Station** takes about 52 minutes (unconfirmed, check the bus app). Check the return bus before you go, because not every return bus stops at the station. The stop has a small tripod stand, which solo visitors use for the photo.
 
 {{< figure src="images/photos/gangneung-04.webp" alt="Jumunjin Beach, north of Gangneung" caption="Jumunjin Beach, north of Gangneung. Photo: Mobius6, CC BY-SA 4.0" >}}
 
-If you have time before your train, stop at **Jeongdongjin Station** on the way back. It is the seaside station just south of Jumunjin, famous for being the closest station to the sea in Korea, and the sunrise from its platform is a classic.
+If you have time before your train, skip **Jeongdongjin Station** in this route. It is the other direction, about 15 minutes south of Gangneung Station by train, and famous as the station closest to the sea in Korea. Do it on the two-night version, for the sunrise.
 
 End the morning at Ojukheon, the historic house in town where the scholar Yulgok was born. The house and its museum take about an hour, and the black bamboo grove behind it is the part to walk slowly.
 
@@ -146,7 +146,7 @@ One night is the sweet spot. Two nights is better if you want the sunrise and a 
 
 Stay near Gyeongpo Beach or Anmok Beach, not near the station. The station area is quiet at night, and the beach area has the cafes and the restaurants.
 
-For a mid-range stay near the beach, Skybay Hotel Gyeongpo is about 224,000 won a night for two adults, within a range of about 80,000 to 258,000 won (Agoda rates via Roomrate, late November 2026). Confirm the walk to the beach on the map, not just the listing.
+For a mid-range stay near the beach, Skybay Hotel Gyeongpo is a mid-range option, with prices that change by date, so check current rates. Confirm the walk to the beach on the map, not just the listing.
 
 {{< aff href="https://www.klook.com/en-HK/activity/177365-gangneung-starlight-tour-from-seoul/?aid=145455" text="Book the 2-day Gangneung starlight tour from Seoul on Klook" >}}
 
@@ -166,6 +166,6 @@ For a mid-range stay near the beach, Skybay Hotel Gyeongpo is about 224,000 won 
 
 {{< premium-stay id="gangneung-seamarq" reason="A beachfront hotel for a comfortable night in Gangneung. Check current rates and rooms on Klook." >}}
 
-## 🍽️ Keep eating around Gangneung
+## 🍽️ Next on the east coast
 
 - [Sokcho and Seoraksan in one night from Seoul](/blog/sokcho-seorak-one-night-from-seoul/) - the next stop up the east coast, with the mountain, the beach, and the same overnight rhythm.

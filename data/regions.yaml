@@ -160,6 +160,21 @@ regions:
     card_image: images/cards/suwon-card-hub-01.webp
     blurb: "Hwaseong Fortress, a day trip from Seoul."
     blurb_ko: "화성, 서울에서 당일 여행."
+  - slug: gyeonggi-yongin
+    name: Gyeonggi - Yongin
+    name_ko: 용인
+    status: active
+    center: { lat: 37.2411, lng: 127.1776 }
+    path_id: gyeonggi
+    cities: [Yongin]
+    cities_ko: [용인]
+    subthemes: [itineraries, day-trips]
+    image: images/hubs/gyeonggi-yongin-mood-hub-01.webp
+    image_alt: "A decorated tree on the plaza inside the Everland main gate in Yongin"
+    image_alt_ko: "용인 에버랜드 정문 안쪽 광장의 장식된 나무"
+    card_image: images/cards/yongin-card-hub-01.webp
+    blurb: "Everland or the Korean Folk Village, a day trip from Seoul."
+    blurb_ko: "에버랜드나 한국민속촌, 서울에서 당일 여행."
   - slug: daejeon
     name: Daejeon
     name_ko: 대전

@@ -175,3 +175,11 @@ seoul-shilla:
   href: "https://www.klook.com/en-US/hotels/detail/391863-the-shilla-seoul/?aid=145455"
   image: "images/photos/stay-shilla-seoul-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+yongin-golden-tulip:
+  name: "Golden Tulip Ever Yongin"
+  name_ko: "골든튤립 에버 용인"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/116124-golden-tulip-ever-yongin/?aid=145455"
+  image: "images/photos/stay-golden-tulip-ever-yongin-klook.webp"
+  credit: "Photo: Klook hotel listing"
