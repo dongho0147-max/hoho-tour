@@ -1177,3 +1177,5 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/stay-paradise-city-01.webp: premium stay card, Paradise City (paradise-city-terrace.jpg from photo PM hotel folder, Naver blog photo, post URL not captured, resized).
 - photos/stay-peninsula-tokyo-01.webp: premium stay card, The Peninsula Tokyo (peninsula-tokyo-room.jpg from photo PM hotel folder, Naver blog photo, post URL not captured, resized).
 - photos/stay-lahan-gyeongju-01.webp: premium stay card, Lahan Select Gyeongju (lahan-select-gyeongju-evening.jpg from photo PM hotel folder, Naver blog photo, post URL not captured, resized, cropped).
+
+- photos/stay-paradise-city-02.webp: Paradise City outdoor pool, sunny, premium stay card (replaces stay-paradise-city-01). Naver blog dkstn802, https://blog.naver.com/dkstn802/224489726749 (upload 2026-11-24, cropped 4:3, resized).
