@@ -1147,3 +1147,7 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/daegu-kgs-street-02.webp: Guitar sculpture at Kim Gwang-seok Street entrance, Daegu. Naver blog (blogfiles.naver.net direct, no post URL in SOURCES), resized and converted.
 - photos/daegu-apsan-cablecar-04.webp: Apsan cable car cabin over the ridge at dusk, Daegu. Naver blog jangdongsu7 (blogfiles.naver.net/jangdongsu7), resized and converted.
 - photos/daegu-palgongsan-cablecar-02.webp: Palgongsan cable car gondola over autumn foliage, Daegu. Naver blog (blogfiles.naver.net direct, no post URL in SOURCES), resized and converted.
+
+- photos/seoul-yeonnam-xmas-wreath-01.webp: Yeonnam-dong house with Christmas wreath (Naver blog upload 2026-11-29). Credit: Naver blog. Source: http://blogfiles.naver.net/MjAyNjExMjlfMTQx/MDAxNzk1OTI1MjgxMDg1.uGcpe7pdbb82SJGmrZI83sjsS-XAiztyyhn1wQnZWlMg.l0vTpb3WXZfoWNBXTX1XEoDa-a3WsHGGa3cI4Jd9_JYg.JPEG/DSC_5910-%C0%CE%BD%BA%C5%B8.jpg (photo PM 2026-12-04, post URL not captured).
+- photos/seoul-yeonnam-forest-path-01.webp: Gyeongui Line Forest Park autumn path (Naver blog upload 2026-10-31). Credit: Naver blog. Source: http://blogfiles.naver.net/MjAyNjEwMzFfMTI2/MDAxNzkzNDQ4MzEwMzQ5.aDzSNEHriSm2SEMT2rbcGI6buBjSlEcuNDjS_1OZa3Ig.aVX6Ak9uGGbUue8exf7s9GhIuC1I76vcSDwMGPSn7Dwg.JPEG/DSC06161.JPG
+- REMOVED 2026-12-04: photos/seoul-hongdae-blue-sky-01.webp (Oct 2021, masks era, dated); replaced by the two photos above.

@@ -45,7 +45,7 @@ faq:
 
 {{< figure src="images/photos/seoul-cafe-04.webp" alt="나무와 길이 있는 연남동 경의선숲길" caption="나무와 길이 있는 연남동 경의선숲길이에요. 사진: 한국관광공사, Lee Bumsu, KOGL Type 1" >}}
 
-{{< figure src="images/photos/seoul-hongdae-blue-sky-01.webp" alt="파란 하늘 아래 북적이는 홍대 상점가" caption="파란 하늘 아래 북적이는 홍대 상점가예요. 사진: 네이버 블로그" >}}
+{{< collage "images/photos/seoul-yeonnam-xmas-wreath-01.webp|크리스마스 리스를 단 연남동 집, 2026년 11월|사진: 네이버 블로그" "images/photos/seoul-yeonnam-forest-path-01.webp|가을 나무가 늘어선 경의선숲길 산책로|사진: 네이버 블로그" >}}
 
 {{< collage "images/photos/seoul-yeonnam-autumn-street-01.webp|가을 단풍이 든 연남동 거리|사진: 네이버 블로그" "images/photos/seoul-yeonnam-alley-01.webp|작은 카페가 있는 한적한 연남동 골목|사진: 네이버 블로그" >}}
 
