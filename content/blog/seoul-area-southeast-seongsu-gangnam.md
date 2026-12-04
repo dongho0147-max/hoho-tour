@@ -2,8 +2,8 @@
 title: "Seoul Southeast: Two Days of Seongsu, Lotte Tower and a Han River Picnic"
 description: "Two days in Seoul's southeast: Seongsu's street and Seoul Forest, then Lotte World Tower and a Han River picnic at Jamsil, with one lunch pick per day and where to sleep. Checked against official pages in November 2026."
 date: 2026-11-29
-image: "images/photos/seoul-lotte-sunset-ed-01.webp"
-image_alt: "Storefronts on a street in Seongsu-dong"
+image: "images/photos/seoul-lotte-morning-dusk-01.webp"
+image_alt: "Lotte World Tower rising over Seokchon Lake under a pink sky"
 regions: ["seoul"]
 themes: ["day-trips"]
 stops:
@@ -72,7 +72,7 @@ faq:
 
 {{< figure src="images/photos/seoul-hangang-picnic-tent-01.webp" alt="A pop-up tent, mat and low table set up on a park lawn" caption="A pop-up tent, mat and low table set up on a park lawn. Photo: Naver blog hye__nning (blog.naver.com/hye__nning/224458437699)" >}}
 
-{{< figure src="images/photos/seoul-lotte-sunset-ed-01.webp" alt="Lotte World Tower and the Han River at sunset" caption="Lotte World Tower and the Han River at sunset. Photo: Teddy Cross, CC BY-SA 2.0 (Wikimedia Commons), digitally enhanced" >}}
+{{< figure src="images/photos/seoul-lotte-morning-dusk-01.webp" alt="Lotte World Tower rising over Seokchon Lake under a pink sky" caption="Lotte World Tower rising over Seokchon Lake under a pink sky. Photo: kallerna, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
 {{< figure src="images/photos/seoul-jamsil-ig-sunset-01.webp" alt="A riverside picnic table at sunset with N Seoul Tower in the distance" caption="A riverside picnic table at sunset with N Seoul Tower in the distance. Photo: Instagram @young_kor (instagram.com/p/DOfzVEBkXEJ/)" >}}
 

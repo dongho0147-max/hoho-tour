@@ -2,8 +2,8 @@
 title: "서울 남동권: 성수, 롯데타워, 한강 피크닉 2일"
 description: "서울 남동쪽 2일 코스예요. 성수 거리와 서울숲, 롯데월드타워와 잠실 한강 피크닉, 하루 한 곳의 점심 추천과 숙소를 2026년 11월 공식 자료로 확인해 담았어요."
 date: 2026-11-29
-image: "images/photos/seoul-lotte-sunset-ed-01.webp"
-image_alt: "성수동 거리의 상점들"
+image: "images/photos/seoul-lotte-morning-dusk-01.webp"
+image_alt: "분홍빛 하늘 아래 석촌호수 위로 솟은 롯데월드타워"
 regions: ["seoul"]
 themes: ["day-trips"]
 stops:
@@ -72,7 +72,7 @@ faq:
 
 {{< figure src="images/photos/seoul-hangang-picnic-tent-01.webp" alt="공원 잔디밭에 펼친 팝업 텐트와 돗자리, 낮은 테이블" caption="공원 잔디밭에 펼친 팝업 텐트와 돗자리, 낮은 테이블이에요. 사진: 네이버 블로그 hye__nning (blog.naver.com/hye__nning/224458437699)" >}}
 
-{{< figure src="images/photos/seoul-lotte-sunset-ed-01.webp" alt="해 질 녘 롯데월드타워와 한강" caption="해 질 녘 롯데월드타워와 한강. 사진: Teddy Cross, CC BY-SA 2.0 (Wikimedia Commons), 하늘 보정" >}}
+{{< figure src="images/photos/seoul-lotte-morning-dusk-01.webp" alt="분홍빛 하늘 아래 석촌호수 위로 솟은 롯데월드타워" caption="분홍빛 하늘 아래 석촌호수 위로 솟은 롯데월드타워예요. 사진: kallerna, CC BY-SA 4.0 (위키미디어 공용)" >}}
 
 {{< figure src="images/photos/seoul-jamsil-ig-sunset-01.webp" alt="석양 속 강변 피크닉 테이블과 멀리 보이는 남산서울타워" caption="석양 속 강변 피크닉 테이블과 멀리 보이는 남산서울타워이에요. 사진: 인스타그램 @young_kor (instagram.com/p/DOfzVEBkXEJ/)" >}}
 
