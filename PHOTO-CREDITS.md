@@ -1331,3 +1331,9 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/chuncheon-makguksu-table-01.webp: Photo: Naver blog @thfl0504t (blog.naver.com/thfl0504t/224495966809), rights unverified, resized
 - photos/chuncheon-pyeonyuk-plate-01.webp: Photo: Naver blog @the-boutique-log (blog.naver.com/the-boutique-log/224448314256), rights unverified, resized
 - photos/chuncheon-makguksu-bowl-01.webp: Photo: Naver blog @the-boutique-log (blog.naver.com/the-boutique-log/224448314256), rights unverified, resized
+- photos/boseong-tea-hills-wide-01.webp: Photo: Naver blog @kkotgil_official (blog.naver.com/kkotgil_official/224502143559), rights unverified, resized
+- photos/boseong-cedar-path-tea-01.webp: Photo: Naver blog @kkotgil_official (blog.naver.com/kkotgil_official/224502143559), rights unverified, resized
+- photos/boseong-tea-valley-01.webp: Photo: Naver blog @kkotgil_official (blog.naver.com/kkotgil_official/224502143559), rights unverified, resized
+- photos/boseong-tea-rows-forest-01.webp: Photo: Naver blog @kkotgil_official (blog.naver.com/kkotgil_official/224502143559), rights unverified, resized
+- photos/boseong-tea-curves-green-01.webp: Photo: Naver blog @getworld101 (blog.naver.com/getworld101/224455127294), rights unverified, resized
+- photos/boseong-cedar-forest-trail-01.webp: Photo: Naver blog @getworld101 (blog.naver.com/getworld101/224455127294), rights unverified, resized
