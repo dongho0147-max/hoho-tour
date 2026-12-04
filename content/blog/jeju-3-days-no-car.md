@@ -37,7 +37,7 @@ faq:
   - q: "What are Seongsan Ilchulbong's hours and fee?"
     a: "Adults 5,000 KRW, teenagers and children 2,500 KRW. March to April and September to October 05:00 to 19:00, May to August 04:30 to 20:00, November to February 06:00 to 18:00. The last ticket is 1 hour before closing. It is closed on the first Monday of every month (the next day if that Monday is a holiday). Parking is free. The climb is steep but short, about 20 to 30 minutes on a clear stepped path. In winter the sun rises around 7:30, so start early for sunrise. Sources: VISITKOREA, Visit Jeju."
   - q: "Do I need a reservation to hike Hallasan?"
-    a: "Not for every trail. The official reservation system says the Eorimok, Yeongsil, Donnaeko, Seokguram and Eoseungsaeng courses need no reservation. Reservations are needed only for some sections of the Seongpanak and Gwaneumsa courses (Jindallaebat to Baengnokdam, and Samgakbong to Baengnokdam), and they open at 09:00 on the first business day of the previous month. That notice is dated May 2025, so check the current rules before you go. Sources: Hallasan reservation system, notice."
+    a: "Not for every trail. The official reservation system says the Eorimok, Yeongsil, Donnaeko, Seokguram and Eoseungsaeng courses need no reservation. Reservations are needed only for some sections of the Seongpanak and Gwaneumsa courses (Jindallaebat to Baengnokdam, and Samgakbong to Baengnokdam), and they open at 09:00 on the first business day of the previous month. The system opens each month's slots on the first business day of the previous month at 09:00 (January 2027 slots opened on 1 December 2026), so check the official site for the trail you want. Sources: Hallasan reservation system, notice."
   - q: "How do Jeju buses work?"
     a: "Red express buses (100s) link the airport with key stops and sights. Visit Jeju lists a base fare of 2,000 KRW, up to 3,000 KRW by distance, in an article older than the 2026 fares, so treat it as a ballpark. Blue buses (200, 300, 500) are city and intercity, green buses (400, 600, 700) are village buses with longer waits, and yellow buses (810, 820) cover sightseeing areas. Visit Jeju recommends a rechargeable transportation card from an airport convenience store. A free real-time bus app from the Jeju provincial government works in Korean, English, Chinese and Japanese, and KakaoMap has a real-time bus layer. Sources: Visit Jeju, bus system, Visit Jeju, public transportation."
 ---
@@ -53,17 +53,17 @@ Jeju has three useful bus systems, and you only need to learn two of them. Visit
 
 Buy a T-money card at a convenience store at the airport and top it up with about {{< pr "30,000 KRW" >}}. With the card, a city or local bus is {{< pr "1,150 KRW" >}}, and an express bus starts at {{< pr "2,000 KRW" >}} and goes up to 3,000 KRW by distance (fares as listed in October 2026, so they can change). You tap when you board and tap again when you get off, and the fare is calculated for you.
 
-> **🔥 Local tip:** Download Naver Map before you land and set it to English. It shows live bus times in Jeju, which Google Maps does not do well. Check the last bus home before you leave for the day, because east-coast buses thin out after 19:00.
+> **🔥 Local tip:** Download Naver Map before you land and set it to English. It shows live bus times in Jeju, which Google Maps does not do well. Check the last bus home before you leave for the day. The 201 trunk bus leaves Jeju Bus Terminal from 05:40 to 21:35 every 15 to 20 minutes (travel site citing the 2026 timetable), but the last runs from Seongsan to the city are earlier, and express 101 comes only every 30 to 40 minutes.
 
 If a full bus day sounds like too much planning, a small-group [day tour](https://www.klook.com/en-US/activity/189127-jeju-east-west-south-shared-day-tour/?aid=145455) does the same east-coast loop with hotel pickup, and it is the simplest fix for day 2.
 
 ## 🌅 Day 1: Jeju City on foot and by bus
 
-Land, drop your bags, and stay near the old downtown or the airport area. Both work, but old downtown puts you closer to the market and the evening food streets, while the airport area is quieter. Check the route and bus number on the day, because routes change.
+From the airport, bus 325 goes to the Dongmun Market area. Land, drop your bags, and stay near the old downtown or the airport area. Both work, but old downtown puts you closer to the market and the evening food streets, while the airport area is quieter. Check the route and bus number on the day, because routes change.
 
 Spend the afternoon walking. Start at **Dongmun Traditional Market**, which is the loud, crowded heart of the city. Go hungry and graze: fried chicken skewers, tangerine juice, and the small fried snacks the stalls sell by weight.
 
-> **🔥 Local tip:** The day market runs about 07:00 to 21:00 (it varies by shop) and the night market 18:00 to 24:00 from November to April, closing early when stalls sell out, and the 19:00 to 21:00 night-market rush is the busiest stretch. Go before 19:00 if you want the stalls quieter.
+> **🔥 Local tip:** The day market runs about 07:00 to 21:00 (it varies by shop) and the night market 18:00 to 24:00 from November to April (Visit Jeju), closing early when stalls sell out, and the 19:00 to 21:00 night-market rush is the busiest stretch. Go before 19:00 if you want the stalls quieter.
 
 {{< sticker kind="yum" >}}
 
@@ -81,7 +81,7 @@ Day 2 is the big one, and the bus makes it work if you start early. Take express
 
 From Hamdeok, stay on the eastbound trunk bus toward Seongsan. The ride takes another hour or so, and the bus stops at **Seongeup Folk Village** on the way. Get off there for an hour. The village is a small cluster of thatched stone houses, and it is {{< mk "free to walk" >}} through. It is also the best place on this route to see what a Jeju farmhouse actually looked like.
 
-End the day at Seongsan Ilchulbong, the tuff cone on the eastern tip. The stair climb to the top is steep but short, about 20 to 30 minutes, and the crater view is worth it. From November to February it is open 06:00 to 18:00 and the last ticket is one hour before closing. It closes on the first Monday of each month, so check the day before. The last bus back to Jeju City leaves Seongsan in the early evening, so plan to be on it. If that timing feels tight, a private car with a driver covers the same east loop without the bus timetable.
+End the day at Seongsan Ilchulbong, the tuff cone on the eastern tip. The stair climb to the top is steep but short, about 20 to 30 minutes, and the crater view is worth it. From November to February it is open 06:00 to 18:00 and the last ticket is one hour before closing. It closes on the first Monday of each month (7 December in 2026), so check the day before. The last bus back to Jeju City leaves Seongsan in the early evening, so plan to be on it. If that timing feels tight, a private car with a driver covers the same east loop without the bus timetable.
 
 {{< figure src="images/photos/jeju-07.webp" alt="Seongsan Ilchulbong rising over Seongsan village and the sea" caption="Seongsan Ilchulbong rising over Seongsan village and the sea. Photo: Justin De La Ornell, CC BY 2.0" >}}
 
@@ -93,7 +93,7 @@ End the day at Seongsan Ilchulbong, the tuff cone on the eastern tip. The stair 
 
 ## ⛰️ Day 3: one mountain, or one coastal walk
 
-Day 3 is a choice, and you should pick one. Option A is Hallasan, the mountain in the middle of the island. Bus 240 runs from the Jeju bus terminal to the Eorimok trail entrance in under an hour, and the stop is a 10-15 minute walk from the trail. In winter (October to March) the Eorimok trail entrance closes to new hikers at 12:00 and you must start down from Witseoreum by 15:00, so take an early bus. The Eorimok trail is a steady uphill walk of about 5 km each way, and most people take 4 to 5 hours return. It does not reach the summit, but it gives you the forest and the high meadow, which is the point for most walkers.
+Day 3 is a choice, and you should pick one. Option A is Hallasan, the mountain in the middle of the island. Bus 240 runs from the Jeju bus terminal to the Eorimok trail entrance in under an hour, and the stop is a 10-15 minute walk from the trail. In winter (October to March 2027) all trails open to hikers at 05:00, and the Eorimok and Yeongsil entrances close to new hikers at 12:00 (Seongpanak and Gwaneumsa at 11:30, the new rule from 1 October 2026; Yonhap, 28 September 2026) and you must start down from Witseoreum by 15:00, so take an early bus. The Eorimok trail is a steady uphill walk of about 5 km each way, and most people take 4 to 5 hours return. It does not reach the summit, but it gives you the forest and the high meadow, which is the point for most walkers.
 
 Option B is an Olle Trail section, and it is the better pick if your legs are tired from day 2. The Olle trails are marked coastal walking routes, and the blue and orange ribbons are the markers you follow. Pick a flat section near Jeju City or Hamdeok, walk for 2 to 3 hours, and stop at a cafe when you feel like it. It is a walk, not a hike, and that is the appeal.
 
@@ -149,9 +149,10 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 | Day 2 | Express bus 101 to Hamdeok | Seongeup Village, Seongsan climb | Bus back to Jeju City | Leave Seongsan by early evening |
 | Day 3 | Hallasan Eorimok or Olle walk | Cafe stop, slow afternoon | Pack, one last market snack | City buses run late |
 
-{{< premium-stay id="jeju-jw" reason="A resort hotel as a comfortable base on Jeju. Check current rates and rooms on Klook." >}}
+{{< premium-stay id="jeju-jw" reason="A resort hotel base on Jeju. Pick a stay near a trunk bus stop, since the whole plan runs on buses. Check current rates and rooms on Klook." >}}
 
 ## 🍽️ Keep eating around Jeju
 
 - [East Jeju in one day: Seongsan, Udo, and Seopjikoji](/blog/jeju-east-seongsan-udo/) - the full east-coast loop from this guide, with the Udo ferry and the last-boat times.
 - [Jeju west coast: Aewol, oreum, and cafes](/blog/jeju-west-aewol-oreum-cafes/) - the other side of the island, for the cafe streets and the sunset oreum walk.
+
