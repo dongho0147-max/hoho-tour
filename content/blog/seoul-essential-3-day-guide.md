@@ -2,6 +2,15 @@
 title: "Seoul Essential 3-Day Guide for First-Time Visitors"
 description: "A realistic Seoul 3-day itinerary for first-time visitors: Gyeongbokgung and Bukchon on day 1, Hongdae and Yeouido on the Han River on day 2, Gwangjang, Dongdaemun, Myeongdong and N Seoul Tower on day 3, plus airport, subway, and money tips from a Seoul local."
 date: 2026-11-12
+featured: true
+prices_checked: "2026-12-04"
+booking:
+  - text: "Book the AREX express ticket before you land - it sells out on busy weekends"
+    href: "https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon/"
+  - text: "Hanbok rental near Gyeongbokgung - entry to the palace is free in hanbok"
+    href: "https://www.klook.com/en-US/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/"
+  - text: "N Seoul Tower observatory tickets - skip the ticket line at sunset"
+    href: "https://www.klook.com/en-US/activity/412-n-seoul-tower-seoul/"
 image: "images/photos/seoul-gyeonghoeru-01.webp"
 image_alt: "Gyeonghoeru Pavilion on its pond at Gyeongbokgung under a blue sky"
 regions: ["seoul"]
@@ -82,7 +91,7 @@ faq:
   - q: "Can I walk around Bukchon in the evening?"
     a: "Not in the Red Zone. Tourists, except people with accommodation there or shoppers in the area, cannot enter from 17:00 to 10:00 the next day, and a 100,000 KRW fine has applied since March 2025. Plan Bukchon for the day. Sources: VISITKOREA, Visit Seoul."
   - q: "What is the cheapest way from Incheon Airport?"
-    a: "The AREX all-stop train to Hongik University Station takes about 1 hour and costs from 4,750 KRW. Limousine bus 6002 takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW. Sources: Visit Seoul, Airport to City (as of June 2026); airportrailroad.com fare table (checked Dec 2026)."
+    a: "The AREX all-stop train to Hongik University Station takes about 52 minutes and costs from 4,650 KRW. Limousine bus 6002 takes about 1 hour 10 minutes and costs 16,000 to 18,000 KRW. Sources: Visit Seoul, Airport to City (as of June 2026); airportrailroad.com fare table (checked Dec 2026)."
   - q: "How much is the N Seoul Tower observatory?"
     a: "29,000 KRW for adults and 23,000 KRW for children, weekdays 10:00 to 22:30 and weekends and holidays 10:00 to 23:00. Seniors 65 and over pay the child price. Floors 1 to 4 are free, and the tower is open every day (checked Dec 2026). Source: N Seoul Tower."
   - q: "Is there something to see at Cheonggyecheon at night?"
@@ -94,7 +103,7 @@ Three days is the sweet spot for a first trip to Seoul. One day is a blur. Five 
 
 {{< sticker kind="backpack" >}}
 
-How was this guide checked? Prices and hours come from recent listings and official pages, checked November 2026. We are a Seoul local blog, and we label anything we have not verified the same way. Treat the big numbers as a shape, not a promise, and check the expensive ones before you go.
+How was this guide checked? Prices and hours come from recent listings and official pages, checked December 2026. We are a Seoul local blog, and we label anything we have not verified the same way. Treat the big numbers as a shape, not a promise, and check the expensive ones before you go.
 
 {{< figure src="images/photos/seoul-02.webp" alt="Geunjeongjeon throne hall at Gyeongbokgung" caption="Geunjeongjeon throne hall at Gyeongbokgung. Photo: Basile Morin, CC BY-SA 4.0" >}}
 
@@ -109,7 +118,7 @@ You land at Incheon Airport, about an hour from central Seoul. Pick one of these
 | Option | Time | Cost (one way) | Best for |
 |---|---|---|---|
 | AREX Express train | About 43 min to Seoul Station (Terminal 1) | 13,000 KRW (AREX official) | Seoul Station hotels, big luggage |
-| AREX all-stop train | About 1 hour to Hongik University Station | From 4,750 KRW | Hongdae stays, tight budgets |
+| AREX all-stop train | About 52 min to Hongik University Station | From 4,650 KRW | Hongdae stays, tight budgets |
 | Airport limousine bus 6002 (stops at Hongik University Station) | About 1 hour 10 min | 16,000 to 18,000 KRW | Hotels near a bus stop |
 | Taxi | 60-90 min | 60,000-80,000 KRW | 3-4 people with luggage |
 
@@ -117,7 +126,7 @@ If you want the express ticket sorted before you land, book it ahead and activat
 
 ### 💳 What should you sort out on day one?
 
-- **Get a T-money card** at any convenience store at the airport (about {{< pr "5,000 KRW" >}} for the card, then top up). It works on the subway, buses, and even at convenience stores. Tap in, tap out.
+- **Get a T-money card** at any convenience store at the airport (about {{< pr "3,000-5,000 KRW" >}} for the card depending on the design, then top up). It works on the subway, buses, and even at convenience stores. Tap in, tap out.
 - **Cash vs card:** Cards work almost everywhere in Seoul, including street stalls in Myeongdong. Keep {{< pr "20,000-30,000 KRW" >}} in cash for small markets.
 - **eSIM or SIM:** Buy an eSIM before you fly, or a tourist SIM at the airport. You will use maps constantly, so do not rely on public Wi-Fi.
 - **No tipping.** It is not expected in Korea. Good service is the default.
@@ -201,7 +210,7 @@ If Hongdae cafes are your thing, the [Seoul cafe crawl](/blog/seoul-cafes-seongs
 
 ### 🚲 Take the afternoon to the Han River
 
-Take the subway to **Yeouido Hangang Park**. It is the nearest big river park to Hongdae, about 2.9 km in a straight line (Banpo is about 7.6 km and across the river, so we skip it on this plan). Rent a bike for about {{< hl "3,000 KRW" >}} per hour, or just walk the riverside path. Banpo Bridge runs a rainbow fountain show from mid-March to October only. The 2026 season ended on October 31, so skip it in winter.
+Take the subway to **Yeouido Hangang Park**. It is the nearest big river park to Hongdae, about 2.9 km in a straight line (Banpo is about 7.6 km and across the river, so we skip it on this plan). Rent a bike for {{< hl "3,300 KRW" >}} per hour at the park rental shop, or just walk the riverside path. Banpo Bridge runs a rainbow fountain show from mid-March to October only. The 2026 season ended on October 31, so skip it in winter.
 
 Buy instant noodles and a boiled egg at the park convenience store and eat them on the riverbank. It is a small ritual for Seoulites, and it costs less than {{< pr "5,000 KRW" >}}. The full night version, cruise and all, lives in the [Han River night guide](/blog/seoul-night-han-river-cruise-ramyeon/).
 
