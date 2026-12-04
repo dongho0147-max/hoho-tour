@@ -374,3 +374,10 @@ del-pino-goseong:
   href: "https://www.klook.com/en-US/hotels/detail/268126-del-pino/?aid=145455"
   image: "images/photos/stay-del-pino-klook.webp"
   credit: "Photo: Klook hotel listing"
+jeju-ramada-city-hall:
+  name: "Ramada Jeju City Hall"
+  name_ko: "라마다 제주 시티홀"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/427743-ramada-jeju-city-hall/?aid=145455"
+  image: "images/photos/stay-ramada-jeju-city-hall-klook.webp"
+  credit: "Photo: Klook hotel listing"

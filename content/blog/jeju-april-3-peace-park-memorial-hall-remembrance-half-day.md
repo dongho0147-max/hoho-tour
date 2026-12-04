@@ -81,6 +81,12 @@ Take photos of the landscape if you wish. Do not photograph other visitors who a
 
 I did not verify bus routes, so check the official Jeju bus information site (bus.jeju.go.kr) or a map app on the day. A taxi from Jeju City is simplest. Taxi fare is **확인 필요**.
 
+## 🏨 Where to stay: Ramada Jeju City Hall
+
+**Ramada Jeju City Hall** is a hotel in Jeju City, near the city hall. I did not confirm the nightly price or the travel time to the park, so check both on Klook.
+
+{{< premium-stay id="jeju-ramada-city-hall" reason="A hotel in Jeju City near the city hall. Check current rates and rooms on Klook." >}}
+
 ## ✅ The half day at a glance
 
 | Time | Stop | Cost (adult) |

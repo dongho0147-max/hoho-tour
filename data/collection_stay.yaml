@@ -219,6 +219,11 @@ groups:
         guides: [jeju-west-aewol-oreum-cafes]
         reason: "A resort in Hallim, on the west side of Jeju. Check current rates and rooms on Klook."
         reason_ko: "제주 서쪽 한림에 있는 리조트예요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: jeju-ramada-city-hall
+        guides: [jeju-april-3-peace-park-memorial-hall-remembrance-half-day]
+        reason: "A hotel in Jeju City near the city hall. Check current rates and rooms on Klook."
+        reason_ko: "제주시청 가까이에 있는 제주시 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+
   - id: tokyo
     name: "Tokyo"
     name_ko: "도쿄"
