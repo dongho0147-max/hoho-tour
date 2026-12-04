@@ -360,3 +360,10 @@ seoul-orakai-insadong-suites:
   href: "https://www.klook.com/en-US/hotels/detail/268388-orakai-insadong-suites/?aid=145455"
   image: "images/photos/stay-orakai-insadong-klook.webp"
   credit: "Photo: Klook hotel listing"
+iksan-topcloud-hotel:
+  name: "Topcloud Hotel Iksan"
+  name_ko: "탑클라우드호텔 익산"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/977607-topcloud-hotel-iksan/?aid=145455"
+  image: "images/photos/stay-topcloud-iksan-klook.webp"
+  credit: "Photo: Klook hotel listing"

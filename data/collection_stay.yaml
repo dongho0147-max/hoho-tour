@@ -153,6 +153,11 @@ groups:
         guides: [gwangju-one-day-ktx-songjeong-yangnim-mudeungsan]
         reason: "A big-brand hotel as a comfortable base for the night in Gwangju. Check current rates and rooms on Klook."
         reason_ko: "광주에서 하룻밤 편하게 묵을 수 있는 글로벌 브랜드 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+      - id: iksan-topcloud-hotel
+        guides: [iksan-mireuksa-baekje-world-heritage-2-day]
+        reason: "A hotel in Iksan city, about 1.2 km from Iksan Station. Check current rates and rooms on Klook."
+        reason_ko: "익산역에서 약 1.2km 떨어진 익산 시내 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요."
+
   - id: gyeongsang
     name: "Gyeongsang"
     name_ko: "경상"
