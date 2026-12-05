@@ -405,3 +405,10 @@ jeongseon-high1-condominium:
   href: "https://www.klook.com/en-US/hotels/detail/68037-high1-condominium/?aid=145455"
   image: "images/photos/stay-high1-condo-klook.webp"
   credit: "Photo: Klook hotel listing"
+nami-jeonggwanru:
+  name: "Nami Island Hotel Jeonggwanru"
+  name_ko: "남이섬 호텔정관루"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/1976696-nami-island-hotel-jeonggwanru/?aid=145455"
+  image: "images/photos/stay-nami-jeonggwanru-klook.webp"
+  credit: "Photo: Klook hotel listing"

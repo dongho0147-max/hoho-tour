@@ -1379,3 +1379,7 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/gochang-dolmen-boulder-01.webp: Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097), rights unverified, resized
 - photos/gochang-dolmen-flat-stone-01.webp: Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097), rights unverified, resized
 - photos/gochang-dolmen-trail-01.webp: Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097), rights unverified, resized
+- photos/nami-metasequoia-lane-jmskyt-01.webp: Photo: Naver blog @jmskyt (blog.naver.com/jmskyt/224495374330), rights unverified, resized
+- photos/nami-ginkgo-heart-path-jmskyt-01.webp: Photo: Naver blog @jmskyt (blog.naver.com/jmskyt/224495374330), rights unverified, resized
+- photos/nami-ferry-wharf-jmskyt-01.webp: Photo: Naver blog @jmskyt (blog.naver.com/jmskyt/224495374330), rights unverified, resized
+- photos/stay-nami-jeonggwanru-klook.webp: premium stay card, hotel photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/1976696-nami-island-hotel-jeonggwanru/), uncropped; hotel name matches the listing page (en-US title verified 2026-12-05).
