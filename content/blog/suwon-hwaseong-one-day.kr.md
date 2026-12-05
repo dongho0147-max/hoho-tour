@@ -187,3 +187,5 @@ map_note: "방화수류정은 확인된 좌표를 찾지 못해 추측하지 않
 | 저녁 | 팔달문 일대 | 수원 갈비 저녁, 이후 귀가 |
 
 성곽 하나를 끝냈으니 역사 하루를 더 해볼까요? [경주 당일 가이드](/kr/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/)는 KTX로 가서 고분과 사찰로 같은 매력을 보여 줘요. 갈비가 바비큐 공부를 더 하고 싶게 만든다면, [서울 노포](/kr/blog/seoul-old-restaurants-baekban-bbq/)도 읽어 보세요.
+
+{{< tourbox >}}

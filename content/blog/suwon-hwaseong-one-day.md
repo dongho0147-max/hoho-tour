@@ -179,3 +179,5 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 | Evening | Paldalmun area | Suwon galbi dinner, then the train back |
 
 One fortress down, one more history day to go? The [Gyeongju one-day guide](/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/) does the same trick with tombs and temples by KTX. And if tonight's galbi leaves you wanting the full barbecue education, [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/) runs beef soup at dawn, baekban at noon, and barbecue at night.
+
+{{< tourbox >}}

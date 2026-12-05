@@ -190,3 +190,5 @@ stops:
 ## 🍽️ 동해안 다음 코스
 
 - [서울에서 1박 속초·설악산](/kr/blog/sokcho-seorak-one-night-from-seoul/) - 동해안을 따라 올라가는 다음 정거장으로, 산, 해변, 같은 1박 리듬이에요.
+
+{{< tourbox >}}

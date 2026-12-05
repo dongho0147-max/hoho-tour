@@ -95,3 +95,5 @@ faq:
 - 고성군 관광포털: 잠수부횟집(gwgs.go.kr/prog/foodData/tour/sub04_03/F2/view.do?cntNo=38), 대진항 수산시장(cntNo=60)
 - khfeed.com 2026.10.30(2차): 출입신고소, 소요시간, 대중교통
 - 클룩 델피노(klook.com/en-US/hotels/detail/268126-del-pino/)
+
+{{< tourbox >}}

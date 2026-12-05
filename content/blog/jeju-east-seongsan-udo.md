@@ -157,3 +157,5 @@ The bus option works, but it has one weak point: the last bus from Seongsan to J
 - [Jeju in 3 days without a rental car](/blog/jeju-3-days-no-car/) - the no-car base plan for this east-coast day, with bus numbers and fares.
 - [Jeju west coast: Aewol, oreum, and cafes](/blog/jeju-west-aewol-oreum-cafes/) - the other side of the island, for the cafe streets and the sunset oreum walk.
 
+
+{{< tourbox >}}

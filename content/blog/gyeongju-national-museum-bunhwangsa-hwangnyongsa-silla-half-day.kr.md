@@ -94,3 +94,5 @@ faq:
 | 16:30 | 역사문화관(운영 확인) | 확인 필요 |
 
 {{< sticker kind="checklist" >}}
+
+{{< tourbox >}}

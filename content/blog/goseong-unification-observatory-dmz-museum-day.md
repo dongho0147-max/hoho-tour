@@ -95,3 +95,5 @@ Skip Monday if the museum matters. Skip it when it rains or fogs, because the vi
 - Goseong County tourism portal: Jamsubu Hoetjip (gwgs.go.kr/prog/foodData/tour/sub04_03/F2/view.do?cntNo=38), Daejin Port Fish Market (cntNo=60).
 - khfeed.com, 30 Oct 2026 (secondary): registration post, time, public transport.
 - Klook, Del Pino (klook.com/en-US/hotels/detail/268126-del-pino/).
+
+{{< tourbox >}}

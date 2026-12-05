@@ -283,3 +283,5 @@ The old-school version of that dinner, beef soup at dawn and barbecue at night, 
 | Day 1 | Gyeongbokgung, 10:00 ceremony | Tongin Market lunch, Bukchon, Insadong | Cheonggyecheon Stream |
 | Day 2 | Hongdae cafes and shops | Yeouido Han River bikes or walk | Riverside at dusk |
 | Day 3 | Gwangjang Market breakfast, Dongdaemun Design Plaza | Myeongdong food street and shopping | N Seoul Tower at sunset, then dinner |
+
+{{< tourbox >}}

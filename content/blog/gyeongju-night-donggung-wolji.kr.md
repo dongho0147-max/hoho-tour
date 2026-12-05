@@ -167,3 +167,5 @@ faq:
 
 **밤 산책은 도시의 절반일 뿐이에요.** 불국사, 낮의 고분, 황리단길 간식 투어는 [KTX로 하루 경주: 불국사, 고분, 황리단길](/kr/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/)에서 읽어 보세요.
 
+
+{{< tourbox >}}

@@ -170,3 +170,5 @@ stops:
 - [서울 3일: 필수 코스](/kr/blog/seoul-essential-3-day-guide/) - 이 겨울 가이드가 더 긴 여행의 한 정거장이라면 보는 서울 전체 기본 계획이에요.
 
 {{< premium-stay id="seoul-lotte-world" reason="송파구 올림픽로에 있는 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요." >}}
+
+{{< tourbox >}}

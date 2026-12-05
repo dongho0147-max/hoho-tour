@@ -185,3 +185,5 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 Daegu sits on the same KTX line as two of our other favorite trips. North toward Seoul, [Gyeongju in One Day by KTX](/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/) pairs **Bulguksa Temple** with the tomb park an hour away. South, [Busan in Two Bowls](/blog/busan-pork-soup-milmyeon/) keeps the food theme going with pork soup and milmyeon at the end of the line.
 
+
+{{< tourbox >}}

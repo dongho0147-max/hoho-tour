@@ -1294,3 +1294,11 @@ body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.
 .home-map--first .map-pin.is-selected text{transform:none;font-weight:800}
 @media(max-width:700px){.home-map--first .map-pins{font-size:13px}.home-map--first .map-pin text{stroke-width:4px}}
 html .home-map--first .map-pin.is-selected text,html:not(.is-touch) .home-map--first .map-pin[data-href]:hover text,html .home-map--first .map-pin[data-href].is-hot text{font-size:1em;transform:none;stroke-width:4px;font-weight:800}
+.tourbox{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-md);
+  padding:18px 20px;margin:1.8em 0}
+.tourbox__label{margin:0 0 8px;font:700 11px/1.4 var(--font-sans);letter-spacing:.18em;text-transform:uppercase;color:var(--coral-ink)}
+.tourbox__list{margin:0;padding:0;list-style:none}
+.tourbox__list li{margin:0;padding:7px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.5}
+.tourbox__list li:first-child{border-top:0;padding-top:0}
+.tourbox__list li:last-child{padding-bottom:0}
+.tourbox__list a{font-weight:600}

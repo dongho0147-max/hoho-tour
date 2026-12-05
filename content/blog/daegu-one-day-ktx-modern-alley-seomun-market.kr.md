@@ -228,3 +228,5 @@ map_note: "약령시 한약재 시장은 지도에 없습니다. 확인된 좌�
 
 서울 쪽으로는 [경주 당일치기](/kr/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/)가 가까워요. 불국사와 **고분공원**을 묶어요. 남쪽으로는 [부산 돼지국밥·밀면](/kr/blog/busan-pork-soup-milmyeon/)이 먹거리 테마를 이어가요.
 
+
+{{< tourbox >}}

@@ -296,3 +296,5 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 If you do not have a car, these save you the transfers. Bobaljae is a free open road with no ticket, so there is nothing to book for it.
 
 _Fact sources (checked November 28, 2026): **Gosu Cave** (gosucave.co.kr), Mancheonha Skywalk (danyang.go.kr/tour/1926, dytc.or.kr/mancheonha), Suyanggae Light Tunnel (ledtunnel.co.kr), Dodamsambong cruise (danyangcruise.co.kr), Danyang River Jando (danyang.go.kr/geopark/1790), Danyang Tourist Hotel Edelweiss (danyang.go.kr), Danyang County transport info (danyang.go.kr/tour/1919), Sono Belle Danyang notice (sonohotelsresorts.com/belle_dy/notice), Bobaljae Pass (Chungbuk Nadeuri tour.chungbuk.go.kr, Korea Beyond Seoul koreabeyondseoul.com, Haruharu travel blog haruharu-11.tistory.com)._
+
+{{< tourbox >}}

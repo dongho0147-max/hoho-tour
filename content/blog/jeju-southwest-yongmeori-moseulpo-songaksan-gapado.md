@@ -121,3 +121,5 @@ Every adult needs original photo ID. Winter wind cancels sailings often, so call
 | 18:00 | Sanbangsan hot spring | 14,000 won |
 
 {{< sticker kind="checklist" >}}
+
+{{< tourbox >}}

@@ -141,3 +141,5 @@ KTX from Yongsan Station to Jeonju Station takes about 1 hour 40 minutes. The ex
 ## 🍽️ Keep eating around Jeonju
 
 - [Jeonju in one day: hanok, bibimbap, and Gaekridan](/blog/jeonju-one-day-hanok-bibimbap-gaekridan/) - the daytime plan that pairs with this evening, with the bibimbap spots and the daytime market walk.
+
+{{< tourbox >}}

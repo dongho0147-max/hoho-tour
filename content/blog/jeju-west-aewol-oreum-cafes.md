@@ -166,3 +166,5 @@ A private car with a driver is the other easy option, and it lets you set your o
 
 Want more Jeju after this? The [East Jeju one-day route](/blog/jeju-east-seongsan-udo/) covers Seongsan, **Udo Island**, and Seopjikoji on the other coast, and the [Jeju 3-day guide without a rental car](/blog/jeju-3-days-no-car/) strings the whole island together by bus.
 
+
+{{< tourbox >}}

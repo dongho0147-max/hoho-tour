@@ -179,3 +179,5 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 | Afternoon | Jeondong Cathedral and Omokdae | Cathedral front, then the viewpoint over the rooftops |
 | Late afternoon | Gaekridan-gil | Coffee and a slow hour in a cafe |
 | Evening | Jeonju Station | KTX back to Seoul, or stay the night in a hanok guesthouse |
+
+{{< tourbox >}}

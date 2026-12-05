@@ -193,3 +193,5 @@ landmarks:
 | 둘째 날 정오 무렵 | 속초 | 서울행 버스 |
 
 동해안이 마음에 들었다면 남쪽으로 이어가세요. [강릉 1박 가이드](/kr/blog/gangneung-one-night-ktx-coffee-gyeongpo/)가 커피거리와 **경포해변**을 이어 주고, [부산의 두 그릇](/kr/blog/busan-pork-soup-milmyeon/)이 같은 방식으로 더 남쪽 도시를 다뤄요.
+
+{{< tourbox >}}

@@ -136,3 +136,5 @@ Jongno is a good example. One station puts you next to **Jogyesa Temple** and it
 Now that you can ride the city, go eat in it: the [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts at Gwangjang Market, and the [Seoul cafe crawl](/blog/seoul-cafes-seongsu-yeonnam-ikseon/) runs three cafe neighborhoods in one day.
 
 {{< premium-stay id="seoul-josun-palace" reason="A high-end hotel on Teheran-ro in Gangnam-gu. Check current rates and rooms on Klook." >}}
+
+{{< tourbox >}}

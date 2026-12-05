@@ -134,3 +134,5 @@ stops:
 시장을 나와도 배가 고프다면 [서울의 노포](/kr/blog/seoul-old-restaurants-baekban-bbq/)가 이어지고, [서울 카페 크롤](/kr/blog/seoul-cafes-seongsu-yeonnam-ikseon/)은 익선동 한옥 골목에서 하루를 마무리해요.
 
 {{< premium-stay id="seoul-westin-josun" reason="서울 도심 중구 소공로에 있는 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요." >}}
+
+{{< tourbox >}}

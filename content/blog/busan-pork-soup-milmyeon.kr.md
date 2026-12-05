@@ -155,3 +155,5 @@ faq:
 
 **국밥은 여행의 절반일 뿐이에요.** 이 식당들 주변의 해변, 스카이캡슐, 감천, 시장은 [부산 2일 코스: 해운대, 광안리, 감천](/kr/blog/busan-2-day-haeundae-gwangalli-gamcheon/)에서 읽어 보세요.
 
+
+{{< tourbox >}}

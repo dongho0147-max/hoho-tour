@@ -157,3 +157,5 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 - [East Jeju in one day: Seongsan, Udo, and Seopjikoji](/blog/jeju-east-seongsan-udo/) - the full east-coast loop from this guide, with the Udo ferry and the last-boat times.
 - [Jeju west coast: Aewol, oreum, and cafes](/blog/jeju-west-aewol-oreum-cafes/) - the other side of the island, for the cafe streets and the sunset oreum walk.
 
+
+{{< tourbox >}}

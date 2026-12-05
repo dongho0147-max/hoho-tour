@@ -121,3 +121,5 @@ Skip the crawl if you only like one kind of cafe, because the whole point is the
 Still hungry after the crawl? The [slow food walk through the old markets](/blog/seoul-market-food-walk/) starts at Gwangjang Market with bindaetteok and mayak gimbap, and [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/) runs beef soup at dawn, baekban at noon, and barbecue at night.
 
 {{< premium-stay id="seoul-mercure-hongdae" reason="A hotel on Yanghwa-ro in Mapo-gu, a short ride from Yeonnam-dong. Check current rates and rooms on Klook." >}}
+
+{{< tourbox >}}

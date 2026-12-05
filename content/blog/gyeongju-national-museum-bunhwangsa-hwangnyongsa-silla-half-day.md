@@ -94,3 +94,5 @@ The **Hwangnyongsa History and Culture Hall** next door is closed for a new seco
 | 16:30 | History Hall (check status) | 확인 필요 |
 
 {{< sticker kind="checklist" >}}
+
+{{< tourbox >}}

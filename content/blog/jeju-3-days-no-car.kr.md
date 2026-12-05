@@ -170,3 +170,5 @@ faq:
 - [하루 만에 도는 동제주: 성산, 우도, 섭지코지](/kr/blog/jeju-east-seongsan-udo/) - 이 글의 동쪽 해안 코스를 전부 담았고, 우도 배편과 막배 시간까지 나와요.
 - [제주 서쪽 해안: 애월, 오름, 카페](/kr/blog/jeju-west-aewol-oreum-cafes/) - 섬의 반대편, 카페 거리와 일몰 오름 산책 코스예요.
 
+
+{{< tourbox >}}

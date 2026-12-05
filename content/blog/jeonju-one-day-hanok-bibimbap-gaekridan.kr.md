@@ -203,3 +203,5 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 | 오후 | 전동성당과 오목대 | 성당(17:00까지), 그다음 전망 |
 | 늦은 오후 | 객리단길 | 커피와 카페에서의 느린 한 시간 |
 | 저녁 | 전주역 | 서울행 KTX, 또는 한옥 게스트하우스에서 1박 |
+
+{{< tourbox >}}

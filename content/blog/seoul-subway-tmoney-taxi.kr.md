@@ -152,3 +152,5 @@ stops:
 이제 도시를 탈 줄 알게 되었으니, 먹으러 가 보세요. [오래된 시장을 느긋하게 도는 먹거리 투어](/kr/blog/seoul-market-food-walk/)는 광장시장에서 시작하고, [서울 카페 크롤](/kr/blog/seoul-cafes-seongsu-yeonnam-ikseon/)은 하루에 카페 동네 세 곳을 돌아요.
 
 {{< premium-stay id="seoul-josun-palace" reason="강남구 테헤란로의 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요." >}}
+
+{{< tourbox >}}

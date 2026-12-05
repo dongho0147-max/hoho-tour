@@ -182,3 +182,5 @@ Skip the overnight plan if you only want the mountain and nothing else. A day to
 | Day 2 midday | Sokcho Express Bus Terminal | Bus back to Seoul |
 
 If the east coast has you hooked, keep going south: the [Gangneung one-night guide](/blog/gangneung-one-night-ktx-coffee-gyeongpo/) pairs coffee street with **Gyeongpo Beach** an hour down the coast. And if this trip turned you into a regional food hunter, [Busan in two bowls](/blog/busan-pork-soup-milmyeon/) is the same idea further south: one city, two signature dishes.
+
+{{< tourbox >}}

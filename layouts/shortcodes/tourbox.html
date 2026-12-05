@@ -1,0 +1,21 @@
+{{/* tourbox.html: a box of up to 5 Klook tours & tickets matched to the
+   current guide (2026-12-05). Data lives in data/tours.yaml, keyed by the
+   guide's blog slug (no .kr suffix). English titles and en-US Klook URLs
+   with aid=145455 on both language versions, per the affiliate platform's
+   mapping; aff-link keeps the aid idempotent. Renders nothing when the
+   guide has no entry, so it is safe to drop into any guide.
+   Usage: {{< tourbox >}} */}}
+{{ $slug := replaceRE `\.kr$` "" .Page.File.BaseFileName }}
+{{ $tours := index site.Data.tours $slug }}
+{{ if $tours }}
+{{ $ko := in (slice "ko" "kr") .Page.Language.Lang }}
+<div class="tourbox">
+<p class="tourbox__label">{{ cond $ko "Klook 투어 & 티켓" "Tours & tickets on Klook" }}</p>
+<ul class="tourbox__list">
+{{ range $tours }}
+{{ $final := partial "aff-link.html" (dict "href" .url) }}
+<li><a href="{{ $final }}" target="_blank" rel="sponsored noopener">{{ .title }}</a></li>
+{{ end }}
+</ul>
+</div>
+{{ end }}

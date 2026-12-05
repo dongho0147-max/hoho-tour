@@ -138,3 +138,5 @@ Seomyeon puts the 24-hour gukbap alley and Lines 1 and 2 at your door, which sui
 
 Soup is only half the trip. For the beaches, the Sky Capsule, Gamcheon, and the markets around these restaurants, read [Busan in 2 Days: Haeundae, Gwangalli, and Gamcheon](/blog/busan-2-day-haeundae-gwangalli-gamcheon/).
 
+
+{{< tourbox >}}

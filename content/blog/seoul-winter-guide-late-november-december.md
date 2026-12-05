@@ -146,3 +146,5 @@ Three things that work in December.
 - [Seoul in 3 days: the essential route](/blog/seoul-essential-3-day-guide/) - the full Seoul base plan, if this winter guide is one stop on a longer trip.
 
 {{< premium-stay id="seoul-lotte-world" reason="A hotel on Olympic-ro in Songpa-gu. Check current rates and rooms on Klook." >}}
+
+{{< tourbox >}}

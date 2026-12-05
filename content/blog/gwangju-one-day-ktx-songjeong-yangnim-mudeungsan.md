@@ -253,3 +253,5 @@ One day covers the route above, but two things sit outside a day trip. The Natio
 {{< premium-stay id="gwangju-holiday-inn" reason="A big-brand hotel as a comfortable base for the night in Gwangju. Check current rates and rooms on Klook." >}}
 
 And if the southwest has you hooked, Jeonju and its hanok village make the natural next stop: the [Jeonju one-day guide](/blog/jeonju-one-day-hanok-bibimbap-gaekridan/) picks up right where this one ends.
+
+{{< tourbox >}}

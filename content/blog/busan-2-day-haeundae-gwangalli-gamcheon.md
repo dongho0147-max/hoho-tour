@@ -201,3 +201,5 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 Two days of beach walks work up an appetite. For the full bowl-by-bowl version of this trip, read [Busan in Two Bowls: Dwaeji Gukbap and Milmyeon](/blog/busan-pork-soup-milmyeon/): the 24-hour soup alley in Seomyeon, beef soup by Haeundae Beach, and the birthplace of milmyeon in Uam-dong.
 
+
+{{< tourbox >}}

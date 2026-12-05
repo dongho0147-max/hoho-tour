@@ -139,3 +139,5 @@ stops:
 {{< aff href="https://www.klook.com/en-US/activity/68099-gwangjang-market-food-and-fortress-walk/?aid=145455" text="클룩에서 광장시장 먹거리·성곽 워킹투어 보기" >}}
 
 {{< premium-stay id="seoul-mercure-hongdae" reason="마포구 양화로의 호텔로 연남동과 가까워요. 현재 요금과 객실은 클룩에서 확인하세요." >}}
+
+{{< tourbox >}}

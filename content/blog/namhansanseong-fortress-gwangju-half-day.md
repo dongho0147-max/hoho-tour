@@ -97,3 +97,5 @@ Skip it on Monday if the palace is your main goal. Skip it on an icy or snowy da
 - Gyeonggi-do Namhansanseong World Heritage Center: visiting and parking (gg.go.kr/namhansansung-2/contents/contents.do?ciIdx=1274&menuId=3486), transit (ciIdx=1286&menuId=3514), World Heritage page (ciIdx=1263&menuId=3473).
 - Gyeonggi news, 10 Nov 2025 (gnews.gg.go.kr, number 202511091614284691C094).
 - Gyeonggi-do magazine vol. 163 (gg.go.kr/myggd/vol163/sub3_2.html).
+
+{{< tourbox >}}

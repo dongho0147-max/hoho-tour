@@ -155,3 +155,5 @@ Prices and hours are as of December 2026 from the sources named; check Naver Map
 
 One day is enough for the sights, but Gyeongju changes after sunset. For the pond lights, the lit wooden bridge, and the late snack street, read [Gyeongju at Night: Donggung Palace, Wolji Pond, and Woljeonggyo](/blog/gyeongju-night-donggung-wolji/).
 
+
+{{< tourbox >}}

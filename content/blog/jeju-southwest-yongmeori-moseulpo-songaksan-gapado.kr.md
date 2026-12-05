@@ -121,3 +121,5 @@ faq:
 | 18:00 | 산방산탄산온천 | 14,000원 |
 
 {{< sticker kind="checklist" >}}
+
+{{< tourbox >}}

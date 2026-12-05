@@ -100,3 +100,5 @@ Visit Seoul lists two grilled-meat restaurants in Yongsan-gu. We did not verify 
 {{< sticker kind="tired-rest" >}}
 
 *How we checked this: written from official sources (Visit Korea, Visit Seoul, the museum's page via search, Klook) in December 2026, not from a visit. Hours and fees change, so confirm before you go.*
+
+{{< tourbox >}}

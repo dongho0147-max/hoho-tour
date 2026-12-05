@@ -143,3 +143,5 @@ The KTX from Seoul Station to Gyeongju Station (called Singyeongju until Decembe
 
 The night walk is only half the city. For **Bulguksa Temple**, the tombs in daylight, and the Hwangridan-gil snack crawl, read [Gyeongju in One Day by KTX: Bulguksa, Tombs, and Hwangridan-gil](/blog/gyeongju-one-day-ktx-bulguksa-hwangridan/).
 
+
+{{< tourbox >}}

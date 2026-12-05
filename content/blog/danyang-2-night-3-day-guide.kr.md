@@ -304,3 +304,5 @@ faq:
 차 없이 가거나 이동이 부담스럽다면 아래 상품이 있어요. 보발재는 입장권이 없는 무료 도로라 따로 예약할 상품은 없어요.
 
 _사실 확인 출처(2026년 11월 28일 확인): **고수동굴**(gosucave.co.kr), 만천하스카이워크(danyang.go.kr/tour/1926, dytc.or.kr/mancheonha), 수양개빛터널(ledtunnel.co.kr), 도담삼봉 유람선(danyangcruise.co.kr), 단양강 잔도(danyang.go.kr/geopark/1790), 단양관광호텔 에델바이스(danyang.go.kr), 단양군 교통정보(danyang.go.kr/tour/1919), 소노벨 단양 공지(sonohotelsresorts.com/belle_dy/notice), 보발재(충북나드리 tour.chungbuk.go.kr, Korea Beyond Seoul koreabeyondseoul.com, 하루하루 여행 블로그 haruharu-11.tistory.com)._
+
+{{< tourbox >}}

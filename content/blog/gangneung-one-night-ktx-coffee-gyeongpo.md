@@ -170,3 +170,5 @@ For a mid-range stay near the beach, Skybay Hotel Gyeongpo is a mid-range option
 ## 🍽️ Next on the east coast
 
 - [Sokcho and Seoraksan in one night from Seoul](/blog/sokcho-seorak-one-night-from-seoul/) - the next stop up the east coast, with the mountain, the beach, and the same overnight rhythm.
+
+{{< tourbox >}}

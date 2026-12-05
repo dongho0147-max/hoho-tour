@@ -295,3 +295,5 @@ map_note: "용산역은 서울 출발점이라 지도에서 뺍니다. 지도는
 {{< premium-stay id="gwangju-holiday-inn" reason="광주에서 하룻밤 편하게 묵을 수 있는 글로벌 브랜드 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요." >}}
 
 서남권이 마음에 들었다면 전주가 다음이에요. [전주 1일 가이드](/kr/blog/jeonju-one-day-hanok-bibimbap-gaekridan/)로 이어 가세요.
+
+{{< tourbox >}}

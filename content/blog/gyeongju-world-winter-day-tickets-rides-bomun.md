@@ -95,3 +95,5 @@ Parking lots 3 and 4 are free. Lots 1 and 2 cost 2,000 won a day with the Kakao 
 | 13:00 | Lunch break |
 | 15:00 | Afternoon pass starts |
 | 18:00 | Park closes |
+
+{{< tourbox >}}
