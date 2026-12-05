@@ -150,7 +150,7 @@ Start at Meiji Jingu, the forest shrine a minute from **Harajuku Station**, free
 
 Time Shibuya for late afternoon. Watch the scramble crossing from the station, then go up SHIBUYA SKY, the open-air rooftop on top of Shibuya Scramble Square. GO TOKYO lists adult tickets at {{< pr "3,000 yen" >}} before 3 PM and {{< pr "3,700 yen" >}} from 3 PM (updated April 2026, subject to availability). It is open 10:00 to 22:30, last admission 21:20, and sunset slots sell out days ahead, so book when your dates are fixed. Tickets open two weeks in advance at midnight Japan time. One new rule to know: since November 19, 2026, overseas buyers must show an original passport at entry, and the name has to match the booking.
 
-The Klook listing shows 4.7 out of 5 from over 47,000 reviews, which matches the crowds. If the sunset slot is gone, the free alternative is the observation floor of the Tokyo Metropolitan Government Building in Shinjuku, which the next day covers anyway.
+If the sunset slot is gone, the free alternative is the observation floor of the Tokyo Metropolitan Government Building in Shinjuku, which the next day covers anyway.
 
 {{< collage "images/photos/tokyo-naver-takeshita-01.webp|Takeshita Street in Harajuku, a pedestrian lane under a rainbow balloon arch|Photo: Naver blog @happyhobbang95" "images/photos/tokyo-naver-meiji-sake-01.webp|Sake barrels stacked along the Meiji Jingu approach, a woman seen from behind|Photo: Naver blog @happyhobbang95" >}}
 

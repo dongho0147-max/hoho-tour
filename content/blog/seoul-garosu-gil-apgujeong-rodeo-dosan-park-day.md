@@ -90,7 +90,7 @@ Visit Seoul's K-star Road page describes a 1 km route from Galleria to Cube Ente
 
 ## 🛏️ Where to sleep
 
-**Andaz Seoul Gangnam, by Hyatt**, 854 Nonhyeon-ro, Sinsa-dong, Gangnam-gu. Visit Seoul says it is directly connected to Apgujeong Station and sits in the Apgujeong and Cheongdam luxury neighborhoods. Klook lists Apgujeong Station 200 m away, about a 4-minute walk, rates it 4.6 out of 5 from 807 reviews. Sources: Visit Seoul, Klook. Check the rate for your dates on Klook.
+**Andaz Seoul Gangnam, by Hyatt**, 854 Nonhyeon-ro, Sinsa-dong, Gangnam-gu. Visit Seoul says it is directly connected to Apgujeong Station and sits in the Apgujeong and Cheongdam luxury neighborhoods. Klook lists Apgujeong Station 200 m away, about a 4-minute walk. Sources: Visit Seoul, Klook. Check the rate for your dates on Klook.
 
 {{< premium-stay id="seoul-andaz-gangnam" reason="A luxury hotel connected to Apgujeong Station, a short walk from Garosu-gil and Apgujeong Rodeo. Check current rates and rooms on Klook." >}}
 

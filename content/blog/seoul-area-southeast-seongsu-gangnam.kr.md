@@ -53,7 +53,7 @@ faq:
 
 {{< figure src="images/photos/seoul-forest-ig-autumn-01.webp" alt="노란 은행잎이 깔린 공원길에서 종이컵 커피를 든 손" caption="노란 은행잎이 깔린 공원길에서 종이컵 커피를 든 손이에요. 사진: 인스타그램 @heyrex.kr (instagram.com/heyrex.kr/p/DfrE92lJw95/)" >}}
 
-**1일 차 점심: 석암 생 소금구이(Seokam Saeng Sogeumgui)**, 소금구이 돼지고기집이에요. 구글 평점 5.0, 리뷰 1,256개(Korea on a Plate가 2026년 10월 4일 구글 정보를 확인), 리뷰 1,000개 이상인 성수권 후보 중 평점이 가장 높아요. 매일 12:00~24:00, 아차산로, 성수역에서 약 110m예요. 출처: Korea on a Plate. 영업시간의 공식 페이지는 찾지 못했으니 지도 정보로 확인하세요.
+**1일 차 점심: 석암 생 소금구이(Seokam Saeng Sogeumgui)**, 소금구이 돼지고기집이에요. 매일 12:00~24:00, 아차산로, 성수역에서 약 110m예요. 출처: Korea on a Plate. 영업시간의 공식 페이지는 찾지 못했으니 지도 정보로 확인하세요.
 
 {{< sticker kind="yum" >}}
 
@@ -90,7 +90,7 @@ faq:
 
 {{< figure src="images/photos/seoul-sky-ig-glass-view-01.webp" alt="구름바다 위 곡면 유리창 앞의 두 사람 실루엣" caption="구름바다 위 곡면 유리창 앞의 두 사람 실루엣이에요. 사진: 인스타그램 @korea_nightview (instagram.com/korea_nightview/p/DJ_K1f5xXAM/)" >}}
 
-**2일 차 점심: Bongpiyang 방이점(봉피양)**, 숯불 돼지갈비와 평양냉면이에요. 구글 평점 4.1, 리뷰 2,115개로 Korea on a Plate 잠실·송파 목록에서 평점 4.0 이상 중 리뷰가 가장 많아요(2026년 9월 13일 기준). 매일 11:30~22:00, 송파구 양재대로71길 1-4, 5호선 방이역 4번 출구에서 200m예요. 출처: 시간·주소는 비짓서울, 평점은 Korea on a Plate. 방이동에 있어서 타워 바로 옆이 아니에요. 이동 시간을 따로 잡으세요.
+**2일 차 점심: Bongpiyang 방이점(봉피양)**, 숯불 돼지갈비와 평양냉면이에요. 매일 11:30~22:00, 송파구 양재대로71길 1-4, 5호선 방이역 4번 출구에서 200m예요. 출처: 시간·주소는 비짓서울. 방이동에 있어서 타워 바로 옆이 아니에요. 이동 시간을 따로 잡으세요.
 
 {{< collage "images/photos/seoul-bongpiyang-bangi-01.webp|봉피양 평양냉면|사진: 네이버 블로그" "images/photos/seoul-bongpiyang-bangi-02.webp|봉피양 숯불 돼지갈비|사진: 네이버 블로그" "images/photos/seoul-bongpiyang-bangi-03.webp|봉피양 물냉면|사진: 네이버 블로그" "images/photos/seoul-bongpiyang-bangi-04.webp|봉피양 냉면과 수육|사진: 네이버 블로그" >}}
 

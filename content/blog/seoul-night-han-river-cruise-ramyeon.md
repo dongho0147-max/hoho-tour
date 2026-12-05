@@ -42,7 +42,7 @@ This guide is written from research, not from a single visit. Routes, times, and
 
 ## 🚢 Which cruise should you book?
 
-The boat most people mean is the E-Land cruise from Yeouido. It has run on the Hangang since 1986, and a single Klook listing covers five ticket types, from a 40-minute daytime loop to a 70-minute music cruise. Recent listings rate it 4.4 out of 5 from more than 3,800 reviews. As of December 2026, booking listings price the 40-minute Hangang Tour Cruise at {{< pr "19,900 KRW" >}} for an adult and {{< pr "13,900 KRW" >}} for a child aged 3 to 12, with prices varying by sailing and date (booking listing price; the operator is E-Land Cruise).
+The boat most people mean is the E-Land cruise from Yeouido. It has run on the Hangang since 1986, and a single Klook listing covers five ticket types, from a 40-minute daytime loop to a 70-minute music cruise. As of December 2026, booking listings price the 40-minute Hangang Tour Cruise at {{< pr "19,900 KRW" >}} for an adult and {{< pr "13,900 KRW" >}} for a child aged 3 to 12, with prices varying by sailing and date (booking listing price; the operator is E-Land Cruise).
 
 {{< aff href="https://www.klook.com/activity/6874-eland-han-river-cruise-seoul/?aid=145455" text="See the Seoul Yeouido E-Land Hangang River Cruise on Klook" >}}
 

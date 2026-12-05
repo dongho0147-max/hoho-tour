@@ -58,7 +58,7 @@ The Kkotji Evening Glow Festival is held every 31 December, organized by the Tae
 
 ## 🛏️ Where to stay: Blue Sea Pension
 
-Blue Sea Pension is at 262 Haeangwangwang-ro, Anmyeon-eup. Klook shows 4.3 out of 5 from 3 reviews. I could not read a nightly price on Klook, so I am not guessing one. It is a small pension, not a resort, so check the room, the heating and the distance to Kkotji on the page.
+Blue Sea Pension is at 262 Haeangwangwang-ro, Anmyeon-eup. I could not read a nightly price on Klook, so I am not guessing one. It is a small pension, not a resort, so check the room, the heating and the distance to Kkotji on the page.
 
 {{< premium-stay id="taean-blue-sea-pension" reason="A small pension on Anmyeondo. Check the room, heating and distance to Kkotji on Klook." >}}
 

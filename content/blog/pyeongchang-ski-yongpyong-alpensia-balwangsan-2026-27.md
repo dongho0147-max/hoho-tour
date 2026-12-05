@@ -135,7 +135,7 @@ It costs {{< pr "27,000 KRW" >}} round trip for adults, {{< pr "23,000 KRW" >}} 
 
 ## 🛏️ Where to stay: Holiday Inn Resort Alpensia
 
-The **Holiday Inn Resort Alpensia Pyeongchang** has 214 rooms and sits about a **3-minute walk from the Alpensia slopes** and a 5-minute drive from Yongpyong, by Klook's listing. It offers ski storage, ski rental, lessons and a 24-hour front desk, and many rooms are ondol (floor-heated) with slope views. Klook shows 4.5 out of 5 from over 1,000 reviews. It is a family resort hotel, not a luxury one.
+The **Holiday Inn Resort Alpensia Pyeongchang** has 214 rooms and sits about a **3-minute walk from the Alpensia slopes** and a 5-minute drive from Yongpyong, by Klook's listing. It offers ski storage, ski rental, lessons and a 24-hour front desk, and many rooms are ondol (floor-heated) with slope views. It is a family resort hotel, not a luxury one.
 
 {{< premium-stay id="pyeongchang-holiday-inn-alpensia" reason="A resort hotel about a 3-minute walk from the Alpensia lifts, with ski storage, rental and lessons on site. Check current rates and rooms on Klook." >}}
 

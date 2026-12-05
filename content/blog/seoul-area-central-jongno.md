@@ -65,7 +65,7 @@ stops:
 
 {{< figure src="images/photos/seoul-palace-naver-ginkgo-tall-01.webp" alt="A tall golden ginkgo tree in full autumn color" caption="A tall golden ginkgo tree in full autumn color. Photo: Naver blog 3944pooh (blog.naver.com/3944pooh/224472250358)" >}}
 
-**Lunch pick, day 1: Tosokchon Samgyetang** (ginseng chicken soup). Google rating 4.2 from 12,148 reviews, the most of any place on the Korea on a Plate Jongno list (checked November 2026). Open 10:00 to 22:00 (last order 21:00), 5 Jahamun-ro 5-gil, 203 m from Gyeongbokgung Station Exit 2. Sources: Visit Seoul and VisitKorea for hours and address, Korea on a Plate for the rating.
+**Lunch pick, day 1: Tosokchon Samgyetang** (ginseng chicken soup). Open 10:00 to 22:00 (last order 21:00), 5 Jahamun-ro 5-gil, 203 m from Gyeongbokgung Station Exit 2. Sources: Visit Seoul and VisitKorea for hours and address.
 
 {{< sticker kind="must-visit" >}}
 
@@ -92,7 +92,7 @@ stops:
 
 {{< figure src="images/photos/seoul-gwangjang-hotteok-01.webp" alt="Hotteok sweet pancakes cooking on a griddle at a market stall" caption="Hotteok sweet pancakes cooking on a griddle at a market stall. Photo: Naver blog gftravel (blog.naver.com/gftravel/224479017536)" >}}
 
-**Lunch pick, day 2: Gyerim Dakdoritang** (spicy braised chicken). Google rating 4.1 from 1,745 reviews, the most on the Jongno list within the Insadong and Jongno 3-ga area (as of 22 November 2026). Open 11:30 to 21:30 with a break from 15:30 to 16:30, closed Sundays, 39 Donhwamun-ro 4-gil, near Jongno 3-ga Station Exit 12. Prices are about 30,000 won for the small pot (2 people), 42,000 for medium and 55,000 for large (Korean listing sites, September 2026; Naver menu photos show 28,000, 40,000 and 53,000). Sources: VisitKorea for hours and address, Korea on a Plate for the rating. If day 2 is a Sunday, swap in the Gwangjang Market stalls for lunch.
+**Lunch pick, day 2: Gyerim Dakdoritang** (spicy braised chicken). Open 11:30 to 21:30 with a break from 15:30 to 16:30, closed Sundays, 39 Donhwamun-ro 4-gil, near Jongno 3-ga Station Exit 12. Prices are about 30,000 won for the small pot (2 people), 42,000 for medium and 55,000 for large (Korean listing sites, September 2026; Naver menu photos show 28,000, 40,000 and 53,000). Sources: VisitKorea for hours and address. If day 2 is a Sunday, swap in the Gwangjang Market stalls for lunch.
 
 {{< figure src="images/photos/seoul-jongno-gyerim-01.webp" alt="A brass pot of spicy braised chicken with a mound of minced garlic, rice cakes and scallions, with raw ingredients around it" caption="Dakdoritang, spicy braised chicken with garlic, at Gyerim. Photo: 종로계림닭도리탕원조 본점 (네이버 업체 제공)" >}}
 

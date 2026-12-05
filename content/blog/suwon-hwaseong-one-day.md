@@ -138,7 +138,7 @@ If beef is not your thing, Suwon has a second classic: the fried chicken street 
 
 Go yourself. The train is simple, the fortress is free to walk, and the palace costs {{< pr "2,000 KRW" >}}. A tour only makes sense if you want to combine Suwon with somewhere else, like the **Korean Folk Village**, **Gwangmyeong Cave**, or the Starfield Library.
 
-One tour worth knowing about is the night-view version, which covers [Hwaseong Fortress](https://www.klook.com/en-US/activity/29707-suwon-hwaseong-fortress-folk-village-tour/?aid=145455), the Starfield Library, and the palace in the evening, running 10:50 to 22:20. Recent listings show it rated 5.0 out of 5, and note availability from November 23, 2026, so check the calendar if you are going right after this guide is published.
+One tour worth knowing about is the night-view version, which covers [Hwaseong Fortress](https://www.klook.com/en-US/activity/29707-suwon-hwaseong-fortress-folk-village-tour/?aid=145455), the Starfield Library, and the palace in the evening, running 10:50 to 22:20. The listing notes availability from November 23, 2026, so check the calendar if you are going right after this guide is published.
 
 If you want the full combo day instead, the Starfield Library and Hwaseong tour is the shorter version, and it pairs the fortress with the famous library in the morning and the wall in the afternoon.
 

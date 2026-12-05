@@ -85,7 +85,7 @@ Visit Seoul lists two grilled-meat restaurants in Yongsan-gu. We did not verify 
 
 ## 🛏️ Where to sleep
 
-**Novotel Ambassador Seoul Yongsan**, 95 Cheongpa-ro 20-gil, Yongsan-gu, is 600 m from Yongsan Station. Klook rates it 4.3 out of 5 from more than 1,000 reviews. Check the rate for your dates on Klook.
+**Novotel Ambassador Seoul Yongsan**, 95 Cheongpa-ro 20-gil, Yongsan-gu, is 600 m from Yongsan Station. Check the rate for your dates on Klook.
 
 {{< premium-stay id="seoul-novotel-ambassador-yongsan" reason="A hotel in Yongsan near Yongsan Station, a good base for a museum day. Check current rates and rooms on Klook." >}}
 

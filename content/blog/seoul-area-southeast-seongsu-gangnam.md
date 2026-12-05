@@ -53,7 +53,7 @@ faq:
 
 {{< figure src="images/photos/seoul-forest-ig-autumn-01.webp" alt="A hand holding a paper coffee cup on a park path covered in yellow ginkgo leaves" caption="A hand holding a paper coffee cup on a park path covered in yellow ginkgo leaves. Photo: Instagram @heyrex.kr (instagram.com/heyrex.kr/p/DfrE92lJw95/)" >}}
 
-**Lunch pick, day 1: Seokam Saeng Sogeumgui (석암 생 소금구이)**, salt-grilled pork. Google rating 5.0 from 1,256 reviews (Google listing checked 4 October 2026 by Korea on a Plate), the best rating among the Seongsu places with 1,000 or more reviews on its list. Open daily 12:00 to 24:00, on Achasan-ro, about 110 m from Seongsu Station. Source: Korea on a Plate. We found no official page for hours, so check the map listing.
+**Lunch pick, day 1: Seokam Saeng Sogeumgui (석암 생 소금구이)**, salt-grilled pork. Open daily 12:00 to 24:00, on Achasan-ro, about 110 m from Seongsu Station. Source: Korea on a Plate. We found no official page for hours, so check the map listing.
 
 {{< sticker kind="yum" >}}
 
@@ -90,7 +90,7 @@ faq:
 
 {{< figure src="images/photos/seoul-sky-ig-glass-view-01.webp" alt="Two silhouettes at a curved glass window above a sea of clouds" caption="Two silhouettes at a curved glass window above a sea of clouds. Photo: Instagram @korea_nightview (instagram.com/korea_nightview/p/DJ_K1f5xXAM/)" >}}
 
-**Lunch pick, day 2: Bongpiyang, Bangi branch**, charcoal pork galbi with Pyongyang cold noodles. Google rating 4.1 from 2,115 reviews, the most on the Korea on a Plate Jamsil and Songpa list among places rated 4.0 or higher (as of 13 September 2026). Open daily 11:30 to 22:00, 1-4 Yangjae-daero 71-gil, Songpa-gu, 200 m from Bangi Station (Line 5) Exit 4. Sources: Visit Seoul for hours and address, Korea on a Plate for the rating. It is in Bangi-dong, not at the tower, so allow a separate ride.
+**Lunch pick, day 2: Bongpiyang, Bangi branch**, charcoal pork galbi with Pyongyang cold noodles. Open daily 11:30 to 22:00, 1-4 Yangjae-daero 71-gil, Songpa-gu, 200 m from Bangi Station (Line 5) Exit 4. Sources: Visit Seoul for hours and address. It is in Bangi-dong, not at the tower, so allow a separate ride.
 
 {{< collage "images/photos/seoul-bongpiyang-bangi-01.webp|Pyongyang naengmyeon in a brass bowl at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-02.webp|Pork galbi grilling over charcoal at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-03.webp|Naengmyeon in cold broth at Bongpiyang|Photo: Naver blog" "images/photos/seoul-bongpiyang-bangi-04.webp|Naengmyeon with sliced pork at Bongpiyang|Photo: Naver blog" >}}
 

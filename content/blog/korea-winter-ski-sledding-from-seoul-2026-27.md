@@ -126,7 +126,7 @@ Klook has day tours with transport from Seoul and gear packages. Check the listi
 
 ## 🛏️ Where to stay: Mona Yongpyong
 
-If you want a real ski trip, sleep at the mountain. **Mona Yongpyong** is listed on Klook as about a **4 minute walk from the slopes**, with a 24-hour front desk, check-in after 15:00, check-out before 11:00, and rooms with floor heating. Klook shows it at 4.4 out of 5 from 585 reviews, and reviewers mention helpful staff.
+If you want a real ski trip, sleep at the mountain. **Mona Yongpyong** is listed on Klook as about a **4 minute walk from the slopes**, with a 24-hour front desk, check-in after 15:00, check-out before 11:00, and rooms with floor heating.
 
 {{< premium-stay id="pyeongchang-mona-yongpyong" reason="Our Yongpyong pick: a short walk to the lifts at Korea's first ski resort, with a 24-hour front desk. Check current rates and rooms on Klook." >}}
 
