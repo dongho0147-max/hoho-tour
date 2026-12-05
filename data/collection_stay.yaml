@@ -101,6 +101,10 @@ groups:
     name: "Gangwon"
     name_ko: "강원"
     stays:
+      - id: jeongseon-high1-condominium
+        guides: [jeongseon-high1-ski-snow-world-cable-car-2026-27]
+        reason: "The resort's own condo, about a 2-minute walk from the High1 slopes. Check current rates on Klook."
+        reason_ko: "하이원 슬로프까지 도보 약 2분인 리조트 자체 콘도예요. 현재 요금은 클룩에서 확인하세요."
       - id: legoland-korea-resort
         guides: [chuncheon-legoland-korea-winter-family-day]
         reason: "The official theme hotel a short drive from the park gates, as the natural overnight for a LEGOLAND day. Check current rates and rooms on Klook."

@@ -397,3 +397,11 @@ legoland-korea-resort:
   href: "https://www.klook.com/en-US/hotels/detail/958292-legoland-korea-resort/?aid=145455"
   image: "images/photos/stay-legoland-korea-resort-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+jeongseon-high1-condominium:
+  name: "High1 Condominium"
+  name_ko: "하이원 콘도미니엄"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/68037-high1-condominium/?aid=145455"
+  image: "images/photos/stay-high1-condo-klook.webp"
+  credit: "Photo: Klook hotel listing"
