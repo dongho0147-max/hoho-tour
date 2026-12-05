@@ -1,11 +1,12 @@
 ---
-# PHOTO PENDING: 히어로(백제문화단지 궁궐). 사진 도착 전 라이브 금지. 도착 시 image_caption/image_credit 실제 값으로 교체.
 title: "박물관·역사 여행자를 위한 부여: 금동대향로, 왕릉원, 백제문화단지"
 description: "겨울 부여 1박 2일. 국립부여박물관과 백제대향로관(상설전시실은 12월 14일까지 휴관), 부여왕릉원, 짧게 들르는 정림사지, 백제문화단지. 시간, 요금, 휴관일은 공식 페이지 확인. 클룩의 부여 파크 아트빌라."
 date: 2026-12-04
-draft: true
-image: "images/photos/buyeo-baekje-cultural-land-winter-01.webp"
-image_alt: "맑은 겨울 하늘 아래 백제문화단지의 복원된 백제 궁궐 건물"
+draft: false
+image: "images/photos/buyeo-cultural-land-jeongyangmun-commons-01.webp"
+image_alt: "맑은 여름날의 백제문화단지 정문 정양문"
+image_caption: "백제문화단지의 정문 정양문이에요. 여름에 촬영된 사진이에요."
+image_credit: "travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_005_(9706835552).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized"
 regions: ["chungcheong"]
 themes: ["itineraries", "history", "museums"]
 stops:
@@ -52,7 +53,6 @@ map_note: "박물관, 왕릉원, 정림사지는 부여 읍내에 있고, 백제
 {{< sticker kind="lets-go" >}}
 
 
-<!-- PHOTO buyeo-hero: Baekje Cultural Land palace buildings in clear winter light, no people in focus. -->
 
 
 ## ⚠️ 국립부여박물관은 일부만 엽니다
@@ -124,8 +124,8 @@ map_note: "박물관, 왕릉원, 정림사지는 부여 읍내에 있고, 백제
 겨울 운영 변동은 운영처 인스타그램과 네이버 블로그에 올라오니 당일 확인하세요.
 
 
-<!-- PHOTO buyeo-04: the Sabigung palace buildings, bright. -->
-<!-- PHOTO buyeo-05: the rebuilt temple or pagoda in the park, blue sky. -->
+{{< figure src="images/photos/buyeo-cultural-land-sabigung-commons-01.webp" alt="넓은 마당 너머로 보이는 백제문화단지 복원 궁궐 건물" caption="백제문화단지의 복원된 백제 궁궐이에요. 여름에 촬영된 사진이에요. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_006_(9703599885).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
+{{< figure src="images/photos/buyeo-cultural-land-pagoda-commons-01.webp" alt="연못 너머로 보이는 백제문화단지 복원 사찰의 오층목탑" caption="백제문화단지 복원 사찰의 오층목탑이에요. 여름에 촬영된 사진이에요. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_009_(9703599649).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
 
 
 ## 🍴 맛집

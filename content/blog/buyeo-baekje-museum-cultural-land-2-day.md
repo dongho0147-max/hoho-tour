@@ -1,11 +1,12 @@
 ---
-# PHOTO PENDING: hero (Baekje Cultural Land palace). Do not go live without it; set a real image_caption and image_credit when it lands.
 title: "Buyeo for Museum and History Lovers: The Incense Burner, Royal Tombs and Baekje Cultural Land"
 description: "A winter 2 day Buyeo trip: the National Buyeo Museum and its Baekje Incense Burner Hall (the main halls are closed until 14 December), the Buyeo Royal Tombs, a short stop at Jeongnimsa, and Baekje Cultural Land. Hours, fees and closings checked from official pages. Buyeo Park Art Villas on Klook."
 date: 2026-12-04
-draft: true
-image: "images/photos/buyeo-baekje-cultural-land-winter-01.webp"
-image_alt: "The reconstructed Baekje palace buildings at Baekje Cultural Land under a clear winter sky"
+draft: false
+image: "images/photos/buyeo-cultural-land-jeongyangmun-commons-01.webp"
+image_alt: "The Jeongyangmun, the main gate of Baekje Cultural Land, on a clear summer day"
+image_caption: "The Jeongyangmun, the main gate of Baekje Cultural Land, photographed in summer."
+image_credit: "travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_005_(9706835552).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized"
 regions: ["chungcheong"]
 themes: ["itineraries", "history", "museums"]
 stops:
@@ -52,7 +53,6 @@ I wrote this from official pages checked on 4 December 2026. I did not walk it f
 {{< sticker kind="lets-go" >}}
 
 
-<!-- PHOTO buyeo-hero: Baekje Cultural Land palace buildings in clear winter light, no people in focus. -->
 
 
 ## ⚠️ The National Buyeo Museum is partly closed
@@ -124,8 +124,8 @@ Back toward the town centre, make a short stop at **Jeongnimsa** (83 Jeongnim-ro
 Winter updates are posted on the operator's Instagram and Naver blog, so check those on the day.
 
 
-<!-- PHOTO buyeo-04: the Sabigung palace buildings, bright. -->
-<!-- PHOTO buyeo-05: the rebuilt temple or pagoda in the park, blue sky. -->
+{{< figure src="images/photos/buyeo-cultural-land-sabigung-commons-01.webp" alt="The rebuilt palace buildings of Baekje Cultural Land across a wide courtyard" caption="The rebuilt palace at Baekje Cultural Land, photographed in summer. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_006_(9703599885).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
+{{< figure src="images/photos/buyeo-cultural-land-pagoda-commons-01.webp" alt="The five-story pagoda of the rebuilt temple at Baekje Cultural Land behind a lotus pond" caption="The five-story pagoda of the rebuilt temple at Baekje Cultural Land, photographed in summer. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_009_(9703599649).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
 
 
 ## 🍴 Where to eat
