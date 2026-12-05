@@ -141,8 +141,6 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 {{< figure src="images/photos/jeonju-naver-bibimbap-01.webp" alt="놋그릇에 담긴 육회 비빔밥과 알록달록한 고명" caption="놋그릇에 담긴 육회 비빔밥과 알록달록한 고명. 사진: Naver blog sasunnyg1 (blog.naver.com/sasunnyg1/223078702263)" >}}
 
-{{< aff href="https://www.klook.com/en-HK/activity/75845-naejang-mountain-jeonju-hanok-village/?aid=145455" text="클룩에서 내장산·전주 한옥마을 당일투어 보기" >}}
-
 ## ☕ 객리단길은 무엇이고, 왜 하루를 거기서 끝낼까요?
 
 **객리단길은 옛 객사 근처의 카페 거리로, 전주 사람들이 역사 대신 커피가 필요할 때 가는 곳이에요.** 거리에는 개조한 집의 작은 카페, 베이커리, 바가 늘어서 있고, 늦은 오후에는 마을보다 훨씬 차분해요.

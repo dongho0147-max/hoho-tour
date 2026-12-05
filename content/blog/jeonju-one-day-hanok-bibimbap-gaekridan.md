@@ -121,8 +121,6 @@ After bibimbap, try the street food. The village lanes sell choco pies, rice cak
 
 If you would rather let someone else handle the transport, a guided day tour from Seoul covers the village with about five hours of free time there, plus a village map. The Klook Jeonju day tour lists 4.7 out of 5 from 695 reviews, and a hanbok and foodie package adds a premium hanbok rental. Plan on a 12.5 to 13.5 hour day, since the operator warns the return can run late in traffic.
 
-{{< aff href="https://www.klook.com/en-HK/activity/75845-naejang-mountain-jeonju-hanok-village/?aid=145455" text="See the Naejangsan and Jeonju Hanok Village day tour on Klook" >}}
-
 ## ☕️ What is Gaekridan-gil, and why end the day there?
 
 Gaekridan-gil is the cafe street near the old Gaeksa guesthouse, about a ten minute walk from the village. It is where Jeonju goes when it wants coffee instead of history. The street is lined with small cafes, bakeries, and bars in renovated houses, and it is much calmer than the village in the late afternoon. Pick one cafe, sit down, and order something slow.
@@ -134,8 +132,6 @@ This is also the right place for a hanbok photo if you skipped it in the village
 If you can, yes. The village changes after dark, when the day-trippers leave and the lanterns come on. If you stay, read the companion guide to the village at night for the evening plan.
 
 The night version of this day, market stalls and makgeolli included, is the [Jeonju after dark guide](/blog/jeonju-night-market-cafes/). And if one market meal is not enough, the [slow food walk through Seoul's old markets](/blog/seoul-market-food-walk/) is the same idea back in the capital: walk, point, eat, repeat.
-
-If you are doing Jeonju as part of a longer autumn trip, one more option exists: a combined Naejangsan and Jeonju Hanok Village day tour from Seoul, which pairs the mountain foliage with the village in a single 14 to 15 hour day. It is a long day, so only pick it if you actually want both stops.
 
 {{< aff href="https://www.klook.com/en-US/activity/2999-jeonju-hanok-village-tour-seoul/?aid=145455" text="Book a Jeonju Hanok Village day tour from Seoul" >}}
 
