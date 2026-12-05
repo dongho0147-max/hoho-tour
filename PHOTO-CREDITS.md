@@ -1383,3 +1383,14 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/nami-ginkgo-heart-path-jmskyt-01.webp: Photo: Naver blog @jmskyt (blog.naver.com/jmskyt/224495374330), rights unverified, resized
 - photos/nami-ferry-wharf-jmskyt-01.webp: Photo: Naver blog @jmskyt (blog.naver.com/jmskyt/224495374330), rights unverified, resized
 - photos/stay-nami-jeonggwanru-klook.webp: premium stay card, hotel photo from the hotel's own Klook listing (https://www.klook.com/en-US/hotels/detail/1976696-nami-island-hotel-jeonggwanru/), uncropped; hotel name matches the listing page (en-US title verified 2026-12-05).
+- photos/buyeo-jeongnimsa-museum-ddiodiary-01.webp: Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224489446513), rights unverified, resized
+- photos/buyeo-jeongnimsa-path-ddiodiary-01.webp: Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224489446513), rights unverified, resized
+- photos/buyeo-jeongnimsa-sky-ddiodiary-01.webp: Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224489446513), rights unverified, resized
+- photos/buyeo-jeongnimsa-pagoda-ddiodiary-01.webp: Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224489446513), rights unverified, resized
+- photos/buyeo-jeongnimsa-pagoda-side-ddiodiary-01.webp: Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224489446513), rights unverified, resized
+- photos/buyeo-jeongnimsa-corridor-ddiodiary-01.webp: Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224489446513), rights unverified, resized
+- photos/buyeo-jeongnimsa-buddha-ddiodiary-01.webp: Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224489446513), rights unverified, resized
+- photos/buyeo-tombs-ridge-merry-01.webp: Photo: Naver blog @merry-y5 (blog.naver.com/merry-y5/224479728291), rights unverified, resized
+- photos/buyeo-tombs-frame-merry-01.webp: Photo: Naver blog @merry-y5 (blog.naver.com/merry-y5/224479728291), rights unverified, resized
+- photos/buyeo-tombs-approach-merry-01.webp: Photo: Naver blog @merry-y5 (blog.naver.com/merry-y5/224479728291), rights unverified, resized
+- photos/buyeo-tombs-mounds-merry-01.webp: Photo: Naver blog @merry-y5 (blog.naver.com/merry-y5/224479728291), rights unverified, resized

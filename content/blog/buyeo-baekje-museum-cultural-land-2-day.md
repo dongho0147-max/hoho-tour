@@ -1,0 +1,179 @@
+---
+# PHOTO PENDING: hero (Baekje Cultural Land palace). Do not go live without it; set a real image_caption and image_credit when it lands.
+title: "Buyeo for Museum and History Lovers: The Incense Burner, Royal Tombs and Baekje Cultural Land"
+description: "A winter 2 day Buyeo trip: the National Buyeo Museum and its Baekje Incense Burner Hall (the main halls are closed until 14 December), the Buyeo Royal Tombs, a short stop at Jeongnimsa, and Baekje Cultural Land. Hours, fees and closings checked from official pages. Buyeo Park Art Villas on Klook."
+date: 2026-12-04
+draft: true
+image: "images/photos/buyeo-baekje-cultural-land-winter-01.webp"
+image_alt: "The reconstructed Baekje palace buildings at Baekje Cultural Land under a clear winter sky"
+regions: ["chungcheong"]
+themes: ["itineraries", "history", "museums"]
+stops:
+  - name: "National Buyeo Museum"
+    short: "Buyeo Museum"
+    short_ko: "국립부여박물관"
+    name_ko: "국립부여박물관"
+    lat: 36.2763114
+    lng: 126.9190510
+    note: "Free. 09:00 to 18:00, closed Mondays. Main galleries closed until about 14 Dec."
+    type: attraction
+  - name: "Buyeo Royal Tombs (Neungsan-ri)"
+    short: "Royal Tombs"
+    short_ko: "부여왕릉원"
+    name_ko: "부여왕릉원"
+    lat: 36.2765361
+    lng: 126.9422771
+    note: "1,000 KRW adult. Winter 09:00 to 17:00."
+    type: attraction
+  - name: "Jeongnimsa Temple Site"
+    short: "Jeongnimsa"
+    short_ko: "정림사지"
+    name_ko: "부여 정림사지"
+    lat: 36.2795
+    lng: 126.9436
+    note: "Five-story stone pagoda, 83 Jeongnim-ro. A short stop."
+    type: attraction
+  - name: "Baekje Cultural Land"
+    short: "Baekje Cultural Land"
+    short_ko: "백제문화단지"
+    name_ko: "부여 백제문화단지"
+    lat: 36.3073820
+    lng: 126.9072410
+    note: "6,000 KRW adult. Winter 09:00 to 17:00, closed Mondays."
+    type: attraction
+map_note: "The museum, the royal tombs and Jeongnimsa are in Buyeo town. Baekje Cultural Land is about 4 km north of the museum by straight line, so use a car or taxi."
+---
+Buyeo was the last capital of Baekje, and its best-known object is a bronze incense burner found at the Neungsan-ri temple site. This guide covers the large sites, plus a short stop at Jeongnimsa, the temple site in the middle of town. The other small sites, Gungnamji and Busosanseong, belong to a future Gongju, Buyeo and Yesan guide, so this one leaves them out.
+
+
+I wrote this from official pages checked on 4 December 2026. I did not walk it for this version.
+
+
+{{< sticker kind="lets-go" >}}
+
+
+<!-- PHOTO buyeo-hero: Baekje Cultural Land palace buildings in clear winter light, no people in focus. -->
+
+
+## ⚠️ The National Buyeo Museum is partly closed
+
+
+The museum's notice (posted 10 July 2026) says the permanent galleries and the lobby are closed from 28 July to 14 December 2026 (planned) for a renovation. The **Baekje Incense Burner Hall** and the **Children's Museum** stay open, and you need a free same-day QR ticket, one per person. I do not know whether the galleries will open on 14 December. This closure note is current as of 4 December 2026 and goes stale on 14 December, so look at the museum's notices before you plan around it.
+
+
+The rest of the museum details: free for all visitors, 09:00 to 18:00, last entry 30 minutes before closing, closed Mondays, 1 January, and on Seollal and Chuseok days. If a Monday is a public holiday, it closes the next weekday. Address: 5 Geumseong-ro, Buyeo-eup.
+
+
+## 🚆 How do you get there?
+
+
+I did not confirm a train or bus timetable to Buyeo for this guide, so check the current schedule before you book. A car or taxi is the sensible way to link the museum, the tombs and the Cultural Land.
+
+
+## 🏛️ Day 1: Museum, royal tombs and Jeongnimsa
+
+
+Start at the museum for the Incense Burner Hall. Then go to the **Buyeo Royal Tombs** (Neungsan-ri), at 61 Wangneung-ro, the burial ground of Sabi-period Baekje kings, listed as UNESCO World Heritage. County page: open all year except Seollal and Chuseok, 09:00 to 17:00 from November to February. Adults pay 1,000 KRW, teenagers 600 and children 400. Parking is free. Docents are available for groups of 10 or more at 10:00 and 17:00. Phone 041-830-2890.
+
+
+{{< sticker kind="photo-spot" >}}
+
+
+{{< figure src="images/photos/buyeo-tombs-mounds-merry-01.webp" alt="Green burial mounds at the Buyeo Royal Tombs under a clear blue sky" caption="The grassy burial mounds at the Buyeo Royal Tombs, photographed on a clear day in early November. Photo: Naver blog @merry-y5 (blog.naver.com/merry-y5/224479728291)" >}}
+
+
+{{< collage "images/photos/buyeo-tombs-ridge-merry-01.webp|The royal tomb mounds along the ridge, photographed in early November|Photo: Naver blog @merry-y5 (blog.naver.com/merry-y5/224479728291)" "images/photos/buyeo-tombs-approach-merry-01.webp|The approach path into the royal tomb park, photographed in early November|Photo: Naver blog @merry-y5 (blog.naver.com/merry-y5/224479728291)" >}}
+
+
+{{< figure src="images/photos/buyeo-tombs-frame-merry-01.webp" alt="A viewing frame installation on the royal tomb grounds" caption="A viewing frame on the tomb grounds, photographed in mid-November. Photo: Naver blog @merry-y5 (blog.naver.com/merry-y5/224479728291)" >}}
+
+
+<!-- PHOTO buyeo-03: the Baekje Incense Burner Hall exterior, no faces. -->
+
+
+### A short stop: Jeongnimsa temple site
+
+
+Back toward the town centre, make a short stop at **Jeongnimsa** (83 Jeongnim-ro), the best-known Baekje temple site in Buyeo. Its five-story stone pagoda stands where it has stood since the Sabi period, a stone seated Buddha sits in a small pavilion on the grounds, and the Jeongnimsaji Museum next door tells the site's story. Twenty to thirty minutes is enough.
+
+
+{{< figure src="images/photos/buyeo-jeongnimsa-pagoda-ddiodiary-01.webp" alt="The five-story stone pagoda at Jeongnimsa with a small pavilion in front" caption="The five-story stone pagoda at Jeongnimsa, photographed in late October. Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224489446513)" >}}
+
+
+{{< collage "images/photos/buyeo-jeongnimsa-path-ddiodiary-01.webp|The stone path through the Jeongnimsa grounds in the low afternoon sun, late October|Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224489446513)" "images/photos/buyeo-jeongnimsa-sky-ddiodiary-01.webp|The Jeongnimsa pagoda against a clear autumn sky, late October|Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224489446513)" >}}
+
+
+{{< figure src="images/photos/buyeo-jeongnimsa-buddha-ddiodiary-01.webp" alt="A stone seated Buddha statue inside a small wooden pavilion" caption="The stone seated Buddha in its pavilion at Jeongnimsa, late October. Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224489446513)" >}}
+
+
+{{< collage "images/photos/buyeo-jeongnimsa-pagoda-side-ddiodiary-01.webp|A closer look at the pagoda's stone work, late October|Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224489446513)" "images/photos/buyeo-jeongnimsa-corridor-ddiodiary-01.webp|The corridor along the Jeongnimsa grounds, late October|Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224489446513)" >}}
+
+
+{{< figure src="images/photos/buyeo-jeongnimsa-museum-ddiodiary-01.webp" alt="The low building of the Jeongnimsaji Museum beside the temple site" caption="The Jeongnimsaji Museum beside the temple site, late October. Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224489446513)" >}}
+
+
+## 🏯 Day 2: Baekje Cultural Land
+
+
+**Baekje Cultural Land** is a theme park of rebuilt Baekje buildings, including a palace, a temple and a village. The operator's site says its website is being rebuilt, and gives winter day hours of 09:00 to 17:00 (November to February), tickets sold until 30 minutes before closing, closed Mondays and 1 January. The adult fee for the Land and the Baekje History and Culture Hall is 6,000 KRW, teenagers and soldiers 4,500 and children 3,000. Seniors 65 and over and children six or under go free, and residents of Chungnam get half off, with proof. Night opening runs only from April to the start of November.
+
+
+Winter updates are posted on the operator's Instagram and Naver blog, so check those on the day.
+
+
+<!-- PHOTO buyeo-04: the Sabigung palace buildings, bright. -->
+<!-- PHOTO buyeo-05: the rebuilt temple or pagoda in the park, blue sky. -->
+
+
+## 🍴 Where to eat
+
+
+Both are on the Buyeo county tourism site. I did not eat there, and prices are not listed.
+- **Sabi Agu**, 28 Bujang-daero, Buyeo-eup. A model restaurant serving monkfish stew (agujjim) and ppol haejangguk (a hangover soup). 10:00 to 21:00, 80 seats. Phone 041-835-0025. Closing day not listed.
+- **Solnaeum**, 39 Naruteo-ro, Buyeo-eup. Lotus-leaf rice and tteokgalbi sets. 11:30 to 14:30 and 17:30 to 20:00, open every day, 130 seats. Phone 041-836-0116.
+
+
+## ✅ Your trip at a glance
+
+
+- Day 1: National Buyeo Museum (Incense Burner Hall), Royal Tombs, Jeongnimsa
+- Day 2: Baekje Cultural Land, 09:00 to 17:00, not Monday
+- Check: whether the museum's main galleries have reopened after 14 December
+
+
+## 🛏️ Where to stay: Buyeo Park Art Villas
+
+
+Buyeo Park Art Villas is at 129 Seogung-ro, Gyuam-myeon. Its Klook page lists free parking and a coffee shop. I did not confirm how far it is from the sites, so check the map on the Klook page. Check current rates on Klook.
+
+
+{{< aff href="https://www.klook.com/en-US/hotels/detail/194684-buyeo-park-art-villas/?aid=145455" text="Check Buyeo Park Art Villas rates on Klook" >}}
+
+
+## ❓ FAQ
+
+
+**Can I see the Incense Burner now?** Yes. The Baekje Incense Burner Hall is open with a free same-day ticket.
+
+
+**Are the museum's main galleries open?** Closed until about 14 December. Check the notice.
+
+
+**Is Baekje Cultural Land open on Monday?** No.
+
+
+## 🧭 Keep going
+
+
+More Baekje, all live on the blog: [Gongju: King Muryeong, the Royal Tombs and Gongsanseong](/blog/gongju-museum-muryeong-tomb-gongsanseong-2-day/), [Iksan: Mireuksa, Wanggungni and two free Baekje museums](/blog/iksan-mireuksa-baekje-world-heritage-2-day/), and [day trips to Yesan, Gongju and Buyeo](/blog/chungcheong-day-trips-yesan-gongju-buyeo/) if you are based in Seoul.
+
+
+## Sources
+
+
+- buyeo.museum.go.kr/content.do?key=2302150007 (hours, closings, fee)
+- buyeo.museum.go.kr/bbs/view.do?key=2301250005&pstSn=2607100002 (renovation notice)
+- buyeo.go.kr/html/heritage/sub2/sub2_0203.html (Royal Tombs)
+- bhm.or.kr (Baekje Cultural Land hours and fees)
+- buyeo.go.kr/_prog/food/?menu_dvs_cd=0403&mng_no=91 and mng_no=45 (restaurants)
+- klook.com/en-US/hotels/detail/194684-buyeo-park-art-villas/ (hotel)
