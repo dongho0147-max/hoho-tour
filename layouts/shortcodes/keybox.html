@@ -1,0 +1,10 @@
+{{/* keybox.html: fixed caution box for a guide's route warnings (module Phase 1, 2026-12-05).
+   One per guide, for the route's must-know cautions (closures, last entry, seasonal limits).
+   Usage: {{< keybox >}}Sledding park is closed this season.{{< /keybox >}}
+   title defaults to "Know before you go" / "가기 전에 꼭" by language. */}}
+{{ $isKR := eq .Page.Language.Lang "kr" }}
+{{ $title := .Get "title" | default (cond $isKR "가기 전에 꼭" "Know before you go") }}
+<aside class="keybox">
+<p class="keybox__title">{{ $title }}</p>
+<div class="keybox__body">{{ .Inner | markdownify }}</div>
+</aside>

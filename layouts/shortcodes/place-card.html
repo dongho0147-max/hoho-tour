@@ -1,0 +1,17 @@
+{{/* place-card.html: module Phase 1 summary card (2026-12-05).
+   Pulls a places/ item page and renders its summary as a card, so guides
+   collect modules instead of duplicating detail. Edit the places page once
+   and every card follows.
+   Usage: {{< place-card "ski-high1" >}}
+   Missing page: build warning, no card (never a broken link). */}}
+{{ $slug := .Get 0 }}
+{{ $p := .Site.GetPage (printf "/places/%s" $slug) }}
+{{ if $p }}
+<aside class="place-card">
+<p class="place-card__title"><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></p>
+{{ with $p.Params.summary }}<p class="place-card__summary">{{ . }}</p>{{ end }}
+{{ with $p.Params.card_note }}<p class="place-card__note">{{ . }}</p>{{ end }}
+</aside>
+{{ else }}
+{{ warnf "place-card: no places page found for %q (page %s)" $slug .Page.Path }}
+{{ end }}
