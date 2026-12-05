@@ -88,7 +88,10 @@ Start at the museum for the Incense Burner Hall. Then go to the **Buyeo Royal To
 {{< figure src="images/photos/buyeo-tombs-frame-merry-01.webp" alt="A viewing frame installation on the royal tomb grounds" caption="A viewing frame on the tomb grounds, photographed in mid-November. Photo: Naver blog @merry-y5 (blog.naver.com/merry-y5/224479728291)" >}}
 
 
-<!-- PHOTO buyeo-03: the Baekje Incense Burner Hall exterior, no faces. -->
+{{< figure src="images/photos/buyeo-museum-entrance-ddiodiary-01.webp" alt="The National Buyeo Museum entrance with the same-day ticket sign" caption="The museum entrance, with the same-day ticket point for the Incense Burner Hall, photographed in late October. Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224487362639)" >}}
+
+
+{{< collage "images/photos/buyeo-museum-exterior-amadeus-01.webp|The museum grounds on a clear day, photographed in late November|Photo: Naver blog @amadeus0424 (blog.naver.com/amadeus0424/224495921713)" "images/photos/buyeo-museum-sculpture-amadeus-01.webp|Colourful sculptures in the museum courtyard, photographed in late November|Photo: Naver blog @amadeus0424 (blog.naver.com/amadeus0424/224495921713)" >}}
 
 
 ### A short stop: Jeongnimsa temple site

@@ -1394,3 +1394,6 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/buyeo-tombs-frame-merry-01.webp: Photo: Naver blog @merry-y5 (blog.naver.com/merry-y5/224479728291), rights unverified, resized
 - photos/buyeo-tombs-approach-merry-01.webp: Photo: Naver blog @merry-y5 (blog.naver.com/merry-y5/224479728291), rights unverified, resized
 - photos/buyeo-tombs-mounds-merry-01.webp: Photo: Naver blog @merry-y5 (blog.naver.com/merry-y5/224479728291), rights unverified, resized
+- photos/buyeo-museum-entrance-ddiodiary-01.webp: Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224487362639), rights unverified, resized
+- photos/buyeo-museum-sculpture-amadeus-01.webp: Photo: Naver blog @amadeus0424 (blog.naver.com/amadeus0424/224495921713), rights unverified, resized
+- photos/buyeo-museum-exterior-amadeus-01.webp: Photo: Naver blog @amadeus0424 (blog.naver.com/amadeus0424/224495921713), rights unverified, resized

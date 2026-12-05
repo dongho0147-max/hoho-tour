@@ -88,7 +88,10 @@ map_note: "박물관, 왕릉원, 정림사지는 부여 읍내에 있고, 백제
 {{< figure src="images/photos/buyeo-tombs-frame-merry-01.webp" alt="왕릉원 경내에 설치된 전망 프레임" caption="왕릉원 경내의 전망 프레임. 11월 중순 촬영. Photo: Naver blog @merry-y5 (blog.naver.com/merry-y5/224479728291)" >}}
 
 
-<!-- PHOTO buyeo-03: the Baekje Incense Burner Hall exterior, no faces. -->
+{{< figure src="images/photos/buyeo-museum-entrance-ddiodiary-01.webp" alt="현장 발권처 안내판이 있는 국립부여박물관 입구" caption="박물관 입구와 대향로관 현장 발권처 안내. 10월 말 촬영. Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224487362639)" >}}
+
+
+{{< collage "images/photos/buyeo-museum-exterior-amadeus-01.webp|맑은 날의 박물관 경내, 11월 말 촬영|Photo: Naver blog @amadeus0424 (blog.naver.com/amadeus0424/224495921713)" "images/photos/buyeo-museum-sculpture-amadeus-01.webp|박물관 마당의 색색의 조형물, 11월 말 촬영|Photo: Naver blog @amadeus0424 (blog.naver.com/amadeus0424/224495921713)" >}}
 
 
 ### 짧은 스톱: 정림사지
