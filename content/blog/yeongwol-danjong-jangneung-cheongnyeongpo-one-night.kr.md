@@ -75,7 +75,7 @@ faq:
 
 **동강시스타**(영월읍 사지막길 160)는 클룩에 등록된 호텔입니다(2026.12.4 확인). 요금은 클룩에서 확인하세요. 영월군 모범음식점 목록에 같은 주소의 "동강시스타한식당"이 있어 호텔에서 식사할 수 있습니다. 좌표상 장릉에서 북동쪽으로 직선 약 6km입니다. 객실 유형과 셔틀은 확인하지 못했습니다.
 
-{{< premium-stay id="donggang-cistar" reason="후기가 좋고 같은 주소에 군 공식 모범음식점이 있습니다. 클룩에서 요금을 확인하세요." >}}
+{{< premium-stay id="donggang-cistar" reason="같은 주소에 군 공식 모범음식점이 있습니다. 클룩에서 요금을 확인하세요." >}}
 
 {{< collage "images/photos/yeongwol-jangneung-08.webp|영월 일대의 강과 산|사진: 네이버 블로그 @heri_tale (blog.naver.com/heri_tale/224498485308)" "images/photos/yeongwol-jangneung-09.webp|위에서 본 강의 굽이|사진: 네이버 블로그 @heri_tale (blog.naver.com/heri_tale/224498485308)" >}}
 

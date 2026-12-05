@@ -116,3 +116,5 @@ Skip the Chuncheon half in heavy snow, since the skywalk may close. Skip the shu
 This is a day trip, but the island has its own hotel, Nami Island Hotel Jeonggwanru, at 1 Namiseom-gil, Namsan-myeon, Chuncheon. Its Klook page lists a pool, restaurant and cafe and puts Nami Island 300 m away. Enter your dates on Klook for current rates.
 
 {{< premium-stay id="nami-jeonggwanru" reason="The island's own hotel, so you can walk the paths before the first ferry arrives. Check current rates and rooms on Klook." >}}
+
+{{< tourbox >}}
