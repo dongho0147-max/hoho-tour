@@ -1397,3 +1397,6 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/buyeo-museum-entrance-ddiodiary-01.webp: Photo: Naver blog @ddiodiary (blog.naver.com/ddiodiary/224487362639), rights unverified, resized
 - photos/buyeo-museum-sculpture-amadeus-01.webp: Photo: Naver blog @amadeus0424 (blog.naver.com/amadeus0424/224495921713), rights unverified, resized
 - photos/buyeo-museum-exterior-amadeus-01.webp: Photo: Naver blog @amadeus0424 (blog.naver.com/amadeus0424/224495921713), rights unverified, resized
+- photos/stay-sono-felice-vivaldi-klook.webp: premium stay card, photo from the hotel's own Klook listing (klook.com hotel 1018351), uncropped; en-US page title "Sono Felice Village Vivaldi Park in Hongcheon" verified 2026-12-05.
+- photos/stay-elysian-gangchon-klook.webp: premium stay card, photo from the hotel's own Klook listing (klook.com hotel 94910), uncropped; en-US page title "Elysian Gangchon Resort in Chuncheon" verified 2026-12-05.
+- photos/stay-phoenix-pyeongchang-klook.webp: premium stay card, photo from the hotel's own Klook listing (klook.com hotel 314895), uncropped; en-US page title "Phoenix Resort Pyeongchang in Pyeongchang" verified 2026-12-05.

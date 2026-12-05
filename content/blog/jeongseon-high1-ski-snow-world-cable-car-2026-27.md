@@ -85,11 +85,11 @@ Trains stop at Gohan Station, and intercity buses arrive at the Gohan Sabuk bus 
 
 ## 🛏️ Where to stay: High1 Condominium
 
-The **High1 Condominium** is the resort's own condo at the ski base. Klook lists it **100 m, about a 2-minute walk, from High1 Ski**, from **US$67.48 a night** (Klook's US page on 5 December, not converted to KRW), rated **4.5 out of 5 from 610 reviews**. It sells room plus 7-hour lift packages for 2 in several room types.
+The **High1 Condominium** is the resort's own condo at the ski base. Klook lists it **100 m, about a 2-minute walk, from High1 Ski**. It sells room plus 7-hour lift packages for 2 in several room types. Check current rates on Klook.
 
 {{< premium-stay id="jeongseon-high1-condominium" reason="The resort's own condo, about a 2-minute walk from the High1 slopes by Klook's listing. Check current rates and room plus lift packages on Klook." >}}
 
-I swapped out the High1 Palace Hotel and CC, which Klook puts about 15 minutes by car from the resort. It is a fallback (from 87,577 KRW a night on 4 December). Rates change with dates, so check yours.
+I swapped out the High1 Palace Hotel and CC, which Klook puts about 15 minutes by car from the resort. It is a fallback. Rates change with dates, so check yours on Klook.
 
 ## 🧥 Honest downsides
 

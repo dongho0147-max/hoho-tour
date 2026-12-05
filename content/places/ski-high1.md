@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "High1 Resort in Jeongseon: Slopes, Cable Cars, Gondre Rice and Where to Stay"
-description: "High1's 2026-27 lift prices, the cable cars, a condo stay 2 minutes from the lifts from about US$67 a night and gondre rice near Gohan and Jeongseon market. Checked 4 December 2026."
+description: "High1's 2026-27 lift prices, the cable cars, a condo stay 2 minutes from the lifts and gondre rice near Gohan and Jeongseon market. Checked 4 December 2026."
 type: attraction-item
 resort: "high1"
 bundle: "jeongseon"
@@ -31,11 +31,11 @@ Slopes close 16:00 to 18:00 for grooming. Helmets are free.
 
 ## Where to stay
 
-**High1 Condominium**, the resort's own condo at the ski base. Klook lists it **100 m, about 2 minutes on foot, from High1 Ski**, from **US$67.48 per night** (Klook's US page, 5 December, not converted to KRW), rated 4.5 out of 5 from 610 reviews. It sells room plus 7-hour lift packages for 2, in several room types.
+**High1 Condominium**, the resort's own condo at the ski base. Klook lists it **100 m, about 2 minutes on foot, from High1 Ski**. It sells room plus 7-hour lift packages for 2, in several room types. Check current rates on Klook.
 
 {{< premium-stay id="jeongseon-high1-condominium" reason="The resort's own condo, about a 2-minute walk from the High1 slopes by Klook's listing. Check current rates and room plus lift packages on Klook." >}}
 
-The earlier pick, High1 Palace Hotel and CC, is about 15 minutes by car from the lifts, so it fits a ski trip less well. It stays a fallback (from 87,577 KRW a night on 4 December). Check your own dates.
+The earlier pick, High1 Palace Hotel and CC, is about 15 minutes by car from the lifts, so it fits a ski trip less well. It stays a fallback. Check your own dates on Klook.
 
 ## Eat nearby
 

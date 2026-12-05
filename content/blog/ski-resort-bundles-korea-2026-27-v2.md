@@ -24,9 +24,9 @@ Prices and dates were read on 4 December 2026. I have not visited. Where a page 
 
 ## Trip 1: Pyeongchang (Mona Yongpyong or Alpensia)
 
-> **Mona Yongpyong.** 28 slopes, for stronger skiers. Pass from {{< pr "79,000 KRW" >}} (4 h) to {{< pr "99,000 KRW" >}} (8 h). **Eat:** Hoenggye memil noodles. **See:** Daegwallyeong Yangtte Ranch, {{< pr "9,000 KRW" >}} adults. [Full page](/blog/ski-mona-yongpyong/)
+> **Mona Yongpyong.** 28 slopes, for stronger skiers. Pass from {{< pr "79,000 KRW" >}} (4 h) to {{< pr "99,000 KRW" >}} (8 h). **Eat:** Hoenggye memil noodles. **See:** Daegwallyeong Yangtte Ranch, {{< pr "9,000 KRW" >}} adults. [Full page](/places/ski-mona-yongpyong/)
 
-> **Alpensia.** 6 slopes, best for beginners. Day pass about {{< pr "76,000 KRW" >}} (to be confirmed). **Stay:** Holiday Inn Resort Alpensia, a 3-minute walk to the slopes. [Full page](/blog/ski-alpensia/)
+> **Alpensia.** 6 slopes, best for beginners. Day pass about {{< pr "76,000 KRW" >}} (to be confirmed). **Stay:** Holiday Inn Resort Alpensia, a 3-minute walk to the slopes. [Full page](/places/ski-alpensia/)
 
 | Route box | |
 |---|---|
@@ -37,7 +37,7 @@ Woljeongsa and the KTX timetable are in the [Pyeongchang one-night guide](/blog/
 
 ## Trip 2: Jeongseon (High1)
 
-> **High1.** Mountain cable car and Snow World on site. Lift from {{< pr "66,000 KRW" >}} (3 h). **Stay:** High1 Condominium at the ski base, from US$67.48 a night. **Eat:** gondre rice from {{< pr "7,000 KRW" >}} at Hoedongjip. **See:** Jeongseon Arirang Market. [Full page](/blog/ski-high1/)
+> **High1.** Mountain cable car and Snow World on site. Lift from {{< pr "66,000 KRW" >}} (3 h). **Stay:** High1 Condominium at the ski base. **Eat:** gondre rice from {{< pr "7,000 KRW" >}} at Hoedongjip. **See:** Jeongseon Arirang Market. [Full page](/places/ski-high1/)
 
 | Route box | |
 |---|---|
@@ -46,7 +46,7 @@ Woljeongsa and the KTX timetable are in the [Pyeongchang one-night guide](/blog/
 
 ## Trip 3: Hongcheon (Vivaldi Park)
 
-> **Vivaldi Park.** Public bus from Seoul via Hongcheon. Weekday lift from {{< pr "75,000 KRW" >}} (5 h). **Stay:** Sono Felice Village from {{< pr "280,618 KRW" >}} a night, with 20% off lifts. **Eat:** charcoal dakgalbi or Hanwoo in Seo-myeon (prices not verified). **See:** Palbongsan. [Full page](/blog/ski-vivaldi-park/)
+> **Vivaldi Park.** Public bus from Seoul via Hongcheon. Weekday lift from {{< pr "75,000 KRW" >}} (5 h). **Stay:** Sono Felice Village inside the resort, with 20% off lifts for room guests. **Eat:** charcoal dakgalbi or Hanwoo in Seo-myeon (prices not verified). **See:** Palbongsan. [Full page](/places/ski-vivaldi-park/)
 
 | Route box | |
 |---|---|
@@ -55,7 +55,7 @@ Woljeongsa and the KTX timetable are in the [Pyeongchang one-night guide](/blog/
 
 ## Trip 4: Muju (Deogyusan)
 
-> **Muju Deogyusan Resort.** Gondola to 1,520 m for {{< pr "27,000 KRW" >}}. Lift from {{< pr "63,000 KRW" >}} (3 h, weekday). **Eat:** Muju eojuk from 10,000 KRW. **See:** Bandiland and Muru Wine Cave. **Stay:** none confirmed yet. [Full page](/blog/ski-muju-deogyusan/)
+> **Muju Deogyusan Resort.** Gondola to 1,520 m for {{< pr "27,000 KRW" >}}. Lift from {{< pr "63,000 KRW" >}} (3 h, weekday). **Eat:** Muju eojuk from 10,000 KRW. **See:** Bandiland and Muru Wine Cave. **Stay:** none confirmed yet. [Full page](/places/ski-muju-deogyusan/)
 
 | Route box | |
 |---|---|
@@ -64,7 +64,7 @@ Woljeongsa and the KTX timetable are in the [Pyeongchang one-night guide](/blog/
 
 ## Trip 5: Chuncheon (Elysian Gangchon)
 
-> **Elysian Gangchon.** Gyeongchun Line plus a free shuttle. Package {{< pr "76,471 KRW" >}}. **Stay:** Elysian Gangchon Resort from {{< pr "101,531 KRW" >}} a night. **Eat:** Gangchon dakgalbi. **See:** Gugok Waterfall, {{< pr "2,000 KRW" >}} (returned as a local voucher). [Full page](/blog/ski-elysian-gangchon/)
+> **Elysian Gangchon.** Gyeongchun Line plus a free shuttle. Package {{< pr "76,471 KRW" >}}. **Stay:** Elysian Gangchon Resort at the base of the slopes. **Eat:** Gangchon dakgalbi. **See:** Gugok Waterfall, {{< pr "2,000 KRW" >}} (returned as a local voucher). [Full page](/places/ski-elysian-gangchon/)
 
 | Route box | |
 |---|---|
@@ -73,7 +73,7 @@ Woljeongsa and the KTX timetable are in the [Pyeongchang one-night guide](/blog/
 
 ## Trip 6: Pyeongchang east (Phoenix Snow Park)
 
-> **Phoenix Snow Park.** Opened 22 November, with a published slope timetable that grows to 17 slopes by 18 January. Early-bird passes from {{< pr "57,900 KRW" >}} (4 h). **Stay:** Phoenix Resort Pyeongchang from {{< pr "84,894 KRW" >}} a night. **Eat:** Bongpyeong buckwheat noodles from {{< pr "11,000 KRW" >}}. **See:** Lee Hyo-seok Culture and Arts Village. [Full page](/blog/ski-phoenix-snow-park/)
+> **Phoenix Snow Park.** Opened 22 November, with a published slope timetable that grows to 17 slopes by 18 January. Early-bird passes from {{< pr "57,900 KRW" >}} (4 h). **Stay:** Phoenix Resort Pyeongchang next to the park. **Eat:** Bongpyeong buckwheat noodles from {{< pr "11,000 KRW" >}}. **See:** Lee Hyo-seok Culture and Arts Village. [Full page](/places/ski-phoenix-snow-park/)
 
 | Route box | |
 |---|---|
@@ -82,7 +82,7 @@ Woljeongsa and the KTX timetable are in the [Pyeongchang one-night guide](/blog/
 
 ## Trip 7: Wonju (Oak Valley)
 
-> **Oak Valley.** Three slopes, planned opening 11 December. Lift {{< pr "66,000 KRW" >}} (4 h) or {{< pr "80,000 KRW" >}} (day). **Stay:** Oak Valley Valley Village, about US$101.55 a night, with 40 to 50% off lifts for room guests. **See:** Sogeumsan Grand Valley, cable car course {{< pr "18,000 KRW" >}}. [Full page](/blog/ski-oak-valley/)
+> **Oak Valley.** Three slopes, planned opening 11 December. Lift {{< pr "66,000 KRW" >}} (4 h) or {{< pr "80,000 KRW" >}} (day). **Stay:** Oak Valley Valley Village, with 40 to 50% off lifts for room guests. **See:** Sogeumsan Grand Valley, cable car course {{< pr "18,000 KRW" >}}. [Full page](/places/ski-oak-valley/)
 
 | Route box | |
 |---|---|
@@ -91,7 +91,7 @@ Woljeongsa and the KTX timetable are in the [Pyeongchang one-night guide](/blog/
 
 ## Not a ski trip: Naejangsan in winter
 
-> **Naejangsan (Jeongeup).** No ski resort here. Free park entry, cable car about {{< pr "11,000 KRW" >}} round trip (to be confirmed), short snow trails and a mountain-herb meal at Myeonginkwan. Stay not settled yet. [Full page](/blog/ski-naejangsan-winter/)
+> **Naejangsan (Jeongeup).** No ski resort here. Free park entry, cable car about {{< pr "11,000 KRW" >}} round trip (to be confirmed), short snow trails and a mountain-herb meal at Myeonginkwan. Stay not settled yet. [Full page](/places/ski-naejangsan-winter/)
 
 ## Honest downsides
 

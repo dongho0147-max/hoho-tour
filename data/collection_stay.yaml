@@ -125,6 +125,18 @@ groups:
         guides: [wonju-sogeumsan-museum-san-one-night]
         reason: "A resort stay close to Museum SAN, on the city tour bus line. Check current rates on Klook."
         reason_ko: "뮤지엄산 가까이, 시티투어버스 노선에 있는 리조트 숙소예요. 현재 요금은 클룩에서 확인하세요."
+      - id: sono-felice-village-vivaldi
+        guides: [ski-resort-bundles-korea-2026-27-v2]
+        reason: "A villa-style stay inside Vivaldi Park in Hongcheon. Check current rates on Klook."
+        reason_ko: "홍천 비발디파크 안에 있는 빌라형 숙소예요. 현재 요금은 클룩에서 확인하세요."
+      - id: chuncheon-elysian-gangchon-resort
+        guides: [ski-resort-bundles-korea-2026-27-v2]
+        reason: "The resort's own rooms at the base of the Elysian Gangchon slopes. Check current rates on Klook."
+        reason_ko: "엘리시안 강촌 슬로프 아래에 있는 리조트 객실이에요. 현재 요금은 클룩에서 확인하세요."
+      - id: pyeongchang-phoenix-resort
+        guides: [ski-resort-bundles-korea-2026-27-v2]
+        reason: "A family resort in Pyeongchang next to Phoenix Snow Park. Check current rates on Klook."
+        reason_ko: "휘닉스 스노우파크 옆 평창의 가족형 리조트예요. 현재 요금은 클룩에서 확인하세요."
       - id: sokcho-lotte-resort
         guides: [sokcho-seorak-one-night-from-seoul]
         reason: "A seaside resort hotel for a comfortable night in Sokcho. Check current rates and rooms on Klook."
