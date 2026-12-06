@@ -27,6 +27,12 @@ stops:
     lat: 37.1776464
     lng: 128.4477132
     note: "Danjong's exile site by boat. 09:00 to 18:00, closed Mondays."
+  - name: "Yeongwol Seobu Market"
+    type: market
+    name_ko: "영월서부시장"
+    lat: 37.1831521
+    lng: 128.4667614
+    note: "Buckwheat jeonbyeong and chicken gangjeong are the county-named signature snacks. A morning market, so check hours."
   - name: "Donggang Cistar"
     type: lodging
     name_ko: "동강시스타"
@@ -69,6 +75,10 @@ A secondary travel guide (yeobi.kr, researched 16 Sep 2026) says Taebaek Line tr
 
 Yeongwol County lists model restaurants on its tourism site. Three are on streets named for the sights (I did not measure the distance): **Solip Garden** (48 Cheongnyeongpo-ro, 033-373-3323), and **Donggang Oripchon** and **Raewon**, both at Danjong-ro 16beon-gil 40 (033-375-3939 and 033-375-3800) on Danjong-ro (Yeongwol County, model restaurant list). The list shows only addresses and phone numbers, with no menu, price or hours, so call first.
 
+### Market snacks: Yeongwol Seobu Market
+
+The county's tourism site names the Seobu Market's chicken gangjeong (sweet-spicy fried chicken) and buckwheat jeonbyeong (a thin buckwheat pancake rolled around kimchi) as the town's signature snacks, and also lists tadpole noodles (olchaengi-guksu), sorghum pancakes and Donggang sundae at the Seobu and Jungang markets. It is a morning market, so go early and check hours on the day. The county also lists gondeure (thistle) rice as the local special rice. Prices are not listed.
+
 {{< collage "images/photos/yeongwol-jangneung-06.webp|A tomb mound with stone figures|Photo: Naver blog @heri_tale (blog.naver.com/heri_tale/224499092045)" "images/photos/yeongwol-jangneung-07.webp|A thatched building in the grounds|Photo: Naver blog @myhee0831 (blog.naver.com/myhee0831/224492900262)" >}}
 
 ## 🛏️ Where do you sleep?
@@ -99,4 +109,5 @@ Skip Monday: both main sites are closed. Skip Seollal and Chuseok day. Skip it i
 - Yeongwol County tourism: Jangneung (yw.go.kr/tour/selectTourCntntsWebView.do?ctgry=5&key=559&tourNo=640), Cheongnyeongpo (tourNo=642), fee table (yw.go.kr/tour/contents.do?key=606), model restaurants (yw.go.kr/tour/selectTourCntntsWebList.do?ctgry=23&key=595).
 - Royal Palaces and Tombs Center, hours table: Jangneung 09:00 to 18:00, managed by Yeongwol County (royal.khs.go.kr).
 - yeobi.kr, Seoul to Yeongwol (secondary).
+- Seobu Market and local snacks: Yeongwol County tourism (yw.go.kr market and local food pages).
 - Klook, Donggang Cistar (klook.com/en-US/hotels/detail/329894-donggang-cistar/).

@@ -27,6 +27,12 @@ stops:
     lat: 37.4111523
     lng: 127.8154961
     note: "Tadao Ando museum. 10:00 to 18:00, last ticket 17:00. Closed Mondays."
+  - name: "Wonjo Namwon Chueotang"
+    type: attraction
+    name_ko: "원조남원추어탕"
+    lat: 37.3289388
+    lng: 127.9612193
+    note: "Wonju's mudfish stew. On the city model restaurant list, Chiak-ro, in the Wonju Station side of town."
   - name: "Oak Valley Valley Village"
     type: lodging
     name_ko: "오크밸리 밸리빌리지"

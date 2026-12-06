@@ -27,6 +27,12 @@ stops:
     lat: 37.4111523
     lng: 127.8154961
     note: "안도 다다오 설계. 10:00~18:00, 매표 17:00 마감. 월요일 휴관."
+  - name: "Wonjo Namwon Chueotang"
+    type: attraction
+    name_ko: "원조남원추어탕"
+    lat: 37.3289388
+    lng: 127.9612193
+    note: "원주 추어탕. 시 모범음식점, 치악로, 원주역 쪽 시내."
   - name: "오크밸리 밸리빌리지"
     type: lodging
     name_ko: "오크밸리 밸리빌리지"

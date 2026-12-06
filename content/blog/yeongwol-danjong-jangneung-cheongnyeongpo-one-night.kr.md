@@ -27,6 +27,12 @@ stops:
     lat: 37.1776464
     lng: 128.4477132
     note: "단종 유배지, 배로 입장, 09:00~18:00, 월요일 휴관"
+  - name: "Yeongwol Seobu Market"
+    type: market
+    name_ko: "영월서부시장"
+    lat: 37.1831521
+    lng: 128.4667614
+    note: "메밀전병과 닭강정이 군에서 꼽은 대표 간식. 아침시장이라 시간 확인."
   - name: "동강시스타"
     type: lodging
     name_ko: "동강시스타"
@@ -69,6 +75,10 @@ faq:
 
 영월군 관광 사이트의 모범음식점 목록 중 명소 이름이 붙은 길에 있는 세 곳은(거리는 재지 않았습니다) **솔잎가든**(청령포로 48, 033-373-3323), **동강오리촌**(단종로16번길 40, 033-375-3939)과 **래원**(같은 주소, 033-375-3800)입니다(영월군 모범음식점). 목록에는 주소와 전화번호만 있고 메뉴·가격·시간은 없으니 전화 확인하세요.
 
+### 시장 간식: 영월서부시장
+
+영월군 관광 사이트는 서부시장의 닭강정(달콤매콤한 튀김닭)과 메밀전병(김치를 넣어 마는 얇은 메밀 부침)을 대표 간식으로 꼽고, 서부·중앙시장의 올챙이국수, 수수부꾸미, 동강 순대도 소개한다. 아침시장이라 오전에 열리니 시간을 확인하자. 곤드레나물밥은 영월 특산 밥으로 군 페이지에 올라 있다. 가격은 없다.
+
 {{< collage "images/photos/yeongwol-jangneung-06.webp|석물이 선 봉분|사진: 네이버 블로그 @heri_tale (blog.naver.com/heri_tale/224499092045)" "images/photos/yeongwol-jangneung-07.webp|경내의 초가 건물|사진: 네이버 블로그 @myhee0831 (blog.naver.com/myhee0831/224492900262)" >}}
 
 ## 🛏️ 숙박
@@ -99,4 +109,5 @@ faq:
 - 영월군 문화관광: 장릉(yw.go.kr/tour/selectTourCntntsWebView.do?ctgry=5&key=559&tourNo=640), 청령포(tourNo=642), 요금표(yw.go.kr/tour/contents.do?key=606), 모범음식점(yw.go.kr/tour/selectTourCntntsWebList.do?ctgry=23&key=595)
 - 궁능유적본부 관람시간표(royal.khs.go.kr): 영월 장릉 09:00~18:00, 영월군 별도 관리
 - yeobi.kr 서울에서 영월(2차)
+- 서부시장과 향토 간식: 영월군 문화관광(yw.go.kr 시장·향토음식 페이지)
 - 클룩 동강시스타(klook.com/en-US/hotels/detail/329894-donggang-cistar/)
