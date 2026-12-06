@@ -1409,5 +1409,3 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/chuncheon-gamjabat-potato-bread-cut-01.webp: Photo: Naver blog @caleolaria (blog.naver.com/caleolaria/224435224636), rights unverified, resized
 - photos/chuncheon-dakgalbi-finished-02.webp: Photo: Naver blog @q0gi8a15c (blog.naver.com/q0gi8a15c/224371185510), rights unverified, cropped to pan interior (spatula/hand removed), resized
 - photos/chuncheon-dakgalbi-finished-03.webp: Photo: Naver blog @ddol_gang (blog.naver.com/ddol_gang/224433703436), rights unverified, cropped from top to remove a person (whole pan rim kept), resized
-- photos/chuncheon-gamjabat-interior-table-01.webp: Photo: Naver blog @clue93_ (blog.naver.com/clue93_/224493673347), rights unverified, resized (no crop)
-- photos/chuncheon-gamjabat-interior-hall-01.webp: Photo: Naver blog @everyhappiness116 (blog.naver.com/everyhappiness116/224503747401), rights unverified, resized (no crop)

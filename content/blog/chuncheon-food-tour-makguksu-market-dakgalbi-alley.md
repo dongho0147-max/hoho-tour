@@ -110,9 +110,6 @@ North of the centre in Sinbuk-eup, Chuncheon's two best-known food names sit on 
 **Gamjabat** (674 Sinsaembat-ro, 1566-3756) is the original potato bread cafe, listed on the city's tourism portal as a representative Chuncheon cafe: open 10:00-21:00 every day, with parking. The potato bread has a chewy rice-flour skin around a soft potato filling, and cheese, tomato-basil and garlic versions join the original. Prices are not on the official page, so check on the day.
 
 {{< figure src="images/photos/chuncheon-gamjabat-potato-bread-cut-01.webp" alt="Gamjabat potato bread cut open to show the filling" caption="Gamjabat potato bread, cut open. Photo: Naver blog @caleolaria (blog.naver.com/caleolaria/224435224636)" >}}
-{{< figure src="images/photos/chuncheon-gamjabat-interior-hall-01.webp" alt="Bright cafe hall inside Gamjabat, potato-bread decals on the window" caption="Inside the Gamjabat cafe hall. Photo: Naver blog @everyhappiness116 (blog.naver.com/everyhappiness116/224503747401)" >}}
-
-{{< figure src="images/photos/chuncheon-gamjabat-interior-table-01.webp" alt="Coffee and strawberry cake on a table at Gamjabat cafe" caption="Coffee and cake at Gamjabat. Photo: Naver blog @clue93_ (blog.naver.com/clue93_/224493673347)" >}}
 
 **Tongnamujip Dakgalbi main branch** (763 Sinsaembat-ro, 033-241-5999) is the famous log-cabin dakgalbi house, on the city's model restaurant list. If you only eat dakgalbi once and want the name everyone knows, this is the one. Prices and waits: check on the day.
 
