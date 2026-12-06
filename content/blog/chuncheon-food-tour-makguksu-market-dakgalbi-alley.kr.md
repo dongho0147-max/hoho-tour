@@ -3,10 +3,10 @@ title: "춘천 맛집 투어: 막국수, 재래시장, 명동 닭갈비골목 �
 description: "춘천 원도심을 걸어서 도는 하루 먹방 코스. 약사동 막국수, 풍물시장과 중앙시장, 명동 닭갈비골목에 유명한 감자빵 카페 감자밭과 통나무집닭갈비까지. 식당은 춘천시 모범음식점 목록에서 골랐다."
 date: 2026-12-05
 lastmod: 2026-12-06
-image: "images/photos/chuncheon-dakgalbi-pan-01.webp"
-image_alt: "양배추와 함께 철판에서 볶아지는 닭갈비"
-image_caption: "철판 위 닭갈비."
-image_credit: "Naver blog @mo_on_jj (blog.naver.com/mo_on_jj/224487943549)"
+image: "images/photos/chuncheon-dakgalbi-finished-01.webp"
+image_alt: "김이 오르는 완성된 닭갈비"
+image_caption: "김이 모락모락 나는 닭갈비."
+image_credit: "Naver blog @q0gi8a15c (blog.naver.com/q0gi8a15c/224371185510)"
 regions: ["chuncheon"]
 themes: ["food-restaurants", "cafes"]
 stops:
@@ -109,7 +109,7 @@ faq:
 
 **감자밭**(신샘밭로 674, 1566-3756)은 감자빵의 원조 카페로, 춘천시 관광 포털이 춘천 대표 카페로 소개한다. 10:00-21:00 연중무휴, 주차 가능. 쫀득한 쌀가루 피에 부드러운 감자소를 채운 감자빵이 대표 메뉴고 치즈, 토마토바질, 마늘 맛도 있다. 가격은 공식 페이지에 없으니 당일 확인.
 
-{{< figure src="images/photos/chuncheon-gamjabat-potato-bread-01.webp" alt="감자밭에서 갓 구운 감자빵 한 쟁반" caption="감자밭의 갓 구운 감자빵. Photo: Naver blog @creamyjoo (blog.naver.com/creamyjoo/223588283786)" >}}
+{{< figure src="images/photos/chuncheon-gamjabat-potato-bread-cut-01.webp" alt="속이 보이도록 자른 감자밭 감자빵" caption="단면을 자른 감자밭 감자빵. Photo: Naver blog @caleolaria (blog.naver.com/caleolaria/224435224636)" >}}
 
 **통나무집닭갈비 본점**(신샘밭로 763, 033-241-5999)은 모범음식점에 오른 유명한 통나무집 닭갈비다. 닭갈비를 한 번만 먹는데 다들 아는 이름을 원하면 여기다. 가격과 대기는 당일 확인.
 

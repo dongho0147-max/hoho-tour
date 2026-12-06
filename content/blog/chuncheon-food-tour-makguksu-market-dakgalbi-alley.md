@@ -3,10 +3,10 @@ title: "Chuncheon Food Tour: Makguksu, Markets and the Myeongdong Dakgalbi Alley
 description: "A walkable one-day food route through old downtown Chuncheon. Buckwheat noodles in Yaksa-dong, two traditional markets, dinner in the dakgalbi alley, and the famous potato bread cafe on Sinsaembat-ro."
 date: 2026-12-05
 lastmod: 2026-12-06
-image: "images/photos/chuncheon-dakgalbi-pan-01.webp"
-image_alt: "Dakgalbi stir-frying on a hot pan with cabbage"
-image_caption: "Dakgalbi on the pan."
-image_credit: "Naver blog @mo_on_jj (blog.naver.com/mo_on_jj/224487943549)"
+image: "images/photos/chuncheon-dakgalbi-finished-01.webp"
+image_alt: "Finished dakgalbi, steaming on the pan"
+image_caption: "Steaming dakgalbi, ready to eat."
+image_credit: "Naver blog @q0gi8a15c (blog.naver.com/q0gi8a15c/224371185510)"
 regions: ["chuncheon"]
 themes: ["food-restaurants", "cafes"]
 stops:
@@ -109,7 +109,7 @@ North of the centre in Sinbuk-eup, Chuncheon's two best-known food names sit on 
 
 **Gamjabat** (674 Sinsaembat-ro, 1566-3756) is the original potato bread cafe, listed on the city's tourism portal as a representative Chuncheon cafe: open 10:00-21:00 every day, with parking. The potato bread has a chewy rice-flour skin around a soft potato filling, and cheese, tomato-basil and garlic versions join the original. Prices are not on the official page, so check on the day.
 
-{{< figure src="images/photos/chuncheon-gamjabat-potato-bread-01.webp" alt="Freshly baked potato breads on a tray at Gamjabat" caption="Fresh potato bread at Gamjabat. Photo: Naver blog @creamyjoo (blog.naver.com/creamyjoo/223588283786)" >}}
+{{< figure src="images/photos/chuncheon-gamjabat-potato-bread-cut-01.webp" alt="Gamjabat potato bread cut open to show the filling" caption="Gamjabat potato bread, cut open. Photo: Naver blog @caleolaria (blog.naver.com/caleolaria/224435224636)" >}}
 
 **Tongnamujip Dakgalbi main branch** (763 Sinsaembat-ro, 033-241-5999) is the famous log-cabin dakgalbi house, on the city's model restaurant list. If you only eat dakgalbi once and want the name everyone knows, this is the one. Prices and waits: check on the day.
 
