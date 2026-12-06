@@ -27,6 +27,12 @@ stops:
     lat: 37.4798774
     lng: 127.1765964
     note: "A short climb along the wall from the palace area."
+  - name: "Baekjejang"
+    type: attraction
+    name_ko: "백제장"
+    lat: 37.4786927
+    lng: 127.1839398
+    note: "Palace-style wild-greens set, said to be the fortress's first restaurant (secondary source, check hours)."
 faq:
   - q: "Is Namhansanseong free?"
     a: "Entry to the fortress has been free since 1 January 2007. The palace (Haenggung) charges adults 2,000 KRW and teens 1,000 KRW. Gyeonggi residents, people 65 and over, children 6 and under and visitors in hanbok enter free (Namhansanseong World Heritage Center)."
@@ -69,7 +75,11 @@ Pavilions, steps and wall sections inside the fortress, photographed in late Nov
 
 ## 🍗 Where do you eat?
 
-The Gyeonggi provincial magazine writes about **Yongmaru**, a third-generation chicken baeksuk house on the Baeksuk street, reached by turning left at the roundabout toward Gukcheongsa (Gyeonggi-do magazine vol. 163). It cooks to order, so expect a wait. The magazine gave no price or hours in the text I read, so call before you go or ask at the palace. I did not verify other restaurants.
+The Gyeonggi provincial magazine writes about **Yongmaru**, a third-generation chicken baeksuk house on the Baeksuk street, reached by turning left at the roundabout toward Gukcheongsa (Gyeonggi-do magazine vol. 163). It cooks to order, so expect a wait. The magazine gave no price or hours in the text I read, so call before you go or ask at the palace.
+
+### More names (secondary source, check)
+
+A 2021 food column (skyedaily.com) names Namhansanseong's three classic dishes as sanchae jeongsik (wild-greens set), chicken baeksuk and hand-made tofu. It lists **Baekjejang** (the fortress's first restaurant, since 1966, traditional palace-style set), the Seongnam **Dakjuk-chon** (chicken porridge) and **Obok Sondubu** (tofu, said to be 80 years old). This is a newspaper column, not an official list, so check each place's hours and prices before you go.
 
 ## 🛏️ Where to stay
 
@@ -93,6 +103,8 @@ Skip it on Monday if the palace is your main goal. Skip it on an icy or snowy da
 | 16:00 | Bus back | Same route |
 
 ## Sources
+
+- Namhansanseong food column (secondary): https://www.skyedaily.com/news/news_view.html?ID=125822
 
 - Gyeonggi-do Namhansanseong World Heritage Center: visiting and parking (gg.go.kr/namhansansung-2/contents/contents.do?ciIdx=1274&menuId=3486), transit (ciIdx=1286&menuId=3514), World Heritage page (ciIdx=1263&menuId=3473).
 - Gyeonggi news, 10 Nov 2025 (gnews.gg.go.kr, number 202511091614284691C094).

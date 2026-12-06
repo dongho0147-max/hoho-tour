@@ -76,6 +76,10 @@ So pick a mild winter day, check the forecast for Chuncheon that morning, and co
 
 {{< figure src="images/photos/chuncheon-legoland-gate-sunlit-01.webp" alt="A colorful gate with a LEGO giraffe in the sun" caption="A colorful gate in the sun. Photo: Naver blog @surom1205 (blog.naver.com/surom1205/224426509184)" >}}
 
+## 🍗 Eat outside the park
+
+Park food is inside (city restaurant, cafes). For a local meal, Chuncheon's model restaurant list has dakgalbi and makguksu across the city, and our Chuncheon food tour covers the Myeongdong dakgalbi alley and Sinbuk-eup potato bread cafe Gamjabat. Prices and hours: check. I did not measure distances from the park.
+
 ## Where to stay
 
 The **LEGOLAND Korea Resort** (128 Hajungdo-gil) is about a 1-minute drive from the park gates by Klook's listing. Rooms come in Kingdom, Pirate and NINJAGO themes. For a Legoland trip this is the natural overnight. Check your dates and current rates on Klook.

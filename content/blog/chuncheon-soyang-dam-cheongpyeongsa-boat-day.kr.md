@@ -27,6 +27,18 @@ stops:
     lat: 37.9858676
     lng: 127.8086468
     note: "호수 건너 무료 사찰. 겨울 청평사발 막배 17:00."
+  - name: "Soyang River Fish Farm Restaurant"
+    type: attraction
+    name_ko: "소양강양어장"
+    lat: 37.9254303
+    lng: 127.7800791
+    note: "Trout dishes on Soyang-gang-ro. City model restaurant."
+  - name: "Gamjabat Cafe (Potato Bread)"
+    type: attraction
+    name_ko: "감자밭"
+    lat: 37.9296165
+    lng: 127.7844957
+    note: "Potato bread cafe, Sinbuk-eup, 10:00-21:00. City tourism page."
 faq:
   - q: "춘천역에서 소양강댐은 어떻게 가나요?"
     a: "춘천도시공사는 춘천역에서 소양댐 정상 방면 11번, 12번 버스를 안내합니다. 소요시간과 배차는 제가 본 페이지에 없으니 지도 앱으로 확인하세요."
@@ -70,6 +82,10 @@ faq:
 선착장이나 절 근처의 검증된 식당 목록은 찾지 못해 이름을 쓰지 않습니다. 춘천시 모범음식점 목록은 시내 중심입니다(춘천시 관광). 배를 타고 돌아와 시내에서 드시고, 계곡길용 물과 간식을 챙기세요.
 
 {{< figure src="images/photos/chuncheon-forest-waterfall-01.webp" alt="푸른 숲 속 폭포" caption="숲 속 폭포예요. Photo: Naver blog @mykongstory (blog.naver.com/mykongstory/224407051473)" >}}
+
+## 🥔 댐 근처에서 먹기
+
+춘천시 모범음식점 목록에 **소양강양어장**(동면 소양강로 675, 033-242-1002)이 있어요. 송어, 산천어 요리집이에요. 유명한 감자빵 카페 **감자밭**(신북읍 신샘밭로 674, 10:00-21:00 연중무휴, 춘천시 tourId=316)과 신샘밭로 닭갈비집들도 시 북쪽에 있어요. 댐에서 거리는 재지 않았으니 지도 앱을 보세요. 가격과 영업시간은 확인하세요.
 
 ## 🚫 이럴 땐 피하세요
 

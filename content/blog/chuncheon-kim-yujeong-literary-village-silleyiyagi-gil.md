@@ -21,6 +21,18 @@ stops:
     lat: 37.8182267
     lng: 127.7179767
     note: "Adults 2,000 KRW. Winter 09:30 to 17:00. Closed Mondays."
+  - name: "Jeongjok-ri Dongchimi Makguksu"
+    type: attraction
+    name_ko: "정족리동치미막국수"
+    lat: 37.8453001
+    lng: 127.7322306
+    note: "Dongchimi makguksu and pyeonyuk on Gimyujeong-ro. City model restaurant."
+  - name: "Geumbyeongsan Charcoal Dakgalbi"
+    type: attraction
+    name_ko: "금병산숯불철판닭갈비"
+    lat: 37.8164052
+    lng: 127.7148649
+    note: "Dakgalbi and makguksu on Geumbyeonguisuk-gil. City model restaurant."
 faq:
   - q: "How do I get to the Kim Yu-jeong Literary Village?"
     a: "Take the Gyeongchun Line to Gimyujeong Station and walk about 5 minutes (village website). A schedule site gives about 8 minutes from Chuncheon Station and about 1 hour 13 minutes from Sangbong, which I did not confirm with Korail, so check the timetable."
@@ -57,7 +69,15 @@ Take the Gyeongchun Line subway or train to **Gimyujeong Station**. The village 
 
 ## 🍜 Where do you eat?
 
-I did not find a verified restaurant list for Sille village, so I will not name one. Eat in central Chuncheon after the walk: the city's model restaurant list includes dakgalbi and makguksu places (Chuncheon city tourism, model restaurant list).
+## 🍜 Eat near the village
+
+Chuncheon's official model restaurant list has places in Sindong-myeon, the Kim Yu-jeong village district:
+
+- **Jeongjok-ri Dongchimi Makguksu (정족리동치미막국수)**, 1772 Gimyujeong-ro, 010-9744-3334. Cold dongchimi (radish water kimchi) buckwheat noodles and pyeonyuk.
+- **Geumbyeongsan Sutbul Cheolpan Dakgalbi (금병산숯불철판닭갈비)**, 6 Geumbyeonguisuk-gil, 033-262-4220. Dakgalbi and makguksu.
+- **Wonju Tojeong Chueotang (원주토정추어탕)**, 1746 Gimyujeong-ro, 033-256-9888. Mudfish stew.
+
+The list has no prices or hours, so check. I did not measure the distance to the station or the village path. Dongchimi makguksu is a cold dish, so ask for a hot option on a cold day.
 
 ## 🚫 When should you skip this?
 

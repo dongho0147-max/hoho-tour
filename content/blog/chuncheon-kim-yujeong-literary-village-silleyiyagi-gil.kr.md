@@ -21,6 +21,18 @@ stops:
     lat: 37.8182267
     lng: 127.7179767
     note: "성인 2,000원. 겨울 09:30~17:00. 월요일 휴관."
+  - name: "Jeongjok-ri Dongchimi Makguksu"
+    type: attraction
+    name_ko: "정족리동치미막국수"
+    lat: 37.8453001
+    lng: 127.7322306
+    note: "Dongchimi makguksu and pyeonyuk on Gimyujeong-ro. City model restaurant."
+  - name: "Geumbyeongsan Charcoal Dakgalbi"
+    type: attraction
+    name_ko: "금병산숯불철판닭갈비"
+    lat: 37.8164052
+    lng: 127.7148649
+    note: "Dakgalbi and makguksu on Geumbyeonguisuk-gil. City model restaurant."
 faq:
   - q: "김유정문학촌은 어떻게 가나요?"
     a: "경춘선 김유정역에서 걸어서 5분입니다(문학촌 누리집). 시간표 사이트는 춘천역에서 약 8분, 상봉에서 약 1시간 13분이라고 하는데 코레일로 확인하지 못했으니 시간표를 확인하세요."
@@ -56,8 +68,6 @@ faq:
 {{< figure src="images/photos/chuncheon-kimyujeong-garden-01.webp" alt="마을의 정원길과 건물" caption="마을의 정원길이에요. Photo: Naver blog @soopsaem (blog.naver.com/soopsaem/224430389712)" >}}
 
 ## 🍜 뭘 먹나요?
-
-실레마을의 검증된 식당 목록은 찾지 못해 이름을 쓰지 않습니다. 걷고 나서 춘천 시내에서 드세요. 춘천시 모범음식점 목록에 닭갈비·막국수 집이 있습니다(춘천시 관광).
 
 ## 🚫 이럴 땐 피하세요
 

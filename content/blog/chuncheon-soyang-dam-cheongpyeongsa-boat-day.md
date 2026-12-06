@@ -27,6 +27,18 @@ stops:
     lat: 37.9858676
     lng: 127.8086468
     note: "Free temple on the far shore. Last boat back 17:00 in winter."
+  - name: "Soyang River Fish Farm Restaurant"
+    type: attraction
+    name_ko: "소양강양어장"
+    lat: 37.9254303
+    lng: 127.7800791
+    note: "Trout dishes on Soyang-gang-ro. City model restaurant."
+  - name: "Gamjabat Cafe (Potato Bread)"
+    type: attraction
+    name_ko: "감자밭"
+    lat: 37.9296165
+    lng: 127.7844957
+    note: "Potato bread cafe, Sinbuk-eup, 10:00-21:00. City tourism page."
 faq:
   - q: "How do I get to Soyang Dam from Chuncheon Station?"
     a: "Chuncheon Urban Corporation lists bus 11 and bus 12 from Chuncheon Station toward the Soyang Dam top. The ride time and frequency are not on the page I read, so check a map app."
@@ -70,6 +82,10 @@ From Chuncheon Station, Chuncheon Urban Corporation lists **bus 11 and bus 12** 
 I did not find a verified restaurant list near the dock or the temple, so I will not name one. The city's model restaurant list covers central Chuncheon (Chuncheon city tourism, model restaurant list). Eat in town after the boat, and bring water and a snack for the valley walk.
 
 {{< figure src="images/photos/chuncheon-forest-waterfall-01.webp" alt="A waterfall in a green forest" caption="A waterfall in the forest. Photo: Naver blog @mykongstory (blog.naver.com/mykongstory/224407051473)" >}}
+
+## 🥔 Eat near the dam
+
+Chuncheon's official model restaurant list has **Soyang River Fish Farm (소양강양어장)**, 675 Soyang-gang-ro, Dong-myeon, 033-242-1002, for trout and sanchon trout dishes. The famous potato bread cafe **Gamjabat (감자밭)**, 674 Sinsaembat-ro, Sinbuk-eup, 10:00-21:00 with no closing day (city page tourId=316), and the dakgalbi restaurants on Sinsaembat-ro are also in the north of the city. I did not measure the distance from the dam, so check a map app. Prices and hours: check.
 
 ## 🚫 When should you skip this?
 

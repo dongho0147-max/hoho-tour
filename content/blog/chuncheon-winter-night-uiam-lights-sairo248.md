@@ -33,6 +33,12 @@ stops:
     lat: 37.8726758
     lng: 127.7134328
     note: "Free and open all day."
+  - name: "Gongjicheon Wang Galbi"
+    type: attraction
+    name_ko: "공지천왕갈비"
+    lat: 37.8654067
+    lng: 127.7258583
+    note: "Galbi on Hyoja-ro. City model restaurant."
 faq:
   - q: "When are the Chuncheon night lights on in winter?"
     a: "Uiam Park night lights run 18:00 to 22:00 from November to March, with shows every hour and half hour, 10 minutes each. Entry is free and there is no closed day (Chuncheon city tourism)."
@@ -74,6 +80,10 @@ Chuncheon Station is about 1.4 km straight-line from Uiam Park by the map coordi
 ## 🍜 Where do you eat?
 
 The city's model restaurant list includes dakgalbi and makguksu places, for example **Hakgok-ri Makguksu Dakgalbi** (29 Gongji-ro) (Chuncheon city tourism, model restaurant list). The list gives address, phone and main dish only, so check hours and prices. I did not measure the distance from this restaurant to the park.
+
+### Eat before the lights
+
+The model restaurant list also includes **Gongjicheon Wang Galbi (공지천왕갈비)**, 5 Hyoja-ro, 033-251-0791, and **Chuncheon Wonjo Sutbul Dakgalbi (춘천원조숯불닭갈비)**, 9 Hyoja-ro, 033-253-9253. I did not measure the distance to the lake path, so check a map app. The lights run 18:00 to 22:00, so eat early.
 
 {{< figure src="images/photos/chuncheon-uiam-sign-night-01.webp" alt="A lit Chuncheon sign in the snow at night" caption="A lit Chuncheon sign in the snow. Photo: Naver blog @chuncheon_go (blog.naver.com/chuncheon_go/223330290344)" >}}
 

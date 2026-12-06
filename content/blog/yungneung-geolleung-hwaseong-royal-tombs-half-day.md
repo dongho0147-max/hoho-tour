@@ -59,6 +59,10 @@ From **Byeongjeom Station** (line 1) exit 2, take bus **34, 34-1, 35-1, 46 or 50
 
 Hwaseong city's model restaurant list includes two places in Annyeong-dong, the district of the tombs: **Gaesuri Makguksu Hwaseong Annyeong branch** (439-2 Hyohaeng-ro, buckwheat noodles) and **Gujwa Real Kneeson Sonkalguksu** (481 Seja-ro, hand-cut noodles) (Hwaseong city tourism, model restaurant list). The list gives addresses only, with no menu, prices or hours, so check before you go.
 
+### If you pass through Suwon
+
+The Suwon Hwaseong Cultural Foundation tourism guide names Suwon galbi (from the old cattle market), the fried-chicken street on Jeongjo-ro 800beon-gil in Paldal-gu, the Jidong Market sundae town (3 Changnyongmun-ro, about 20 sundae shops) and the Haenggung-dong cafe street as Suwon's food draws. They are not on the tombs route, so treat them as a stop on the way from or to Seoul. Check prices and hours.
+
 ## 🛏️ Where do you sleep?
 
 You do not need a hotel for a half day. If you want a night nearby, Staz Hotel Premier Dongtan is in Dongtan. It is a mid-range hotel, not a luxury one. Check the route from Dongtan to the tombs before you book.
@@ -80,6 +84,8 @@ Skip Monday. Skip it after 15:30 in winter, since last entry is 16:30. Skip it o
 | 13:30 | Suwon | Bus 46 to Suwon Station, about 40 min |
 
 ## Sources
+
+- Suwon food guide (Suwon Hwaseong Cultural Foundation): https://www.swcf.or.kr/ebook/01/sub5_2.html
 
 - Hwaseong city tourism: Yungneung and Geolleung (tour.hscity.go.kr/NEW/1tour/history1.jsp), model restaurants (tour.hscity.go.kr/NEW/1tour/food1.jsp).
 - Royal Palaces and Tombs Center, hours (royal.khs.go.kr/ROYAL/contents/R702000000.do), directions (R707000000.do).

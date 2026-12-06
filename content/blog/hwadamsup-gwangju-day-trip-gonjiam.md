@@ -67,6 +67,10 @@ Booking is online through NOL, with a QR code sent by text message. The Hwadamch
 
 Address: 278-1 Docheogwit-ro, Docheok-myeon, Gwangju, Gyeonggi. By car, park in the Gonjiam Resort lot and go up on foot or by the resort's free lift (secondary source: skijoring.org). By public transport, take the Gyeonggang Line to Gonjiam Station, then a taxi of about 10 minutes. I did not verify the bus times or the fare. For ski season, the resort slope parking lot is closed (official notice 17 Nov 2026).
 
+## 🍲 Eat: Gonjiam beef-head rice soup
+
+Gonjiam's famous dish is sohmeori gukbap, a hot rice soup of beef head and bone broth (Gyeonggi Provincial Council magazine, 2022). The Gyeonggi magazine says restaurants line the Gonjiam gukbap street near the Gonjiam toll gate, and the Gwangju mayor's column (Kyeonggi Ilbo, 2023) calls it the city's signature dish. I did not find an official list of individual restaurants, so pick one on the street and check prices and hours there. This is also the sensible meal to plan if you come in spring after reopening.
+
 ## 🛏️ Should you sleep at Gonjiam?
 
 **Konjiam Resort** is the hotel inside the same resort as the garden. I did not check room types or guest ratings, and the Klook page can change, so check current rates on Klook. Since the garden is closed for winter, a stay here makes sense only in ski season or after reopening.
@@ -82,6 +86,9 @@ Inside the garden, the official page lists **Beonjiupneun Jumak** (pajeon, tofu 
 Skip it from 30 November until the official reopening notice. Skip weekends in autumn leaf season unless you booked early. Do not bring a dog: the secondary guide says pets are not allowed, quoting the official FAQ, which I did not read myself.
 
 ## Sources
+
+- Gonjiam gukbap (Gyeonggi Provincial Council magazine): http://webzine.ggc.go.kr/?p=53337
+- Gwangju mayor column (Kyeonggi Ilbo): https://www.kyeonggi.com/article/20231026580321
 
 - Hwadamsup official: guide page (hwadamsup.com/pc/ko/guide/tour), monorail page (hwadamsup.com/pc/ko/guide/monorail), reservation page (hwadamsup.com/m/ko/reservation/resMain), home notices (hwadamsup.com/m/ko/index), checked 4 Dec 2026.
 - firstcot.kr/17105, 29 Nov 2026 (secondary).
