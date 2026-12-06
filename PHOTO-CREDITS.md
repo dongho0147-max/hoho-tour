@@ -1417,3 +1417,6 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/buyeo-gungnamji-07.webp: Photo: Naver blog @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615), rights unverified, resized (no crop)
 - photos/buyeo-gungnamji-08.webp: Photo: Naver blog @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615), rights unverified, resized (no crop)
 - photos/buyeo-gungnamji-09.webp: Photo: Naver blog @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615), rights unverified, resized (no crop)
+- photos/chuncheon-gamjabat-garden-01.webp: Photo: Naver blog @withu23 (blog.naver.com/withu23/224044685113), rights unverified, resized (no crop)
+- photos/chuncheon-gamjabat-garden-02.webp: Photo: Naver blog @lee_ng_un (blog.naver.com/lee_ng_un/222888488243), rights unverified, resized (no crop)
+- photos/chuncheon-gamjabat-garden-03.webp: Photo: Naver blog @fhddl821 (blog.naver.com/fhddl821/223789482087), rights unverified, resized (no crop)
