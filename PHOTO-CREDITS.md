@@ -1414,3 +1414,6 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/buyeo-cultural-land-eaves-frame-commons-01.webp: Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_012_(9706834736).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized (no crop)
 - photos/buyeo-cultural-land-pines-commons-01.webp: Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_027_(9703596303).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized (no crop)
 - photos/buyeo-cultural-land-plaza-commons-01.webp: Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_041_(9703591143).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized (no crop)
+- photos/buyeo-gungnamji-07.webp: Photo: Naver blog @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615), rights unverified, resized (no crop)
+- photos/buyeo-gungnamji-08.webp: Photo: Naver blog @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615), rights unverified, resized (no crop)
+- photos/buyeo-gungnamji-09.webp: Photo: Naver blog @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615), rights unverified, resized (no crop)

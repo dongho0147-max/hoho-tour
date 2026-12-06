@@ -72,5 +72,8 @@ map_note: "따로 가는 두 코스예요: 예산 하나, 공주와 부여를 �
 {{< collage "images/photos/buyeo-gungnamji-03.webp|가을 궁남지의 정자|사진: 네이버 블로그 @richplacefestival (blog.naver.com/richplacefestival/224487453255)" "images/photos/buyeo-gungnamji-04.webp|가을 궁남지, 국화가 놓인 정자|사진: 네이버 블로그 @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615)" >}}
 
 {{< collage "images/photos/buyeo-gungnamji-05.webp|국화로 만든 주황색 아치|사진: 네이버 블로그 @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615)" "images/photos/buyeo-gungnamji-06.webp|국화로 만든 분홍색 아치|사진: 네이버 블로그 @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615)" >}}
+{{< figure src="images/photos/buyeo-gungnamji-07.webp" alt="국화 조형물 사이로 정자를 향해 놓인 붉은 난간 다리" caption="국화 전시 기간, 정자로 이어지는 다리예요. 12월 초에 촬영된 사진이에요. 사진: 네이버 블로그 @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615)" >}}
+
+{{< collage "images/photos/buyeo-gungnamji-08.webp|버드나무와 국화 화분이 늘어선 궁남지 연못, 12월 초|사진: 네이버 블로그 @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615)" "images/photos/buyeo-gungnamji-09.webp|국화 조형물에 둘러싸인 궁남지 정자, 12월 초|사진: 네이버 블로그 @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615)" >}}
 
 **가는 법.** 공주와 부여는 옛 백제의 두 수도라 보통 함께 다녀요. 서울에서 부여로 가는 직통 열차와 공주~부여 버스 시간은 확인하지 못했어요. 차 없이 하루를 짤 때는 버스 시간표를 먼저 확인하세요(확인 필요).
