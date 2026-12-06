@@ -110,6 +110,9 @@ faq:
 **감자밭**(신샘밭로 674, 1566-3756)은 감자빵의 원조 카페로, 춘천시 관광 포털이 춘천 대표 카페로 소개한다. 10:00-21:00 연중무휴, 주차 가능. 쫀득한 쌀가루 피에 부드러운 감자소를 채운 감자빵이 대표 메뉴고 치즈, 토마토바질, 마늘 맛도 있다. 가격은 공식 페이지에 없으니 당일 확인.
 
 {{< figure src="images/photos/chuncheon-gamjabat-potato-bread-cut-01.webp" alt="속이 보이도록 자른 감자밭 감자빵" caption="단면을 자른 감자밭 감자빵. Photo: Naver blog @caleolaria (blog.naver.com/caleolaria/224435224636)" >}}
+{{< figure src="images/photos/chuncheon-gamjabat-interior-hall-01.webp" alt="감자빵 데칼이 붙은 창이 있는 감자밭 카페 홀" caption="감자밭 카페 홀 내부. Photo: Naver blog @everyhappiness116 (blog.naver.com/everyhappiness116/224503747401)" >}}
+
+{{< figure src="images/photos/chuncheon-gamjabat-interior-table-01.webp" alt="감자밭 카페 테이블에 놓인 커피와 딸기 케이크" caption="감자밭에서 커피와 케이크. Photo: Naver blog @clue93_ (blog.naver.com/clue93_/224493673347)" >}}
 
 **통나무집닭갈비 본점**(신샘밭로 763, 033-241-5999)은 모범음식점에 오른 유명한 통나무집 닭갈비다. 닭갈비를 한 번만 먹는데 다들 아는 이름을 원하면 여기다. 가격과 대기는 당일 확인.
 
