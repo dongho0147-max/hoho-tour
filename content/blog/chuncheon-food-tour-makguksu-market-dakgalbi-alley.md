@@ -1,13 +1,14 @@
 ---
 title: "Chuncheon Food Tour: Makguksu, Markets and the Myeongdong Dakgalbi Alley"
-description: "A walkable one-day food route through old downtown Chuncheon. Buckwheat noodles in Yaksa-dong, two traditional markets, and dinner in the dakgalbi alley, all picked from Chuncheon's official model restaurant list."
+description: "A walkable one-day food route through old downtown Chuncheon. Buckwheat noodles in Yaksa-dong, two traditional markets, dinner in the dakgalbi alley, and the famous potato bread cafe on Sinsaembat-ro."
 date: 2026-12-05
+lastmod: 2026-12-06
 image: "images/photos/chuncheon-dakgalbi-pan-01.webp"
 image_alt: "Dakgalbi stir-frying on a hot pan with cabbage"
 image_caption: "Dakgalbi on the pan."
 image_credit: "Naver blog @mo_on_jj (blog.naver.com/mo_on_jj/224487943549)"
 regions: ["chuncheon"]
-themes: ["food-restaurants"]
+themes: ["food-restaurants", "cafes"]
 stops:
   - name: "Chuncheon Station"
     type: transit
@@ -39,16 +40,28 @@ stops:
     lat: 37.88007169999999
     lng: 127.7279077
     note: "Dinner. Model restaurants here include Myeongdong Ilbeonji, Yumi and Myeongdong Sangol. Next to Jungang Market."
+  - name: "Gamjabat Cafe (Potato Bread)"
+    type: attraction
+    name_ko: "감자밭"
+    lat: 37.9296165
+    lng: 127.7844957
+    note: "Optional extra: Chuncheon's famous potato bread cafe in Sinbuk-eup, 10:00-21:00. Taxi from downtown."
+  - name: "Tongnamujip Dakgalbi (Main Branch)"
+    type: attraction
+    name_ko: "통나무집닭갈비 본점"
+    lat: 37.9330386
+    lng: 127.7932888
+    note: "Optional extra: the famous log-cabin dakgalbi house on Sinsaembat-ro, about 1 km from the cafe."
 faq:
   - q: "Is the Chuncheon food tour walkable?"
-    a: "Yes. From Chuncheon Station to the makguksu stop is about 1.4 km, and the whole route from lunch to the dakgalbi alley is about 2.5 km of flat downtown walking. Short taxi rides work if it is very cold."
+    a: "Yes. From Chuncheon Station to the makguksu stop is about 1.4 km, and the whole route from lunch to the dakgalbi alley is about 2.5 km of flat downtown walking. Short taxi rides work if it is very cold. The Sinsaembat-ro extra stops need a taxi."
   - q: "How much is dakgalbi in Chuncheon?"
     a: "Prices, opening hours and wait times are not on the official pages, so check on the day. The restaurants named here are on Chuncheon's official model restaurant list, but the city list gives menus and phone numbers, not prices."
   - q: "What is the difference between the two dakgalbi styles?"
-    a: "Myeongdong alley is mostly pan-fried dakgalbi cooked at your table. For charcoal-grilled dakgalbi, Chuncheon Wonjo Sutbul Dakgalbi (9 Hyoja-ro, also a model restaurant) is the classic pick, about 400 m from Pungmul Market."
+    a: "Myeongdong alley is mostly pan-fried dakgalbi cooked at your table. For charcoal-grilled dakgalbi, Chuncheon Wonjo Sutbul Dakgalbi (9 Hyoja-ro, also a model restaurant) is the classic downtown pick, and Tongnamujip on Sinsaembat-ro is the famous one north of town."
 ---
 
-Chuncheon runs on two dishes: dakgalbi (spicy stir-fried chicken) and makguksu (cold buckwheat noodles). This one-day route eats both, walks through two traditional markets, and uses only restaurants on Chuncheon's official model restaurant list, which the city publishes with menus, addresses and phone numbers.
+Chuncheon runs on two dishes: dakgalbi (spicy stir-fried chicken) and makguksu (cold buckwheat noodles). This one-day route eats both, walks through two traditional markets, and finishes with the city's two most famous food names: the Gamjabat potato bread cafe and Tongnamujip dakgalbi. Downtown restaurants are picked from Chuncheon's official model restaurant list, which the city publishes with menus, addresses and phone numbers.
 
 It is a good winter plan too. Almost everything happens indoors or under cover, and a hot dakgalbi pan at the end of a cold day is the point.
 
@@ -76,6 +89,8 @@ Walk about 700 m south to **Pungmul Market** (033-253-5814). The market formed w
 
 Head back north about 1.4 km to **Chuncheon Jungang Market** (116 Jungangno 2-ga, 033-254-2558), a three-story permanent market open 10:00-22:00 every day, free to enter, with parking. The city notes it was picked by the Korea Tourism Organization as a traditional market suited to foreign visitors, helped by its location right next to the dakgalbi alley. Clothing, household goods and plenty of food stalls fill the floors.
 
+For a coffee break, walk five minutes up the hill to **Yungnim-gogae**, the old lane above the market that Chuncheon's youth shopfront program turned into the city's cafe and dessert street. It is the nicest place in the centre for a slow afternoon coffee before dinner.
+
 > Local tip: you do not need to buy much here. The market is the warm-up walk before dinner, and it is mostly under cover, which matters in January.
 
 ## 4. Dinner: Myeongdong dakgalbi alley
@@ -88,6 +103,24 @@ Model restaurants on the alley include **Myeongdong Ilbeonji Dakgalbi** (7 Geumg
 
 Swap the alley for **Chuncheon Wonjo Sutbul Dakgalbi** (9 Hyoja-ro, 033-253-9253), the charcoal-grilled style, also on the model restaurant list. It is about 400 m from Pungmul Market, so it fits the route best as the dinner stop if you skip the alley.
 
+## 5. The famous two: Gamjabat potato bread and Tongnamujip
+
+North of the centre in Sinbuk-eup, Chuncheon's two best-known food names sit on one road, about 1 km apart. Take a taxi from downtown; we could not verify a bus, so check a map app.
+
+**Gamjabat** (674 Sinsaembat-ro, 1566-3756) is the original potato bread cafe, listed on the city's tourism portal as a representative Chuncheon cafe: open 10:00-21:00 every day, with parking. The potato bread has a chewy rice-flour skin around a soft potato filling, and cheese, tomato-basil and garlic versions join the original. Prices are not on the official page, so check on the day.
+
+{{< figure src="images/photos/chuncheon-gamjabat-potato-bread-01.webp" alt="Freshly baked potato breads on a tray at Gamjabat" caption="Fresh potato bread at Gamjabat. Photo: Naver blog @creamyjoo (blog.naver.com/creamyjoo/223588283786)" >}}
+
+**Tongnamujip Dakgalbi main branch** (763 Sinsaembat-ro, 033-241-5999) is the famous log-cabin dakgalbi house, on the city's model restaurant list. If you only eat dakgalbi once and want the name everyone knows, this is the one. Prices and waits: check on the day.
+
+{{< figure src="images/photos/chuncheon-tongnamujip-charcoal-01.webp" alt="Dakgalbi grilling over charcoal" caption="Charcoal-grilled dakgalbi. Photo: Naver blog @creamyjoo (blog.naver.com/creamyjoo/223588283786)" >}}
+
+**Saembat Makguksu** (644 Sinsaembat-ro, 033-242-1702) and **Jangho The Grill** (682 Sinsaembat-ro, 033-243-9293) on the same road are also on the model restaurant list.
+
+## Where to stay
+
+There is no luxury hotel in Chuncheon bookable on Klook, so this guide picks a solid mid-range one: **Chuncheon Bears Hotel** (376 Sports town-gil) has lake-view rooms by Uiam Lake, about 2.4 km straight-line from the dakgalbi alley, so plan on a short taxi ride to dinner. Check current rates and rooms on [Klook](https://www.klook.com/en-US/hotels/detail/565659-chuncheon-bears-hotel/?aid=145455).
+
 ## Sample day
 
 | Time | Place | Plan |
@@ -95,8 +128,9 @@ Swap the alley for **Chuncheon Wonjo Sutbul Dakgalbi** (9 Hyoja-ro, 033-253-9253
 | 10:30 | Chuncheon Station | Arrive on the ITX |
 | 11:00 | Yaksa-dong | Makguksu lunch, pyeonyuk on the side |
 | 13:00 | Pungmul Market | Stream-side stalls and snacks |
-| 15:00 | Jungang Market | Covered market wander |
+| 15:00 | Jungang Market + Yungnim-gogae | Covered market wander, coffee on the cafe lane |
 | 17:30 | Myeongdong alley | Dakgalbi dinner, fried rice to finish |
+| Next morning | Sinsaembat-ro | Potato bread at Gamjabat, or a Tongnamujip lunch |
 
 ## Sources
 
@@ -104,3 +138,5 @@ Swap the alley for **Chuncheon Wonjo Sutbul Dakgalbi** (9 Hyoja-ro, 033-253-9253
 - Chuncheon Jungang Market: https://www.chuncheon.go.kr/tour/destination/all-tour/detail/?tourId=242
 - Pungmul Market: https://www.chuncheon.go.kr/tour/destination/all-tour/detail/?tourId=246
 - Myeongdong dakgalbi alley: https://www.chuncheon.go.kr/tour/destination/all-tour/detail/?tourId=231
+- Gamjabat (city): https://www.chuncheon.go.kr/tour/destination/all-tour/detail/?tourId=316
+- Chuncheon Bears Hotel: https://www.klook.com/en-US/hotels/detail/565659-chuncheon-bears-hotel/?aid=145455

@@ -1302,3 +1302,12 @@ html .home-map--first .map-pin.is-selected text,html:not(.is-touch) .home-map--f
 .tourbox__list li:first-child{border-top:0;padding-top:0}
 .tourbox__list li:last-child{padding-bottom:0}
 .tourbox__list a{font-weight:600}
+
+/* Sources accordion (2026-12-06): collapsible source list, collapsed by default */
+.sources-fold{margin:2rem 0 0;border-top:1px solid #e5e0d8;padding-top:.75rem}
+.sources-fold summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;font-weight:700;font-size:.95rem;color:#6b6459}
+.sources-fold summary::-webkit-details-marker{display:none}
+.sources-fold summary::after{content:"›";font-size:1.15rem;line-height:1;transition:transform .18s ease;flex:none}
+.sources-fold[open] summary::after{transform:rotate(90deg)}
+.sources-fold ul,.sources-fold p{font-size:.84rem;color:#8a8175}
+.sources-fold li{margin:.3rem 0;word-break:break-all}
