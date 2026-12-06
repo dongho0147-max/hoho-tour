@@ -3,10 +3,10 @@ title: "춘천 맛집 투어: 막국수, 재래시장, 명동 닭갈비골목 �
 description: "춘천 원도심을 걸어서 도는 하루 먹방 코스. 약사동 막국수, 풍물시장과 중앙시장, 명동 닭갈비골목에 유명한 감자빵 카페 감자밭과 통나무집닭갈비까지. 식당은 춘천시 모범음식점 목록에서 골랐다."
 date: 2026-12-05
 lastmod: 2026-12-06
-image: "images/photos/chuncheon-dakgalbi-finished-02.webp"
-image_alt: "김이 오르는 완성된 닭갈비"
-image_caption: "김이 모락모락 나는 닭갈비."
-image_credit: "Naver blog @q0gi8a15c (blog.naver.com/q0gi8a15c/224371185510)"
+image: "images/photos/chuncheon-dakgalbi-finished-03.webp"
+image_alt: "김이 오르는 완성된 닭갈비와 우동사리"
+image_caption: "우동사리까지 볶아낸 닭갈비, 먹기 직전."
+image_credit: "Naver blog @ddol_gang (blog.naver.com/ddol_gang/224433703436)"
 regions: ["chuncheon"]
 themes: ["food-restaurants", "cafes"]
 stops:

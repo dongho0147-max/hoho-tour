@@ -3,10 +3,10 @@ title: "Chuncheon Food Tour: Makguksu, Markets and the Myeongdong Dakgalbi Alley
 description: "A walkable one-day food route through old downtown Chuncheon. Buckwheat noodles in Yaksa-dong, two traditional markets, dinner in the dakgalbi alley, and the famous potato bread cafe on Sinsaembat-ro."
 date: 2026-12-05
 lastmod: 2026-12-06
-image: "images/photos/chuncheon-dakgalbi-finished-02.webp"
-image_alt: "Finished dakgalbi, steaming on the pan"
-image_caption: "Steaming dakgalbi, ready to eat."
-image_credit: "Naver blog @q0gi8a15c (blog.naver.com/q0gi8a15c/224371185510)"
+image: "images/photos/chuncheon-dakgalbi-finished-03.webp"
+image_alt: "Finished dakgalbi with noodles, steaming on the pan"
+image_caption: "Dakgalbi with noodles, ready to eat."
+image_credit: "Naver blog @ddol_gang (blog.naver.com/ddol_gang/224433703436)"
 regions: ["chuncheon"]
 themes: ["food-restaurants", "cafes"]
 stops:
