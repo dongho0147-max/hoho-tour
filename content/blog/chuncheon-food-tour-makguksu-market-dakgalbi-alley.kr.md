@@ -115,6 +115,8 @@ faq:
 
 {{< collage "images/photos/chuncheon-gamjabat-garden-02.webp|꽃길 위로 보이는 감자밭 트리하우스|Photo: Naver blog @lee_ng_un (blog.naver.com/lee_ng_un/222888488243)" "images/photos/chuncheon-gamjabat-garden-03.webp|눈 내린 날의 감자 캐릭터|Photo: Naver blog @fhddl821 (blog.naver.com/fhddl821/223789482087)" >}}
 
+{{< figure src="images/photos/chuncheon-gamjabat-interior-01.webp" alt="빵이 진열된 햇살 드는 감자밭 매장 홀" caption="빵이 진열된 감자밭 매장 홀. Photo: Naver blog @sunonmyday (blog.naver.com/sunonmyday/222180079513)" >}}
+
 **통나무집닭갈비 본점**(신샘밭로 763, 033-241-5999)은 모범음식점에 오른 유명한 통나무집 닭갈비다. 닭갈비를 한 번만 먹는데 다들 아는 이름을 원하면 여기다. 가격과 대기는 당일 확인.
 
 {{< figure src="images/photos/chuncheon-tongnamujip-charcoal-01.webp" alt="숯불 위에서 익어가는 닭갈비" caption="숯불닭갈비. Photo: Naver blog @creamyjoo (blog.naver.com/creamyjoo/223588283786)" >}}

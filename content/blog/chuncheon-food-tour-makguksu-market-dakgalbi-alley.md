@@ -115,6 +115,8 @@ North of the centre in Sinbuk-eup, Chuncheon's two best-known food names sit on 
 
 {{< collage "images/photos/chuncheon-gamjabat-garden-02.webp|The Gamjabat treehouse above a flower path|Photo: Naver blog @lee_ng_un (blog.naver.com/lee_ng_un/222888488243)" "images/photos/chuncheon-gamjabat-garden-03.webp|The potato character under light snow|Photo: Naver blog @fhddl821 (blog.naver.com/fhddl821/223789482087)" >}}
 
+{{< figure src="images/photos/chuncheon-gamjabat-interior-01.webp" alt="Sunlit hall with bread displays inside Gamjabat" caption="The sunlit hall inside Gamjabat, with the bread on display. Photo: Naver blog @sunonmyday (blog.naver.com/sunonmyday/222180079513)" >}}
+
 **Tongnamujip Dakgalbi main branch** (763 Sinsaembat-ro, 033-241-5999) is the famous log-cabin dakgalbi house, on the city's model restaurant list. If you only eat dakgalbi once and want the name everyone knows, this is the one. Prices and waits: check on the day.
 
 {{< figure src="images/photos/chuncheon-tongnamujip-charcoal-01.webp" alt="Dakgalbi grilling over charcoal" caption="Charcoal-grilled dakgalbi. Photo: Naver blog @creamyjoo (blog.naver.com/creamyjoo/223588283786)" >}}
