@@ -3,10 +3,10 @@ title: "Buyeo for Museum and History Lovers: The Incense Burner, Royal Tombs and
 description: "A winter 2 day Buyeo trip: the National Buyeo Museum and its Baekje Incense Burner Hall (the main halls are closed until 14 December), the Buyeo Royal Tombs, a short stop at Jeongnimsa, and Baekje Cultural Land. Hours, fees and closings checked from official pages. Buyeo Park Art Villas on Klook."
 date: 2026-12-04
 draft: false
-image: "images/photos/buyeo-cultural-land-jeongyangmun-commons-01.webp"
-image_alt: "The Jeongyangmun, the main gate of Baekje Cultural Land, on a clear summer day"
-image_caption: "The Jeongyangmun, the main gate of Baekje Cultural Land, photographed in summer."
-image_credit: "travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_005_(9706835552).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized"
+image: "images/photos/buyeo-cultural-land-pagoda-front-commons-01.webp"
+image_alt: "The five-story wooden pagoda on the central axis of Baekje Cultural Land on a summer day"
+image_caption: "The five-story wooden pagoda at Baekje Cultural Land, photographed in summer."
+image_credit: "travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_008_(9703599623).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized"
 regions: ["chungcheong"]
 themes: ["itineraries", "history", "museums"]
 stops:
@@ -125,7 +125,11 @@ Winter updates are posted on the operator's Instagram and Naver blog, so check t
 
 
 {{< figure src="images/photos/buyeo-cultural-land-sabigung-commons-01.webp" alt="The rebuilt palace buildings of Baekje Cultural Land across a wide courtyard" caption="The rebuilt palace at Baekje Cultural Land, photographed in summer. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_006_(9703599885).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
+{{< figure src="images/photos/buyeo-cultural-land-cheonjeongjeon-commons-01.webp" alt="The Cheonjeongjeon hall of the rebuilt Sabi palace at Baekje Cultural Land" caption="The Cheonjeongjeon hall of the rebuilt palace, photographed in summer. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_007_(9706835400).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
 {{< figure src="images/photos/buyeo-cultural-land-pagoda-commons-01.webp" alt="The five-story pagoda of the rebuilt temple at Baekje Cultural Land behind a lotus pond" caption="The five-story pagoda of the rebuilt temple at Baekje Cultural Land, photographed in summer. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_009_(9703599649).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
+{{< figure src="images/photos/buyeo-cultural-land-eaves-frame-commons-01.webp" alt="The five-story wooden pagoda framed under the eaves of a rebuilt hall" caption="The wooden pagoda framed under the eaves, photographed in summer. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_012_(9706834736).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
+{{< figure src="images/photos/buyeo-cultural-land-pines-commons-01.webp" alt="The rebuilt palace grounds of Baekje Cultural Land seen through pine trees" caption="The palace grounds through the pines, photographed in summer. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_027_(9703596303).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
+{{< figure src="images/photos/buyeo-cultural-land-plaza-commons-01.webp" alt="The palace plaza with the five-story wooden pagoda beyond" caption="The palace plaza and the wooden pagoda, photographed in summer. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_041_(9703591143).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
 
 
 ## 🍴 Where to eat

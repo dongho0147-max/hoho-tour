@@ -3,10 +3,10 @@ title: "박물관·역사 여행자를 위한 부여: 금동대향로, 왕릉원
 description: "겨울 부여 1박 2일. 국립부여박물관과 백제대향로관(상설전시실은 12월 14일까지 휴관), 부여왕릉원, 짧게 들르는 정림사지, 백제문화단지. 시간, 요금, 휴관일은 공식 페이지 확인. 클룩의 부여 파크 아트빌라."
 date: 2026-12-04
 draft: false
-image: "images/photos/buyeo-cultural-land-jeongyangmun-commons-01.webp"
-image_alt: "맑은 여름날의 백제문화단지 정문 정양문"
-image_caption: "백제문화단지의 정문 정양문이에요. 여름에 촬영된 사진이에요."
-image_credit: "travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_005_(9706835552).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized"
+image: "images/photos/buyeo-cultural-land-pagoda-front-commons-01.webp"
+image_alt: "여름날 중심 축에 선 백제문화단지의 오층목탑"
+image_caption: "백제문화단지의 오층목탑이에요. 여름에 촬영된 사진이에요."
+image_credit: "travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_008_(9703599623).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized"
 regions: ["chungcheong"]
 themes: ["itineraries", "history", "museums"]
 stops:
@@ -125,7 +125,11 @@ map_note: "박물관, 왕릉원, 정림사지는 부여 읍내에 있고, 백제
 
 
 {{< figure src="images/photos/buyeo-cultural-land-sabigung-commons-01.webp" alt="넓은 마당 너머로 보이는 백제문화단지 복원 궁궐 건물" caption="백제문화단지의 복원된 백제 궁궐이에요. 여름에 촬영된 사진이에요. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_006_(9703599885).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
+{{< figure src="images/photos/buyeo-cultural-land-cheonjeongjeon-commons-01.webp" alt="백제문화단지 복원 사비궁의 천정전" caption="복원된 궁궐의 천정전이에요. 여름에 촬영된 사진이에요. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_007_(9706835400).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
 {{< figure src="images/photos/buyeo-cultural-land-pagoda-commons-01.webp" alt="연못 너머로 보이는 백제문화단지 복원 사찰의 오층목탑" caption="백제문화단지 복원 사찰의 오층목탑이에요. 여름에 촬영된 사진이에요. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_009_(9703599649).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
+{{< figure src="images/photos/buyeo-cultural-land-eaves-frame-commons-01.webp" alt="복원 전당 처마 아래로 프레임처럼 보이는 오층목탑" caption="처마 아래로 프레임처럼 담긴 오층목탑이에요. 여름에 촬영된 사진이에요. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_012_(9706834736).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
+{{< figure src="images/photos/buyeo-cultural-land-pines-commons-01.webp" alt="소나무 사이로 보이는 백제문화단지 복원 궁궐 전경" caption="소나무 사이로 보이는 궁궐 전경이에요. 여름에 촬영된 사진이에요. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_027_(9703596303).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
+{{< figure src="images/photos/buyeo-cultural-land-plaza-commons-01.webp" alt="궁궐 광장 너머로 보이는 오층목탑" caption="궁궐 광장과 오층목탑이에요. 여름에 촬영된 사진이에요. Photo: travel oriented via Wikimedia Commons (commons.wikimedia.org/wiki/File:Baekje_Cultural_Land_041_(9703591143).jpg), CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0/deed.en), resized" >}}
 
 
 ## 🍴 맛집
