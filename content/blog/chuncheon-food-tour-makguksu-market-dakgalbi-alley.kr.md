@@ -127,6 +127,8 @@ faq:
 
 춘천에 Klook으로 예약 가능한 럭셔리 호텔은 없어서, 이 가이드는 무난한 중급을 골랐다. **춘천 베어스호텔**(스포츠타운길 376)은 의암호 근처라 호수 전망 객실이 있고, 닭갈비골목까지 직선 약 2.4km라 저녁은 짧은 택시 이동을 생각하면 된다. 요금과 객실은 [Klook](https://www.klook.com/en-US/hotels/detail/565659-chuncheon-bears-hotel/?aid=145455)에서 확인.
 
+{{< aff href="https://www.klook.com/en-US/hotels/detail/565659-chuncheon-bears-hotel/?aid=145455" text="클룩에서 춘천 베어스호텔 최신 요금 확인하기" >}}
+
 ## 하루 예시
 
 | 시간 | 장소 | 계획 |

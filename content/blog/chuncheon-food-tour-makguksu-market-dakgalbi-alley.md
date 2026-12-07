@@ -127,6 +127,8 @@ North of the centre in Sinbuk-eup, Chuncheon's two best-known food names sit on 
 
 There is no luxury hotel in Chuncheon bookable on Klook, so this guide picks a solid mid-range one: **Chuncheon Bears Hotel** (376 Sports town-gil) has lake-view rooms by Uiam Lake, about 2.4 km straight-line from the dakgalbi alley, so plan on a short taxi ride to dinner. Check current rates and rooms on [Klook](https://www.klook.com/en-US/hotels/detail/565659-chuncheon-bears-hotel/?aid=145455).
 
+{{< aff href="https://www.klook.com/en-US/hotels/detail/565659-chuncheon-bears-hotel/?aid=145455" text="Check current rates on Klook for Chuncheon Bears Hotel" >}}
+
 ## Sample day
 
 | Time | Place | Plan |
