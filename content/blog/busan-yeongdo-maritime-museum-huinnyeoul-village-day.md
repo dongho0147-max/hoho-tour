@@ -64,7 +64,7 @@ Parking is hard. The lot in front of the coast path costs 200 won per 10 minutes
 
 ## 🍜 Lunch
 
-I could not verify a restaurant on this route. The Nampo and Jagalchi area is across the bridge. **확인 필요**: restaurant, price, queue, and closing days. Pick one with its hours checked on the day.
+I could not verify one lunch restaurant for this route, so none is recommended here. For leads, a 2023 Busan Tourism Organization and Blue Ribbon Survey selection named restaurants near Namhang Bridge and the Namhang market, including Dami Bokguk, Yeongdo Ppalgan Deungdae Milmyeon and Ppalgan Deungdae (main Yeongdo branch), and cafes at the village such as Aether, Yeoul Chaekjang and Hail. That was a one-off event list from 2023, so check each place's hours and prices on the day.
 
 ## 🚢 Afternoon: National Maritime Museum
 
@@ -75,6 +75,14 @@ The new special exhibition on Europe and East Asia sea trade is on the second fl
 {{< collage "images/photos/busan-yeongdo-06.webp|Sailing ship models in a lit exhibition hall|Photo: Naver blog @coolestlove (blog.naver.com/coolestlove/224456303135)" "images/photos/busan-yeongdo-07.webp|A wooden ship model with a square sail|Photo: Naver blog @saya_4110 (blog.naver.com/saya_4110/224447988799)" >}}
 
 {{< collage "images/photos/busan-yeongdo-08.webp|The entrance hall of the museum|Photo: Naver blog @saya_4110 (blog.naver.com/saya_4110/224447988799)" "images/photos/busan-yeongdo-09.webp|A large aquarium tank|Photo: Naver blog @coolestlove (blog.naver.com/coolestlove/224456303135)" >}}
+
+## 🚌 Getting around (Yeongdo has no subway station)
+
+Both stops are reached by bus from Nampo Station (Busan Metro Line 1, Exit 6).
+
+- **Huinnyeoul village:** take bus 7, 71 or 508 and get off at Yeongseon-dong Baengnyeonsa (Busan Tourism Organization). Yeongdo-gu's own page lists buses 82, 85, 7, 71, 508, 6 and 9 from the Yeongdo Bridge, and 508, 85 and 82 from Busan Station. Bus routes on Yeongdo get reorganized, so check the number on a live map on the day.
+- **National Maritime Museum:** the museum's official blog (Aug 2025) says take bus 17 or 186 from Nampo Station Exit 6 and get off at the "National Maritime Museum" stop. Visit Busan lists 186 and 66, so confirm on the day. Do not mix it up with a similarly named stop on the map. The museum blog also lists the Busan City Tour Green Line course as a way to reach it.
+- **By car:** the museum has its own paid car park. At the village, only the paid public lot at the Jeolyeong Coastal Trail entrance is listed.
 
 ## 🏨 Where to stay: Paradise Hotel Busan
 
@@ -91,3 +99,5 @@ The new special exhibition on Europe and East Asia sea trade is on the second fl
 | 14:00 | National Maritime Museum | free (special exhibit 확인 필요) |
 
 {{< sticker kind="checklist" >}}
+
+**Sources (checked December 2026):** Yeongdo-gu tourism page for Huinnyeoul (yeongdo.go.kr/tour/01462/01469.web?amode=view&idx=2177), Visit Busan (visitbusan.net, Huinnyeoul and National Maritime Museum pages), National Maritime Museum official blog (m.blog.naver.com/museum4you/223955190817), Busan Tourism Organization x Blue Ribbon Survey (bluer.co.kr/magazine/384).
