@@ -27,12 +27,7 @@ landing at Incheon Airport tomorrow.
   about a place as if we visited it when we did not.
 - **We keep prices approximate.** We give ranges in KRW with a rough USD
   equivalent and the date we last checked. Always confirm before you go.
-- **Photos are real and credited.** We never take photos from other blogs.
-  Every photograph on this site is a real photograph, credited to its
-  photographer under a Creative Commons license or a public-domain
-  dedication. Guidebook illustrations are a separate thing: they are
-  clearly marked as AI-generated illustrations, and never presented
-  as photographs of real places.
+- **Photos are real and credited.** Every photo is a real photograph of the place, and each one carries its own credit. Most credit the Naver blogger who took it, with a link to the post. Some are Creative Commons or public-domain photos, credited with the license. Guidebook illustrations are marked as AI-generated in their captions and are never presented as photographs of real places. If a photo is yours and you want the credit changed or the photo removed, contact us.
 
 ## Links to booking sites
 
@@ -43,13 +38,7 @@ ourselves, and a link never changes a price, a rating, or an itinerary.
 
 ## Photo credits
 
-Every photograph on this site is a real photograph, credited to its
-photographer under a Creative Commons license (or a public-domain dedication).
-Guidebook illustrations are marked as AI-generated illustrations in their
-captions, and are never presented as photographs of real places. The full list, with the source page and
-license for each photo, is in
-[photo credits](/images/photos/CREDITS.md). The two photos whose licenses
-forbid commercial use were not used on this site.
+Each photo is credited next to it. Credits show the photographer and where the photo came from. Photos from Wikimedia Commons also give the file page and license. Photos we could not credit are not used. To fix a credit or ask for removal, use the [Contact](/contact/) page.
 
 ## Contact
 
