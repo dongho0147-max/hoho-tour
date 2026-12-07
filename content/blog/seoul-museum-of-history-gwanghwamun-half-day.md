@@ -31,7 +31,7 @@ faq:
   - q: "What are the opening hours?"
     a: "Visit Seoul lists 09:00 to 18:00 with last entry at 17:30, and a Friday extension to 21:00. It also listed longer evening hours (to 21:00, last admission 20:30, Tuesday, Wednesday and Friday to Sunday) for September 15 to November 30, 2026, which has ended. Check the museum's site for the current winter schedule."
   - q: "When is it closed?"
-    a: "Mondays and New Year's Day, per Visit Seoul."
+    a: "Mondays and January 1. The museum says it opens as normal when a Monday is a public holiday."
   - q: "How do I get there by subway?"
     a: "Visit Seoul puts the museum 462 m from Gwanghwamun Station (Line 5) Exit 7 and 641 m from Seodaemun Station (Line 5) Exit 4. The address is 55 Saemunan-ro, Jongno-gu."
   - q: "What is it about?"
@@ -45,15 +45,31 @@ faq:
 
 Visit Seoul says the museum opened in 2002 on the former site of Gyeonghuigung Palace and shows 600 years of Seoul's history and culture through interactive exhibits. The three-story building has a special exhibition area, a permanent exhibition area and a hall for collections donated by the public. Some exhibits are replicas you can touch. A U-Exhibit Guidance System works as an automatic translator in several languages. Source: Visit Seoul.
 
+### The permanent exhibition, zone by zone (3rd floor)
+
+The museum's own floor guide splits the 3rd floor into five parts. Go in order and it reads as one story of the city.
+
+- **Zone 1, Seoul in the Joseon era.** From the founding of Hanyang to the opening of the ports. It shows Yukjo-geori (the street of the government ministries), the city's market stalls and the neighborhoods inside and just outside the walls.
+- **Zone 2, Seoul in the port-opening and Korean Empire years.** From the mid-19th century. Foreign ships arrive, reform and outside pressure pull against each other, and Korean tradition sits next to Western modern goods in daily life.
+- **Zone 3, Seoul under Japanese rule.** It starts with a timeline of the loss of sovereignty (1904 to 1910), then covers Gyeongseong as a colonial city from 1910 to 1945: changes to the city's space, the independence movement, modernizing city life and daily life in wartime.
+- **Zone 4, Seoul, capital of the Republic of Korea.** The city after liberation, from the ruins of war to a world-scale metropolis.
+- **Seoul Urban Model Hall (zone 5).** A 1:1,500 scale model of Seoul, 21.5 m by 14.5 m, in a hall of 317.29 square meters, so you can look down on the whole city at once. It is a good place to find the palaces you will walk to later.
+
+The museum also lists a donated-collections room on the 1st floor as part of the permanent exhibition. Exhibits are rotated from time to time, so what is on display can differ from older posts.
+
+On the 3rd floor, label tags carry QR codes. Scan one with your phone to read the exhibit explanation in Korean, English, Chinese or Japanese.
+
+**Outdoors.** Visit Seoul lists outdoor exhibits including the Jongru bell tower foundation stones, parts of the former Government-General building and parts of the concrete Gwanghwamun. Heunghwamun, the gate of Gyeonghuigung, stands next to the museum.
+
 {{< sticker kind="photo-spot" >}}
 
 {{< collage "images/photos/seoul-museum-of-history-04.webp|Heunghwamun gate beside the museum|Photo: Naver blog @richmongfree (blog.naver.com/richmongfree/223890979919)" "images/photos/seoul-museum-of-history-05.webp|An autumn garden with a stone pagoda and a covered walkway|Photo: Naver blog @sys1687 (blog.naver.com/sys1687/224486339933)" >}}
 
 ## 🕘 Practical info
 
-**Hours.** 09:00 to 18:00, last entry 17:30, with a Friday extension to 21:00. Visit Seoul also listed longer evening hours from September 15 to November 30, 2026, which is over, so check the museum's site for the current winter schedule.
+**Hours.** 09:00 to 18:00, last entry 17:30, with a Friday extension to 21:00 on the museum's Korean page (its English page says 22:00, so check before a Friday evening visit). Visit Seoul also listed longer evening hours from September 15 to November 30, 2026, which is over, so check the museum's site for the current winter schedule.
 
-**Closed.** Mondays and New Year's Day.
+**Closed.** Mondays and January 1. The museum says it stays open when a Monday is a public holiday.
 
 **Cost.** Free. Special exhibitions may differ, which we did not check.
 
@@ -81,7 +97,7 @@ Visit Seoul lists two restaurants in this area. Check hours and prices before yo
 
 ## 🧭 Good to know before you go
 
-**Monday.** Closed, so plan another day.
+**Monday.** Closed, so plan another day, unless that Monday is a public holiday.
 
 **Friday.** Friday has the longest hours, so it suits an evening visit.
 
@@ -90,3 +106,6 @@ Visit Seoul lists two restaurants in this area. Check hours and prices before yo
 {{< sticker kind="tired-rest" >}}
 
 *How we checked this: written from official sources (Visit Seoul, Klook) in December 2026, not from a visit. Hours and fees change, so confirm before you go.*
+
+**Sources (checked December 2026):** Seoul Museum of History, visitor information (museum.seoul.go.kr/www/guide/vis/infomation.jsp) and 3rd-floor guide (museum.seoul.go.kr/www/guide/fac/stairGuide/floor3.jsp) and urban model hall page (museum.seoul.go.kr/www/exh/per/exhPer5th.jsp); Visit Seoul (visitseoul.net). Note: museum.seoul.kr is not the museum's site, the official domain is museum.seoul.go.kr.
+
