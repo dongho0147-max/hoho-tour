@@ -36,7 +36,7 @@ faq:
   - q: "How much is a ticket?"
     a: "Individual exhibition tickets vary by exhibition. An All Pass ticket is 10,000 won when three or more paid exhibitions are on. Check the museum's site for what is on now."
   - q: "Is there free admission?"
-    a: "Per the museum: Wednesday and Saturday evening hours (18:00 to 21:00) are free, and so is Culture Day, the last Wednesday of each month. Visitors under 24 or over 65 and undergraduates are free with ID. Other free categories are listed on the site."
+    a: "Per the museum: Wednesday and Saturday evening hours (18:00 to 21:00) are free, and so is Culture Day, the last Wednesday of each month. Visitors aged 24 or younger or 65 or older and undergraduates are free with ID. Other free categories are listed on the site."
   - q: "How do I get there?"
     a: "The museum's site says to leave Anguk Station (Line 3) by Exit 1, walk about 500 m, turn right at Dongsipjagak and walk about 500 m more. The address is 30 Samcheong-ro, Jongno-gu. Phone +82-2-3701-9500."
   - q: "Can I eat at the museum?"
@@ -50,6 +50,20 @@ faq:
 
 Exhibitions change, and prices depend on what is on. The museum's site lists free admission for the Wednesday and Saturday evening slots (18:00 to 21:00), so an evening visit can cost nothing. It also lists Culture Day, the last Wednesday of each month, as free. Look up the current exhibitions on the museum's site before you go.
 
+### The building
+
+MMCA's own brochure (a 2015 PDF, so check the current floor plan on site) describes MMCA Seoul as a cluster of separate buildings arranged around open courtyards, called madang after the courtyard of a traditional Korean house. It counts six madang. The site also holds two older buildings that were restored during construction: the former Defense Security Command building and the former Office of Royal Family Affairs. The museum opened on November 13, 2013. The brochure lists eight galleries, a multi-project hall, a film and video venue, a digital library, a book cafe and a food court, and an art shop, and says the main courtyard is an open space where anyone can rest. Gallery 1 and the ticket office are off the first-floor lobby.
+
+Whether a given gallery needs a ticket depends on the exhibition, so ask at the ticket office.
+
+### Tickets and discounts, from the museum's page
+
+- Paid exhibitions are priced one by one. The All Pass is 10,000 won, sold only when three or more paid exhibitions are on (not counting multidisciplinary art).
+- Free: Wednesday and Saturday evenings from 18:00 to 21:00, and Culture Day, the last Wednesday of each month.
+- Free with ID: visitors aged 24 or younger, visitors aged 65 or older, undergraduates, people with disabilities and a companion, Munhwa Nuri card holders, and several veteran and merit categories. The full list is on the museum's page.
+- Discounts, with ID: 20% for multi-child card (Dadungi) holders and 50% for Artist Pass holders.
+- Closures: January 1, Lunar New Year's Day and Chuseok. The museum also listed one-off closures on September 8 and December 1, 2026. Both dates have passed.
+
 {{< sticker kind="photo-spot" >}}
 
 {{< collage "images/photos/seoul-mmca-02.webp|A paved path between the museum buildings|Photo: Naver blog @travelernoh (blog.naver.com/travelernoh/224369000047)" "images/photos/seoul-mmca-03.webp|A planted garden beside the glass wall|Photo: Naver blog @travelernoh (blog.naver.com/travelernoh/224369000047)" >}}
@@ -61,7 +75,7 @@ Exhibitions change, and prices depend on what is on. The museum's site lists fre
 
 **Closed.** January 1, Lunar New Year's Day and Chuseok.
 
-**Cost.** Exhibition tickets vary. All Pass ticket 10,000 won when three or more paid exhibitions are on. Free during Wednesday and Saturday 18:00 to 21:00 and on Culture Day. Free with ID for visitors under 24 or over 65 and for undergraduates.
+**Cost.** Exhibition tickets vary. All Pass ticket 10,000 won when three or more paid exhibitions are on. Free during Wednesday and Saturday 18:00 to 21:00 and on Culture Day. Free with ID for visitors aged 24 or younger or 65 or older and for undergraduates.
 
 **Getting there.** From Anguk Station (Line 3) Exit 1, the museum says to walk about 500 m, turn right at Dongsipjagak and walk about 500 m. 30 Samcheong-ro, Jongno-gu. +82-2-3701-9500.
 
@@ -101,3 +115,6 @@ Exhibitions change, and prices depend on what is on. The museum's site lists fre
 {{< sticker kind="tired-rest" >}}
 
 *How we checked this: written from official sources (MMCA's English site, Visit Seoul, Klook) in December 2026, not from a visit. Hours, fees and exhibitions change, so confirm before you go.*
+
+**Sources (checked December 2026):** MMCA Seoul visitor information (mmca.go.kr/seoul/viewingInfo/information.do, English: mmca.go.kr/eng/seoul/viewingInfo/information.do); MMCA Seoul in Brief, 2015 (mmca.go.kr/upload/artInfo/2015/08/2015081903302755812420.pdf); Visit Seoul (visitseoul.net) for the restaurants.
+
