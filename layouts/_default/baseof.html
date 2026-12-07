@@ -147,7 +147,8 @@
    emrld.ltd pop-under: OFF by default because pop-under style ads are an
    AdSense approval risk. Set params.enablePopunder: true to restore it. */}}
 {{ $adClient := "ca-pub-3474409526552195" }}{{ with site.Params.adsense }}{{ with .client }}{{ $adClient = . }}{{ end }}{{ end }}
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ $adClient }}" crossorigin="anonymous"></script>
+{{/* No AdSense loader on the 404 page: it has no publisher content (AdSense program policy: no ads on screens without content). */}}
+{{ if ne .Kind "404" }}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ $adClient }}" crossorigin="anonymous"></script>{{ end }}
 {{ if not $isKR }}
 {{ if site.Params.enablePopunder }}<script data-cfasync="false">
   (function () {
