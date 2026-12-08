@@ -67,15 +67,21 @@ The halls sit in separate buildings across a courtyard, so wear a coat that is e
 
 I could not verify a restaurant on the museum's own route, so I list none as a fixed stop. Hwangnidan and Gyo-dong have many options by a short taxi ride. Check the closing days when you choose. **확인 필요**: restaurant, price and queue.
 
+**What the museum's own pages say about the halls.** The Silla History Gallery covers Silla from 57 BC to 935 AD in four chronological sections, plus a hall on "Silla, the Land of Gold." The Silla Art Gallery shows about 700 pieces from the Three Kingdoms and Unified Silla periods in four rooms: Buddhist Art Rooms I and II on the first floor, and the Hwangnyongsa Room and the Kukeun Collection on the second. The Divine Bell of King Seongdeok (771) is listed as a permanent exhibit on the museum's English site, and the museum says it served as a model for later Korean bells. A separate Children's Museum is for families.
+
 ## 🛕 Afternoon: Bunhwangsa
 
 **Bunhwangsa is free and closes at 17:00 in winter.** Parking is free. It is at 94-11 Bunhwang-ro in the north of the old city. Go here first, then walk across to the temple site.
+
+**Why this pagoda matters.** The Stone Brick Pagoda of Bunhwangsa is a National Treasure, designated on Dec 20, 1962. The Korea Heritage Service says it was built in 634, in the third year of Queen Seondeok, with bricks made by trimming natural stone, and that it is the oldest surviving stone pagoda of the Silla period. An ancient record says it had nine stories, but only three remain. It was repaired in 1915, and reliquaries and beads were found inside at that time.
 
 ## 🌾 Late afternoon: Hwangnyongsa site
 
 **The Hwangnyongsa site is a huge open field where a giant temple once stood.** It has no set hours and is free, so it works after Bunhwangsa closes. Daylight ends around 17:20.
 
 The **Hwangnyongsa History and Culture Hall** next door is closed for a new second-floor exhibit. Gyeongju city plans a trial run in December and a formal reopening in January 2027 (city notice, Nov 23, 2026). Do not plan around it until you check. Its fee is **확인 필요**.
+
+**What the Hwangnyongsa site is.** It is a Historic Site designated on Jan 21, 1963, covering 390,418 square meters, with the temple founded in 553 (the 14th year of King Jinheung), per the Korea Heritage Service. Because it is so large and flat, the foundation stones are what you see, so a short look at the museum's Hwangnyongsa Room first makes the field easier to read.
 
 ## 🏨 Where to stay: Gyeongju Hwangnamkwan Hanok Hotel
 
@@ -96,3 +102,5 @@ The **Hwangnyongsa History and Culture Hall** next door is closed for a new seco
 {{< sticker kind="checklist" >}}
 
 {{< tourbox >}}
+
+**Sources (checked December 2026):** Gyeongju National Museum English site (gyeongju.museum.go.kr/eng, exhibitions); Korea Heritage Service (heritage.go.kr, Bunhwangsa pagoda and Hwangnyongsa site records).
