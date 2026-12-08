@@ -216,7 +216,7 @@ For the railbike, get off at **Gulbongsan Station**; the boarding area by the ol
 
 **Gugok Falls** is about an hour on foot up the valley from Gangchon Station to the ticket booth, then 15 minutes more. On the way up you pass Gugokjeong, a pavilion looking back over stone towers and the nine bends of the stream. The city page gives the height as 50 m in one line and 47 m in another, so take "about 50 m" as the honest figure. In winter the ribbon of water freezes into an ice wall and climbers arrive with axes, which is a spectacle even if you only watch.
 
-{{< figure src="images/photos/chuncheon-gugok-ice-falls-wide-01.webp" alt="Gugok Falls frozen into an ice wall" caption="Gugok Falls frozen into an ice wall in winter. Photo: Naver blog @hlhhash777 (blog.naver.com/hlhhash777/223752824045)" >}}
+{{< figure src="images/photos/chuncheon-gugok-ice-falls-wide-02.webp" alt="Gugok Falls frozen into an ice wall" caption="Gugok Falls frozen into an ice wall in winter. Photo: Naver blog @hyehye0406 (blog.naver.com/hyehye0406/224165072631)" >}}
 
 - **Admission:** 2,000 KRW for adults, returned as a Chuncheon-sarang gift certificate, so it is effectively free. Students, children, seniors 65+, national merit recipients and residents of the lake-area cities (Chuncheon, Hongcheon, Hwacheon, Yanggu, Inje) are exempt.
 - Open year-round. Inquiries 033-261-0088. The valley path is cold and shaded in winter and can be icy, so bring shoes with grip.

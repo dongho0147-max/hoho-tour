@@ -215,7 +215,7 @@ faq:
 
 **구곡폭포**는 강촌역에서 계곡을 따라 약 1시간 걸으면 매표소, 거기서 15분을 더 오르면 나와요. 오르는 길에는 아홉 굽이의 물줄기와 돌탑을 내려다보는 정자 구곡정이 있어요. 춘천시 페이지는 높이를 한 곳에서는 50m, 다른 곳에서는 47m로 적어 두 수치가 달라요. "약 50m"로 이해하면 돼요. 겨울에는 물줄기가 그대로 얼어 빙벽이 되고, 빙벽 등반가들이 몰려 구경만 해도 볼거리예요.
 
-{{< figure src="images/photos/chuncheon-gugok-ice-falls-wide-01.webp" alt="얼음벽이 된 구곡폭포" caption="겨울, 얼음벽이 된 구곡폭포예요. Photo: Naver blog @hlhhash777 (blog.naver.com/hlhhash777/223752824045)" >}}
+{{< figure src="images/photos/chuncheon-gugok-ice-falls-wide-02.webp" alt="얼음벽이 된 구곡폭포" caption="겨울, 얼음벽이 된 구곡폭포예요. Photo: Naver blog @hyehye0406 (blog.naver.com/hyehye0406/224165072631)" >}}
 
 - **입장료:** 어른 2,000원, 춘천사랑상품권으로 돌려줘 사실상 무료예요. 학생, 어린이, 65세 이상, 국가유공자, 호수권(춘천·홍천·화천·양구·인제) 주민 등은 면제예요.
 - 연중개방. 문의 033-261-0088. 계곡 길이라 겨울에는 춥고 미끄러우니 접지력 좋은 신발을 신으세요.
