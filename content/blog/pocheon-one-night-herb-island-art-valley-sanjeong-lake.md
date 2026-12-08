@@ -5,7 +5,7 @@ date: 2026-12-04
 image: "images/photos/pocheon-artvalley-01.webp"
 image_alt: "The granite quarry lake at Pocheon Art Valley"
 image_caption: "The old granite quarry lake at Pocheon Art Valley, seen from the lookout deck."
-image_credit: "Photo: User:Beeniru, 포천 아트밸리 beeniru 15.JPG (commons.wikimedia.org/wiki/File:포천_아트밸리_beeniru_15.JPG), CC BY-SA 3.0. Resized and converted to WebP."
+image_credit: "User:Beeniru, 포천 아트밸리 beeniru 15.JPG (commons.wikimedia.org/wiki/File:포천_아트밸리_beeniru_15.JPG), CC BY-SA 3.0. Resized and converted to WebP."
 regions: ["pocheon"]
 themes: ["itineraries"]
 stops:
