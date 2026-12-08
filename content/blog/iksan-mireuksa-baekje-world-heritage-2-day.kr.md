@@ -74,6 +74,8 @@ map_note: "미륵사지와 박물관은 익산 북쪽, 왕궁리유적과 왕궁
 
 {{< collage "images/photos/iksan-mireuksa-02.webp|미륵사지에 복원된 탑|Photo: Naver blog @happy_jeongny (blog.naver.com/happy_jeongny/224478503866)" "images/photos/iksan-mireuksa-03.webp|미륵사지의 돌탑|Photo: Naver blog @hwiay1012 (blog.naver.com/hwiay1012/224488887009)" >}}
 
+**미륵사지에서 볼 것.** 미륵사지 석탑은 1962년 12월 20일 지정된 국보 제11호예요(국가유산청). 백제 시대 최대 사찰로 소개되는 미륵사가 있던 자리에 서 있어요. 현재 6층까지만 남아 있어 원래 높이는 확실치 않아요. 국립문화유산연구원은 1998년 안전 진단에서 구조 문제가 확인된 뒤 해체·보수를 진행했고 약 20년이 걸렸다고 설명해요. 조선 시대에 벼락을 맞아 훼손됐고 1915년에 콘크리트로 덮은 적이 있다는 설명도 있어요. 연구원은 이 탑을 국내에서 가장 크고 오래된 석탑이자, 무왕 때 세운 세 탑 중 마지막으로 남은 탑이라고 소개해요.
+
 ## 🏯 2일차: 왕궁리유적과 백제왕궁박물관
 
 
@@ -86,6 +88,8 @@ map_note: "미륵사지와 박물관은 익산 북쪽, 왕궁리유적과 왕궁
 {{< collage "images/photos/iksan-mireuksa-04.webp|사지 안에 서 있는 두 돌기둥|Photo: Naver blog @happy_jeongny (blog.naver.com/happy_jeongny/224478503866)" "images/photos/iksan-mireuksa-05.webp|사지에 남은 옛 건물의 주춧돌|Photo: Naver blog @happy_jeongny (blog.naver.com/happy_jeongny/224478503866)" >}}
 
 {{< collage "images/photos/iksan-mireuksa-06.webp|미륵사지의 돌들과 잔디 둔덕|Photo: Naver blog @happy_jeongny (blog.naver.com/happy_jeongny/224478503866)" "images/photos/iksan-mireuksa-07.webp|사지 옆 나무와 연못|Photo: Naver blog @hwiay1012 (blog.naver.com/hwiay1012/224488887009)" >}}
+
+**왕궁리에서 볼 것.** 왕궁리 오층석탑은 1997년 1월 1일 지정된 국보 제289호이고 고려 시대 탑이에요(국가유산청). 한국관광공사는 높이를 8.5m로 소개해요. 기단은 모서리의 팔각 초석을 기둥 삼아 목탑 구조를 그대로 본떴어요. 탑에서 나온 고려 시대 사리장엄구 같은 유물은 현장이 아니라 서울의 국립중앙박물관에 있다고 한국관광공사가 설명해요. 유네스코는 왕궁리 유적과 미륵사지를 사비 시기의 제2 도읍과 관련된 유적으로 등재했어요.
 
 ## 🍴 맛집
 
@@ -134,3 +138,5 @@ map_note: "미륵사지와 박물관은 익산 북쪽, 왕궁리유적과 왕궁
 - jbfood.go.kr/ai/restaurant/do-1162.html, do-1214.html (식당)
 - train.mustarddata.com/KTX/schedule/route/용산-익산/ (KTX, 제3자)
 - klook.com/hotels/detail/977607-topcloud-hotel-iksan/ (호텔)
+
+**추가 설명 출처(2026년 12월 확인):** 국가유산청 영문 유산 검색(미륵사지 석탑), heritage.go.kr(왕궁리 오층석탑), 국립문화유산연구원(nrich.go.kr), 한국관광공사 영문 사이트(왕궁리 석탑), 유네스코(whc.unesco.org/en/list/1477).

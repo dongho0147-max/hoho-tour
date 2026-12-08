@@ -74,6 +74,8 @@ The two sit next to each other, so do the temple site in daylight and the museum
 
 {{< collage "images/photos/iksan-mireuksa-02.webp|A reconstructed pagoda at the Mireuksa temple site|Photo: Naver blog @happy_jeongny (blog.naver.com/happy_jeongny/224478503866)" "images/photos/iksan-mireuksa-03.webp|A stone pagoda at the Mireuksa temple site|Photo: Naver blog @hwiay1012 (blog.naver.com/hwiay1012/224488887009)" >}}
 
+**What to look for at Mireuksa.** The Stone Pagoda at the Mireuksa site is National Treasure No. 11, designated Dec 20, 1962 (Korea Heritage Service). It stands where Mireuksa, described as the largest Buddhist temple of the Baekje period, once stood. Only six stories are intact, so its original height is uncertain. The National Research Institute of Cultural Heritage says it dismantled and repaired the pagoda in a project that took about 20 years, after a 1998 safety inspection raised structural concerns. It also notes the pagoda was damaged by lightning in the Joseon period and covered with concrete in 1915. The institute calls it the largest and oldest stone pagoda in Korea, and the last standing of three pagodas built under King Mu.
+
 ## 🏯 Day 2: Wanggungni and the Baekje Royal Palace Museum
 
 
@@ -86,6 +88,8 @@ The two sit next to each other, so do the temple site in daylight and the museum
 {{< collage "images/photos/iksan-mireuksa-04.webp|Twin stone pillars on the temple site grounds|Photo: Naver blog @happy_jeongny (blog.naver.com/happy_jeongny/224478503866)" "images/photos/iksan-mireuksa-05.webp|Old foundation stones on the temple site|Photo: Naver blog @happy_jeongny (blog.naver.com/happy_jeongny/224478503866)" >}}
 
 {{< collage "images/photos/iksan-mireuksa-06.webp|Stones and grass mounds at the Mireuksa site|Photo: Naver blog @happy_jeongny (blog.naver.com/happy_jeongny/224478503866)" "images/photos/iksan-mireuksa-07.webp|A pond with trees beside the site grounds|Photo: Naver blog @hwiay1012 (blog.naver.com/hwiay1012/224488887009)" >}}
+
+**What to look for at Wanggungni.** The Five-story Stone Pagoda in Wanggung-ri is National Treasure No. 289, designated Jan 1, 1997, and dates to the Goryeo period (Korea Heritage Service). VisitKorea gives its height as 8.5 m. Its base imitates wooden-pagoda construction, with octagonal corner stones acting as pillars. VisitKorea adds that Goryeo relics found inside, including a reliquary container, are kept at the National Museum of Korea in Seoul, not at the site. UNESCO lists the palace site and Mireuksa as related to the secondary capital of the Sabi period.
 
 ## 🍴 Where to eat
 
@@ -134,3 +138,5 @@ Topcloud Hotel Iksan is at 10 Inbuk-ro, about 1.2 km from Iksan Station (a 20 mi
 - jbfood.go.kr/ai/restaurant/do-1162.html and do-1214.html (restaurants)
 - train.mustarddata.com/KTX/schedule/route/용산-익산/ (KTX, third-party)
 - klook.com/hotels/detail/977607-topcloud-hotel-iksan/ (hotel)
+
+**Sources for the added notes (checked December 2026):** Korea Heritage Service English heritage search (Mireuksa pagoda) and heritage.go.kr (Wanggung-ri pagoda); National Research Institute of Cultural Heritage (nrich.go.kr, e.nrich.go.kr); VisitKorea (english.visitkorea.or.kr, Wanggung pagoda); UNESCO (whc.unesco.org/en/list/1477).
