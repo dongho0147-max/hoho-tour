@@ -441,3 +441,11 @@ busan-kent-hotel-gwangalli:
   href: "https://www.klook.com/en-US/hotels/detail/46858-kent-hotel-gwangalli-by-kensington/?aid=145455"
   image: "images/photos/stay-kent-gwangalli-lounge.webp"
   credit: "Photo: Naver blog @threetimesdiary (blog.naver.com/threetimesdiary/224433930118)"
+
+sanjeong-annecy:
+  name: "Hanwha Resorts Sanjeong Lake Annecy"
+  name_ko: "한화리조트 산정호수 안시"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/295397-hanwha-resorts-sanjeong-lake-annecy/?aid=145455"
+  image: "images/photos/stay-sanjeong-annecy-01.webp"
+  credit: "Photo: Naver blog @sempreblog (blog.naver.com/sempreblog/224494054006)"
