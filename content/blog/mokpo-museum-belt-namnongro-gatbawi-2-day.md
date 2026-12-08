@@ -28,7 +28,7 @@ By city bus, the Mokpo tourism page says: from Mokpo Station take bus 3 to Samha
 
 **Underwater Heritage Museum** (the former National Maritime Heritage Exhibition Hall), 136 Namnong-ro. Free, 09:00 to 18:00, closed Mondays. Phone 061-270-3001 (museum site).
 
-**Namnong Memorial Hall**, 119 Namnong-ro. Adults 1,000 KRW, teens 500, elementary students 1,000. Open 09:00 to 17:00 from November to February, with no closing day. Phone 061-276-0313 (city page).
+**Namnong Memorial Hall**, 119 Namnong-ro. **The city's pages disagree, so call 061-276-0313 before you go.** The city's admission page lists adults 1,000 KRW, teens 500, and 09:00 to 17:00 from November to February with no closing day. The city's museum page for the hall lists Wednesday to Sunday 14:00 to 18:00, closed Monday and Tuesday, adults 2,000 KRW and teens 1,000. I could not tell which is current.
 
 **Mokpo Literature Museum**, 95 Namnong-ro. Adults 2,000 KRW, teens 1,500, elementary 1,000. Open 09:00 to 18:00, closed 1 January and Mondays. Phone 061-270-8400.
 
@@ -38,13 +38,19 @@ By city bus, the Mokpo tourism page says: from Mokpo Station take bus 3 to Samha
 
 The Gatbawi rocks and the sea walkway are right next to the Natural History Museum.
 
+**What to look for at the Underwater Heritage Museum.** The museum's own pages say it opened in 1994 and calls itself Asia's largest underwater archaeology museum, with four permanent rooms showing four excavated shipwrecks and about 7,700 items. The second room is built around the Shinan ship, which sank in 1323 while sailing from China to Japan and was found in 1976 after a fisherman's net brought up Chinese ceramics. The museum says divers found a 34 m hull and about 27,000 artifacts, including about 25,000 Chinese ceramics. Traditional boats are displayed outdoors by the sea.
+
+**Gatbawi.** The city's page lists Gatbawi as Natural Monument No. 500, designated Apr 27, 2009. It says the two hat-shaped rocks are welded tuff from volcanic ash about 80 million years ago, and the sea walkway lets you see them without a boat. The city lists the site as free and open year-round (phone 061-270-8430). It is known for sunset, so check the sunset time if you plan to end Day 1 there.
+
 ## 🕊️ Day 2: Peace memorial and old port
 
-**Kim Dae-jung Nobel Peace Memorial**, 68 Samhak-ro 92beon-gil, Sanjeong-dong. Free. Open 09:00 to 18:00, closed 1 January and Mondays. Phone 061-270-8636 (city page).
+**Kim Dae-jung Nobel Peace Memorial**, 68 Samhak-ro 92beon-gil, Sanjeong-dong. Free. Open 09:00 to 18:00, closed 1 January and Mondays (closed the next day if Monday is a public holiday). The memorial's own site lists phone 061-245-5660 and last entry at 17:30 on its visitor page (its home page header says 17:00, so arrive early). The city page lists 061-270-8636.
 
 **Mokpo Modern History Museum, Building 2**, 18 Beonhwa-ro, in the old Oriental Development Company building. The city lists it as free. I did not find its hours on the same page, so call 061-270-8728 before going.
 
 **Noejeokbong Art Park museum.** Free, 09:00 to 18:00, closed Mondays. Phone 061-270-8300.
+
+**About the Kim Dae-jung memorial.** The memorial's own site says it opened on June 15, 2013, and that Kim Dae-jung received the Nobel Peace Prize on Dec 10, 2000, for democracy, human rights and reconciliation work including the June 15 inter-Korean declaration. Parking is free per the memorial.
 
 ## 🍴 Where to eat
 
@@ -54,7 +60,7 @@ The Gatbawi rocks and the sea walkway are right next to the Natural History Muse
 
 - Day 1: Underwater Heritage Museum, Namnong Memorial, Literature Museum, Natural History Museum
 - Day 2: Kim Dae-jung Memorial, Modern History Museum 2, Noejeokbong
-- Monday: nearly all closed. Only the Namnong Memorial lists no closing day.
+- Monday: nearly all closed. One city page lists the Namnong Memorial as open daily, another lists it closed Monday and Tuesday, so call first.
 
 ## 🛏️ Where to stay: Shangria Beach Tourist Hotel
 
@@ -64,7 +70,7 @@ Shangria Beach Tourist Hotel is at 79 Pyeonghwa-ro, 100 m from Peace Square. Klo
 
 ## ❓ FAQ
 
-**Can I do this on a Monday?** No. Most are closed. Only the Namnong Memorial is open that day.
+**Can I do this on a Monday?** No. Most are closed. The Namnong Memorial's city pages disagree on its closing days, so call 061-276-0313 first.
 
 **Is the Underwater Heritage Museum free?** Yes.
 
@@ -78,3 +84,4 @@ Shangria Beach Tourist Hotel is at 79 Pyeonghwa-ro, 100 m from Peace Square. Klo
 - mokpo.go.kr/tour/attraction/area?idx=80215&mode=view (Myeongin-jip)
 - Mokpo city pages for Namnong Memorial (119 Namnong-ro), Literature Museum (95 Namnong-ro), Kim Dae-jung Memorial and Modern History Museum 2 (addresses)
 - klook.com/en-US/hotels/detail/431509-shangria-beach-tourist-hotel/ (hotel)
+- seamuse.go.kr/mokpo (museum opening, rooms, Shinan ship); mokpo.go.kr/tour/attraction/cultural_assets (Gatbawi); mokpo.go.kr/tour/attraction/museum?idx=7457 (Namnong Memorial, conflicting hours); kdjnpmemorial.or.kr (memorial hours, opening, Nobel date)
