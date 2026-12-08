@@ -26,7 +26,7 @@ faq:
   - q: "How much does it cost and when is it open?"
     a: "Entry to the memorial hall is free. It is open 09:00 to 18:00 with the last entry at 17:00. The outdoor park is open at all times, per Jeju AI Hub (Nov 2026). Parking is free per the same source."
   - q: "Which days is the hall closed?"
-    a: "On the first and third Monday of each month, or the next non-holiday weekday if the Monday is a holiday. In December 2026 that means Monday Dec 7 and Monday Dec 21. Dec 5 is a Saturday and Dec 6 a Sunday, so both are normal days. I confirmed the rule from the Jeju April 3 Peace Foundation's visitor guide as reported by Jeju Tong News (Sept 25, 2026). I could not open the foundation's own site."
+    a: "On the first and third Monday of each month, or the next non-holiday weekday if the Monday is a holiday. In December 2026 that means Monday Dec 7 and Monday Dec 21. Dec 5 is a Saturday and Dec 6 a Sunday, so both are normal days. The foundation's own English visitor page says the same: open year round except the first and third Monday of every month."
   - q: "How should I behave?"
     a: "This is a place of mourning for families who still live in Jeju. Speak quietly, dress simply and do not pose for fun photos at the memorials.  Take the exhibition at its own pace."
   - q: "Can I join a guided tour?"
@@ -62,9 +62,31 @@ Sunset in December is around 17:30, so a morning visit gives the most time.
 
 {{< collage "images/photos/jeju-april3-02.webp|The entrance of the memorial hall|Photo: Naver blog @jjw3004u (blog.naver.com/jjw3004u/224460790784)" "images/photos/jeju-april3-03.webp|A paved walkway toward the hall|Photo: Naver blog @jjw3004u (blog.naver.com/jjw3004u/224460790784)" >}}
 
+### The permanent exhibition, room by room
+
+The foundation's English site lists these rooms on the 1st floor of the hall.
+
+- **Room 1, Prologue.** The entrance, where you first meet Baekbi, a gravestone with no inscription. It waits for the correct name for the victims of Jeju 4·3.
+- **Room 2, Liberation and Frustration.** The international situation before independence, the March 1 incident of 1947 and the lead-up to the armed uprising of 1948.
+- **Room 3, Armed Uprising and Refusal of National Division.** The uprising of April 3, 1948 and opposition to the May 10 election held only in the south and to the division of Korea.
+- **Room 4, Full-Scale Suppression Operation and Massacre.** The state-led operation. The foundation says 80% of the victims died during it.
+- **Room 5, Aftereffect of Jeju 4·3 and Truth-Finding Efforts.** The 4·3 Special Act, the truth-finding report, and the official apology by President Roh Moo-hyun.
+- **Special room, replica of Darangshi Cave.** Eleven residents who hid there died when troops set fire to the cave mouth. Their remains were found in 1992. Visitors walk through the replica.
+
+The Planning Exhibition Hall is on the 2nd floor, and exhibitions there change.
+
 ## 🪦 The memorial grounds
 
 The outdoor grounds hold memorial markers for the missing and the dead. Walk on the paths. Do not step on markers. Do not take selfies at the markers. The weather can be cold and windy, so dress warmly.
+
+### What is on the grounds (foundation's list)
+
+- **Memorial Service Altar.** Where visitors honor the victims year-round with flowers and incense. The memorial ceremony takes place here every April 3.
+- **Memorial Tablets Enshrinement Room.** The foundation lists 14,114 tablets.
+- **Tombstone Park for the Missing.** The foundation lists 3,891 tombstones for victims who disappeared after arrest. Please walk on the paths and do not step on them.
+- **Headstone Monument** engraved with victims' names and dates, and the **Ashes Enshrinement Hall** for remains exhumed between 2006 and 2010. The foundation lists 400.
+
+Counts can change as the foundation updates its records. Treat the numbers as the site's own figures.
 
 {{< sticker kind="photo-spot" >}}
 
@@ -79,7 +101,7 @@ Take photos of the landscape if you wish. Do not photograph other visitors who a
 
 ## 🚌 Getting there
 
-I did not verify bus routes, so check the official Jeju bus information site (bus.jeju.go.kr) or a map app on the day. A taxi from Jeju City is simplest. Taxi fare is **확인 필요**.
+The foundation's English visitor page gives two ways from Jeju Airport: bus 43-1 or 43-2 from the stop in front of the airport to the "Jeju 4·3 Peace Park" stop (about 60 minutes), or a taxi (about 40 minutes, roughly 20,000 won). Bus 43-1 and 43-2 run to Jeolmul Recreational Forest, and a 2022 news report said they run infrequently (each about 55 to 110 minutes apart then), so check the timetable on bus.jeju.go.kr or a map app before you plan around the bus.
 
 ## 🏨 Where to stay: Ramada Jeju City Hall
 
@@ -96,3 +118,5 @@ I did not verify bus routes, so check the official Jeju bus information site (bu
 | 12:00 | Lunch | from 15,000 won |
 
 {{< sticker kind="checklist" >}}
+
+**Sources (checked December 2026):** Jeju 4·3 Peace Foundation, English site (jeju43peace.org: visitor information, exhibition rooms, memorial site pages); Visit Jeju (visitjeju.net, Jeju 4·3 Peace Park); Korea Tourism Organization (visitkorea.or.kr).
