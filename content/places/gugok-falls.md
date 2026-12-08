@@ -4,6 +4,10 @@ description: "Gugok Falls near Gangchon drops about 50 m over nine bends and fre
 type: attraction-item
 bundle: "chuncheon"
 lastmod: 2026-12-08
+image: "images/photos/chuncheon-gugok-ice-closeup-01.webp"
+image_alt: "Gugok Falls frozen into a tall blue-white ice wall"
+image_caption: "Gugok Falls frozen into an ice wall in winter."
+image_credit: "Naver blog @hyehye0406 (blog.naver.com/hyehye0406/224165072631)"
 regions: ["chuncheon"]
 summary: "A waterfall of about 50 m over nine bends near Gangchon. Entry 2,000 KRW, returned as a Chuncheon gift voucher, so it is effectively free. In winter it freezes into an ice wall."
 card_note: "Open year-round. About an hour on foot from Gangchon Station to the ticket booth, then 15 minutes up. Inquiries 033-261-0088."

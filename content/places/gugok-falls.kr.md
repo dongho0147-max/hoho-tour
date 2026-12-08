@@ -4,6 +4,10 @@ description: "강촌 구곡폭포는 아홉 굽이 계곡 위로 약 50m 물줄�
 type: attraction-item
 bundle: "chuncheon"
 lastmod: 2026-12-08
+image: "images/photos/chuncheon-gugok-ice-closeup-01.webp"
+image_alt: "빙벽이 된 구곡폭포"
+image_caption: "겨울, 얼음벽이 된 구곡폭포예요."
+image_credit: "Naver blog @hyehye0406 (blog.naver.com/hyehye0406/224165072631)"
 regions: ["chuncheon"]
 summary: "강촌 아홉 굽이 계곡의 약 50m 폭포예요. 입장료 2,000원은 춘천사랑상품권으로 돌려줘 사실상 무료. 겨울엔 빙벽이 돼요."
 card_note: "연중개방. 강촌역에서 매표소까지 도보 약 1시간, 거기서 15분 더. 문의 033-261-0088."
