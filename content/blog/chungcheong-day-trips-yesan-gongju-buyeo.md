@@ -55,6 +55,8 @@ These photos were taken on an overcast day. Expect clearer views on a spring or 
 
 **Getting there.** A KTX from Seoul to Gongju Station takes about 1 hour 16 minutes (a timetable site, unconfirmed), but the station is outside the city and the connecting city bus 200 can have gaps of more than an hour (unconfirmed). Most visitors find the express bus to Gongju terminal easier (unconfirmed).
 
+**Why pair Gongju and Buyeo: the UNESCO listing.** UNESCO inscribed the Baekje Historic Areas in 2015 as eight archaeological sites dating from 475 to 660 CE, across three capital cities. Gongju (Ungjin) holds Gongsanseong and the Songsan-ri royal tombs. Buyeo (Sabi) holds Busosanseong Fortress and the Gwanbuk-ri site, Jeongnimsa Temple, the Neungsan-ri royal tombs and the Naseong city wall. The last two, the Wanggung-ri palace site and Mireuksa Temple, are in Iksan, so they do not fit this day (see the [Iksan guide](/blog/iksan-mireuksa-baekje-world-heritage-2-day/)). UNESCO notes that the fortresses and tombs mostly keep their forested mountain setting, while the temple sites now sit among low-rise town. Gungnamji, below, is not one of the eight listed sites.
+
 ## 🪷 Buyeo: Gungnamji, the oldest pond in Korea
 
 Gungnamji is the oldest artificial pond in Korea, dug in the Baekje period (Buyeo county). It is free and open all the time, every day. The Seodong Lotus Festival is held around the pond every July, and a chrysanthemum show runs in October and November (Buyeo county).
@@ -77,3 +79,5 @@ In autumn the paths around the pond fill with chrysanthemum displays.
 {{< collage "images/photos/buyeo-gungnamji-08.webp|The pond at Gungnamji with willows and chrysanthemum pots along the bank, early December|Photo: Naver blog @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615)" "images/photos/buyeo-gungnamji-09.webp|The pavilion at Gungnamji framed by chrysanthemum displays, early December|Photo: Naver blog @pacificlinks_ (blog.naver.com/pacificlinks_/224502620615)" >}}
 
 **Getting there.** Gongju and Buyeo are the two old Baekje capitals and are usually paired on one trip. We could not confirm a direct Seoul to Buyeo train or the bus time between Gongju and Buyeo, so check the bus timetable before you plan the day without a car (unconfirmed).
+
+**Sources (checked December 2026):** UNESCO World Heritage Centre, Baekje Historic Areas (whc.unesco.org/en/list/1477).
