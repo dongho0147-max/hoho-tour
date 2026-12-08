@@ -1,5 +1,5 @@
 ---
-title: "Pocheon One Night from Seoul: Herb Island Lights, Art Valley, and Sanjeong Lake"
+title: "Pocheon One Night from Seoul: Herb Island, Art Valley, and Sanjeong Lake"
 description: "Pocheon is north-east of Seoul in Gyeonggi-do. A one-night trip with the Herb Island evening lights, the old granite quarry of Pocheon Art Valley and a lakeside stay at Sanjeong Lake, with prices, hours, bus notes and the limits of going without a car."
 date: 2026-12-04
 image: "images/photos/pocheon-artvalley-01.webp"
