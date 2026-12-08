@@ -64,6 +64,15 @@ faq:
 {{< collage "images/photos/seoul-old-bakeries-02.webp|Sliced sweet breads on a green plate at Taegeukdang|Photo: Naver blog @seul__seul_ (blog.naver.com/seul__seul_/224495819414)" "images/photos/seoul-old-bakeries-03.webp|A filled bun cut open at Taegeukdang|Photo: Naver blog @seul__seul_ (blog.naver.com/seul__seul_/224495819414)" >}}
 
 
+## 📜 A little history from the bakeries' own sites
+
+These notes come from each bakery's own history page or a public cultural source, so you know what you are looking at before you queue.
+
+- **Taegeukdang.** Its history page says it started in 1946 with yanggaeng (sweet bean jelly), jeonbyeong, mooncakes, candy and castella. In 1960 it launched the ice cream monaka (then called Migo ice cream) and meal breads. Visit Seoul (2020) says the founder, Shin Chang-geun, took over a Japanese-run bakery called Midoriya after liberation, chose the name "Taegeukdang" for the national identity, and put a mugunghwa on the logo. The monaka is still a best-seller, per a restaurant guide, so check what is on the shelf that day.
+- **Samsong Bakery.** The brand says it began in 1957 as Samsong Jeoga in Daegu's Nammun Market and is now in its third generation. It says it developed an oven-baked croquette in 2008 and the whole corn bread in 2009. Those are the two items Visit Seoul lists.
+- **Ops.** The Busan Grand Culture Encyclopedia lists the first shop in Namcheon-dong as opening in February 1989, and the Ops site says it opened as Samik Bakery and has used the Ops name since 1994. That matches Visit Seoul.
+- **Lee Sung Dang.** VisitKorea says it was established in 1945 and is known for the vegetable bun (yachaeppang) and the red bean bun (danpatppang). A 2011 Korea Tourism Organization feature (secondary) says its roots lie in a Japanese-run confectionery of the 1920s, and that the owner after liberation chose the name for the Lee family name.
+
 ## 🕘 A simple order
 
 Start at Ops in the late morning (it opens 10:30), go to lunch, then Taegeukdang, then Samsong at Dongdaemun last, since it is open until 22:30. Buying one item at each stop keeps it manageable.
@@ -105,3 +114,5 @@ All from Visit Seoul. Check prices before you go.
 {{< sticker kind="tired-rest" >}}
 
 *How we checked this: written from Visit Seoul (edited September 2026) and Klook in December 2026, not from a visit. Hours and menus change, so confirm before you go.*
+
+**Sources for the history notes (checked December 2026):** taegeukdang.com (history page); ssbnc.kr (Samsong brand page); Busan Grand Culture Encyclopedia (grandculture.net/busan, Ops); Ops store page (ops.co.kr); VisitKorea (english.visitkorea.or.kr, Lee Sung Dang); Korea Tourism Organization feature, 2011 (secondary).
