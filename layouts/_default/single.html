@@ -27,7 +27,7 @@
 {{ $cap := index site.Data.image_captions $.File.BaseFileName | default $.Params.image_caption | default $alt }}
 <figure class="hero-figure">
 <img src="{{ . | relURL }}" alt="{{ $alt }}"{{ partial "photo-dims.html" . | safeHTMLAttr }} loading="eager" fetchpriority="high" decoding="async">
-{{ if or $cap $credit }}<figcaption>{{ partial "cap.html" $cap }}{{ with $credit }}<span class="cap-credit">{{ i18n "photoLabel" }} {{ . }}</span>{{ end }}</figcaption>{{ end }}
+{{ if or $cap $credit }}<figcaption>{{ partial "cap.html" $cap }}{{ with $credit }}<span class="cap-credit">{{ i18n "photoLabel" }} {{ replaceRE `\s*(\((?:[^()]*)naver\.com(?:[^()]*)\))` `<span class="cap-full"> $1</span>` (. | htmlEscape) | safeHTML }}</span>{{ end }}</figcaption>{{ end }}
 </figure>
 {{ end }}
 <div class="post-body">

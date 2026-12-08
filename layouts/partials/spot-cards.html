@@ -46,7 +46,7 @@ var n=0;[].slice.call(body.querySelectorAll('h2,h3')).forEach(function(h){
  img.loading='eager';cov.appendChild(img);cov.appendChild(num);
  var hh=h.cloneNode(true);cov.appendChild(hh);
  cr=cr.replace(/([^\s])((?:Photo|사진)\s*:)/,'$1 $2').trim();
- if(cr){var s=document.createElement('span');s.className='spot-credit';s.textContent=cr;cov.appendChild(s);}
+ if(cr){var s=document.createElement('span');s.className='spot-credit';s.setAttribute('data-full',cr);s.textContent=cr.replace(/\s*\([^()]*naver\.com[^()]*\)/,'');cov.appendChild(s);}
  var b=document.createElement('div');b.className='spot-body';
  var txt='';
  nodes.forEach(function(x){if(x===host){x.remove();return;}b.appendChild(x);});
@@ -56,7 +56,7 @@ var n=0;[].slice.call(body.querySelectorAll('h2,h3')).forEach(function(h){
  var kc=txt.match(/매주 (.)요일[^.]{0,12}휴/);if(kc)facts.push(kc[1]+'요일 휴무');
  var sb=txt.match(/Subway:\s*([^.]{3,60})/);if(sb)facts.push('Subway: '+sb[1].trim());
  var kb=txt.match(/지하철[:\s]*([^.]{3,40})/);if(kb&&!sb)facts.push('지하철 '+kb[1].trim());
- card.appendChild(cov);if(cr){var sb2=document.createElement('div');sb2.className='spot-credit-bar';sb2.textContent=cr;card.appendChild(sb2);}card.appendChild(b);
+ card.appendChild(cov);if(cr){var sb2=document.createElement('div');sb2.className='spot-credit-bar';sb2.setAttribute('data-full',cr);sb2.textContent=cr.replace(/\s*\([^()]*naver\.com[^()]*\)/,'');card.appendChild(sb2);}card.appendChild(b);
  if(facts.length){var fc=document.createElement('div');fc.className='spot-facts';facts.slice(0,3).forEach(function(t){var sp=document.createElement('span');sp.textContent=t;fc.appendChild(sp);});card.appendChild(fc);}
  h.parentNode.insertBefore(card,h);h.remove();
 });});

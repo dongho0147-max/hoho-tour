@@ -5,4 +5,4 @@
 {{ $m := findRESubmatch `(?s)^(.*?)\s+((?:사진|일러스트|Photo|Illustration):.*)$` $s 1 }}
 {{ if $m }}{{ $tip = index (index $m 0) 1 }}{{ $credit = index (index $m 0) 2 }}{{ end }}
 {{ $tip = replaceRE `([.!?])\s+` `$1<br>` $tip }}
-{{- $tip | safeHTML -}}{{ with $credit }}<span class="cap-credit">{{ . | safeHTML }}</span>{{ end }}
+{{- $tip | safeHTML -}}{{ with $credit }}{{ $credit = replaceRE `\s*(\((?:[^()]*)naver\.com(?:[^()]*)\))` `<span class="cap-full"> $1</span>` . }}<span class="cap-credit">{{ $credit | safeHTML }}</span>{{ end }}

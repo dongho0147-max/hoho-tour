@@ -25,4 +25,27 @@
     h.replaceWith(det);
     break;
   }
+  /* photo credits: full text (incl. the hidden Naver post path) listed once inside the accordion */
+  var seen = {}, list = [];
+  document.querySelectorAll(".cap-credit,.spot-credit[data-full]").forEach(function (c) {
+    var s = (c.getAttribute("data-full") || c.textContent).replace(/\s+/g, " ").trim();
+    if (s && !seen[s]) { seen[s] = 1; list.push(s); }
+  });
+  var d = body.querySelector("details.sources-fold");
+  if (!list.length) return;
+  if (!d) {
+    d = document.createElement("details");
+    d.className = "sources-fold";
+    var sm = document.createElement("summary");
+    sm.textContent = /^(ko|kr)/i.test(document.documentElement.lang) ? "출처" : "Sources";
+    d.appendChild(sm);
+    body.appendChild(d);
+  }
+  var w = document.createElement("div");
+  w.className = "photo-credits";
+  var hh = document.createElement("h3");
+  hh.textContent = /^(ko|kr)/i.test(document.documentElement.lang) ? "사진 출처" : "Photo credits";
+  var ul = document.createElement("ul");
+  list.forEach(function (s) { var li = document.createElement("li"); li.textContent = s; ul.appendChild(li); });
+  w.appendChild(hh); w.appendChild(ul); d.appendChild(w);
 })();

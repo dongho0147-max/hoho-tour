@@ -1311,3 +1311,8 @@ html .home-map--first .map-pin.is-selected text,html:not(.is-touch) .home-map--f
 .sources-fold[open] summary::after{transform:rotate(90deg)}
 .sources-fold ul,.sources-fold p{font-size:.84rem;color:#8a8175}
 .sources-fold li{margin:.3rem 0;word-break:break-all}
+
+/* Short photo tags (2026-12-08): full Naver post path stays in the DOM and in the Sources accordion, hidden on the photo */
+.cap-credit .cap-full{display:none}
+.sources-fold .photo-credits{margin:.6rem 0 0}
+.sources-fold .photo-credits h3{font-size:.84rem;margin:.6rem 0 .2rem;color:#6b6459}
