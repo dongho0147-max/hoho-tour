@@ -1,13 +1,12 @@
 ---
+aliases: ["/kr/blog/chuncheon-legoland-korea-winter-family-day/"]
 title: "레고랜드 코리아: 실제로 뭐가 열리고, 하루를 어떻게 짤까"
 description: "하중도 섬의 레고랜드 코리아는 겨울에 단축 운영하고 평일 휴장일이 있다. 공식 티켓 가격, 겨울 운영시간, 영하 기온 규정, 공원 바로 옆 테마 호텔까지 정리했다."
-date: 2026-12-05
 image: "images/photos/chuncheon-legoland-castle-plaza-01.webp"
 image_alt: "무대와 알록달록한 매트가 있는 레고 성"
 image_caption: "레고 스타일 성과 광장이에요."
 image_credit: "Naver blog @surom1205 (blog.naver.com/surom1205/224426509184)"
 regions: ["chuncheon"]
-themes: ["itineraries", "seasonal"]
 stops:
   - name: "Chuncheon Station"
     type: transit
@@ -34,6 +33,11 @@ faq:
     a: "공식 사이트 기준 1일 이용권 대인 정상가 40,000원, 온라인 사전 구매 32,000원이다. 당일 구매는 온라인이든 현장이든 정상가만 적용된다. 만 3세(36개월) 미만 무료, 만 12세 이하는 만 16세 이상 보호자 동반 필수."
   - q: "겨울에는 어떤 놀이기구가 운영되나요?"
     a: "파크의 겨울 운영 안내 기준으로 드래곤 코스터, 전망대, 디스코 스핀 등 야외 기구 여럿은 기온 0℃ 이상일 때만 운영된다. 그보다 추운 날은 6개 어트랙션만 운영한다고 공지한다. 레고 팩토리 어드벤처, 닌자고 더 라이드 같은 실내 시설은 계속 운영된다."
+type: attraction-item
+bundle: "chuncheon"
+lastmod: 2026-12-08
+summary: "춘천 하중도에 있는 세계 10번째 레고랜드예요. 겨울엔 단축 운영에 휴무 요일이 있고, 야외 놀이기구는 영상 0도 이상에서만 움직여요."
+card_note: "1일권 성인 40,000원, 온라인 사전 구매 32,000원. 방문 전 legoland.kr 운영 캘린더를 확인하세요. 춘천역에서 약 1.7km."
 ---
 
 레고랜드 코리아는 춘천 한가운데 북한강 위 하중도 섬에 있다. 세계에서 10번째, 아시아에서 3번째 레고랜드다. 겨울 방문은 가능하지만 파크가 달라진다. 짧아진 운영시간, 평일 휴장일, 기온 따라 줄어드는 기구 목록. 이 세 가지만 감안하면 괜찮은 겨울 가족 나들이다.

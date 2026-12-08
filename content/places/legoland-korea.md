@@ -1,13 +1,12 @@
 ---
+aliases: ["/blog/chuncheon-legoland-korea-winter-family-day/"]
 title: "LEGOLAND Korea: What Actually Runs and How to Plan the Day"
 description: "LEGOLAND Korea on Hajungdo island runs a reduced winter schedule with closed weekdays and weather-limited rides. Official ticket prices, winter hours, the 0-degree rule, and the theme hotel next door."
-date: 2026-12-05
 image: "images/photos/chuncheon-legoland-castle-plaza-01.webp"
 image_alt: "A LEGO-style castle with a stage and colorful mats"
 image_caption: "A LEGO-style castle and plaza."
 image_credit: "Naver blog @surom1205 (blog.naver.com/surom1205/224426509184)"
 regions: ["chuncheon"]
-themes: ["itineraries", "seasonal"]
 stops:
   - name: "Chuncheon Station"
     type: transit
@@ -34,6 +33,11 @@ faq:
     a: "The official site lists a 1-day adult ticket at 40,000 KRW full price, or 32,000 KRW bought online in advance. Same-day tickets, online or at the gate, are full price only. Children under 36 months enter free, and children 12 and under must come with someone 16 or older."
   - q: "Which rides run in winter?"
     a: "The park's winter guide lists which attractions operate, and several outdoor rides (Dragon Coaster, the observation tower, Disco Spin and others) run only when it is 0 degrees Celsius or warmer. On colder days the park says only 6 attractions operate. Indoor rides like the LEGO Factory Adventure Ride and NINJAGO The Ride stay in the lineup."
+type: attraction-item
+bundle: "chuncheon"
+lastmod: 2026-12-08
+summary: "The 10th Legoland in the world, on Hajungdo island in Chuncheon. Winter brings shorter hours, some closed weekdays, and outdoor rides that run only at 0 degrees Celsius or warmer."
+card_note: "1-day adult ticket 40,000 KRW, 32,000 KRW online in advance. Check the official calendar on legoland.kr before going. About 1.7 km from Chuncheon Station."
 ---
 
 LEGOLAND Korea sits on Hajungdo, an island in the Bukhangang River in the middle of Chuncheon. It is the 10th Legoland in the world and the 3rd in Asia. A winter visit works, but it is a different park: shorter hours, some closed weekdays, and a ride list that shrinks with the temperature. Plan around those three things and it is a good family day.
