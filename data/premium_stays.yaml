@@ -433,3 +433,11 @@ pyeongchang-phoenix-resort:
   href: "https://www.klook.com/en-US/hotels/detail/314895-phoenix-resort-pyeongchang/?aid=145455"
   image: "images/photos/stay-phoenix-pyeongchang-klook.webp"
   credit: "Photo: Klook hotel listing"
+
+busan-kent-hotel-gwangalli:
+  name: "Kent Hotel Gwangalli by Kensington"
+  name_ko: "켄트호텔 광안리"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/46858-kent-hotel-gwangalli-by-kensington/?aid=145455"
+  image: "images/photos/stay-kent-gwangalli-lounge.webp"
+  credit: "Photo: Naver blog @threetimesdiary (blog.naver.com/threetimesdiary/224433930118)"

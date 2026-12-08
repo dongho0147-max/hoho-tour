@@ -2394,3 +2394,16 @@ chuncheon-gugok-ice-falls-wide-02:
 chuncheon-gugok-ice-closeup-01:
   width: 1050
   height: 1400
+busan-bakery-hero: {width: 1400, height: 787}
+busan-bakery-bnc-interior: {width: 1400, height: 934}
+busan-bakery-bnc-manju: {width: 1400, height: 893}
+busan-bakery-bnc-salad: {width: 1050, height: 1400}
+busan-bakery-ops-cakes: {width: 1400, height: 1050}
+busan-bakery-ops-choux: {width: 1050, height: 1400}
+busan-bakery-ops-entrance: {width: 1050, height: 1400}
+busan-bakery-swiss-exterior: {width: 1050, height: 1400}
+busan-bakery-swiss-interior: {width: 1050, height: 1400}
+busan-bakery-baekgoodang-croissant: {width: 1050, height: 1400}
+busan-bakery-baekgoodang-saltbread: {width: 1050, height: 1400}
+busan-bakery-baekgoodang-loaves: {width: 1400, height: 1050}
+stay-kent-gwangalli-lounge: {width: 1050, height: 1400}
