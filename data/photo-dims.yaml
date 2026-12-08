@@ -2373,3 +2373,18 @@ chuncheon-gamjabat-garden-01: {width: 900, height: 675}
 chuncheon-gamjabat-garden-02: {width: 900, height: 1235}
 chuncheon-gamjabat-garden-03: {width: 900, height: 1200}
 chuncheon-gamjabat-interior-01: {width: 900, height: 674}
+chuncheon-skywalk-01:
+  width: 1050
+  height: 1400
+chuncheon-skywalk-02:
+  width: 900
+  height: 675
+chuncheon-dakgalbi-01:
+  width: 1400
+  height: 788
+chuncheon-dakgalbi-02:
+  width: 1400
+  height: 788
+chuncheon-gongjicheon-01:
+  width: 788
+  height: 1400
