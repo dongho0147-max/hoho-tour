@@ -45,6 +45,8 @@ If you do not drive, the Boseong county page lists an express bus from Gwangju t
 
 North of Gwangju. Juknokwon bamboo garden, Gwanbangjerim, the Metasequoia Road and Soswaewon, which closes at 17:00 in winter. See the [Damyang guide](/blog/damyang-juknokwon-metasequoia-soswaewon-2-day/) for hours, fees and the order that works.
 
+**Why this day works.** VisitKorea says the Metasequoia-lined Road is about 8.5 km long, with trees 10 to 20 m tall planted in the early 1970s along the old National Road 24. A 2009 government news article (secondary) says a 1.5 km stretch is closed to cars so you can walk or cycle it. Walk a short section, not all 8.5 km, if you have a car waiting. The Juknokwon and Soswaewon hours stay in the Damyang guide.
+
 ## 🍵 Day 2 morning: Boseong
 
 South of Gwangju. Tea fields at Daehan Dawon and the Korea Tea Museum, which is closed Mondays. The tea field light festival is not planned for now. See the [Boseong guide](/blog/boseong-daehan-dawon-tea-museum-winter-1-night/).
@@ -53,11 +55,15 @@ South of Gwangju. Tea fields at Daehan Dawon and the Korea Tea Museum, which is 
 
 {{< figure src="images/photos/boseong-tea-curves-green-01.webp" alt="Curving green tea rows at Daehan Dawon in Boseong" caption="Curving green tea rows at Daehan Dawon (photo taken in October). Photo: Naver blog @getworld101 (blog.naver.com/getworld101/224455127294)" >}}
 
+**What you are looking at.** Boseong county says Daehan Dawon began tea farming in 1957 and calls the estate the oldest tea field in Korea and the only tea theme farm in the country, with about 1.5 million pyeong of tea fields. Tea fields look their greenest in spring and summer, so a December visit shows a quieter, darker green. Expect that, and rely on the tea museum and the tea shops for the indoor part.
+
 ## 🌿 Day 2 afternoon: Suncheon
 
 East of Boseong, about 50 minutes by bus. Suncheon Bay Wetland and National Garden. The wetland and garden both close on the last Monday of the month. See the [Suncheon guide](/blog/suncheon-bay-night-nagan-eupseong-2-day/). If the day runs late, sleep in Suncheon and skip the return to Gwangju. I did not check the late bus back.
 
 {{< figure src="images/photos/suncheon-bay-cranes-red-marsh-01.webp" alt="Cranes flying over the red marsh at Suncheon Bay" caption="Cranes over the red marsh at Suncheon Bay. Photo taken in late November. Photo: Naver blog @richplacefestival (blog.naver.com/richplacefestival/224495522926)" >}}
+
+**Why Suncheon Bay is worth the detour.** The Suncheon Bay wetland office says the bay was registered as a Ramsar site on Jan 20, 2006, together with the Boseong and Beolgyo tidal flats, and designated Scenic Site No. 41 on June 16, 2008. It is famed for winter birds, including the hooded crane. The Ramsar record lists the site at 3,550 ha. Cranes are winter visitors, so a December day is the right season, but the numbers change by day and by tide, so check the wetland's own notice.
 
 ## 🏙️ Day 3: Gwangju before the train
 
@@ -85,3 +91,5 @@ Holiday Inn Gwangju by IHG is at 55 Sangmunuri-ro, Seo-gu. It has a pool, a bar,
 ## 🧭 Keep going
 
 Next door is [Yeosu](/blog/yeosu-2-day-ktx-odongdo-cable-car-night-sea/), the other south-coast trip.
+
+**Sources (checked December 2026):** VisitKorea (english.visitkorea.or.kr, Metasequoia road); korea.kr (2009 article, secondary); Boseong county (boseong.go.kr, tea plantation); Suncheon Bay wetland office (scbay.suncheon.go.kr); Ramsar Convention (ramsar.org, rsis.ramsar.org).
