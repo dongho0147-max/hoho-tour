@@ -73,6 +73,10 @@ Visit Korea says the museum opened on June 10, 1994 and holds about 33,000 artif
 
 {{< sticker kind="warning" >}}
 
+**Update from the museum's own education site (checked December 2026).** The museum's W-Academy site lists its operating hours as Tuesday to Sunday, 09:30 to 17:40, phone 02-709-3114. That matches Visit Seoul and not the 18:00 closing on Visit Korea, so plan to leave by 17:40.
+
+**Free guided talks.** The museum runs permanent docent talks with no booking, at the entrance of each room. In English they run in the Korean War Room II on Tuesday to Friday at 10:30 and 14:30, and on weekends and holidays at 10:30 and 14:30. The War History rooms have Korean-language talks only. Korean War Room I had its talks suspended from July 1 to Nov 30, 2026 for an exhibit upgrade, and a Nov 17 notice says its Korean and English talks resume on Dec 1. The museum says schedules can change, and that travel agencies and private tour groups with their own guides cannot join.
+
 ## 🍖 Where to eat
 
 Visit Seoul lists two grilled-meat restaurants in Yongsan-gu. We did not verify how far they are from the museum, so check a map. Hours and prices may change.
@@ -102,3 +106,5 @@ Visit Seoul lists two grilled-meat restaurants in Yongsan-gu. We did not verify 
 *How we checked this: written from official sources (Visit Korea, Visit Seoul, the museum's page via search, Klook) in December 2026, not from a visit. Hours and fees change, so confirm before you go.*
 
 {{< tourbox >}}
+
+**Sources added (December 2026):** War Memorial of Korea W-Academy (edu.warmemo.or.kr, docent schedule, location page and Nov 17, 2026 notice).
