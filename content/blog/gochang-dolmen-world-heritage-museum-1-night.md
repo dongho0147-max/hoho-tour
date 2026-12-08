@@ -46,6 +46,8 @@ Why it matters: the stones here come in several shapes, from table type to the o
 
 {{< collage "images/photos/gochang-dolmen-marker-01.webp|A leaning stone beside its number marker|Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" "images/photos/gochang-dolmen-trail-01.webp|The trail through tall reeds toward the museum|Photo: Naver blog @docukang (blog.naver.com/docukang/224429758097)" >}}
 
+**What UNESCO says about this site.** UNESCO lists the Gochang Dolmen Site at 8.38 hectares, centered on the village of Maesan along the southern foot of an east-west line of hills, with over 440 dolmens of various types. It calls it the largest and most diversified group of the three listed sites. The other two are Hwasun (31 ha, more than 500 dolmens) and Ganghwa (12.27 ha). UNESCO says dolmens are generally accepted to be burial chambers, usually two or more undressed stone slabs holding up a huge capstone, from the 2nd and 1st millennia BCE. For a visitor that means the museum is worth the time first: UNESCO says the sites preserve evidence of how the stones were quarried, transported and raised. Some of the quarry outcrops for the Hwasun dolmens have been identified, which is a reason to see Hwasun separately, not on this trip. The 447 figure above comes from the county's dolmen site, and UNESCO says "over 440", so treat the exact count as approximate.
+
 ## 🍴 Where to eat
 
 From the Gochang county tourism food guide. I did not eat there.
@@ -86,3 +88,4 @@ It is at 173 Seokjeong 2-ro. Klook says it is about a 10 minute drive from Gocha
 - gochang-dolmen.or.kr (UNESCO listing, 447 dolmens)
 - gochang.go.kr tourism food guide (Bajiragi)
 - klook.com/en-US/hotels/detail/467678-gochang-well-park-city-healing-county/ (hotel)
+- whc.unesco.org/en/list/977 (UNESCO: site size, counts, dolmen description)
