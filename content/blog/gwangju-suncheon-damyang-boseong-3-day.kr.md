@@ -92,4 +92,6 @@ map_note: "광주 안에 있는 곳은 역과 거점 호텔뿐입니다. 담양,
 
 바로 옆에 남해안의 [여수](/kr/blog/yeosu-2-day-ktx-odongdo-cable-car-night-sea/)가 있어요.
 
-**출처(2026년 12월 확인):** 한국관광공사(visitkorea.or.kr 메타세쿼이아길), 정책브리핑(korea.kr 2009년 기사, 보조 자료), 보성군(boseong.go.kr 보성차밭), 순천만습지(scbay.suncheon.go.kr), 람사르협약(ramsar.org, rsis.ramsar.org).
+## 출처
+
+출처(2026년 12월 확인): 한국관광공사(visitkorea.or.kr 메타세쿼이아길), 정책브리핑(korea.kr 2009년 기사, 보조 자료), 보성군(boseong.go.kr 보성차밭), 순천만습지(scbay.suncheon.go.kr), 람사르협약(ramsar.org, rsis.ramsar.org).

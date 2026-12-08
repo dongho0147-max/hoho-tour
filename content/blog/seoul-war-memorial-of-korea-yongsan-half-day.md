@@ -107,4 +107,6 @@ Visit Seoul lists two grilled-meat restaurants in Yongsan-gu. We did not verify 
 
 {{< tourbox >}}
 
-**Sources added (December 2026):** War Memorial of Korea W-Academy (edu.warmemo.or.kr, docent schedule, location page and Nov 17, 2026 notice).
+## Sources
+
+Sources added (December 2026): War Memorial of Korea W-Academy (edu.warmemo.or.kr, docent schedule, location page and Nov 17, 2026 notice).

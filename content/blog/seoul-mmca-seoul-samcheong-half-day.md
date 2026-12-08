@@ -116,5 +116,7 @@ Whether a given gallery needs a ticket depends on the exhibition, so ask at the 
 
 *How we checked this: written from official sources (MMCA's English site, Visit Seoul, Klook) in December 2026, not from a visit. Hours, fees and exhibitions change, so confirm before you go.*
 
-**Sources (checked December 2026):** MMCA Seoul visitor information (mmca.go.kr/seoul/viewingInfo/information.do, English: mmca.go.kr/eng/seoul/viewingInfo/information.do); MMCA Seoul in Brief, 2015 (mmca.go.kr/upload/artInfo/2015/08/2015081903302755812420.pdf); Visit Seoul (visitseoul.net) for the restaurants.
+## Sources
+
+Sources (checked December 2026): MMCA Seoul visitor information (mmca.go.kr/seoul/viewingInfo/information.do, English: mmca.go.kr/eng/seoul/viewingInfo/information.do); MMCA Seoul in Brief, 2015 (mmca.go.kr/upload/artInfo/2015/08/2015081903302755812420.pdf); Visit Seoul (visitseoul.net) for the restaurants.
 

@@ -80,4 +80,6 @@ In autumn the paths around the pond fill with chrysanthemum displays.
 
 **Getting there.** Gongju and Buyeo are the two old Baekje capitals and are usually paired on one trip. We could not confirm a direct Seoul to Buyeo train or the bus time between Gongju and Buyeo, so check the bus timetable before you plan the day without a car (unconfirmed).
 
-**Sources (checked December 2026):** UNESCO World Heritage Centre, Baekje Historic Areas (whc.unesco.org/en/list/1477).
+## Sources
+
+Sources (checked December 2026): UNESCO World Heritage Centre, Baekje Historic Areas (whc.unesco.org/en/list/1477).

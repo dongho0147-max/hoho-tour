@@ -107,5 +107,7 @@ faq:
 
 *확인 방법: 비짓서울, 클룩 자료를 2026년 12월에 확인해 썼고 직접 방문한 글은 아닙니다. 운영시간과 요금은 바뀔 수 있으니 가기 전에 확인하세요.*
 
-**출처(2026년 12월 확인):** 서울역사박물관 관람안내(museum.seoul.go.kr/www/guide/vis/infomation.jsp), 3층 안내(museum.seoul.go.kr/www/guide/fac/stairGuide/floor3.jsp), 도시모형영상관(museum.seoul.go.kr/www/exh/per/exhPer5th.jsp), 비짓서울(visitseoul.net). 참고로 museum.seoul.kr은 박물관 사이트가 아니며 공식 도메인은 museum.seoul.go.kr이에요.
+## 출처
+
+출처(2026년 12월 확인): 서울역사박물관 관람안내(museum.seoul.go.kr/www/guide/vis/infomation.jsp), 3층 안내(museum.seoul.go.kr/www/guide/fac/stairGuide/floor3.jsp), 도시모형영상관(museum.seoul.go.kr/www/exh/per/exhPer5th.jsp), 비짓서울(visitseoul.net). 참고로 museum.seoul.kr은 박물관 사이트가 아니며 공식 도메인은 museum.seoul.go.kr이에요.
 

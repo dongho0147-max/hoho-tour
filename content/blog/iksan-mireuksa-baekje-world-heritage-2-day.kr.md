@@ -139,4 +139,4 @@ map_note: "미륵사지와 박물관은 익산 북쪽, 왕궁리유적과 왕궁
 - train.mustarddata.com/KTX/schedule/route/용산-익산/ (KTX, 제3자)
 - klook.com/hotels/detail/977607-topcloud-hotel-iksan/ (호텔)
 
-**추가 설명 출처(2026년 12월 확인):** 국가유산청 영문 유산 검색(미륵사지 석탑), heritage.go.kr(왕궁리 오층석탑), 국립문화유산연구원(nrich.go.kr), 한국관광공사 영문 사이트(왕궁리 석탑), 유네스코(whc.unesco.org/en/list/1477).
+추가 설명 출처(2026년 12월 확인): 국가유산청 영문 유산 검색(미륵사지 석탑), heritage.go.kr(왕궁리 오층석탑), 국립문화유산연구원(nrich.go.kr), 한국관광공사 영문 사이트(왕궁리 석탑), 유네스코(whc.unesco.org/en/list/1477).

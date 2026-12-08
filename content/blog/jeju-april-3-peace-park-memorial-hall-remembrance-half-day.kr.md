@@ -119,4 +119,6 @@ faq:
 
 {{< sticker kind="checklist" >}}
 
-**출처(2026년 12월 확인):** 제주4·3평화재단 영어 사이트(jeju43peace.org 방문 안내, 전시관, 평화공원 페이지), 비짓제주(visitjeju.net 제주4·3평화공원), 한국관광공사(visitkorea.or.kr).
+## 출처
+
+출처(2026년 12월 확인): 제주4·3평화재단 영어 사이트(jeju43peace.org 방문 안내, 전시관, 평화공원 페이지), 비짓제주(visitjeju.net 제주4·3평화공원), 한국관광공사(visitkorea.or.kr).

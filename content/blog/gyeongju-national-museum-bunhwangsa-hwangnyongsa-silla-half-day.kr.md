@@ -103,4 +103,6 @@ faq:
 
 {{< tourbox >}}
 
-**출처(2026년 12월 확인):** 국립경주박물관 영문 사이트(gyeongju.museum.go.kr/eng, 전시), 국가유산청(heritage.go.kr, 분황사 모전석탑·황룡사지 기록).
+## 출처
+
+출처(2026년 12월 확인): 국립경주박물관 영문 사이트(gyeongju.museum.go.kr/eng, 전시), 국가유산청(heritage.go.kr, 분황사 모전석탑·황룡사지 기록).

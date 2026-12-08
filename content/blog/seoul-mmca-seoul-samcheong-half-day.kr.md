@@ -116,5 +116,7 @@ faq:
 
 *확인 방법: 미술관 영문 사이트, 비짓서울, 클룩 자료를 2026년 12월에 확인해 썼고 직접 방문한 글은 아닙니다. 운영시간, 요금, 전시는 바뀔 수 있으니 가기 전에 확인하세요.*
 
-**출처(2026년 12월 확인):** 국립현대미술관 서울 관람안내(mmca.go.kr/seoul/viewingInfo/information.do), MMCA Seoul in Brief 2015(mmca.go.kr/upload/artInfo/2015/08/2015081903302755812420.pdf), 식당은 비짓서울(visitseoul.net).
+## 출처
+
+출처(2026년 12월 확인): 국립현대미술관 서울 관람안내(mmca.go.kr/seoul/viewingInfo/information.do), MMCA Seoul in Brief 2015(mmca.go.kr/upload/artInfo/2015/08/2015081903302755812420.pdf), 식당은 비짓서울(visitseoul.net).
 

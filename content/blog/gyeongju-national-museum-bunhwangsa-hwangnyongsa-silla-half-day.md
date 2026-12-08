@@ -103,4 +103,6 @@ The **Hwangnyongsa History and Culture Hall** next door is closed for a new seco
 
 {{< tourbox >}}
 
-**Sources (checked December 2026):** Gyeongju National Museum English site (gyeongju.museum.go.kr/eng, exhibitions); Korea Heritage Service (heritage.go.kr, Bunhwangsa pagoda and Hwangnyongsa site records).
+## Sources
+
+Sources (checked December 2026): Gyeongju National Museum English site (gyeongju.museum.go.kr/eng, exhibitions); Korea Heritage Service (heritage.go.kr, Bunhwangsa pagoda and Hwangnyongsa site records).

@@ -115,4 +115,6 @@ All from Visit Seoul. Check prices before you go.
 
 *How we checked this: written from Visit Seoul (edited September 2026) and Klook in December 2026, not from a visit. Hours and menus change, so confirm before you go.*
 
-**Sources for the history notes (checked December 2026):** taegeukdang.com (history page); ssbnc.kr (Samsong brand page); Busan Grand Culture Encyclopedia (grandculture.net/busan, Ops); Ops store page (ops.co.kr); VisitKorea (english.visitkorea.or.kr, Lee Sung Dang); Korea Tourism Organization feature, 2011 (secondary).
+## Sources
+
+Sources for the history notes (checked December 2026): taegeukdang.com (history page); ssbnc.kr (Samsong brand page); Busan Grand Culture Encyclopedia (grandculture.net/busan, Ops); Ops store page (ops.co.kr); VisitKorea (english.visitkorea.or.kr, Lee Sung Dang); Korea Tourism Organization feature, 2011 (secondary).

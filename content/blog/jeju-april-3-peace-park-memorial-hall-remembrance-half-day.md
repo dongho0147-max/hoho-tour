@@ -119,4 +119,6 @@ The foundation's English visitor page gives two ways from Jeju Airport: bus 43-1
 
 {{< sticker kind="checklist" >}}
 
-**Sources (checked December 2026):** Jeju 4·3 Peace Foundation, English site (jeju43peace.org: visitor information, exhibition rooms, memorial site pages); Visit Jeju (visitjeju.net, Jeju 4·3 Peace Park); Korea Tourism Organization (visitkorea.or.kr).
+## Sources
+
+Sources (checked December 2026): Jeju 4·3 Peace Foundation, English site (jeju43peace.org: visitor information, exhibition rooms, memorial site pages); Visit Jeju (visitjeju.net, Jeju 4·3 Peace Park); Korea Tourism Organization (visitkorea.or.kr).

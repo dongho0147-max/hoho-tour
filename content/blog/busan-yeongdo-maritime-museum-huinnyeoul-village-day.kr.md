@@ -100,4 +100,6 @@ faq:
 
 {{< sticker kind="checklist" >}}
 
-**출처(2026년 12월 확인):** 영도구 흰여울문화마을 관광 페이지(yeongdo.go.kr/tour/01462/01469.web?amode=view&idx=2177), 비짓부산(visitbusan.net 흰여울문화마을·국립해양박물관), 국립해양박물관 공식 블로그(m.blog.naver.com/museum4you/223955190817), 부산관광공사×블루리본서베이(bluer.co.kr/magazine/384).
+## 출처
+
+출처(2026년 12월 확인): 영도구 흰여울문화마을 관광 페이지(yeongdo.go.kr/tour/01462/01469.web?amode=view&idx=2177), 비짓부산(visitbusan.net 흰여울문화마을·국립해양박물관), 국립해양박물관 공식 블로그(m.blog.naver.com/museum4you/223955190817), 부산관광공사×블루리본서베이(bluer.co.kr/magazine/384).

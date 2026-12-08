@@ -139,4 +139,4 @@ Topcloud Hotel Iksan is at 10 Inbuk-ro, about 1.2 km from Iksan Station (a 20 mi
 - train.mustarddata.com/KTX/schedule/route/용산-익산/ (KTX, third-party)
 - klook.com/hotels/detail/977607-topcloud-hotel-iksan/ (hotel)
 
-**Sources for the added notes (checked December 2026):** Korea Heritage Service English heritage search (Mireuksa pagoda) and heritage.go.kr (Wanggung-ri pagoda); National Research Institute of Cultural Heritage (nrich.go.kr, e.nrich.go.kr); VisitKorea (english.visitkorea.or.kr, Wanggung pagoda); UNESCO (whc.unesco.org/en/list/1477).
+Sources for the added notes (checked December 2026): Korea Heritage Service English heritage search (Mireuksa pagoda) and heritage.go.kr (Wanggung-ri pagoda); National Research Institute of Cultural Heritage (nrich.go.kr, e.nrich.go.kr); VisitKorea (english.visitkorea.or.kr, Wanggung pagoda); UNESCO (whc.unesco.org/en/list/1477).

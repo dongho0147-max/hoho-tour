@@ -92,4 +92,6 @@ Holiday Inn Gwangju by IHG is at 55 Sangmunuri-ro, Seo-gu. It has a pool, a bar,
 
 Next door is [Yeosu](/blog/yeosu-2-day-ktx-odongdo-cable-car-night-sea/), the other south-coast trip.
 
-**Sources (checked December 2026):** VisitKorea (english.visitkorea.or.kr, Metasequoia road); korea.kr (2009 article, secondary); Boseong county (boseong.go.kr, tea plantation); Suncheon Bay wetland office (scbay.suncheon.go.kr); Ramsar Convention (ramsar.org, rsis.ramsar.org).
+## Sources
+
+Sources (checked December 2026): VisitKorea (english.visitkorea.or.kr, Metasequoia road); korea.kr (2009 article, secondary); Boseong county (boseong.go.kr, tea plantation); Suncheon Bay wetland office (scbay.suncheon.go.kr); Ramsar Convention (ramsar.org, rsis.ramsar.org).

@@ -107,5 +107,7 @@ Visit Seoul lists two restaurants in this area. Check hours and prices before yo
 
 *How we checked this: written from official sources (Visit Seoul, Klook) in December 2026, not from a visit. Hours and fees change, so confirm before you go.*
 
-**Sources (checked December 2026):** Seoul Museum of History, visitor information (museum.seoul.go.kr/www/guide/vis/infomation.jsp) and 3rd-floor guide (museum.seoul.go.kr/www/guide/fac/stairGuide/floor3.jsp) and urban model hall page (museum.seoul.go.kr/www/exh/per/exhPer5th.jsp); Visit Seoul (visitseoul.net). Note: museum.seoul.kr is not the museum's site, the official domain is museum.seoul.go.kr.
+## Sources
+
+Sources (checked December 2026): Seoul Museum of History, visitor information (museum.seoul.go.kr/www/guide/vis/infomation.jsp) and 3rd-floor guide (museum.seoul.go.kr/www/guide/fac/stairGuide/floor3.jsp) and urban model hall page (museum.seoul.go.kr/www/exh/per/exhPer5th.jsp); Visit Seoul (visitseoul.net). Note: museum.seoul.kr is not the museum's site, the official domain is museum.seoul.go.kr.
 

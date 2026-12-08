@@ -78,4 +78,6 @@ Anmyeonam is a temple on the Anmyeon coast facing Cheonsu Bay, known for the Bus
 
 Island Resom sits at Kkotji Beach (204 Kkotjihaean-ro, Anmyeon-eup). Taean county lists it with 248 rooms and a grand opening on July 10, 2020, after a renovation of the former Resom Ocean Castle. We did not find an Island Resom listing on Klook, so we do not link a booking page here. Book through the resort's own reservation line, 1600-0060 (resom.co.kr).
 
-**Sources (checked December 2026):** Taean county tourism pages (taean.go.kr, Kkotji Beach and Anmyeondo Natural Recreation Forest); Korea Heritage Service (khs.go.kr, scenic site record); Chungnam province (chungnam.go.kr, forest hours); Korea Tourism Organization (visitkorea.or.kr, forest closing day); Taean public transit information (taean-pti.kr); Travel Leisure News (thetravelnews.co.kr, Anmyeonam).
+## Sources
+
+Sources (checked December 2026): Taean county tourism pages (taean.go.kr, Kkotji Beach and Anmyeondo Natural Recreation Forest); Korea Heritage Service (khs.go.kr, scenic site record); Chungnam province (chungnam.go.kr, forest hours); Korea Tourism Organization (visitkorea.or.kr, forest closing day); Taean public transit information (taean-pti.kr); Travel Leisure News (thetravelnews.co.kr, Anmyeonam).
