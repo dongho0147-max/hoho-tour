@@ -166,14 +166,23 @@ regions:
     status: coming-soon
     center: { lat: 37.8600, lng: 126.7900 }
     map_pin: true
-    cities: [Paju, Uijeongbu, Yangju, Pocheon]
-    cities_ko: [파주, 의정부, 양주, 포천]
+    cities: [Paju, Uijeongbu, Yangju]
+    cities_ko: [파주, 의정부, 양주]
     subthemes: [itineraries, day-trips]
     image: images/hubs/gyeonggi-suwon-mood-hub-01.webp
     image_alt: "A lit Hwaseong Fortress pavilion at night in Suwon"
     image_alt_ko: "밤에 조명이 켜진 수원 화성의 누각"
     blurb: "Paju and north Gyeonggi guides, including DMZ security tours, are being written."
     blurb_ko: "DMZ 안보관광을 포함한 파주와 경기 북부 가이드를 준비 중입니다."
+  - slug: pocheon
+    name: Pocheon
+    name_ko: 포천
+    status: coming-soon
+    center: { lat: 37.7349, lng: 127.2100 }
+    map_pin: true
+    cities: [Pocheon]
+    cities_ko: [포천]
+    subthemes: [itineraries, day-trips]
   - slug: gapyeong
     name: Gapyeong
     name_ko: 가평
