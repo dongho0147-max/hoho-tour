@@ -122,7 +122,7 @@ faq:
 
 {{< aff href="https://www.klook.com/en-US/activity/96908-yongpyong-ski-tour/?aid=145455" text="클룩에서 용평 서울 출발 스키 당일 투어 보기" >}}
 
-{{< aff href="https://www.klook.com/en-PH/activity/129599-jisan-ski-resort-one-day-tour/?aid=145455" text="클룩에서 지산 포레스트 서울 출발 스키 투어 보기(2026년 12월 14일부터 예약)" >}}
+{{< aff href="https://www.klook.com/en-US/activity/129599-jisan-ski-resort-one-day-tour/?aid=145455" text="클룩에서 지산 포레스트 서울 출발 스키 투어 보기(2026년 12월 14일부터 예약)" >}}
 
 ## 🛏️ 숙소: 모나 용평
 

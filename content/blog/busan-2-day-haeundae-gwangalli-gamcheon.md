@@ -65,7 +65,7 @@ Start at **Haeundae Beach**, the wide sand beach with the promenade and the seaf
 
 Then ride the **Haeundae Blueline Park**, a 4.8 km redevelopment of the old Donghae Nambu railway line (source: VISITKOREA, checked Dec 2026). The [Sky Capsule](https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455) is the slow one: private capsules for up to four people roll along an elevated rail 7 to 10 m above the shoreline between Mipo and Cheongsapo, 2 km in about 30 minutes. Tickets are one way and priced per capsule, not per person: {{< pr "50,000 KRW" >}} for a 2-seat capsule, 55,000 for 3 seats, and 60,000 for 4 seats. Those are the fares in force since 1 May 2026, so ignore older pages that show 40,000 to 50,000. The Beach Train runs the same coastal line at ground level, {{< pr "10,000 KRW" >}} per person for one ride from Mipo (8,000 KRW from Cheongsapo) or 16,000 KRW for all stations.
 
-{{< aff href="https://www.klook.com/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455" text="Book the Haeundae Sky Capsule and Beach Train voucher on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=145455" text="Book the Haeundae Sky Capsule and Beach Train voucher on Klook" >}}
 
 Book the capsule at least a week ahead. Sunset slots sell out 2 to 4 weeks ahead, and in winter (November to February) the capsule runs 08:30 to 18:00 and the Beach Train 09:00 to 19:00. A Klook voucher covers the capsule or the train, but read the fine print: you still redeem the voucher on the **Blueline Park** site to pick a time slot, and Klook does not offer refunds on it.
 

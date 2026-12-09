@@ -82,7 +82,7 @@ From Anmok, walk or take a short taxi to **Gyeongpo Beach**, the main beach of G
 
 Behind the beach sits Gyeongpo Lake, with the Gyeongpodae Pavilion on its edge. Walk the lake path as the light fades. The loop takes about 40 minutes, and the pavilion is the quiet end to the day. In spring the lake path is lined with cherry blossoms, and in autumn the leaves turn, but the walk works in any season. Gyeongpodae is free and open every day. The heritage listing says 09:00 to 18:00 and the Korea Tourism Organization says always open, so plan a daytime visit and check the hours for the pavilion interior (phone 033-640-4471).
 
-{{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="Book the Gangneung day tour from Seoul on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="Book the Gangneung day tour from Seoul on Klook" >}}
 
 {{< figure src="images/photos/gangneung-gyeongpo-beach-01.webp" alt="Pine-lined boardwalk beside Gyeongpo Beach and the sea" caption="Pine-lined boardwalk beside Gyeongpo Beach. Photo: Mobius6, CC BY-SA 4.0" >}}
 
@@ -149,7 +149,7 @@ Stay near Gyeongpo Beach or Anmok Beach, not near the station. The station area 
 
 For a mid-range stay near the beach, Skybay Hotel Gyeongpo is a mid-range option, with prices that change by date, so check current rates. Confirm the walk to the beach on the map, not just the listing.
 
-{{< aff href="https://www.klook.com/en-HK/activity/177365-gangneung-starlight-tour-from-seoul/?aid=145455" text="Book the 2-day Gangneung starlight tour from Seoul on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/177365-gangneung-starlight-tour-from-seoul/?aid=145455" text="Book the 2-day Gangneung starlight tour from Seoul on Klook" >}}
 
 ## 🗓️ Your Gangneung night at a glance
 
