@@ -5,7 +5,7 @@
 <h1>{{ .Title }}</h1>
 {{ with .Content }}<div class="intro">{{ . }}</div>{{ end }}
 </div>
-{{ $groups := site.Data.collection_stay.groups }}
+{{ $groups := where site.Data.collection_stay.groups "draft" "ne" true }}
 <nav class="coll-jump" aria-label="{{ cond $ko "권역" "Regions" }}">
 {{ range $groups }}<a href="#{{ .id }}">{{ cond $ko .name_ko .name }}</a>{{ end }}
 </nav>

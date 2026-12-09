@@ -8,9 +8,7 @@
    - [data-tilt] is the motion.js 3D tilt target (fine pointer only).
    - Grid cards carry data-filter-item / data-region / data-themes for
      assets/js/home-map.js; feature cards do not (they are never filtered).
-   - Responsive images: when the photo is available to Hugo Pipes (module
-     mount static/images -> assets/images) on an extended build, WebP sizes are
-     generated with srcset; otherwise the original file is used.
+   - Responsive images use the same WebP sizes as other cards.
    - Front matter `image_position` (e.g. "30% 50%") sets the crop focus. */}}
 {{ $p := . }}{{ $variant := "" }}{{ $eager := false }}
 {{ if reflect.IsMap . }}{{ $p = .page }}{{ $variant = .variant | default "" }}{{ $eager = .eager | default false }}{{ end }}
@@ -29,25 +27,12 @@
 {{ $alt := $p.Params.image_alt | default $p.Title }}
 {{ if $isKR }}{{ with $p.File }}{{ with index site.Data.kr_image_alt .BaseFileName }}{{ $alt = . }}{{ end }}{{ end }}{{ end }}
 {{ $src := $p.Params.image | default "images/banner/banner-seoul.webp" }}
-{{ $clean := strings.TrimPrefix "/" $src }}
-
-{{ $res := false }}
-{{ if and hugo.IsExtended (not (hasPrefix $clean "http")) }}{{ with resources.Get $clean }}{{ $res = . }}{{ end }}{{ end }}
-{{ $sizes := cond $isFeature "(min-width: 768px) 50vw, 100vw" "(min-width: 1080px) 540px, (min-width: 600px) 46vw, 92vw" }}
-{{ $wSmall := cond $isFeature 640 480 }}{{ $wLarge := cond $isFeature 1200 900 }}
-{{ $loading := cond $eager "eager" "lazy" }}
-{{ $pos := "" }}{{ with $p.Params.image_position }}{{ $pos = printf "object-position:%s" . }}{{ end }}
+{{ $sizes := cond $isFeature "(min-width: 1180px) 560px, (min-width: 768px) 48vw, 94vw" "(min-width: 1080px) 540px, (min-width: 600px) 46vw, 92vw" }}
+{{ $widths := cond $isFeature (slice 420 640 960 1200) (slice 360 540 720 1080) }}
 
 <li class="card{{ if $isFeature }} card--feature{{ end }}" data-reveal data-tilt="{{ cond $isFeature "2" "3" }}"{{ if not $isFeature }} data-filter-item data-region="{{ $firstRegion }}" data-themes="{{ delimit $themeKeys " " }}"{{ end }}>
 <div class="thumb">
-{{ with $res }}
-  {{ $small := . }}{{ $large := . }}
-  {{ if gt .Width $wSmall }}{{ $small = .Resize (printf "%dx webp q72" $wSmall) }}{{ end }}
-  {{ if gt .Width $wLarge }}{{ $large = .Resize (printf "%dx webp q72" $wLarge) }}{{ end }}
-<img src="{{ $large.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $large.RelPermalink }} {{ $large.Width }}w" sizes="{{ $sizes }}" alt="{{ $alt }}" width="{{ $large.Width }}" height="{{ $large.Height }}" loading="{{ $loading }}"{{ if $eager }} fetchpriority="high"{{ end }} decoding="async"{{ with $pos }} style="{{ . | safeCSS }}"{{ end }}>
-{{ else }}
-<img src="{{ $src | relURL }}" alt="{{ $alt }}"{{ with partial "photo-dims.html" $src }}{{ . | safeHTMLAttr }}{{ else }} width="600" height="400"{{ end }} loading="{{ $loading }}"{{ if $eager }} fetchpriority="high"{{ end }} decoding="async"{{ with $pos }} style="{{ . | safeCSS }}"{{ end }}>
-{{ end }}
+{{ partial "card-image.html" (dict "src" $src "sizes" $sizes "widths" $widths "alt" $alt "position" $p.Params.image_position "eager" $eager) }}
 </div>
 <div class="card-body">
 {{ if $p.Params.featured }}<p class="card__flag">{{ i18n "startHereLabel" }}</p>{{ end }}

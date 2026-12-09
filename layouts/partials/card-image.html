@@ -1,0 +1,25 @@
+{{- $path := strings.TrimPrefix "/" .src -}}
+{{- $src := .src | relURL -}}
+{{- $srcset := slice -}}
+{{- $dims := partial "photo-dims.html" .src | default `width="600" height="400"` -}}
+{{- if and (or hugo.IsExtended (ge hugo.Version "0.170.0")) (not (hasPrefix $path "http")) (findRE `(?i)\.(jpe?g|png|webp)$` $path) -}}
+  {{- with resources.Get $path -}}
+    {{- $original := . -}}
+    {{- $seen := slice -}}
+    {{- $dims = printf `width="%d" height="%d"` .Width .Height -}}
+    {{- range $.widths -}}
+      {{- $width := math.Min . $original.Width | int -}}
+      {{- if not (in $seen $width) -}}
+        {{- $image := $original -}}
+        {{- if lt $width $original.Width -}}
+          {{- $image = $original.Resize (printf "%dx webp q72" $width) -}}
+        {{- end -}}
+        {{- $url := $image.RelPermalink -}}
+        {{- if not $seen }}{{ $src = $url }}{{ end -}}
+        {{- $srcset = $srcset | append (printf "%s %dw" $url $width) -}}
+        {{- $seen = $seen | append $width -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<img src="{{ $src }}"{{ if gt (len $srcset) 1 }} srcset="{{ delimit $srcset ", " | safeHTMLAttr }}" sizes="{{ .sizes }}"{{ end }} alt="{{ .alt | default "" }}" {{ $dims | safeHTMLAttr }} loading="{{ cond (.eager | default false) "eager" "lazy" }}"{{ if .eager }} fetchpriority="high"{{ end }} decoding="async"{{ if .book }} draggable="false"{{ end }}{{ with .position }} style="{{ printf "object-position:%s" . | safeCSS }}"{{ end }}>

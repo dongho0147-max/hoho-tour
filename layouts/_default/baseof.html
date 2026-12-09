@@ -166,7 +166,7 @@
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ . }}"}'></script>
 {{ end }}
 </head>
-<body>
+<body class="{{ if .IsHome }}site-home{{ else }}site-interior{{ end }}">
 <a class="sr-only skip-link" href="#main">{{ with i18n "skipToContent" }}{{ . }}{{ else }}{{ cond $isKR "본문으로 건너뛰기" "Skip to content" }}{{ end }}</a>
 {{ partial "header.html" . }}
 <main id="main"><div class="wrap">

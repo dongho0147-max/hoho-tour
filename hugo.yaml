@@ -12,6 +12,9 @@ timeZone: "Asia/Seoul"
 enableGitInfo: true
 defaultContentLanguage: "en"
 defaultContentLanguageInSubdir: false
+# Keep dated working copies beside their sources without building them as pages.
+ignoreFiles:
+  - '(?i)_backup_[0-9]{6}[a-z]*\.[^/\\]+$'
 # Multilingual (2026-11-19, 1st min): en (default, no prefix) + kr (/kr/).
 # jp / sp / cn are NOT added yet - stage expansion (KR posts 11-20, JP/SP/CN 11-21).
 # Method: translation files (.kr.md) alongside EN content, so EN pages are untouched.
@@ -38,6 +41,25 @@ disableKinds:
 taxonomies:
   region: regions
   theme: themes
+
+module:
+  mounts:
+    - source: content
+      target: content
+    - source: data
+      target: data
+    - source: layouts
+      target: layouts
+    - source: i18n
+      target: i18n
+    - source: archetypes
+      target: archetypes
+    - source: assets
+      target: assets
+    - source: static
+      target: static
+    - source: static/images
+      target: assets/images
 
 params:
   description: "Practical Seoul and Korea travel guides for first-time visitors, written by a Seoul local. Itineraries, transport, food, and honest tips."

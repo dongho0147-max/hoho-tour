@@ -1274,14 +1274,36 @@ body:has(.home-map--first) .home-map--first,body:has(.home-map--first) .feature,
 body:has(.home-map--first){--bgph:url(/images/photos/home-bg-gallery-g6.webp)}
 body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.06),rgba(252,249,243,.12)),var(--bgph) center/cover no-repeat}
 
-/* home v11: lounge backdrop (AI-edited derivative of Pexels 7412599), thin frosted panels as v8 */
-body:has(.home-map--first){--bgph:url(/images/photos/home-bg-lounge-11.webp)}
-body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.1),rgba(252,249,243,.18)),var(--bgph) center/cover no-repeat}
-
-/* home v12: portrait lounge backdrop for narrow screens (AI-edited derivative of Pexels 7412599) */
-@media (max-width:768px){
-body:has(.home-map--first){--bgph:url(/images/photos/home-bg-lounge-mobile-12.webp)}
-body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.1),rgba(252,249,243,.18)),var(--bgph) center/cover no-repeat}
+/* The home lounge backdrop (derived from Pexels 7412599) follows visitors
+   onto guide and index pages. A solid-tinted reading surface keeps text clear. */
+@media screen{
+  body:is(.site-home,.site-interior){
+    --lounge-backdrop:url(/images/photos/home-bg-lounge-11-optimized.webp);
+    background:#F6F1E8;
+  }
+  body:is(.site-home,.site-interior)::before{
+    content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+    background:linear-gradient(rgba(252,249,243,.1),rgba(252,249,243,.18)),var(--lounge-backdrop) center/cover no-repeat;
+  }
+  .site-interior header.site{background:#FAF6EE;border-bottom:1px solid var(--line)}
+  .site-interior .navbar{
+    background:linear-gradient(180deg,#E6D6BF,#DCC9AE);
+    border-top:1px solid rgba(255,255,255,.55);border-bottom:1px solid rgba(110,80,48,.28);
+  }
+  .site-interior .site-nav a{color:#3A2C1E}
+  .site-interior .site-nav a[aria-current="page"]{color:var(--green-ink)}
+  .site-interior #main > .wrap{
+    background:linear-gradient(180deg,rgba(255,254,251,.95),rgba(250,246,239,.94));
+    border:1px solid rgba(255,255,255,.65);border-radius:20px;
+    box-shadow:0 8px 24px -16px rgba(60,48,30,.25);
+    margin:clamp(14px,3vw,30px) auto 0;padding:clamp(12px,3vw,32px);
+    width:calc(100% - clamp(16px,5vw,56px));
+  }
+  .site-interior .page-head{padding-top:clamp(16px,4vw,40px)}
+  .site-interior .card .thumb,.site-interior .hub-mood img,.site-interior .hero-figure img{border-radius:var(--r-md)}
+}
+@media screen and (max-width:768px){
+  body:is(.site-home,.site-interior){--lounge-backdrop:url(/images/photos/home-bg-lounge-mobile-12-optimized.webp)}
 }
 
 /* Transit stops: slate grey, distinct from sights (blue), markets (orange) and lodging (purple). Dongho 2026-12-04 */

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "도쿄"
 url: /kr/japan/tokyo/
 ---

@@ -10,7 +10,7 @@
      "Gyeongju 2" at the same latitude. Do not edit data/regions.yaml for this.
    - Filtering: assets/js/home-map.js. Cards live in #latest-guides (layouts/index.html). */}}
 {{ $map := site.Data.korea_provinces }}
-{{ $regions := site.Data.regions.regions }}
+{{ $regions := where site.Data.regions.regions "status" "ne" "draft" }}
 {{ $labelOff := dict
   "seoul" (dict "dx" -12 "dy" -18 "anchor" "end" "label" "")
   "incheon" (dict "dx" -12 "dy" 6 "anchor" "end" "label" "")
@@ -111,10 +111,11 @@
 {{ $r := $row.r }}
 {{ $name := cond $isKR $r.name_ko $r.name }}
 {{ $lead := index $row.pages 0 }}
-{{ $img := printf "/%s" (strings.TrimPrefix "/" ($r.card_image | default ($lead.Params.image | default "images/banner/banner-seoul.webp"))) | relURL }}
+{{ $img := $r.card_image | default ($lead.Params.image | default "images/banner/banner-seoul.webp") }}
+{{ $position := "" }}{{ if not $r.card_image }}{{ $position = $lead.Params.image_position | default "" }}{{ end }}
 <li class="book" data-region="{{ $r.slug }}" data-href="{{ (printf "/%s/%s/" ($r.country | default $country) $r.slug) | relLangURL }}">
 <a class="book__a" href="{{ $lead.RelPermalink }}">
-<img src="{{ $img }}" alt="" loading="lazy" decoding="async" draggable="false"{{ if not $r.card_image }}{{ with $lead.Params.image_position }} style="object-position:{{ . }}"{{ end }}{{ end }}>
+{{ partial "card-image.html" (dict "src" $img "sizes" "(max-width: 720px) 220px, 340px" "widths" (slice 220 360 480 680) "position" $position "book" true) }}
 <span class="book__shade"></span>
 <span class="book__txt"><em>{{ $row.n }}{{ cond $isKR "편" (cond (eq $row.n 1) " guide" " guides") }}</em><b>{{ $name }}</b><small>{{ $lead.Title }}</small></span>
 </a>
@@ -132,7 +133,7 @@
 {{ $hub := (printf "/%s/%s/" ($r.country | default $country) $r.slug) | relLangURL }}
 <div class="sdetail" data-for="{{ $r.slug }}" hidden>
 <div class="sdetail__head"><h3>{{ cond $isKR (printf "%s 가이드" $name) (printf "Guides in %s" $name) }}</h3><a class="wheel__all" href="{{ $hub }}">{{ cond $isKR "모두 보기" "See all" }}</a></div>
-<ul class="gcards">{{ range first 8 .pages }}<li><a href="{{ .RelPermalink }}"><span class="gcards__img"><img src="{{ printf "/%s" (strings.TrimPrefix "/" (.Params.image | default "images/banner/banner-seoul.webp")) | relURL }}" alt="" loading="lazy" decoding="async"{{ with .Params.image_position }} style="object-position:{{ . }}"{{ end }}></span><span class="gcards__t">{{ .Title }}</span><small>{{ .Date.Format "2006-01-02" }}</small></a></li>{{ end }}</ul>
+<ul class="gcards">{{ range first 8 .pages }}<li><a href="{{ .RelPermalink }}"><span class="gcards__img">{{ partial "card-image.html" (dict "src" (.Params.image | default "images/banner/banner-seoul.webp") "sizes" "(min-width: 1180px) 275px, (min-width: 1000px) 24vw, (min-width: 720px) 31vw, 46vw" "widths" (slice 220 360 480 600) "position" .Params.image_position) }}</span><span class="gcards__t">{{ .Title }}</span><small>{{ .Date.Format "2006-01-02" }}</small></a></li>{{ end }}</ul>
 </div>
 {{ end }}
 </div>

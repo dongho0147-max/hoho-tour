@@ -255,6 +255,7 @@ groups:
   - id: tokyo
     name: "Tokyo"
     name_ko: "도쿄"
+    draft: true
     stays:
       - id: tokyo-peninsula
         guides: [tokyo-essential-3-day-guide]
