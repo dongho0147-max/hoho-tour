@@ -150,7 +150,7 @@ Skip the full wall loop if it is raining, because the stone steps get slippery a
 
 ## 🛏️ Where to stay
 
-This is a day trip. If you stay, No.25 Suwon Hwaseong Haenggung is near the palace. I could not find a current nightly rate, so enter your dates on Agoda to see the price.
+This is a day trip. If you stay, No.25 Suwon Hwaseong Haenggung is near the palace. I could not find a current nightly rate, so enter your dates on a booking site to see the price.
 
 ## 🍽️ More places worth a table
 

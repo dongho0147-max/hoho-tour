@@ -11,22 +11,28 @@
    - Filtering: assets/js/home-map.js. Cards live in #latest-guides (layouts/index.html). */}}
 {{ $map := site.Data.korea_provinces }}
 {{ $regions := where site.Data.regions.regions "status" "ne" "draft" }}
+{{/* 2026-12-10: offsets re-tuned so no label pair overlaps and no label is
+   clipped by the fit-to-land viewBox, in EN (11.5 units/char) and KR (22
+   units/glyph) at the 22px map font. Verified numerically against the pin
+   coordinates from data/regions.yaml; pocheon added (default rule put its
+   label on Gapyeong's). */}}
 {{ $labelOff := dict
-  "seoul" (dict "dx" -12 "dy" -18 "anchor" "end" "label" "")
-  "incheon" (dict "dx" -12 "dy" 6 "anchor" "end" "label" "")
+  "seoul" (dict "dx" 16 "dy" 24 "anchor" "start" "label" "")
+  "incheon" (dict "dx" 0 "dy" -30 "anchor" "middle" "label" "")
   "suwon" (dict "dx" 10 "dy" 20 "anchor" "start" "label" "")
   "paju" (dict "dx" -10 "dy" -12 "anchor" "end" "label" "")
-  "gapyeong" (dict "dx" 4 "dy" 24 "anchor" "start" "label" "")
-  "chuncheon" (dict "dx" 12 "dy" -10 "anchor" "start" "label" "")
-  "boryeong" (dict "dx" 8 "dy" 24 "anchor" "end" "label" "")
-  "gangwon" (dict "dx" 12 "dy" -8 "anchor" "start" "label" "")
-  "chungcheong" (dict "dx" 12 "dy" 14 "anchor" "start" "label" "Danyang" "label_ko" "단양")
+  "gapyeong" (dict "dx" 24 "dy" -30 "anchor" "end" "label" "")
+  "pocheon" (dict "dx" 12 "dy" 16 "anchor" "start" "label" "")
+  "chuncheon" (dict "dx" 8 "dy" -30 "anchor" "start" "label" "")
+  "boryeong" (dict "dx" -24 "dy" -24 "anchor" "start" "label" "")
+  "gangwon" (dict "dx" -24 "dy" -18 "anchor" "middle" "label" "")
+  "chungcheong" (dict "dx" -24 "dy" 16 "anchor" "start" "label" "Danyang" "label_ko" "단양")
   "daejeon" (dict "dx" -12 "dy" -24 "anchor" "end" "label" "")
   "daegu" (dict "dx" -12 "dy" 30 "anchor" "end" "label" "")
-  "jeonju" (dict "dx" -12 "dy" 4 "anchor" "end" "label" "")
-  "gwangju" (dict "dx" -12 "dy" -14 "anchor" "end" "label" "")
+  "jeonju" (dict "dx" -24 "dy" 0 "anchor" "start" "label" "")
+  "gwangju" (dict "dx" -24 "dy" -18 "anchor" "start" "label" "")
   "yeosu" (dict "dx" 12 "dy" 6 "anchor" "start" "label" "")
-  "gyeongju" (dict "dx" 58 "dy" -16 "anchor" "end" "label" "")
+  "gyeongju" (dict "dx" -24 "dy" -18 "anchor" "end" "label" "")
   "busan" (dict "dx" -12 "dy" 2 "anchor" "end" "label" "")
   "jeju" (dict "dx" 12 "dy" 4 "anchor" "start" "label" "")
 }}
