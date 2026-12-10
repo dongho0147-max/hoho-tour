@@ -59,6 +59,18 @@
 <ul class="cards cards--home" id="latest-guides">
 {{ range $rest }}{{ partial "guide-card.html" . }}{{ end }}
 </ul>
+{{/* 2026-12-10: with 60+ guides the full list was a long wall of cards.
+   Collapse to the first 12 (CSS: .cards--home.is-collapsed) behind a
+   show-all button. The class is added by the script below, so without JS
+   every card renders and the button stays hidden. */}}
+{{ if gt (len $rest) 12 }}
+<p class="latest-more"><button type="button" class="btn btn-secondary" id="latest-more-btn" aria-expanded="false" hidden>{{ cond $isKR (printf "가이드 %d편 모두 보기" (len $rest)) (printf "Show all %d guides" (len $rest)) }}</button></p>
+<script>
+(function(){var ul=document.getElementById("latest-guides"),b=document.getElementById("latest-more-btn");if(!ul||!b)return;
+ul.classList.add("is-collapsed");b.hidden=false;
+b.addEventListener("click",function(){ul.classList.remove("is-collapsed");b.parentNode.hidden=true;b.setAttribute("aria-expanded","true");});})();
+</script>
+{{ end }}
 <p class="filter-empty" data-filter-empty hidden>{{ i18n "noGuidesFilter" }}</p>
 </section>
 

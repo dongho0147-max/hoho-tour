@@ -236,6 +236,11 @@ html:lang(ko) .card .meta{letter-spacing:.02em;font-size:12.5px}
 .card .term-chips,.card .readmore{display:none}
 .readmore{font-weight:600}
 .cards--home .desc{display:none}
+/* 2026-12-10: home shows the first 12 latest guides; the "show all" button
+   (layouts/index.html) removes .is-collapsed. Without JS the class is never
+   added, so every card stays visible. */
+.cards--home.is-collapsed>li:nth-child(n+13){display:none}
+.latest-more{text-align:center;margin:20px 0 0}
 
 /* Feature pair (home, right under the menu) */
 .feature{margin:20px 0 80px}
@@ -440,6 +445,10 @@ footer.site .foot-disclosure{font-size:13px;margin:0 0 10px;max-width:80ch}
    collide at 390px. 16px matches the desktop on-screen size (~12px). */
 @media(max-width:1079px){
   .map-pins{font-size:16px}
+  /* 2026-12-10: hide "coming soon" pin labels on small screens (Paju,
+     Gapyeong): the Seoul-area pins sit close together and the grey labels
+     added clutter without any guides behind them. Dots stay. */
+  .map-pin--soon text{display:none}
 }
 
 /* ---------- Region hub (partials/term-page.html) ---------- */
@@ -1204,7 +1213,7 @@ html:not(.is-touch) .home-map--first .map-pin[data-href]:hover text,.home-map--f
 .premium-stay__tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7a5a12;background:#f6e7bd;border-radius:999px;padding:3px 10px}
 .premium-stay__name{font-size:20px;font-weight:700;line-height:1.3}
 .premium-stay__reason{font-size:14px;line-height:1.55}
-.premium-stay__cta a{display:inline-block;background:#1f1f1f;color:#fff!important;border-radius:8px;padding:9px 16px;font-weight:600;text-decoration:none}
+.premium-stay__cta a{display:inline-flex;align-items:center;min-height:44px;background:#1f1f1f;color:#fff!important;border-radius:8px;padding:9px 16px;font-weight:600;text-decoration:none}
 .premium-stay__credit{font-size:11px;color:#888}
 @media(max-width:640px){.premium-stay{grid-template-columns:1fr}.premium-stay img{min-height:0;aspect-ratio:4/3}}
 

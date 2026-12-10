@@ -449,3 +449,19 @@ sanjeong-annecy:
   href: "https://www.klook.com/en-US/hotels/detail/295397-hanwha-resorts-sanjeong-lake-annecy/?aid=145455"
   image: "images/photos/stay-sanjeong-annecy-01.webp"
   credit: "Photo: Naver blog @sempreblog (blog.naver.com/sempreblog/224494054006)"
+
+seoul-glad-mapo:
+  name: "Glad Mapo"
+  name_ko: "글래드 마포"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/451775-glad-mapo/?aid=145455"
+  image: "images/photos/stay-glad-mapo-klook.webp"
+  credit: "Photo: Klook hotel listing"
+
+seoul-ryse-hongdae:
+  name: "RYSE, Autograph Collection"
+  name_ko: "라이즈 오토그래프 컬렉션"
+  provider: "Klook"
+  href: "https://www.klook.com/en-US/hotels/detail/426496-ryse-autograph-collection-seoul-by-marriott/?aid=145455"
+  image: "images/photos/stay-ryse-hongdae-klook.webp"
+  credit: "Photo: Klook hotel listing"
