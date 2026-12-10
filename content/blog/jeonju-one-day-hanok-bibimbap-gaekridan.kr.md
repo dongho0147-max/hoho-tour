@@ -95,7 +95,7 @@ map_note: "Gaekridan-gil is not on the map: no verified coordinates were found f
 
 {{< collage "images/photos/jeonju-02.webp|다른 각도에서 본 경기전|사진: Mobius6, CC BY-SA 4.0" "images/photos/jeonju-03.webp|전주 한옥마을의 거리|사진: ecodallaluna, CC BY-SA 2.0" >}}
 
-{{< aff href="https://www.klook.com/activity/86815-jeonju-day-tour/?aid=145455" text="클룩에서 서울 출발 전주 한옥마을 당일투어 보기" >}}
+{{< aff href="https://www.klook.com/en-US/activity/86815-jeonju-day-tour/?aid=145455" text="클룩에서 서울 출발 전주 한옥마을 당일투어 보기" >}}
 
 ## 🏘️ 인파 속에서 길 잃지 않고 마을을 걸으려면?
 

@@ -111,4 +111,4 @@ Skip it in snow, ice or strong wind: the crest walk can close and I found no win
 - Water Culture Center: https://www.chuncheon.go.kr/tour/destination/all-tour/detail/?tourId=215
 - Boat summary (secondary): https://koreadaytrips.com/guides/cheongpyeongsa-ferry-and-falls/
 - Crest walk sign (secondary): https://ipbg1.tistory.com/6882030
-- Hotel: https://www.klook.com/en-GB/hotels/detail/1739092-anook-air-hotel-chuncheon/
+- Hotel: https://www.klook.com/en-US/hotels/detail/1739092-anook-air-hotel-chuncheon/

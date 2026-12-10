@@ -111,4 +111,4 @@ faq:
 - 물문화관: https://www.chuncheon.go.kr/tour/destination/all-tour/detail/?tourId=215
 - 배 요약(2차 출처): https://koreadaytrips.com/guides/cheongpyeongsa-ferry-and-falls/
 - 댐정상길 안내판(2차 출처): https://ipbg1.tistory.com/6882030
-- 숙소: https://www.klook.com/en-GB/hotels/detail/1739092-anook-air-hotel-chuncheon/
+- 숙소: https://www.klook.com/en-US/hotels/detail/1739092-anook-air-hotel-chuncheon/

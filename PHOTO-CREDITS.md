@@ -1421,3 +1421,13 @@ Skipped picks: a-04 gwangalli and a-08 BIFF panel were already live from the s5 
 - photos/chuncheon-gamjabat-garden-02.webp: Photo: Naver blog @lee_ng_un (blog.naver.com/lee_ng_un/222888488243), rights unverified, resized (no crop)
 - photos/chuncheon-gamjabat-garden-03.webp: Photo: Naver blog @fhddl821 (blog.naver.com/fhddl821/223789482087), rights unverified, resized (no crop)
 - photos/chuncheon-gamjabat-interior-01.webp: Photo: Naver blog @sunonmyday (blog.naver.com/sunonmyday/222180079513), rights unverified, resized (no crop)
+
+## Seoul 3-day guide final-pass photos (2026-12-09, added with the Seoul final pass)
+
+All five are Wikimedia Commons files; the guide captions carry the same credit line. Sizes below are the stored WebP files.
+
+- photos/seoul-hero-night-skyline.webp: Photo: mauveine.kim via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Seoul_Skyline_Night_2018.jpg), CC0, WebP 1920x1080, 246 KB. New hero for seoul-essential-3-day-guide (EN+KR); replaces seoul-gyeonghoeru-01.webp as the hero (that photo is still used inline).
+- photos/seoul-gyeonghoeru-commons-01.webp: Photo: Frank Schulenburg via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gyeonghoeru_(Royal_Banquet_Hall)_at_Gyeongbokgung_Palace,_Seoul.jpg), CC BY-SA 4.0, WebP 1600x1067, 244 KB. Gyeongbokgung section figure.
+- photos/seoul-namsan-tower-night-01.webp: Photo: travel oriented via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Seoul_Tower_from_Namsan_Park_(9595146693).jpg), CC BY-SA 2.0, WebP 1600x1068, 118 KB. N Seoul Tower night figure.
+- photos/seoul-yeouido-mapo-bridge-01.webp: Photo: kallerna via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Yeouido_Hangang_Park_from_Mapo_Bridge_1.jpg), CC BY-SA 4.0, WebP 1600x1049, 274 KB. Yeouido Hangang Park figure.
+- photos/gwangjang-bindaetteok-01.webp: Photo: bryan... via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Bindae-tteok_(32013676035).jpg), CC BY-SA 2.0, WebP 1600x1067, 184 KB. Gwangjang Market bindaetteok figure.

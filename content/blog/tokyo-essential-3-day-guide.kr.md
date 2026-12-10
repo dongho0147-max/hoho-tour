@@ -124,7 +124,7 @@ JR동일본은 나리타·하네다 공항역과 JR EAST 트래블 서비스 센
 
 > **🔥 현지 팁:** IC카드에 {{< pr "700엔" >}} 메트로 1일권을 더하면 이 글의 거의 모든 일정을 다 다녀요. 도쿄 프리 티켓 같은 더 넓은 패스는 JR과 지하철을 하루에 여러 번 섞어 탈 걸 아는 날에만 사세요.
 
-{{< aff href="https://www.klook.com/activity/1552-subway-ticket-tokyo/?aid=145455" text="클룩에서 도쿄 서브웨이 티켓 보기" >}}
+{{< aff href="https://www.klook.com/en-US/activity/1552-subway-ticket-tokyo/?aid=145455" text="클룩에서 도쿄 서브웨이 티켓 보기" >}}
 
 ## 🗼 1일 차: 센소지, 우에노, 스카이트리
 
@@ -146,7 +146,7 @@ JR동일본은 나리타·하네다 공항역과 JR EAST 트래블 서비스 센
 
 {{< sticker kind="yum" >}}
 
-{{< aff href="https://www.klook.com/activity/70672-shibuya-sky-tokyo/?aid=145455" text="클룩에서 SHIBUYA SKY 티켓 예약하기" >}}
+{{< aff href="https://www.klook.com/en-US/activity/70672-shibuya-sky-tokyo/?aid=145455" text="클룩에서 SHIBUYA SKY 티켓 예약하기" >}}
 
 ## 🌃 2일 차: 메이지 신궁, 하라주쿠, 해 질 녘 시부야
 
@@ -174,7 +174,7 @@ JR동일본은 나리타·하네다 공항역과 JR EAST 트래블 서비스 센
 
 다른 하나는 2018년에 쓰키지에서 참치 경매가 옮겨 온 **도요스 시장**이에요. 견학 데크에서 시장을 보는 건 무료이고, 10분 거리의 팀랩과 묶으면 자연스러워요. 옛 쓰키지 터는 1일 차 아침 식사에서 말한 것처럼 지금도 장외시장으로 남아 있어요.
 
-{{< aff href="https://www.klook.com/activity/25300-teamlab-planets-toyosu-tokyo-ticket/?aid=145455" text="클룩에서 팀랩 플래닛 티켓 예약하기" >}}
+{{< aff href="https://www.klook.com/en-US/activity/25300-teamlab-planets-toyosu-tokyo-ticket/?aid=145455" text="클룩에서 팀랩 플래닛 티켓 예약하기" >}}
 
 {{< figure src="images/photos/tokyo-naver-ginza-01.webp" alt="맑은 날 유리 빌딩이 늘어선 긴자 거리" caption="맑은 날 유리 빌딩이 늘어선 긴자 거리. 사진: 네이버 블로그 @happyhobbang95, 디지털 보정" >}}
 

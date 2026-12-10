@@ -87,7 +87,7 @@ Entry is 3,000 KRW per adult, and free on the last Wednesday of each month. Free
 
 {{< collage "images/photos/jeonju-02.webp|Gyeonggijeon shrine from another angle|Photo: Mobius6, CC BY-SA 4.0" "images/photos/jeonju-03.webp|A street in Jeonju Hanok Village|Photo: ecodallaluna, CC BY-SA 2.0" >}}
 
-{{< aff href="https://www.klook.com/activity/86815-jeonju-day-tour/?aid=145455" text="See the Jeonju Hanok Village day tour from Seoul on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/86815-jeonju-day-tour/?aid=145455" text="See the Jeonju Hanok Village day tour from Seoul on Klook" >}}
 
 ## 🏘️ How do you walk the village without getting lost in the crowds?
 

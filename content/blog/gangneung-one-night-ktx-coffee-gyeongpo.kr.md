@@ -74,7 +74,7 @@ stops:
 
 {{< figure src="images/photos/gangneung-naver-anmok-cafe-view-01.webp" alt="소나무와 바다가 보이는 통창 카페" caption="소나무와 바다가 보이는 통창 카페. 사진: Naver blog sn98143 (blog.naver.com/sn98143/224454924063)" >}}
 
-{{< aff href="https://www.klook.com/en-GB/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="클룩에서 서울 출발 강릉 당일투어 예약하기" >}}
+{{< aff href="https://www.klook.com/en-US/activity/19035-gangneung-gyeongpodae-cherry-blossoms-other-attractions-day-tour-seoul/?aid=145455" text="클룩에서 서울 출발 강릉 당일투어 예약하기" >}}
 
 {{< collage "images/photos/gangneung-s5-anmok-beach-coffee-street-01.webp|안목해변 카페거리 해변 도로의 카페들|사진: 네이버 블로그" "images/photos/gangneung-s5-anmok-beach-coffee-street-03.webp|안목해변 카페 테라스에서 바라본 해변|사진: 네이버 블로그" >}}
 {{< collage "images/photos/gangneung-s5-anmok-beach-coffee-street-04.webp|안목해변 카페거리의 하얀 산토리니풍 카페 건물|사진: 네이버 블로그" "images/photos/gangneung-s5-anmok-coffee-street-blog-04.webp|안목해변 모래사장에서 바다로 이어지는 나무 데크 길|사진: 네이버 블로그" >}}
@@ -128,7 +128,7 @@ stops:
 
 {{< sticker kind="yum" >}}
 
-{{< aff href="https://www.klook.com/en-HK/activity/177365-gangneung-starlight-tour-from-seoul/?aid=145455" text="클룩에서 서울 출발 강릉 별빛 2일 투어 예약하기" >}}
+{{< aff href="https://www.klook.com/en-US/activity/177365-gangneung-starlight-tour-from-seoul/?aid=145455" text="클룩에서 서울 출발 강릉 별빛 2일 투어 예약하기" >}}
 
 ## 🌊 다음 날 아침: 주문진과 오죽헌
 

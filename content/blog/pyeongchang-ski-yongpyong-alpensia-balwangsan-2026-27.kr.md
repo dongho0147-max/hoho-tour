@@ -131,7 +131,7 @@ faq:
 
 {{< aff href="https://www.klook.com/en-US/activity/96908-yongpyong-ski-tour/?aid=145455" text="클룩에서 용평 서울 출발 스키 당일 투어 보기" >}}
 
-{{< aff href="https://www.klook.com/en-AU/activity/99884-ski-lesson/?aid=145455" text="클룩에서 알펜시아 스키·스노보드 강습(1시간 50분) 보기" >}}
+{{< aff href="https://www.klook.com/en-US/activity/99884-ski-lesson/?aid=145455" text="클룩에서 알펜시아 스키·스노보드 강습(1시간 50분) 보기" >}}
 
 ## 🛏️ 숙소: 홀리데이 인 리조트 알펜시아
 
