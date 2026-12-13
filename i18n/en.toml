@@ -211,6 +211,8 @@ other = "Destinations"
 other = "Itineraries"
 [navTips]
 other = "Transport & Tips"
+[navTipsShort]
+other = "Transport"
 [navMap]
 other = "Map"
 [navArchive]
