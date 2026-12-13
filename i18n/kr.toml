@@ -212,6 +212,8 @@ other = "여행지"
 other = "일정"
 [navTips]
 other = "교통·팁"
+[navTipsShort]
+other = "교통"
 [navMap]
 other = "지도"
 [navArchive]
