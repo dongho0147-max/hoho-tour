@@ -181,7 +181,7 @@ faq:
 
 ## 🏯 첫째 날: 궁궐은 사람이 몰리기 전에
 
-**일찍 나서세요.** 단체 관광버스가 오기 전이 궁궐을 둘러보기 가장 좋은 시간이에요.
+**일찍 가세요.** 단체 관광버스가 오기 전이 가장 한산해요.
 
 | 시간 | 일정 |
 | --- | --- |
@@ -241,7 +241,7 @@ faq:
 
 {{< collage "images/photos/bukchon-sunny-01.webp|푸른 하늘 아래 북촌 한옥 골목|Basile Morin, CC BY-SA 4.0" "images/photos/seoul-26.webp|경복궁의 북|IssamBarhoumi, CC BY-SA 4.0" >}}
 
-북촌 남쪽이 **인사동**이에요. 전통 공예품 가게와 찻집이 모인 거리예요.
+북촌 남쪽이 **인사동**이에요. 공예품 가게와 찻집이 줄지어 선 거리예요.
 
 - 도자기, 종이, 차처럼 오래 간직할 기념품을 고르기 좋아요.
 - 전통 찻집에서 잠깐 쉬어 가세요. 이쯤이면 발도 쉬어야 할 때예요.
@@ -252,11 +252,13 @@ faq:
 
 {{< collage "images/photos/seoul-s5-bukchon-hanok-village-02.webp|저녁빛이 닿은 북촌 한옥 골목과 기와지붕|사진: 네이버 블로그" "images/photos/seoul-s5-bukchon-hanok-village-03.webp|돌담 사이로 도심 풍경이 보이는 북촌 골목|사진: 네이버 블로그" "images/photos/seoul-s5-insadong-01.webp|가게가 늘어선 인사동 거리|사진: 네이버 블로그" "images/photos/seoul-s5-insadong-03.webp|파랑과 빨강 등이 걸린 인사동 거리|사진: 네이버 블로그" >}}
 
+북촌과 인사동 골목은 빛에 따라 달라 보여요. 아래는 같은 산책을 조금 더 걸은 모습이에요.
+
 {{< collage "images/photos/seoul-s5-bukchon-hanok-village-01.webp|푸른 하늘 아래 한옥 처마가 보이는 북촌 골목|사진: 네이버 블로그" "images/photos/seoul-s5-bukchon-hanok-village-04.webp|짙푸른 하늘 아래 이어진 북촌 좁은 골목|사진: 네이버 블로그" "images/photos/seoul-s5-bukchon-hanok-village-05.webp|한옥 담장 사이로 난 북촌 골목|사진: 네이버 블로그" "images/photos/seoul-s5-insadong-02.webp|도자기와 가게가 모인 인사동 마당|사진: 네이버 블로그" "images/photos/seoul-s5-insadong-04.webp|가게 간판과 방문객이 이어지는 인사동 거리|사진: 네이버 블로그" >}}
 
 ### 청계천에서 하루 마무리
 
-도심을 가로지르는 복원 하천을 따라 걸어 보세요. **저녁에 20분쯤** 산책하기 좋고, 밤에는 조명이 켜져요. 입장료도 없어요.
+도심을 가로지르는 복원 하천을 따라 걸어 보세요. **저녁에 20분쯤** 걷기 좋고, 밤이면 조명이 켜져요. 돈도 안 들어요.
 
 > **✨ 겨울 행사:** 2026년 12월 11일부터 2027년 1월 31일까지 청계광장에서 삼일교까지 **서울빛초롱축제**가 열려요(18:00~23:00, 무료).
 
@@ -265,6 +267,8 @@ faq:
 {{< aff href="https://www.klook.com/ko/activity/7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul/?aid=145455" text="클룩에서 경복궁 근처 한복 대여 예약하기" rel="sponsored noopener" >}}
 
 {{< collage "images/photos/seoul-s5-cheonggyecheon-03.webp|초록 둔치와 산책로가 이어진 청계천|사진: 네이버 블로그" "images/photos/seoul-s5-cheonggyecheon-05.webp|도심 불빛이 비치는 밤의 청계천|사진: 네이버 블로그" >}}
+
+청계광장에서 시작해 하류로 걸으면 이런 풍경이 이어져요.
 
 {{< collage "images/photos/seoul-s5-cheonggyecheon-01.webp|불 밝힌 나무와 조형물이 있는 밤의 청계광장|사진: 네이버 블로그" "images/photos/seoul-s5-cheonggyecheon-02.webp|청계천의 작은 보와 푸른 수풀|사진: 네이버 블로그" "images/photos/seoul-s5-cheonggyecheon-04.webp|빌딩 사이로 이어진 청계천 산책로|사진: 네이버 블로그" >}}
 
@@ -301,8 +305,6 @@ faq:
 
 공원 편의점에서 라면과 삶은 달걀을 사서 강변에서 먹어 보세요. 서울 사람들이 즐기는 소소한 한강 나들이를 부담 없이 해 볼 수 있어요. 크루즈까지 넣은 밤 버전은 [한강의 밤 가이드](/kr/blog/seoul-night-han-river-cruise-ramyeon/)에 정리해 뒀어요.
 
-{{< aff href="https://www.klook.com/en-US/destination/c13-seoul/?aid=145455" text="클룩에서 서울 투어·티켓 둘러보기" >}}
-
 {{< collage "images/photos/seoul-s5-yeouido-hangang-park-01.webp|해 질 녘 피크닉 매트가 깔린 여의도한강공원 잔디밭과 멀리 롯데월드타워|사진: 네이버 블로그" "images/photos/seoul-s5-yeouido-hangang-park-03.webp|강가 여의도한강공원 잔디밭과 뒤편의 고층 아파트|사진: 네이버 블로그" >}}
 
 {{< collage "images/photos/seoul-s5-yeouido-hangang-park-02.webp|한강을 따라 휘어지는 여의도 강변 산책로|사진: 네이버 블로그" "images/photos/seoul-s5-yeouido-hangang-park-05.webp|유람선이 보이는 여의도한강공원의 넓은 광장|사진: 네이버 블로그" >}}
@@ -319,7 +321,7 @@ faq:
 
 ### 광장시장에서 든든한 아침
 
-**광장시장**은 서울의 오래된 시장 중 하나로, **먹거리로 유명해요.** 빈대떡, 마약김밥, 칼국수를 맛보세요. 배는 비우고 현금은 챙겨 가서 맛있어 보이는 걸 고르면 돼요.
+**광장시장**은 서울에서 오래된 시장 중 하나예요. 먹거리로 유명하고요. 빈대떡, 마약김밥, 칼국수부터 맛보세요. 배는 비우고, 현금은 챙기고, 맛있어 보이는 걸로 고르면 돼요.
 
 - 🚇 **1호선** **종로5가역 8번 출구**로 나오세요.
 
