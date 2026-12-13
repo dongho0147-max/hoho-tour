@@ -33,14 +33,10 @@
 <div class="post-body">
 {{ partial "tour-summary.html" . }}
 
-{{/* Affiliate disclosure, before the first affiliate link (2026-12-01):
-   guides link out to Klook/Agoda mid-article, so the disclosure sits here
-   instead of only at the bottom. Names only partners with tracked links. */}}
+{{/* 2026-12-13: the top disclosure is removed; the bottom disclosure
+   (below), the footer disclosure and the partner-widget label remain.
+   $hasAff is still defined here because the bottom disclosure uses it. */}}
 {{ $hasAff := or (in .Content "klook.com") (in .Content "agoda.com") }}
-{{ if and (eq .Section "blog") $hasAff }}
-<div class="disclosure disclosure--top">{{ partial "aff-disclosure.html" . }}</div>
-{{ end }}
-
 {{ .Content }}
 
 {{/* FAQ: front matter
