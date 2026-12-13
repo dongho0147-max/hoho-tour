@@ -53,10 +53,15 @@
 {{ range $map.provinces }}
   {{ $pid := .id }}
   {{ $r := index (where $regions "path_id" $pid) 0 }}{{ if not $r }}{{ range $regions }}{{ if in (.extra_path_ids | default slice) $pid }}{{ $r = . }}{{ end }}{{ end }}{{ end }}
+  {{/* 2026-12-13: provinces matched only via extra_path_ids (e.g. Ulsan for
+     Busan) are the same region hub as the primary province. They keep
+     data-region (hover/selection/click sync) but render no link, so each
+     region has exactly one link instead of 2-3 duplicates. */}}
+  {{ $isExtra := and $r (ne $r.path_id $pid) }}
   {{ $n := 0 }}{{ with $r }}{{ $n = len (index $tax .slug | default slice) }}{{ end }}
   {{ $rName := "" }}{{ with $r }}{{ $rName = .name }}{{ if eq site.Language.Lang "kr" }}{{ $rName = .name_ko }}{{ end }}{{ end }}
   {{ if and $r (gt $n 0) }}
-<path id="prov-{{ $pid }}" class="prov prov--active" d="{{ .d }}" data-region="{{ $r.slug }}" data-href="{{ (printf "/%s/%s/" ($r.country | default $country) $r.slug) | relLangURL }}" role="link" tabindex="0" aria-label="{{ if eq site.Language.Lang "kr" }}{{ $rName }}: 가이드 {{ $n }}개 보기{{ else }}{{ $r.name }}: show {{ $n }} guide{{ if ne $n 1 }}s{{ end }}{{ end }}"><title>{{ if eq site.Language.Lang "kr" }}{{ $rName }} (가이드 {{ $n }}개){{ else }}{{ $r.name }} ({{ $n }} guide{{ if ne $n 1 }}s{{ end }}){{ end }}</title></path>
+<path id="prov-{{ $pid }}" class="prov prov--active{{ if $isExtra }} prov--extra{{ end }}" d="{{ .d }}" data-region="{{ $r.slug }}"{{ if not $isExtra }} data-href="{{ (printf "/%s/%s/" ($r.country | default $country) $r.slug) | relLangURL }}" role="link" tabindex="0" aria-label="{{ if eq site.Language.Lang "kr" }}{{ $rName }}: 가이드 {{ $n }}개 보기{{ else }}{{ $r.name }}: show {{ $n }} guide{{ if ne $n 1 }}s{{ end }}{{ end }}"{{ end }}><title>{{ if eq site.Language.Lang "kr" }}{{ $rName }} (가이드 {{ $n }}개){{ else }}{{ $r.name }} ({{ $n }} guide{{ if ne $n 1 }}s{{ end }}){{ end }}</title></path>
   {{ else if $r }}
 <path id="prov-{{ $pid }}" class="prov prov--soon" d="{{ .d }}"><title>{{ $rName }} - {{ if eq site.Language.Lang "kr" }}{{ i18n "guidesComingSoon" }}{{ else }}guides coming soon{{ end }}</title></path>
   {{ else }}
@@ -102,7 +107,11 @@
   {{ $rows = $rows | append (dict "r" .r "n" .n "pages" $pgs "d" (index $pgs 0).Date) }}
 {{ end }}
 {{ $rows = sort $rows "d" "desc" }}{{ $ordered := slice }}{{ range $rows }}{{ if .r.path_id }}{{ $ordered = $ordered | append . }}{{ end }}{{ end }}{{ range $rows }}{{ if not .r.path_id }}{{ $ordered = $ordered | append . }}{{ end }}{{ end }}{{ $rows = $ordered }}
-<div class="shelf" data-shelf aria-label="{{ i18n "browseByRegion" }}">
+{{/* 2026-12-13: the shelf used to open on whichever region had the newest
+   guide (Busan, 2026-12-08) because $rows is date-sorted. Seoul is the
+   home default; index.html reads this attribute for the start position. */}}
+{{ $defaultIdx := 0 }}{{ range $i, $row := $rows }}{{ if eq $row.r.slug "seoul" }}{{ $defaultIdx = $i }}{{ end }}{{ end }}
+<div class="shelf" data-shelf data-default-index="{{ $defaultIdx }}" aria-label="{{ i18n "browseByRegion" }}">
 <div class="shelf__bar"><p class="shelf__title">{{ cond $isKR "지역별 가이드" "Guides by region" }}</p>
 <div class="shelf__nav"><button type="button" class="shelf__btn" data-shelf-prev aria-label="{{ cond $isKR "이전 지역" "Previous region" }}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M14.5 6.5 9 12l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="shelf__btn" data-shelf-next aria-label="{{ cond $isKR "다음 지역" "Next region" }}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M9.5 6.5 15 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
 <div class="shelf__stage" data-shelf-stage>
