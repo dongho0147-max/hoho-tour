@@ -1,6 +1,6 @@
 ---
 title: "Buyeo for Museum and History Lovers: The Incense Burner, Royal Tombs and Baekje Cultural Land"
-description: "A winter 2 day Buyeo trip: the National Buyeo Museum and its Baekje Incense Burner Hall (the main halls are closed until 14 December), the Buyeo Royal Tombs, a short stop at Jeongnimsa, and Baekje Cultural Land. Hours, fees and closings checked from official pages. Buyeo Park Art Villas on Klook."
+description: "A winter 2 day Buyeo trip: the National Buyeo Museum and its Baekje Incense Burner Hall (the main halls are closed until 25 January 2027), the Buyeo Royal Tombs, a short stop at Jeongnimsa, and Baekje Cultural Land. Hours, fees and closings checked from official pages. Buyeo Park Art Villas on Klook."
 date: 2026-12-04
 draft: false
 image: "images/photos/buyeo-cultural-land-pagoda-front-commons-01.webp"
@@ -16,7 +16,7 @@ stops:
     name_ko: "국립부여박물관"
     lat: 36.2763114
     lng: 126.9190510
-    note: "Free. 09:00 to 18:00, closed Mondays. Main galleries closed until about 14 Dec."
+    note: "Free. 09:00 to 18:00, closed Mondays. Main galleries closed until 25 Jan 2027, reopening scheduled 26 Jan."
     type: attraction
   - name: "Buyeo Royal Tombs (Neungsan-ri)"
     short: "Royal Tombs"
@@ -58,7 +58,7 @@ I wrote this from official pages checked on 4 December 2026. I did not walk it f
 ## ⚠️ The National Buyeo Museum is partly closed
 
 
-The museum's notice (posted 10 July 2026) says the permanent galleries and the lobby are closed from 28 July to 14 December 2026 (planned) for a renovation. The **Baekje Incense Burner Hall** and the **Children's Museum** stay open, and you need a free same-day QR ticket, one per person. I do not know whether the galleries will open on 14 December. This closure note is current as of 4 December 2026 and goes stale on 14 December, so look at the museum's notices before you plan around it.
+The museum's extension notice says the permanent galleries and the lobby stay closed until 25 January 2027 for the renovation, with reopening scheduled for Tuesday 26 January 2027. The **Baekje Incense Burner Hall** and the **Children's Museum** stay open, and while the closure runs you need a free same-day QR ticket, one per person. This closure note is current as of 15 December 2026; check the museum's notices before you plan around the reopening.
 
 
 The rest of the museum details: free for all visitors, 09:00 to 18:00, last entry 30 minutes before closing, closed Mondays, 1 January, and on Seollal and Chuseok days. If a Monday is a public holiday, it closes the next weekday. Address: 5 Geumseong-ro, Buyeo-eup.
@@ -145,7 +145,7 @@ Both are on the Buyeo county tourism site. I did not eat there, and prices are n
 
 - Day 1: National Buyeo Museum (Incense Burner Hall), Royal Tombs, Jeongnimsa
 - Day 2: Baekje Cultural Land, 09:00 to 17:00, not Monday
-- Check: whether the museum's main galleries have reopened after 14 December
+- Museum main galleries: closed through 25 January 2027, reopening scheduled 26 January
 
 
 ## 🛏️ Where to stay: Buyeo Park Art Villas
@@ -163,7 +163,7 @@ Buyeo Park Art Villas is at 129 Seogung-ro, Gyuam-myeon. Its Klook page lists fr
 **Can I see the Incense Burner now?** Yes. The Baekje Incense Burner Hall is open with a free same-day ticket.
 
 
-**Are the museum's main galleries open?** Closed until about 14 December. Check the notice.
+**Are the museum's main galleries open?** No. Closed through 25 January 2027, reopening scheduled for 26 January 2027. Check the notice.
 
 
 **Is Baekje Cultural Land open on Monday?** No.
@@ -180,6 +180,7 @@ More Baekje, all live on the blog: [Gongju: King Muryeong, the Royal Tombs and G
 
 - buyeo.museum.go.kr/content.do?key=2302150007 (hours, closings, fee)
 - buyeo.museum.go.kr/bbs/view.do?key=2301250005&pstSn=2607100002 (renovation notice)
+- buyeo.museum.go.kr/bbs/view.do?key=2301250005&pstSn=2607010001 (closure extension to 25 January 2027, reopening 26 January 2027)
 - buyeo.go.kr/html/heritage/sub2/sub2_0203.html (Royal Tombs)
 - bhm.or.kr (Baekje Cultural Land hours and fees)
 - buyeo.go.kr/_prog/food/?menu_dvs_cd=0403&mng_no=91 and mng_no=45 (restaurants)
