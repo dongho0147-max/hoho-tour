@@ -97,7 +97,7 @@ landmarks:
 
 {{< figure src="images/photos/sokcho-seoraksan-ridge-ed-01.webp" alt="맑은 하늘 아래 설악산 화강암 능선" caption="맑은 하늘 아래 설악산 화강암 능선. 사진: Taewangkorea, CC BY-SA 4.0 (Wikimedia Commons), 하늘 보정" >}}
 
-> **🔥 현지 팁:** 설악산 고지대 탐방로(오색 대청봉, 천불동, 한계령)는 산불 예방으로 2026년 11월 15일부터 12월 15일까지 통제돼요(연합뉴스, 2026.11.13). 저지대 길인 소공원~비선대, 울산바위, 비룡폭포~토왕성 전망대는 열려 있어요. 가기 전에 설악산 국립공원 사무소에 확인하세요. 12월 중순 일몰은 17시 7분쯤이고 해가 진 뒤 소공원 코스는 통제되니 울산바위는 11시 30분쯤까지 출발하세요. 케이블카 쪽 주차장은 없고 신흥사 유료 주차장(033-636-4050)을 이용해요. 요금은 한국관광공사 목록 기준 약 6,000원이에요(확인 필요).
+> **🔥 현지 팁:** 설악산은 기상 상황에 따라 탐방로 입산이 통제될 수 있으니, 출발 전에 국립공원공단 통제정보(knps.or.kr)를 확인하세요. 12월 중순 일몰은 17시 7분쯤이고 해가 진 뒤 소공원 코스는 통제되니 울산바위는 11시 30분쯤까지 출발하세요. 케이블카 쪽 주차장은 없고 신흥사 유료 주차장(033-636-4050)을 이용해요. 요금은 한국관광공사 목록 기준 약 6,000원이에요(확인 필요).
 
 {{< collage "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-02.webp|소나무 사이로 보이는 설악산 울산바위|사진: 네이버 블로그" "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-03.webp|설악산 국립공원 골짜기의 가을 단풍|사진: 네이버 블로그" >}}
 {{< collage "images/photos/sokcho-s5-seoraksan-ulsanbawi-blog-04.webp|설악산 울산바위 정상 능선|사진: 네이버 블로그" "images/photos/sokcho-s5-gwongeumseong-cable-car-02.webp|단풍 위를 지나는 설악산 케이블카|사진: 네이버 블로그" >}}
