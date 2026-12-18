@@ -98,7 +98,7 @@ var stage=root.querySelector("[data-shelf-stage]");if(!stage)return;
 var ring=stage.querySelector(".shelf__ring"),books=[].slice.call(ring.children),N=books.length;
 var shapes=[].slice.call(root.querySelectorAll(".korea-map [data-region]"));
 var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
-var MAXB=(window.matchMedia&&matchMedia("(max-width: 720px)").matches)?2:3.5;var pos=0,vel=0,target=null,jump=false,dragging=false,raf=0,moved=0,front=-1,R=400,TH=360/N;
+var MAXB=(window.matchMedia&&matchMedia("(max-width: 720px)").matches)?2:3.5;var pos=function(){var s=root.querySelector("[data-shelf]");var v=s?parseInt(s.getAttribute("data-default-index")||"0",10):0;return isNaN(v)?0:v;}(),vel=0,target=null,jump=false,dragging=false,raf=0,moved=0,front=-1,R=400,TH=360/N;
 function slugOf(i){return books[i].getAttribute("data-region");}
 function mod(a,n){return((a%n)+n)%n;}
 var baseW=170,GROW=(window.matchMedia&&matchMedia("(max-width: 720px)").matches)?1.25:1.7;

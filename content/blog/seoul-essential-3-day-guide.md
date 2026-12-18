@@ -99,7 +99,7 @@ faq:
   - q: "Can I buy single pieces at Dongdaemun?"
     a: "Visit Seoul warns that some Dongdaemun fashion buildings work as wholesale markets, where vendors may ask for bulk purchases. Several large malls stay open until midnight or later. Source: Visit Seoul, Seoul After Dark."
 ---
-Three days is the sweet spot for a first trip to Seoul. One day is a blur. Five days lets you add Busan or Jeju. Three days covers the palace and the old streets, with time left over for the food alleys and the river, and you still get an evening to yourself. That is the promise of this guide, and the plan below is built to keep it.
+Three days is enough for a first trip to Seoul. One day feels rushed, and five days is when you would add Busan or Jeju. In three days you can see the palace and the old streets, eat through the food alleys, walk the river, and still keep one evening free. That is what this plan is built around.
 
 {{< sticker kind="backpack" >}}
 
@@ -144,7 +144,7 @@ If you pick Insadong, Ibis Ambassador Seoul Insadong is about 206,000 won a nigh
 
 ## 🏯 Day 1: Can you beat the crowds at the palace?
 
-Start early. The palaces are best before the tour buses arrive.
+Go early. The palaces are quietest before the tour buses arrive.
 
 ### Start at Gyeongbokgung at 10:00
 
@@ -184,13 +184,17 @@ Insadong sits just south of Bukchon. It is the traditional craft and tea street,
 
 {{< collage "images/photos/seoul-s5-bukchon-hanok-village-02.webp|Bukchon hanok lane in warm evening light with tiled roofs|Photo: Naver blog" "images/photos/seoul-s5-bukchon-hanok-village-03.webp|A Bukchon alley between stone walls with the city skyline beyond|Photo: Naver blog" "images/photos/seoul-s5-insadong-01.webp|Insadong street lined with shops|Photo: Naver blog" "images/photos/seoul-s5-insadong-03.webp|Insadong street under blue and red paper lanterns|Photo: Naver blog" >}}
 
+The same walk looks different as the light changes - the second group below is further along the same Bukchon and Insadong lanes.
+
 {{< collage "images/photos/seoul-s5-bukchon-hanok-village-01.webp|A Bukchon lane with a hanok roof edge under a blue sky|Photo: Naver blog" "images/photos/seoul-s5-bukchon-hanok-village-04.webp|A narrow Bukchon lane under a deep blue sky|Photo: Naver blog" "images/photos/seoul-s5-bukchon-hanok-village-05.webp|A Bukchon alley between hanok walls|Photo: Naver blog" "images/photos/seoul-s5-insadong-02.webp|A craft yard with pots and stalls in Insadong|Photo: Naver blog" "images/photos/seoul-s5-insadong-04.webp|Insadong street with shop signs and visitors|Photo: Naver blog" >}}
 
 ### End the day at Cheonggyecheon Stream
 
-Walk the restored stream that runs through downtown, starting at its west end, Cheonggye Plaza. It is a 20-minute evening stroll, lit up at night, and free. It is the calmest place in central Seoul after a long day.
+Walk the restored stream that runs through downtown, starting at its west end, Cheonggye Plaza. It is a 20-minute evening stroll, lit up at night, and free. After a long day on your feet, it is the quietest walk in central Seoul.
 
 {{< collage "images/photos/seoul-s5-cheonggyecheon-03.webp|Cheonggyecheon stream with green banks and a walking path|Photo: Naver blog" "images/photos/seoul-s5-cheonggyecheon-05.webp|Cheonggyecheon stream at night with city lights|Photo: Naver blog" >}}
+
+Start at Cheonggye Plaza and walk downstream; the photos below follow the same stretch of the stream.
 
 {{< collage "images/photos/seoul-s5-cheonggyecheon-01.webp|Cheonggye Plaza at night with a lit tree and light sculptures|Photo: Naver blog" "images/photos/seoul-s5-cheonggyecheon-02.webp|A small weir and green plants along Cheonggyecheon|Photo: Naver blog" "images/photos/seoul-s5-cheonggyecheon-04.webp|A Cheonggyecheon walkway between office towers|Photo: Naver blog" >}}
 
@@ -240,7 +244,7 @@ Dongdaemun Design Plaza is the curved silver building, about 0.9 km from Gwangja
 
 ### 🌶️ Graze your way through Myeongdong
 
-Myeongdong is a shopping district first and a food street second, but the street food is the point for most first-timers. Grilled lobster tails, egg bread, tteokbokki, and Korean fried chicken cups. Share, so you can try more.
+Myeongdong is for shopping first, but most first-timers come for the street food: grilled lobster tails, egg bread, tteokbokki, and fried chicken cups. Order one of each and share, so you can try more.
 
 {{< figure src="images/photos/seoul-39.webp" alt="Tteokbokki rice cakes in glossy red sauce with fish cake" caption="Tteokbokki rice cakes in glossy red sauce with fish cake. Photo: Choe Kwangmo, CC0" >}}
 
@@ -266,13 +270,11 @@ One warning: the cable car line at sunset can eat 40 minutes. The plaza view is 
 
 ### End with a farewell dinner
 
-Back down from the tower, you are a short walk from Myeongdong's food street. For a farewell dinner, Korean BBQ runs {{< pr "15,000-30,000 KRW" >}} per person. A fried chicken and beer night costs less and is just as local. If you want one last real experience, eat at a place with no English menu. Point, smile, and let the staff guide you.
+Back down from the tower, you are a short walk from Myeongdong's food street. For a farewell dinner, Korean BBQ runs {{< pr "15,000-30,000 KRW" >}} per person. A fried chicken and beer night costs less and is just as local. For one last real meal, pick a place with no English menu. Point, smile, and let the staff guide you.
 
 The old-school version of that dinner, beef soup at dawn and barbecue at night, is mapped out in [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/).
 
 {{< sticker kind="yum" >}}
-
-{{< aff href="https://www.klook.com/en-US/destination/c13-seoul/?aid=145455" text="Explore Seoul tours and tickets on Klook" >}}
 
 {{< premium-stay id="seoul-signiel" reason="A high-end hotel as a comfortable base in Seoul. Check current rates and rooms on Klook." >}}
 

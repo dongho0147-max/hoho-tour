@@ -1106,6 +1106,18 @@ body:has(.home-map--first)::before{background:linear-gradient(rgba(252,249,243,.
   /* Specificity beats the later base .pw__tabad{display:inline} rule. */
   .pw .pw__tabad{display:none}
 }
+/* 2026-12-13: at 390px the docked partner pill ("DEALS · Klook", ~112-120px
+   wide) overlaps the shelf arrows by ~7px (~30px at 360px). The shelf and
+   the pill live in different stacking contexts (backdrop-filter on
+   .home-map--first and .shelf), so z-index cannot fix it. Shrink the pill
+   to "DEALS" only and tighten the shelf bar so the arrows clear the pill
+   (arrows end ~x210, pill starts ~x312 at 390px, ~x282 at 360px). */
+@media(max-width:400px){
+  .pw .pw__tabbrand{display:none}
+  .home-map--first .shelf__bar{gap:8px}
+  .home-map--first .shelf__title{font-size:11px;letter-spacing:.08em}
+  .home-map--first .shelf__btn{width:30px;height:30px}
+}
 @media(prefers-reduced-motion:no-preference){.pw__card{animation:pwin .25s ease-out}@keyframes pwin{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}}
 .pw__tabad{display:inline;margin:0 0 0 .6em;font-size:11px;font-weight:400;letter-spacing:0;text-transform:none;color:#666}
 @media(min-width:1080px){.pw__tabad{display:inline}}
@@ -1152,9 +1164,19 @@ html:lang(en) .card .meta,html:lang(en) .post-head .meta{font-size:13.5px}
    The old rule wrapped it to two rows (~110px header at 390px). */
 @media(max-width:759px){
   html:lang(en) header.site .site-nav,html:lang(en) header.site.has-menu .site-nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding:2px 8px;
-    -webkit-mask-image:none;mask-image:none;scroll-snap-type:none}
+    scroll-snap-type:none}
+  /* 2026-12-13: the EN nav had mask-image:none here, so phones showed no
+     scroll hint while "Transport & Tips" was cut off. Fade the right edge
+     only, and only while JS reports more menu to the right (.has-more). */
+  html:lang(en) header.site .site-nav.has-more,html:lang(en) header.site.has-menu .site-nav.has-more{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent 100%)}
   html:lang(en) header.site .site-nav a{min-height:36px;padding:0 11px;font-size:14px}
   html:lang(en) header.site .site-nav a[aria-current="page"]::after{bottom:4px}
+}
+/* 2026-12-13: short nav label on narrow screens ("Transport & Tips" -> "Transport"). */
+.site-nav .nav__short{display:none}
+@media(max-width:720px){
+  .site-nav .nav__long{display:none}
+  .site-nav .nav__short{display:inline}
 }
 
 /* Selected / hovered region label: bigger font with a pop-up bounce (desktop and mobile).
