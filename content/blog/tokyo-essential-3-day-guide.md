@@ -121,7 +121,7 @@ If you plan to ride a lot in one day, look at the passes. The Tokyo Metro 24-hou
 
 > **🔥 Local tip:** An IC card plus the {{< pr "700 yen" >}} Metro day pass covers almost every itinerary in this guide. Only buy a wider pass such as the Tokyo Free Ticket on a day you know you will mix JR and the subway several times.
 
-{{< aff href="https://www.klook.com/activity/1552-subway-ticket-tokyo/?aid=145455" text="See the Tokyo Subway Ticket options on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/1552-subway-ticket-tokyo/?aid=145455" text="See the Tokyo Subway Ticket options on Klook" >}}
 
 ## 🗼 Day 1: Senso-ji, Ueno, and the Skytree
 
@@ -143,7 +143,7 @@ At night, the west side takes over. Omoide Yokocho by **Shinjuku Station** is a 
 
 {{< sticker kind="yum" >}}
 
-{{< aff href="https://www.klook.com/activity/70672-shibuya-sky-tokyo/?aid=145455" text="Book SHIBUYA SKY tickets on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/70672-shibuya-sky-tokyo/?aid=145455" text="Book SHIBUYA SKY tickets on Klook" >}}
 
 ## 🌃 Day 2: Meiji Jingu, Harajuku, and Shibuya at sunset
 
@@ -171,7 +171,7 @@ Two add-ons earn their time. teamLab Planets in Toyosu is the immersive digital 
 
 The other is **Toyosu Market** itself, where the tuna auctions moved from Tsukiji in 2018. Watching the market from the visitor decks is free, and it pairs naturally with teamLab ten minutes away. The old Tsukiji site, remember, still lives on as the outer market from Day 1's breakfast.
 
-{{< aff href="https://www.klook.com/activity/25300-teamlab-planets-toyosu-tokyo-ticket/?aid=145455" text="Book teamLab Planets tickets on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/25300-teamlab-planets-toyosu-tokyo-ticket/?aid=145455" text="Book teamLab Planets tickets on Klook" >}}
 
 {{< figure src="images/photos/tokyo-naver-ginza-01.webp" alt="Ginza main street lined with glass towers on a clear day" caption="Ginza main street lined with glass towers on a clear day. Photo: Naver blog @happyhobbang95, digitally edited" >}}
 

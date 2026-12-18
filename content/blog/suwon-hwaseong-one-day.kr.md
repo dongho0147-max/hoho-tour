@@ -98,7 +98,7 @@ map_note: "방화수류정은 확인된 좌표를 찾지 못해 추측하지 않
 
 {{< figure src="images/photos/suwon-wall-night-commons-01.webp" alt="밤에 불을 밝힌 화성 성곽과 누각" caption="밤에 불을 밝힌 화성 성곽과 누각. 사진: Rtflakfizer, CC BY-SA 4.0 (위키미디어 커먼즈)" >}}
 
-{{< aff href="https://www.klook.com/en-CA/activity/202678-suwon-starfield-library-hwaseong-fortress-day-tour-with-night-view/?aid=145455" text="클룩에서 수원 화성·별마당도서관 야경 투어 보기" >}}
+{{< aff href="https://www.klook.com/en-US/activity/202678-suwon-starfield-library-hwaseong-fortress-day-tour-with-night-view/?aid=145455" text="클룩에서 수원 화성·별마당도서관 야경 투어 보기" >}}
 
 ## 🏯 화성행궁 안에는 무엇이 있나요?
 
@@ -132,7 +132,7 @@ map_note: "방화수류정은 확인된 좌표를 찾지 못해 추측하지 않
 
 어차는 성곽을 도로 쪽에서 보여 주고, 걷기는 성벽 위에서 보여 줘요. 시간이 있다면 걸으세요.
 
-{{< aff href="https://www.klook.com/en-HK/activity/107202-starfield-library-tour-suwon/?aid=145455" text="클룩에서 별마당도서관·화성 가이드 투어 보기" >}}
+{{< aff href="https://www.klook.com/en-US/activity/107202-starfield-library-tour-suwon/?aid=145455" text="클룩에서 별마당도서관·화성 가이드 투어 보기" >}}
 
 ## 🍖 저녁에 무엇을 주문할까요
 

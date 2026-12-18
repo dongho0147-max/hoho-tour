@@ -77,7 +77,7 @@ Next door is **Hallim Park**, a garden park built on old lava fields, with palm 
 
 > **🔥 Local tip:** Hyeopjae and Geumneung beaches sit next to each other, and Geumneung is the quieter of the two. If Hyeopjae is busy, walk 10 minutes east and you get the same sand with fewer people.
 
-{{< aff href="https://www.klook.com/en-IN/activity/108459-jeju-island-charms-join-in-day-tour/?aid=145455" text="Book the Jeju 3-route day tour with the west package on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/108459-jeju-island-charms-join-in-day-tour/?aid=145455" text="Book the Jeju 3-route day tour with the west package on Klook" >}}
 
 {{< collage "images/photos/jeju-s5-hyeopjae-beach-01.webp|Clear turquoise water and white sand at Hyeopjae Beach|Photo: Naver blog" "images/photos/jeju-s5-hyeopjae-beach-04.webp|A sandbar at Hyeopjae with Biyangdo island beyond|Photo: Naver blog" "images/photos/jeju-s5-hallim-park-01.webp|A palm-lined path in Hallim Park|Photo: Naver blog" "images/photos/jeju-s5-hallim-park-04.webp|Pink flower beds in Hallim Park|Photo: Naver blog" >}}
 

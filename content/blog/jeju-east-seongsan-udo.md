@@ -125,7 +125,7 @@ If you want the sunrise from the peak, stay one night in Seongsan village instea
 
 {{< premium-stay id="jeju-seongsan-golden-tulip" reason="A 4-star hotel in Seongsan-eup, a 5-minute drive from Gwangchigi Beach and Seongsan Ilchulbong (Klook listing), so the first-boat Udo plan and the summit sunrise both work from the room. Check current rates on Klook." >}} Staying over also means you catch the first ferry to Udo before the day crowds arrive. In Seongsan, Blue Mountain Hotel is about 56,000 won a night for two adults and Co-op City Hotel Seongsan about 97,000 won (Agoda rates via Roomrate, late November 2026).
 
-{{< aff href="https://www.klook.com/en-HK/activity/141274-jeju-udo-island-seongsan-ilchulbong-seopjikoji-day-tour/?aid=145455" text="Book the private Udo, Seongsan, and Seopjikoji day tour on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/141274-jeju-udo-island-seongsan-ilchulbong-seopjikoji-day-tour/?aid=145455" text="Book the private Udo, Seongsan, and Seopjikoji day tour on Klook" >}}
 
 ## 🚌 East Jeju: bus or tour?
 

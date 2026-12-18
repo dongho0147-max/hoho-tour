@@ -83,7 +83,7 @@ map_note: "한담해안산책로는 확인된 좌표를 확보하지 못해 추�
 
 {{< figure src="images/photos/jejuw-p13-01.webp" alt="푸른 바다와 작은 섬, 풍력발전기가 보이는 제주 해안" caption="푸른 바다와 작은 섬, 풍력발전기가 보이는 제주 해안이에요. 사진: Pexels" >}}
 
-{{< aff href="https://www.klook.com/en-IN/activity/108459-jeju-island-charms-join-in-day-tour/?aid=145455" text="클룩에서 제주 3코스 데이투어(서부 패키지) 예약하기" >}}
+{{< aff href="https://www.klook.com/en-US/activity/108459-jeju-island-charms-join-in-day-tour/?aid=145455" text="클룩에서 제주 3코스 데이투어(서부 패키지) 예약하기" >}}
 
 {{< collage "images/photos/jeju-s5-hyeopjae-beach-01.webp|맑은 청록빛 물과 흰 모래가 있는 협재해변|사진: 네이버 블로그" "images/photos/jeju-s5-hyeopjae-beach-04.webp|비양도가 보이는 협재해변 모래톱|사진: 네이버 블로그" "images/photos/jeju-s5-hallim-park-01.webp|야자수가 늘어선 한림공원 산책길|사진: 네이버 블로그" "images/photos/jeju-s5-hallim-park-04.webp|분홍 꽃이 핀 한림공원 꽃밭|사진: 네이버 블로그" >}}
 

@@ -122,7 +122,7 @@ Klook has day tours with transport from Seoul and gear packages. Check the listi
 
 {{< aff href="https://www.klook.com/en-US/activity/96908-yongpyong-ski-tour/?aid=145455" text="Yongpyong day ski tour from Seoul on Klook" >}}
 
-{{< aff href="https://www.klook.com/en-PH/activity/129599-jisan-ski-resort-one-day-tour/?aid=145455" text="Jisan Forest Resort full-day ski tour from Seoul on Klook (listed from 14 Dec 2026)" >}}
+{{< aff href="https://www.klook.com/en-US/activity/129599-jisan-ski-resort-one-day-tour/?aid=145455" text="Jisan Forest Resort full-day ski tour from Seoul on Klook (listed from 14 Dec 2026)" >}}
 
 ## 🛏️ Where to stay: Mona Yongpyong
 

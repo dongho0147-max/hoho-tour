@@ -120,7 +120,7 @@ Two practical notes. First, the main store has no dedicated parking lot. Nearby 
 
 {{< sticker kind="yum" >}}
 
-{{< aff href="https://www.klook.com/en-GB/activity/161041-daejeon-private-taxi-tour/?aid=145455" text="See the Daejeon private taxi tour on Klook, with Hanbat Arboretum and Expo Park on the route" >}}
+{{< aff href="https://www.klook.com/en-US/activity/161041-daejeon-private-taxi-tour/?aid=145455" text="See the Daejeon private taxi tour on Klook, with Hanbat Arboretum and Expo Park on the route" >}}
 
 ## ☕ Stop 3: Soje-dong cafes, the breather
 
@@ -158,7 +158,7 @@ Before the bridge, finish the bread run properly. The Seongsimdang DCC branch si
 
 {{< figure src="images/photos/daejeon-naver-lit-tower-01.webp" alt="A lit tower rising from a round fountain plaza at dusk under a deep blue sky" caption="A lit tower rising from a round fountain plaza at dusk under a deep blue sky. Photo: Naver blog yunsthinks79 (blog.naver.com/yunsthinks79/224436129347)" >}}
 
-{{< aff href="https://www.klook.com/activity/105340-daejeon-o-world-cherry-blossom-tulip-jangtaesan-recreational-forest/?aid=145455" text="See the Daejeon Jangtaesan Forest and Jungang Market full-day tour on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/105340-daejeon-o-world-cherry-blossom-tulip-jangtaesan-recreational-forest/?aid=145455" text="See the Daejeon Jangtaesan Forest and Jungang Market full-day tour on Klook" >}}
 
 ## 🛏️ Where to stay
 
