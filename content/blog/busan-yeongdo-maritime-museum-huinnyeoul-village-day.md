@@ -26,7 +26,7 @@ faq:
   - q: "What are the Maritime Museum's hours?"
     a: "From the museum's own notice: Tuesday to Friday 09:00 to 18:00 with the last entry at 17:30, and weekends and public holidays 09:00 to 19:00 with the last entry at 18:30. It is closed every Monday (or the next weekday if the Monday is a holiday). Dec 7 and Dec 14, 2026 are Mondays."
   - q: "How much does the museum cost?"
-    a: "Permanent exhibits are free. The 4D theatre costs 5,000 won (a Nov 2026 guide). The fee for the new special exhibition is not stated in the press release, so check at the desk. 확인 필요."
+    a: "Permanent exhibits are free. The 4D theatre costs 5,000 won (a Nov 2026 guide). The fee for the new special exhibition is not stated in the press release, so check at the admissions desk."
   - q: "What is the special exhibition?"
     a: "'The World Changed by Sea Routes: Maritime Trade between Europe and East Asia' runs Dec 1, 2026 to Feb 28, 2027 on the second floor. The 17th century Nanban folding screen from Kyushu National Museum is shown only until Jan 13, 2027 (Ministry of Oceans and Fisheries press release, Nov 27, 2026)."
   - q: "The museum website is down. Can I still visit?"
@@ -95,8 +95,8 @@ Both stops are reached by bus from Nampo Station (Busan Metro Line 1, Exit 6).
 | Time | Stop | Cost (adult) |
 |---|---|---|
 | 10:00 | Huinnyeoul village | free |
-| 12:30 | Lunch | 확인 필요 |
-| 14:00 | National Maritime Museum | free (special exhibit 확인 필요) |
+| 12:30 | Lunch | Prices vary by restaurant |
+| 14:00 | National Maritime Museum | Permanent exhibits are free; ask at the desk about the special exhibition |
 
 {{< sticker kind="checklist" >}}
 

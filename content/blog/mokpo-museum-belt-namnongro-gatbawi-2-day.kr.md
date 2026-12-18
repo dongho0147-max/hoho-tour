@@ -2,6 +2,10 @@
 title: "목포 박물관 벨트: 남농로, 갓바위 박물관들, 김대중노벨평화상기념관"
 description: "박물관을 좋아하는 이를 위한 목포. 무료 수중유산박물관, 남농기념관, 목포문학관, 목포자연사박물관(남농로), 그리고 김대중노벨평화상기념관과 구도심. 목포시 공식 시간·요금, 월요일 휴관 안내. 클룩의 샹그리아비치관광호텔."
 date: 2026-12-05
+image: "images/photos/mokpo-gatbawi-gary4now-01.webp"
+image_alt: "목포 해안의 갓바위 두 바위"
+image_caption: "목포자연사박물관 옆 바닷길에서 갓바위를 볼 수 있어요."
+image_credit: "gary4now / Wikimedia Commons, CC BY 3.0, 크기 조정"
 regions: ["gwangju"]
 themes: ["itineraries", "museums", "history"]
 stops:
@@ -85,3 +89,5 @@ map_note: "목포자연사박물관만 핀을 찍었습니다. 남농로의 다�
 - 목포시 관광 페이지의 남농기념관(남농로 119), 목포문학관(남농로 95), 김대중기념관, 근대역사관 2관 주소
 - klook.com/en-US/hotels/detail/431509-shangria-beach-tourist-hotel/ (호텔)
 - seamuse.go.kr/mokpo(개관, 전시실, 신안선), mokpo.go.kr 문화유산(갓바위), mokpo.go.kr 박물관 페이지 idx=7457(남농기념관, 상충하는 운영시간), kdjnpmemorial.or.kr(기념관 운영시간, 개관, 노벨상 수상일)
+
+- 사진: [gary4now / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gatbawi_rock%2C_Mokpo_-_panoramio.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), 크기 조정.

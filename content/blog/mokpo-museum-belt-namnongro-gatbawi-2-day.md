@@ -2,6 +2,10 @@
 title: "Mokpo Museum Belt: Namnong-ro, Gatbawi Museums and the Kim Dae-jung Memorial"
 description: "A Mokpo trip for museum lovers: the free Underwater Heritage Museum, Namnong Memorial, Literature Museum and Natural History Museum along Namnong-ro, then the Kim Dae-jung Nobel Peace Memorial and the old port. City-official hours and fees, Monday closures flagged. Shangria Beach Tourist Hotel on Klook."
 date: 2026-12-05
+image: "images/photos/mokpo-gatbawi-gary4now-01.webp"
+image_alt: "The two Gatbawi rock formations on the Mokpo waterfront"
+image_caption: "See Gatbawi from the waterfront path beside Mokpo Natural History Museum."
+image_credit: "gary4now / Wikimedia Commons, CC BY 3.0, resized"
 regions: ["gwangju"]
 themes: ["itineraries", "museums", "history"]
 stops:
@@ -85,3 +89,5 @@ Shangria Beach Tourist Hotel is at 79 Pyeonghwa-ro, 100 m from Peace Square. Klo
 - Mokpo city pages for Namnong Memorial (119 Namnong-ro), Literature Museum (95 Namnong-ro), Kim Dae-jung Memorial and Modern History Museum 2 (addresses)
 - klook.com/en-US/hotels/detail/431509-shangria-beach-tourist-hotel/ (hotel)
 - seamuse.go.kr/mokpo (museum opening, rooms, Shinan ship); mokpo.go.kr/tour/attraction/cultural_assets (Gatbawi); mokpo.go.kr/tour/attraction/museum?idx=7457 (Namnong Memorial, conflicting hours); kdjnpmemorial.or.kr (memorial hours, opening, Nobel date)
+
+- Photo: [gary4now / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gatbawi_rock%2C_Mokpo_-_panoramio.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), resized.
