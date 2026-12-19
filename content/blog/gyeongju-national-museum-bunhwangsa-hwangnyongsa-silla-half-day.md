@@ -65,7 +65,7 @@ The halls sit in separate buildings across a courtyard, so wear a coat that is e
 
 ## ☕ Lunch
 
-I could not verify a restaurant on the museum's own route, so I list none as a fixed stop. Hwangnidan and Gyo-dong have many options by a short taxi ride. Check the closing days when you choose. **확인 필요**: restaurant, price and queue.
+Hwangnidan and Gyo-dong have many places to eat and are a short taxi ride away. Check opening hours and menu prices before choosing.
 
 **What the museum's own pages say about the halls.** The Silla History Gallery covers Silla from 57 BC to 935 AD in four chronological sections, plus a hall on "Silla, the Land of Gold." The Silla Art Gallery shows about 700 pieces from the Three Kingdoms and Unified Silla periods in four rooms: Buddhist Art Rooms I and II on the first floor, and the Hwangnyongsa Room and the Kukeun Collection on the second. The Divine Bell of King Seongdeok (771) is listed as a permanent exhibit on the museum's English site, and the museum says it served as a model for later Korean bells. A separate Children's Museum is for families.
 
@@ -79,7 +79,7 @@ I could not verify a restaurant on the museum's own route, so I list none as a f
 
 **The Hwangnyongsa site is a huge open field where a giant temple once stood.** It has no set hours and is free, so it works after Bunhwangsa closes. Daylight ends around 17:20.
 
-The **Hwangnyongsa History and Culture Hall** next door is closed for a new second-floor exhibit. Gyeongju city plans a trial run in December and a formal reopening in January 2027 (city notice, Nov 23, 2026). Do not plan around it until you check. Its fee is **확인 필요**.
+The **Hwangnyongsa History and Culture Hall** next door is closed for a new second-floor exhibit. Gyeongju city plans a trial run in December and a formal reopening in January 2027 (city notice, Nov 23, 2026). Do not plan around it until you check. Check the admission fee before visiting.
 
 **What the Hwangnyongsa site is.** It is a Historic Site designated on Jan 21, 1963, covering 390,418 square meters, with the temple founded in 553 (the 14th year of King Jinheung), per the Korea Heritage Service. Because it is so large and flat, the foundation stones are what you see, so a short look at the museum's Hwangnyongsa Room first makes the field easier to read.
 
@@ -94,10 +94,10 @@ The **Hwangnyongsa History and Culture Hall** next door is closed for a new seco
 | Time | Stop | Cost (adult) |
 |---|---|---|
 | 10:30 | Gyeongju National Museum | free |
-| 13:30 | Lunch | 확인 필요 |
+| 13:30 | Lunch | Prices vary by restaurant |
 | 15:00 | Bunhwangsa | free |
 | 16:00 | Hwangnyongsa site | free |
-| 16:30 | History Hall (check status) | 확인 필요 |
+| 16:30 | History Hall (check status) | Check admission before visiting |
 
 {{< sticker kind="checklist" >}}
 

@@ -97,7 +97,7 @@ Take photos of the landscape if you wish. Do not photograph other visitors who a
 
 ## 🍚 Lunch near the park
 
-**Myeongdoam Saengisori** is a local restaurant at 241 Myeongnim-ro, on the road to the park and Jeolmul Forest. It serves a grilled fish set with black pork bulgogi and soybean stew. The grilled mackerel set starts at 15,000 won and the restaurant is open 08:30 to 19:30 (Jeju AI Hub, Nov 15, 2026). Check the hours before you go. **확인 필요**: the closing day and the queue.
+**Myeongdoam Saengisori** is a local restaurant at 241 Myeongnim-ro, on the road to the park and Jeolmul Forest. It serves a grilled fish set with black pork bulgogi and soybean stew. The grilled mackerel set starts at 15,000 won and the restaurant is open 08:30 to 19:30 (Jeju AI Hub, Nov 15, 2026). Check opening days and wait times before you go.
 
 ## 🚌 Getting there
 
