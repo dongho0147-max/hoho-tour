@@ -211,7 +211,7 @@ faq:
 
 🚇 지하철은 **3호선 경복궁역 5번 출구**로 나오세요.
 
-{{< figure src="images/photos/seoul-gwanghwamun-01.webp" alt="광화문광장과 광화문, 뒤로 북한산이 보인다" caption="광화문광장과 광화문, 뒤로 북한산이 보인다예요. 사진: Richard Mortel, CC BY 2.0" >}}
+{{< figure src="images/photos/seoul-gwanghwamun-01.webp" alt="광화문광장과 광화문, 뒤로 북한산이 보인다" caption="광화문광장과 광화문, 뒤로 북한산이 보여요. 사진: Richard Mortel, CC BY 2.0" >}}
 
 {{< figure src="images/photos/seoul-naver-gyeongbokgung-hall-01.webp" alt="넓은 돌바닥 마당 뒤로 산이 보이는 2층 지붕의 궁궐 전각" caption="넓은 돌바닥 마당 뒤로 산이 보이는 2층 지붕의 궁궐 전각이에요. 사진: 네이버 블로그 realplan_travel (blog.naver.com/realplan_travel/224334032571)" >}}
 
@@ -398,8 +398,6 @@ faq:
 {{< sticker kind="yum" >}}
 
 경복궁은 화요일에 쉬어요. 여행 날짜에 화요일이 끼면 1일 차와 2일 차를 바꾸세요.
-
-{{< figure src="images/photos/seoul-naver-lake-tower-01.webp" alt="단풍 든 나무가 둘러싼 호수 위로 솟은 유리 고층 건물" caption="노을 속 단풍 든 호수와 고층 건물이에요. 사진: 네이버 블로그 picnu (blog.naver.com/picnu/223621377400)" >}}
 
 {{< premium-stay id="seoul-signiel" reason="서울에서 편하게 머물 수 있는 고급 호텔이에요. 현재 요금과 객실은 클룩에서 확인하세요." >}}
 

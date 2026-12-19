@@ -2,7 +2,7 @@
 # image_alt is English. DO NOT edit the .kr.md frontmatter (rule: md untouched).
 # Keys are the post file base names (with .kr suffix). single.html, guide-card.html
 # and list.html use alt_ko on KR pages when present, else the frontmatter image_alt.
-busan-2-day-haeundae-gwangalli-gamcheon.kr: "산책로와 바닷가 고층 건물이 있는 해운대 해변"
+busan-2-day-haeundae-gwangalli-gamcheon.kr: "파란 하늘 아래 언덕을 따라 알록달록한 집이 모인 감천문화마을"
 busan-pork-soup-milmyeon.kr: "돼지국밥, 밥과 부추와 김치를 곁들인 부산 돼지국밥"
 gangneung-one-night-ktx-coffee-gyeongpo.kr: "경포해변의 경포 포토 프레임"
 gyeongju-night-donggung-wolji.kr: "밤에 불 밝힌 동궁과 월지"

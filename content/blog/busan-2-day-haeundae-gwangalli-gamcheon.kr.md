@@ -93,8 +93,6 @@ faq:
 
 {{< figure src="images/photos/busan-pc-haeundae-aerial-01.webp" alt="위에서 본 해운대해수욕장과 동백섬, 고층 타워 라인" caption="위에서 본 해운대해수욕장, 끝자락에 동백섬. Photo: Sung Jin Cho, Unsplash (unsplash.com/photos/a-view-of-a-beach-with-a-city-in-the-background-3v7i8RdszmM)" >}}
 
-{{< figure src="images/photos/busan-naver-dessert-harbor-01.webp" alt="항구와 도시 스카이라인을 배경으로 대나무 쟁반에 올린 둥근 흰색 디저트" caption="항구와 도시 스카이라인을 배경으로 대나무 쟁반에 올린 둥근 흰색 디저트이에요. 사진: 네이버 블로그 ruruda56 (blog.naver.com/ruruda56/224459701453)" >}}
-
 {{< collage "images/photos/busan-naver-sky-capsule-01.webp|해운대 바다 옆 레일 위의 노란 스카이캡슐|사진: Naver blog ann0859 (blog.naver.com/ann0859/222964794461)" "images/photos/busan-haeundae-ig-capsule-01.webp|바다 옆 고가 선로를 달리는 노란 해변열차와 뒤편 고층 빌딩|Photo: Instagram @trazy_korea (instagram.com/p/CWaeGPeNXv_/)" >}}
 
 {{< figure src="images/photos/busan-haeundae-ig-moon-lights-01.webp" alt="땅 위 알록달록한 조명 사이에서 빛나는 달과 우주인 조형 야간 조명" caption="밤에 불을 밝힌 달과 우주인 조명 조형이에요. Photo: Instagram @beoms_pic (instagram.com/p/DRwZjx-kRKT/)" >}}

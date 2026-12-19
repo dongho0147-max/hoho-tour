@@ -5,7 +5,7 @@ date: 2026-12-04
 image: "images/photos/pocheon-artvalley-01.webp"
 image_alt: "포천아트밸리 화강암 채석장 호수"
 image_caption: "전망 데크에서 본 포천아트밸리의 옛 화강암 채석장 호수."
-image_credit: "User:Beeniru, 포천 아트밸리 beeniru 15.JPG (commons.wikimedia.org/wiki/File:포천_아트밸리_beeniru_15.JPG), CC BY-SA 3.0. Resized and converted to WebP."
+image_credit: "Beeniru / Wikimedia Commons, CC BY-SA 3.0"
 regions: ["pocheon"]
 themes: ["itineraries"]
 stops:
@@ -150,6 +150,8 @@ faq:
 | 2일차 정오 | 산정호수 | 1386번으로 서울 복귀(약 2시간) |
 
 ## 출처
+
+- 대표 사진: [Beeniru / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%ED%8F%AC%EC%B2%9C_%EC%95%84%ED%8A%B8%EB%B0%B8%EB%A6%AC_beeniru_15.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). 크기 조정 및 WebP 변환.
 
 - 포천시 비둘기낭폭포 페이지(pocheon.go.kr/ktour, resrceNo 217).
 - 한국관광공사 자료를 옮긴 travel.makka.co.kr(비둘기낭, 2026.11.25), trip.happynowinfo.com(숲속의제빵소), udy.co.kr·travel.makka.co.kr(고모리691). 2차 사이트이므로 영업시간 확인 필요.
