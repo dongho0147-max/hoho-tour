@@ -1,6 +1,6 @@
 ---
 title: "Independence Hall of Korea in Winter: Hours, Free Entry and a Byeongcheon Sundae Lunch"
-description: "A winter day at the Independence Hall of Korea in Cheonan: free entry, 09:30 to 17:00, closed Mondays, the seven exhibition halls, the MR film hall and the park train. Then Aunae, Yu Gwan-sun's village, and Byeongcheon sundae soup. Shilla Stay Cheonan on Klook."
+description: "A winter day at the Independence Hall of Korea in Cheonan: free entry, 09:30 to 17:00, closed Mondays, the seven exhibition halls, the MR film hall and the park train. Then Aunae, Yu Gwan-sun's village, and Byeongcheon sundae soup."
 date: 2026-12-04
 image: "images/photos/independence-hall-nov-01.webp"
 image_alt: "The Tower of the Nation at the Independence Hall of Korea under a blue sky in November"

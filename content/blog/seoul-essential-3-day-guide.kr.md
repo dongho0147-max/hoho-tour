@@ -175,7 +175,7 @@ faq:
 
 명동에 묵는다면 **롯데시티호텔 명동**이 무난한 후보예요. 지하철역이 가깝고 일정의 중심에 있어요. 트윈 객실이 세금 포함 약 240,000원이었어요(예약 사이트 요금 조회, 2026년 9월 14일 기준). 날짜별로 달라서 한가한 날은 더 낮아요.
 
-인사동에 묵는다면 이비스 앰배서더 서울 인사동이 겨울 평일 기준 성인 2명 1박 약 206,000원이에요(아고다 요금을 모은 Roomrate 기준, 2026년 11월 말이고 날짜에 따라 차이가 커요).
+인사동에 묵는다면 이비스 앰배서더 서울 인사동을 후보로 보세요. 숙박 요금은 날짜별로 달라서, 묵을 날짜의 세금 포함 총액을 확인하세요.
 
 {{< aff href="https://www.klook.com/ko/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="클룩에서 AREX 직통열차 표 예약하기" rel="sponsored noopener" >}}
 
@@ -300,8 +300,6 @@ faq:
 - 겨울에는 세빛섬 조명과 강변 야경으로 저녁을 채우세요.
 
 공원 편의점에서 라면과 삶은 달걀을 사서 강변에서 먹어 보세요. 서울 사람들이 즐기는 소소한 한강 나들이를 부담 없이 해 볼 수 있어요. 크루즈까지 넣은 밤 버전은 [한강의 밤 가이드](/kr/blog/seoul-night-han-river-cruise-ramyeon/)에 정리해 뒀어요.
-
-{{< aff href="https://www.klook.com/en-US/destination/c13-seoul/?aid=145455" text="클룩에서 서울 투어·티켓 둘러보기" >}}
 
 {{< collage "images/photos/seoul-s5-yeouido-hangang-park-01.webp|해 질 녘 피크닉 매트가 깔린 여의도한강공원 잔디밭과 멀리 롯데월드타워|사진: 네이버 블로그" "images/photos/seoul-s5-yeouido-hangang-park-03.webp|강가 여의도한강공원 잔디밭과 뒤편의 고층 아파트|사진: 네이버 블로그" >}}
 

@@ -1,6 +1,6 @@
 ---
 title: "Yongin Day Trip from Seoul: Everland in Winter, or the Korean Folk Village"
-description: "How to do Everland or the Korean Folk Village as a day trip from Seoul in December 2026: buses and subway, ticket prices, opening hours and the Christmas Wish season, checked against official pages."
+description: "Choose Everland or the Korean Folk Village for a December 2026 day trip from Seoul. Compare buses, subway connections, ticket prices, opening hours and the Christmas Wish season before choosing a park."
 date: 2026-12-04
 image: "images/photos/yongin-everland-square-tree-01.webp"
 image_alt: "A decorated tree on the plaza inside the Everland main gate"

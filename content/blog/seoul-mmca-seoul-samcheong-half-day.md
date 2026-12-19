@@ -1,6 +1,6 @@
 ---
 title: "MMCA Seoul: A Half Day of Contemporary Art in Samcheong-dong with Free Evening Hours"
-description: "A visit guide to the National Museum of Modern and Contemporary Art, Seoul branch: hours, the free Wednesday and Saturday evening slots, ticket prices, Culture Day, on-site tea house and restaurant, Samcheong-ro lunch spots and an Insadong hotel. Checked against the museum's English site in December 2026."
+description: "A visit guide to the National Museum of Modern and Contemporary Art, Seoul branch: hours, the free Wednesday and Saturday evening slots, ticket prices, Culture Day, on-site tea house and restaurant, Samcheong-ro lunch spots and an Insadong hotel."
 date: 2026-12-04
 image: "images/photos/seoul-mmca-01.webp"
 image_alt: "Wide exterior of MMCA Seoul with the museum courtyard and entrance on Samcheong-ro"

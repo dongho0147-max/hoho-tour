@@ -1,6 +1,6 @@
 ---
 title: "Buyeo for Museum and History Lovers: The Incense Burner, Royal Tombs and Baekje Cultural Land"
-description: "A winter 2 day Buyeo trip: the National Buyeo Museum and its Baekje Incense Burner Hall (the main halls are closed until 25 January 2027), the Buyeo Royal Tombs, a short stop at Jeongnimsa, and Baekje Cultural Land. Hours, fees and closings checked from official pages. Buyeo Park Art Villas on Klook."
+description: "A winter 2 day Buyeo trip: the National Buyeo Museum and its Baekje Incense Burner Hall (the main halls are closed until 25 January 2027), the Buyeo Royal Tombs, a short stop at Jeongnimsa, and Baekje Cultural Land."
 date: 2026-12-04
 draft: false
 image: "images/photos/buyeo-cultural-land-pagoda-front-commons-01.webp"

@@ -1,6 +1,6 @@
 ---
 title: "Nami Island and Chuncheon in One Day by ITX Train from Seoul"
-description: "A winter day trip from Seoul: ferry to Nami Island from Gapyeong, then ITX to Chuncheon for dakgalbi and the Soyang River Skywalk. Prices, ferry times and train times checked against official pages in December 2026."
+description: "A winter day trip from Seoul: ferry to Nami Island from Gapyeong, then ITX to Chuncheon for dakgalbi and the Soyang River Skywalk."
 date: 2026-12-04
 image: "images/photos/nami-metasequoia-lane-jmskyt-01.webp"
 image_alt: "The metasequoia lane on Nami Island in late November foliage"

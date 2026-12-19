@@ -1,6 +1,6 @@
 ---
 title: "Seoul Southeast: Two Days of Seongsu, Lotte Tower and a Han River Picnic"
-description: "Two days in Seoul's southeast: Seongsu's street and Seoul Forest, then Lotte World Tower and a Han River picnic at Jamsil, with one lunch pick per day and where to sleep. Checked against official pages in November 2026."
+description: "Two days in Seoul's southeast: Seongsu's street and Seoul Forest, then Lotte World Tower and a Han River picnic at Jamsil, with one lunch pick per day and where to sleep."
 date: 2026-11-29
 image: "images/photos/seoul-lotte-bluehour-hero-01.webp"
 image_alt: "Lotte World Tower over Seokchon Lake at blue hour"
@@ -115,3 +115,5 @@ faq:
 **Starfield Library at COEX.** It sits in the center of COEX Mall (513 Yeongdong-daero, Gangnam-gu), free for everyone, open daily 10:30 to 22:00. From Line 2 use Samseong Station Exit 5 (353 m), or from Line 9 Bongeunsa Station Exit 7 (328 m). Phone +82-2-6002-3031. Source: Visit Seoul.
 
 **Jamsil Hangang Park.** The official facility page lists a basketball court, a multi-purpose field, an in-line skating area, five fitness areas, a lawn bowling green, three Han River convenience stores (listed as partly operating when checked), 12 public restrooms, drinking fountains, areas where shade tents are allowed, a food delivery drop zone, and a separate bicycle rental shop. Bring picnic food, or order to the delivery zone, and buy drinks before you arrive. Source: Seoul Han River Parks.
+
+*The travel details were checked in November 2026.*

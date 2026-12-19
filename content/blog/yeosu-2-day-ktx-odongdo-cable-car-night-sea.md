@@ -1,6 +1,6 @@
 ---
 title: "Yeosu in 2 Days from Seoul: Odongdo, the Sea Cable Car, Aqua Planet and the Night Sea"
-description: "A one-night Yeosu trip by KTX from Yongsan: Odongdo island, the Maritime Cable Car, Aqua Planet, Nangman Pocha Street under Geobukseon Bridge, Hyangiram at sunrise, and gejang. Utop Marina Hotel on Klook, with last-train and price checks updated December 2026."
+description: "A one-night Yeosu trip by KTX from Yongsan: Odongdo, the Maritime Cable Car, Aqua Planet, Nangman Pocha and Hyangiram at sunrise. Use the last-train and fare notes to plan the ride home."
 date: 2026-12-04
 image: "images/photos/yeosu-odongdo-aerial-01.webp"
 image_alt: "Odongdo island and its breakwater road seen from above, with Yeosu harbor and blue sea"

@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "알펜시아 스키장: 초보 슬로프, 야간 스키, 요금과 숙소"
-description: "평창 동계올림픽 스키장 알펜시아. 슬로프 6개, 초보가 배우기 좋고 12월 19일부터 야간 운영, 슬로프에서 도보 3분 호텔까지. 2026년 12월 4일 확인."
+description: "평창 동계올림픽 스키장 알펜시아. 슬로프 6개, 초보가 배우기 좋고 12월 19일부터 야간 운영, 슬로프에서 도보 3분 호텔까지."
 type: attraction-item
 resort: "alpensia"
 bundle: "pyeongchang"
@@ -47,3 +47,5 @@ stay_id: "pyeongchang-holiday-inn-alpensia"
 - 공식 눈썰매 페이지가 지난 시즌 날짜라 눈썰매는 넣지 않았어요.
 
 _출처: alpensia.com 리프트·교통·할인 페이지, 한국관광공사 12 Ski Resorts (vcontsId=1596063), Klook 호텔 485243._
+
+*이 글의 여행 정보는 2026년 12월 4일에 확인했어요.*

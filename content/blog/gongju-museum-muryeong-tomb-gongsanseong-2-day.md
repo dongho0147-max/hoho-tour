@@ -1,6 +1,6 @@
 ---
 title: "Gongju Museum and Tomb Day: King Muryeong, the Royal Tombs and Gongsanseong in Winter"
-description: "Gongju for history lovers in winter: the National Gongju Museum (free, closed Mondays), the Muryeong Royal Tomb and the tomb site, and the Gongsanseong fortress walk. Winter hours are earlier than summer, 09:00 to 17:00. Hotel Gongju on Klook."
+description: "Gongju for history lovers in winter: the National Gongju Museum (free, closed Mondays), the Muryeong Royal Tomb and the tomb site, and the Gongsanseong fortress walk. Winter hours are earlier than summer, 09:00 to 17:00."
 date: 2026-12-04
 regions: ["chungcheong"]
 themes: ["itineraries", "history", "museums"]

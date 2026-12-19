@@ -1,6 +1,6 @@
 ---
 title: "Seoul's Old Restaurants: Beef Soup at Dawn, Baekban at Noon, Barbecue at Night"
-description: "Five old Seoul restaurants worth the walk: Imun Seolnongtang's 1904 ox-bone soup, Hadongkwan's gomtang, Tosokchon's ginseng chicken soup, a Seochon baekban tray, and Wangbijib barbecue in Myeongdong. Prices, hours, and the waits, checked November 2026."
+description: "Five old Seoul restaurants worth the walk: Imun Seolnongtang's 1904 ox-bone soup, Hadongkwan's gomtang, Tosokchon's ginseng chicken soup, a Seochon baekban tray, and Wangbijib barbecue in Myeongdong."
 date: 2026-11-18
 regions: ["seoul"]
 themes: ["food-restaurants"]

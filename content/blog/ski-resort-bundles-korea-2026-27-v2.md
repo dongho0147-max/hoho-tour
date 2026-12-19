@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "Korea Ski Resorts by Trip: Where to Ski, Sleep, Eat and Go Next (2026-27)"
-description: "Seven ski trips and one snow walk, each bundled with a resort stay, local food and a nearby sight: Yongpyong and Alpensia, High1, Vivaldi Park, Muju, Elysian Gangchon, Phoenix and Oak Valley. Checked 4 December 2026."
+description: "Seven ski trips and one snow walk, each bundled with a resort stay, local food and a nearby sight: Yongpyong and Alpensia, High1, Vivaldi Park, Muju, Elysian Gangchon, Phoenix and Oak Valley."
 date: 2026-12-04
 lastmod: 2026-12-04
 image: "images/photos/ski-bundles-hero-01.webp"

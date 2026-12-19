@@ -1,6 +1,6 @@
 ---
 title: "Gyeonggang Railbike: Hours, Fare and the Old Red-Brick Station"
-description: "The 8 km Gyeonggang railbike loop from the old Gyeonggang Station near Gangchon: real hours, the 35,000 KRW 4-seater fare, pet bikes and how to get there on the Gyeongchun Line. Checked December 2026."
+description: "The 8 km Gyeonggang railbike loop from the old Gyeonggang Station near Gangchon: real hours, the 35,000 KRW 4-seater fare, pet bikes and how to get there on the Gyeongchun Line."
 type: attraction-item
 bundle: "chuncheon"
 lastmod: 2026-12-08

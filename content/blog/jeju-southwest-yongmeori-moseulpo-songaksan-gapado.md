@@ -1,6 +1,6 @@
 ---
 title: "Jeju Southwest in Winter: Yongmeori Coast, Moseulpo Yellowtail, Songaksan and Gapado"
-description: "A one-day southwest Jeju route in winter. Yongmeori Coast (tide rules), Sanbangsan hot spring, Moseulpo yellowtail restaurants with closing days, the Songaksan loop (summit closed) and the Gapado ferry, with fees and checked dates."
+description: "A winter day in southwest Jeju, from Yongmeori Coast and Sanbangsan Hot Spring to yellowtail in Moseulpo. Plan the Songaksan loop around the summit closure and check the Gapado ferry fare before you go."
 date: 2026-12-04
 prices_checked: "2026-12-04"
 image: "images/photos/jeju-sw-songaksan-01.webp"

@@ -1,6 +1,6 @@
 ---
 title: "Gochang Dolmen Site: UNESCO Dolmens and the Dolmen Museum"
-description: "Gochang's World Heritage dolmen site, the largest cluster in the world, with the Dolmen Museum. Winter hours (09:00 to 17:00, closed Mondays), the 1.8 km trail, a note on the closed special exhibition hall, and a hotel on Klook."
+description: "Walk the 1.8 km trail at Gochang’s World Heritage dolmen site and visit the Dolmen Museum. Winter hours are 09:00 to 17:00, and the museum closes Mondays."
 date: 2026-12-05
 image: "images/photos/gochang-dolmen-site-wide-01.webp"
 image_alt: "A wide dolmen on a fenced mound at the Gochang Dolmen Site under an overcast sky"
