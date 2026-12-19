@@ -38,8 +38,6 @@ image_credit: "Christophe95 / Wikimedia Commons, CC BY-SA 4.0, resized"
 ---
 Gyeongju is known for temples and tombs. It also has a real theme park, and it works well in winter if you pick the right ticket and arrive early.
 
-Facts below were checked on December 4, 2026 against the official site as quoted by several guides. Items I could not confirm are marked.
-
 {{< sticker kind="lets-go" >}}
 
 ## 🎢 What it is
@@ -102,5 +100,7 @@ Parking lots 3 and 4 are free. Lots 1 and 2 cost 2,000 won a day with the Kakao 
 {{< tourbox >}}
 
 ## Sources
+
+Source review: 4 December 2026. The original check used travel guides quoting official park information. Check the park calendar before visiting.
 
 - Photo: [Christophe95 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Klake_and_Draken.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized.
