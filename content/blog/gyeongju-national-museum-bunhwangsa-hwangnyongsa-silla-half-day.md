@@ -1,6 +1,6 @@
 ---
 title: "Gyeongju National Museum and Silla Temple Sites: A Winter Half Day"
-description: "A winter half day to understand Silla. The free Gyeongju National Museum, the Emille Bell, Bunhwangsa and the Hwangnyongsa temple site. Hours, last entry, the Dec 14 closure and the Hwangnyongsa History Hall reopening."
+description: "A winter half day to understand Silla. The free Gyeongju National Museum, the Emille Bell, Bunhwangsa and the Hwangnyongsa temple site. Includes hours, regular gallery closures and the Hwangnyongsa History Hall reopening."
 date: 2026-12-04
 prices_checked: "2026-12-04"
 regions: ["gyeongju"]
@@ -30,8 +30,8 @@ stops:
     lng: 129.23104
     note: "Closed for a new exhibit. Trial run in December."
 faq:
-  - q: "Is the Gyeongju National Museum open on Dec 14, 2026?"
-    a: "Only partly. The museum closes its permanent exhibition halls on the second Monday of March, June, September and December. On Monday Dec 14, 2026 the Silla History Gallery, Silla Art Gallery, Wolji Gallery, Silla Millennium Treasure, Children's Museum and Silla Millennium Library are closed. The outdoor exhibits stay open 10:00 to 18:00 (museum notice, posted Nov 27, 2026)."
+  - q: "When are the Gyeongju National Museum galleries closed?"
+    a: "The permanent galleries close on the second Monday of March, June, September and December. The grounds and outdoor exhibits remain open on those days. On full museum closure days, the outdoor area also closes. Check the official visitor information before you go."
   - q: "How much is the museum?"
     a: "The permanent exhibition is free. Special exhibitions cost extra. The museum parking lot is paid, but I did not confirm the rate."
   - q: "What are the hours?"
@@ -53,7 +53,7 @@ Checked December 4, 2026. Items I could not confirm are marked.
 
 **The museum opens at 10:00 and takes its last visitor at 17:30.** Plan the museum in the late morning and the temple sites after, because Bunhwangsa stops at 17:00 in winter.
 
-> **🔥 Local tip:** Do not come on Monday Dec 14. The main indoor halls are closed that day for the quarterly check, and only the outdoor exhibits are open. Dec 5 is a Saturday and Dec 6 a Sunday, so both are normal days.
+> **🔥 Local tip:** The permanent galleries close on the second Monday of March, June, September and December. The grounds and outdoor exhibits stay open on those days, but choose another day if you want to see the indoor exhibits.
 
 ## 🏛️ Late morning: Gyeongju National Museum
 
@@ -106,3 +106,5 @@ The **Hwangnyongsa History and Culture Hall** next door is closed for a new seco
 ## Sources
 
 Sources (checked December 2026): Gyeongju National Museum English site (gyeongju.museum.go.kr/eng, exhibitions); Korea Heritage Service (heritage.go.kr, Bunhwangsa pagoda and Hwangnyongsa site records).
+
+- [Gyeongju National Museum visitor information](https://gyeongju.museum.go.kr/kor/html/sub01/0101.html) (regular gallery and full museum closures).
