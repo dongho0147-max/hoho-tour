@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "Naejangsan in Winter: Snow Walks, Cable Car, Free Entry and Mountain Meals"
-description: "Naejangsan has no ski resort, but it is a classic Jeongeup winter walk: free park entry, an 11,000 KRW cable car, short snow trails and a mountain-herb meal. Checked 4 December 2026."
+description: "Naejangsan has no ski resort, but it is a classic Jeongeup winter walk: free park entry, an 11,000 KRW cable car, short snow trails and a mountain-herb meal."
 type: attraction-item
 resort: null
 bundle: "jeonbuk-winter"
@@ -47,3 +47,5 @@ A stay is **not settled**. Klook's Naejangsan destination page lists Jeongeup El
 - Food prices.
 
 _Sources: naejangsancablecar.com (fare image); make2t.kr; wooyupost.com; jeongeup.go.kr food page for Myeonginkwan; sandogam.com and pwkor.com trail guides; Klook Naejangsan destination page (klook.com/en-US/destination/p50044975-naejangsan-national-park/); Korea Ski Resort Association list via wiseroute100.com._
+
+*The travel details were checked on 4 December 2026.*

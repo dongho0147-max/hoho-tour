@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "Alpensia Ski Resort: Beginner Slopes, Night Skiing, Prices and Where to Stay"
-description: "The 2018 Olympic ski area in Pyeongchang: six slopes, a good place to learn, night skiing from 19 December, and a hotel three minutes from the lifts. Checked 4 December 2026."
+description: "The 2018 Olympic ski area in Pyeongchang: six slopes, a good place to learn, night skiing from 19 December, and a hotel three minutes from the lifts."
 type: attraction-item
 resort: "alpensia"
 bundle: "pyeongchang"
@@ -47,3 +47,5 @@ I did not find a separately verified food list for the Alpensia complex itself. 
 - The official sledding page still shows last season's dates, so sledding is not listed.
 
 _Sources: alpensia.com lift, transport and discount pages; VisitKorea, 12 Ski Resorts for a 2026/2027 Winter Getaway (vcontsId=1596063); Klook hotel page 485243._
+
+*The travel details were checked on 4 December 2026.*

@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "Vivaldi Park Ski World in Hongcheon: Prices, Snowy Land, Food and Sights"
-description: "Vivaldi Park's lift and rental prices, the Seoul bus route, Snowy Land, Hongcheon dakgalbi and Hanwoo, and a villa stay at Sono Felice Village. Checked 4 December 2026."
+description: "Vivaldi Park's lift and rental prices, the Seoul bus route, Snowy Land, Hongcheon dakgalbi and Hanwoo, and a villa stay at Sono Felice Village."
 type: attraction-item
 resort: "vivaldi"
 bundle: "hongcheon"
@@ -54,3 +54,5 @@ Prices and hours: **not verified**. Look them up on Naver Map before you go.
 - Restaurant prices and hours.
 
 _Sources: sonohotelsresorts.com skiboard pages (fees, location, discount); Jungang Economy News, idxno=482123; Klook hotel page for Sono Felice Village; Seoul Economic Daily, 1 December 2026 (sedaily.com/article/20121309)._
+
+*The travel details were checked on 4 December 2026.*

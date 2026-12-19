@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "Elysian Gangchon Ski Resort: Subway Access, Prices, Dakgalbi and Gugok Waterfall"
-description: "The ski resort you can reach on the Gyeongchun Line from Seoul: the package price, the shuttle bus, Chuncheon dakgalbi in Gangchon and the 50 m Gugok Waterfall. Checked 4 December 2026."
+description: "The ski resort you can reach on the Gyeongchun Line from Seoul: the package price, the shuttle bus, Chuncheon dakgalbi in Gangchon and the 50 m Gugok Waterfall."
 type: attraction-item
 resort: "elysian"
 bundle: "chuncheon"
@@ -47,3 +47,5 @@ Gangchon's local dish is Chuncheon dakgalbi. A TV-restaurant list (reviewed 16 O
 - Dakgalbi prices.
 
 _Sources: global.elysian.co.kr shuttle and Ski Essentials pages; VisitKorea (vcontsId=1596063); cuc.or.kr/gugok.do; tvmatzip.co.kr/guide/chuncheon/elysian-gangchon; Klook hotel page 94910._
+
+*The travel details were checked on 4 December 2026.*

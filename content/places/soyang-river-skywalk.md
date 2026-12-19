@@ -1,6 +1,6 @@
 ---
 title: "Soyang River Skywalk: Hours, Price and the Voucher Trick"
-description: "The 174 m glass-floor walkway over the Soyang River in Chuncheon: real hours, the 2,000 KRW entry that comes back as a gift voucher, and why you should not go on a Tuesday. Checked December 2026."
+description: "The 174 m glass-floor walkway over the Soyang River in Chuncheon: real hours, the 2,000 KRW entry that comes back as a gift voucher, and why you should not go on a Tuesday."
 type: attraction-item
 bundle: "chuncheon"
 lastmod: 2026-12-08

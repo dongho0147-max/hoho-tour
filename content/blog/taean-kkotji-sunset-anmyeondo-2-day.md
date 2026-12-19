@@ -1,6 +1,6 @@
 ---
 title: "Kkotji Beach Sunset in Winter: Times, Tides and a Slow Day on Anmyeondo"
-description: "When to be at Kkotji Beach in December, how the tide decides whether you can walk to Halmi and Halabi rocks, the 31 December sunset festival and the bus from Seoul. Blue Sea Pension on Anmyeondo via Klook."
+description: "When to be at Kkotji Beach in December, how the tide decides whether you can walk to Halmi and Halabi rocks, the 31 December sunset festival and the bus from Seoul."
 date: 2026-12-04
 image: "images/photos/kkotji-sunset-01.webp"
 image_alt: "The two rocks of Kkotji Beach under an orange sunset sky"
