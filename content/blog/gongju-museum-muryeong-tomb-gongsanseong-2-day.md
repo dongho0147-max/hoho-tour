@@ -20,6 +20,10 @@ stops:
     lng: 127.1271784
     note: "Winter 09:00 to 17:00. Allow 1 to 1.5 hours for the wall."
 map_note: "The Muryeong Royal Tomb and Royal Tombs site (37 Wangneung-ro) is not pinned because I did not get verified coordinates. It is across the road from the Gongju tourist area, close to the museum."
+image: "images/photos/gongju-national-museum-bernard-gagnon-01.webp"
+image_alt: "The entrance and stone animal sculpture at Gongju National Museum"
+image_credit: "Bernard Gagnon / Wikimedia Commons, CC0 1.0, resized"
+image_position: "60% 50%"
 ---
 Gongju was the Baekje capital before Buyeo. Its best-known find is the tomb of King Muryeong, discovered in 1971 with its contents intact. This guide is about the museum and the tomb site. The fortress is covered, with the Buyeo side, in our [Chungcheong day trips guide](/blog/chungcheong-day-trips-yesan-gongju-buyeo/), but I give its winter hours here because they matter.
 
@@ -107,3 +111,5 @@ See [Iksan](/blog/iksan-mireuksa-baekje-world-heritage-2-day/) for the rest of t
 - chungnam.go.kr/cnportal/media/article/view.do?articleNo=MD0003352108&menuNo=500168 (Gongsanseong)
 - tour.gongju.go.kr 2026 Eutteum Gongju restaurant list (xlsx)
 - klook.com/en-US/hotels/detail/436979-hotel-gongju/ (hotel)
+
+- Photo: [Bernard Gagnon / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gongju_National_Museum_01.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), resized.

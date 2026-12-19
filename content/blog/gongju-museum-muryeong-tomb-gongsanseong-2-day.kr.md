@@ -20,6 +20,10 @@ stops:
     lng: 127.1271784
     note: "동절기 09:00~17:00. 성곽길 1~1.5시간."
 map_note: "무령왕릉과 왕릉원(왕릉로 37)은 확인된 좌표가 없어 표시하지 않았습니다. 공주 관광단지 길 건너, 박물관 가까이에 있습니다."
+image: "images/photos/gongju-national-museum-bernard-gagnon-01.webp"
+image_alt: "국립공주박물관 입구와 돌짐승 조형물"
+image_credit: "Bernard Gagnon / Wikimedia Commons, CC0 1.0, 크기 조정"
+image_position: "60% 50%"
 ---
 공주는 부여 이전의 백제 수도였습니다. 가장 유명한 발견은 1971년 부장품이 그대로 나온 무령왕릉입니다. 이 글은 박물관과 무덤 중심입니다. 공산성은 부여와 함께 [충청 당일치기 가이드](/kr/blog/chungcheong-day-trips-yesan-gongju-buyeo/)에 있지만, 겨울 시간이 중요해서 여기에도 적었습니다.
 
@@ -107,3 +111,5 @@ map_note: "무령왕릉과 왕릉원(왕릉로 37)은 확인된 좌표가 없어
 - chungnam.go.kr/cnportal/media/article/view.do?articleNo=MD0003352108&menuNo=500168 (공산성)
 - tour.gongju.go.kr 2026 으뜸공주맛집 목록(xlsx)
 - klook.com/en-US/hotels/detail/436979-hotel-gongju/ (호텔)
+
+- 사진: [Bernard Gagnon / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gongju_National_Museum_01.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), 크기 조정.

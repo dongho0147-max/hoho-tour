@@ -32,6 +32,9 @@ faq:
     a: "Take express seat bus 700, 710 or 1150 from the stop in front of the station to the Gyeongju World and California Beach stop, then walk about 3 minutes. From the intercity bus terminal, bus 10 or 16 takes about 28 minutes."
   - q: "Do the big coasters run in cold weather?"
     a: "Not always. Rides can stop in strong wind, rain or cold. One secondary source says some coasters pause near or below about 3 degrees C. I could not confirm that on the official site, so check the calendar and ask at the gate."
+image: "images/photos/gyeongju-world-rides-christophe95-01.webp"
+image_alt: "The Klake ride and Draken roller coaster at Gyeongju World"
+image_credit: "Christophe95 / Wikimedia Commons, CC BY-SA 4.0, resized"
 ---
 Gyeongju is known for temples and tombs. It also has a real theme park, and it works well in winter if you pick the right ticket and arrive early.
 
@@ -97,3 +100,7 @@ Parking lots 3 and 4 are free. Lots 1 and 2 cost 2,000 won a day with the Kakao 
 | 18:00 | Park closes |
 
 {{< tourbox >}}
+
+## Sources
+
+- Photo: [Christophe95 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Klake_and_Draken.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized.

@@ -42,6 +42,10 @@ faq:
     a: "갈 수 있어요. 두 곳은 구도심 북쪽이라 박물관과는 따로 이동해요. 분황사는 겨울 17:00에 마감하니 먼저 보세요. 황룡사지는 열린 터라 운영시간이 없어요. 박물관에서 분황사까지 이동 시간은 확인하지 못했으니 택시 앱으로 보세요."
   - q: "얼마나 잡아야 하나요?"
     a: "박물관은 전시관 두 곳 기준 3시간, 분황사와 황룡사지는 1시간쯤 더 잡으세요."
+image: "images/photos/gyeongju-national-museum-martinroell-01.webp"
+image_alt: "국립경주박물관 전시관 앞의 석탑"
+image_credit: "martinroell / Wikimedia Commons, CC BY-SA 2.0, 잘라내기 및 크기 조정"
+image_position: "28% 50%"
 ---
 경주는 잔디와 무덤만 보이다가, 무엇이 있었는지 알면 달라 보여요. 그 조각을 이어주는 곳이 박물관이에요.
 
@@ -108,3 +112,5 @@ faq:
 출처(2026년 12월 확인): 국립경주박물관 영문 사이트(gyeongju.museum.go.kr/eng, 전시), 국가유산청(heritage.go.kr, 분황사 모전석탑·황룡사지 기록).
 
 - [국립경주박물관 관람 안내](https://gyeongju.museum.go.kr/kor/html/sub01/0101.html) (정기 휴실 및 휴관).
+
+- 사진: [martinroell / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Korea-Gyeongju.National.Museum-02.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), 잘라내기 및 크기 조정.

@@ -42,6 +42,10 @@ faq:
     a: "Yes, they are in the north of the old city, a separate trip from the museum. Bunhwangsa takes its last visitors at 17:00 in winter, so see it first. The Hwangnyongsa site is an open field with no set hours. I did not verify the transfer time between the museum and Bunhwangsa, so check a taxi app."
   - q: "How long should I plan?"
     a: "Three hours for the museum if you see two halls, and about one more hour for Bunhwangsa and the temple site."
+image: "images/photos/gyeongju-national-museum-martinroell-01.webp"
+image_alt: "A stone pagoda in front of a gallery at Gyeongju National Museum"
+image_credit: "martinroell / Wikimedia Commons, CC BY-SA 2.0, cropped and resized"
+image_position: "28% 50%"
 ---
 Gyeongju looks like grass and mounds until you know what was there. The museum is where the pieces connect.
 
@@ -108,3 +112,5 @@ The **Hwangnyongsa History and Culture Hall** next door is closed for a new seco
 Sources (checked December 2026): Gyeongju National Museum English site (gyeongju.museum.go.kr/eng, exhibitions); Korea Heritage Service (heritage.go.kr, Bunhwangsa pagoda and Hwangnyongsa site records).
 
 - [Gyeongju National Museum visitor information](https://gyeongju.museum.go.kr/kor/html/sub01/0101.html) (regular gallery and full museum closures).
+
+- Photo: [martinroell / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Korea-Gyeongju.National.Museum-02.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), cropped and resized.
