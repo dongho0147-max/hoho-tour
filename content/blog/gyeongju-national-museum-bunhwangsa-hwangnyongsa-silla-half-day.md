@@ -49,8 +49,6 @@ image_position: "28% 50%"
 ---
 Gyeongju looks like grass and mounds until you know what was there. The museum is where the pieces connect.
 
-Checked December 4, 2026. Items I could not confirm are marked.
-
 {{< sticker kind="lets-go" >}}
 
 ## ⏰ Check the day first
@@ -109,7 +107,9 @@ The **Hwangnyongsa History and Culture Hall** next door is closed for a new seco
 
 ## Sources
 
-Sources (checked December 2026): Gyeongju National Museum English site (gyeongju.museum.go.kr/eng, exhibitions); Korea Heritage Service (heritage.go.kr, Bunhwangsa pagoda and Hwangnyongsa site records).
+Source review: 4 December 2026.
+
+Gyeongju National Museum English site (gyeongju.museum.go.kr/eng, exhibitions); Korea Heritage Service (heritage.go.kr, Bunhwangsa pagoda and Hwangnyongsa site records).
 
 - [Gyeongju National Museum visitor information](https://gyeongju.museum.go.kr/kor/html/sub01/0101.html) (regular gallery and full museum closures).
 

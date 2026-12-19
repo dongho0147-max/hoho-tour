@@ -55,8 +55,6 @@ faq:
 ---
 Jeju's southwest tip is where the island runs out of land. Winter here means big wind, empty trails and the best yellowtail in Korea.
 
-Checked December 4, 2026. Anything I could not confirm is marked.
-
 {{< sticker kind="lets-go" >}}
 
 ## 🌊 Start with the sea gate: Yongmeori Coast
@@ -123,3 +121,7 @@ Every adult needs original photo ID. Winter wind cancels sailings often, so call
 {{< sticker kind="checklist" >}}
 
 {{< tourbox >}}
+
+## Sources
+
+Source review: 4 December 2026. Source and fare caveats are noted at each stop.

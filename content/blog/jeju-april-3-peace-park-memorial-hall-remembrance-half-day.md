@@ -36,8 +36,6 @@ faq:
 ---
 Jeju is known for its beaches. This is the place that shows the other side of its history, and it deserves a slow visit.
 
-Checked December 4, 2026. Items I could not confirm are marked.
-
 {{< sticker kind="lets-go" >}}
 
 ## 🕯️ Before you go
@@ -121,4 +119,6 @@ The foundation's English visitor page gives two ways from Jeju Airport: bus 43-1
 
 ## Sources
 
-Sources (checked December 2026): Jeju 4·3 Peace Foundation, English site (jeju43peace.org: visitor information, exhibition rooms, memorial site pages); Visit Jeju (visitjeju.net, Jeju 4·3 Peace Park); Korea Tourism Organization (visitkorea.or.kr).
+Source review: 4 December 2026.
+
+Jeju 4·3 Peace Foundation, English site (jeju43peace.org: visitor information, exhibition rooms, memorial site pages); Visit Jeju (visitjeju.net, Jeju 4·3 Peace Park); Korea Tourism Organization (visitkorea.or.kr).
