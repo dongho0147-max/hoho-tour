@@ -106,4 +106,4 @@ card_note: "1일권 성인 40,000원, 온라인 사전 구매 32,000원. 방문 
 - 1일 이용권 가격: https://www.legoland.kr/%ED%8B%B0%EC%BC%93%EC%9A%94%EA%B8%88%ED%95%A0%EC%9D%B8/%EC%9D%B4%EC%9A%A9%EC%9A%94%EA%B8%88/1%EC%9D%BC-%EC%9D%B4%EC%9A%A9%EA%B6%8C/
 - 오시는 길·주차 셔틀: https://www.legoland.kr/%EB%B0%A9%EB%AC%B8-%EC%A0%95%EB%B3%B4/%EB%B0%A9%EB%AC%B8-%EA%B3%84%ED%9A%8D/%EC%A3%BC%EC%B0%A8-%EC%98%A4%EC%8B%9C%EB%8A%94-%EA%B8%B8/
 - 레고랜드 코리아(춘천시): https://www.chuncheon.go.kr/tour/destination/all-tour/detail/?tourId=195
-- 숙소: https://www.klook.com/en-US/hotels/detail/958292-legoland-korea-resort/
+- 숙소: [Klook](https://www.klook.com/en-US/hotels/detail/958292-legoland-korea-resort/?aid=145455)

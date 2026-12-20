@@ -102,4 +102,4 @@ Skip Monday. Skip it after 13:00 in winter if you want the full trail (my estima
 - Winter hours (VisitKorea): https://access.visitkorea.or.kr/cos/detail.do?cotId=92de0272-0151-4023-ae20-29351c2ab820
 - Train time (secondary): https://train.virz.net/gyeongchun/station/gimyujeong/
 - Subway info (city): https://www.chuncheon.go.kr/traffic/public-transport/subway/
-- Hotel: https://www.klook.com/en-US/hotels/detail/1325795-chuncheon-bella-residence-hotel/
+- Hotel: [Klook](https://www.klook.com/en-US/hotels/detail/1325795-chuncheon-bella-residence-hotel/?aid=145455)
