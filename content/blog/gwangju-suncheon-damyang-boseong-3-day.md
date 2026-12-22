@@ -1,6 +1,6 @@
 ---
 title: "Gwangju Base Trip: Damyang, Boseong and Suncheon as Day Trips in 3 Days"
-description: "One Gwangju hotel, three directions: Damyang north, Boseong and Suncheon south and east. Each day trip links to its own guide for hours and fees. Holiday Inn Gwangju on Klook."
+description: "One Gwangju hotel, three directions: Damyang north, Boseong and Suncheon south and east. Each day trip links to its own guide for hours and fees."
 date: 2026-12-05
 image: "images/photos/suncheon-bay-lookout-deck-01.webp"
 image_alt: "Suncheon Bay wetland seen from the lookout deck at sunset"

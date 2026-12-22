@@ -1,6 +1,6 @@
 ---
 title: "Iksan in 2 Days: Mireuksa, Wanggungni and Two Free Baekje Museums"
-description: "A 2 day Iksan trip by KTX from Seoul: the Mireuksa temple site and the National Iksan Museum, then the Wanggungni palace site and the Baekje Royal Palace Museum. All free, closed Mondays, part of the UNESCO Baekje Historic Areas. a hotel option on Klook."
+description: "A 2 day Iksan trip by KTX from Seoul: the Mireuksa temple site and the National Iksan Museum, then the Wanggungni palace site and the Baekje Royal Palace Museum. All free, closed Mondays, part of the UNESCO Baekje Historic Areas."
 date: 2026-12-04
 image: "images/photos/iksan-mireuksa-01.webp"
 image_alt: "The Mireuksa temple site in Iksan on a clear autumn day"

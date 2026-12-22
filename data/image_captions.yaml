@@ -1,7 +1,7 @@
 # Visible hero-photo captions for every post. ONE place for EN and KR.
 # Key = post file base name (KR files end in .kr). Describe the photo only, do not repeat body text.
 # Credit goes at the end ("Photo: ..." / "사진: ..."). Alt text: front matter image_alt / data/kr_image_alt.yaml.
-busan-2-day-haeundae-gwangalli-gamcheon.kr: "파란 하늘 아래 언덕을 따라 알록달록한 집이 모인 감천문화마을이에요. 사진: Mobius6, CC BY-SA 4.0"
+busan-2-day-haeundae-gwangalli-gamcheon.kr: "파란 하늘 아래 언덕을 따라 알록달록한 집이 모인 감천문화마을이에요. 사진: Ahmed, CC BY-SA 4.0"
 busan-2-day-haeundae-gwangalli-gamcheon: "Colorful hillside houses of Gamcheon Culture Village under a clear blue sky. Photo: Ahmed, CC BY-SA 4.0"
 busan-pork-soup-milmyeon: "Dwaeji gukbap, Busan pork soup with rice, chives and kimchi. Photo: chomjong, CC BY 2.0"
 daegu-one-day-ktx-modern-alley-seomun-market: "Gyesan Cathedral in Daegu, red-brick twin spires with a crucifix in front. Photo: Šolon, CC BY-SA 4.0"

@@ -1,6 +1,6 @@
 ---
 title: "Myeongdong Dakgalbi Alley: Chuncheon's Dakgalbi Street, Prices and the Fried Rice Finish"
-description: "Chuncheon's dakgalbi alley at 2 Myeongdong-gil: what dakgalbi is, the real per-serving price, the two-serving minimum and the fried rice you order at the end. Checked December 2026."
+description: "Chuncheon's dakgalbi alley at 2 Myeongdong-gil: what dakgalbi is, the real per-serving price, the two-serving minimum and the fried rice you order at the end."
 type: attraction-item
 bundle: "chuncheon"
 lastmod: 2026-12-08

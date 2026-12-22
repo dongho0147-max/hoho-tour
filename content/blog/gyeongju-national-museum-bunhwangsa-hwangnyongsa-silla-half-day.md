@@ -1,6 +1,6 @@
 ---
 title: "Gyeongju National Museum and Silla Temple Sites: A Winter Half Day"
-description: "A winter half day to understand Silla. The free Gyeongju National Museum, the Emille Bell, Bunhwangsa and the Hwangnyongsa temple site. Hours, last entry, the Dec 14 closure and the Hwangnyongsa History Hall reopening."
+description: "A winter half day to understand Silla. The free Gyeongju National Museum, the Emille Bell, Bunhwangsa and the Hwangnyongsa temple site. Includes hours, regular gallery closures and the Hwangnyongsa History Hall reopening."
 date: 2026-12-04
 prices_checked: "2026-12-04"
 regions: ["gyeongju"]
@@ -30,8 +30,8 @@ stops:
     lng: 129.23104
     note: "Closed for a new exhibit. Trial run in December."
 faq:
-  - q: "Is the Gyeongju National Museum open on Dec 14, 2026?"
-    a: "Only partly. The museum closes its permanent exhibition halls on the second Monday of March, June, September and December. On Monday Dec 14, 2026 the Silla History Gallery, Silla Art Gallery, Wolji Gallery, Silla Millennium Treasure, Children's Museum and Silla Millennium Library are closed. The outdoor exhibits stay open 10:00 to 18:00 (museum notice, posted Nov 27, 2026)."
+  - q: "When are the Gyeongju National Museum galleries closed?"
+    a: "The permanent galleries close on the second Monday of March, June, September and December. The grounds and outdoor exhibits remain open on those days. On full museum closure days, the outdoor area also closes. Check the official visitor information before you go."
   - q: "How much is the museum?"
     a: "The permanent exhibition is free. Special exhibitions cost extra. The museum parking lot is paid, but I did not confirm the rate."
   - q: "What are the hours?"
@@ -42,10 +42,12 @@ faq:
     a: "Yes, they are in the north of the old city, a separate trip from the museum. Bunhwangsa takes its last visitors at 17:00 in winter, so see it first. The Hwangnyongsa site is an open field with no set hours. I did not verify the transfer time between the museum and Bunhwangsa, so check a taxi app."
   - q: "How long should I plan?"
     a: "Three hours for the museum if you see two halls, and about one more hour for Bunhwangsa and the temple site."
+image: "images/photos/gyeongju-national-museum-martinroell-01.webp"
+image_alt: "A stone pagoda in front of a gallery at Gyeongju National Museum"
+image_credit: "martinroell / Wikimedia Commons, CC BY-SA 2.0, cropped and resized"
+image_position: "28% 50%"
 ---
 Gyeongju looks like grass and mounds until you know what was there. The museum is where the pieces connect.
-
-Checked December 4, 2026. Items I could not confirm are marked.
 
 {{< sticker kind="lets-go" >}}
 
@@ -53,7 +55,7 @@ Checked December 4, 2026. Items I could not confirm are marked.
 
 **The museum opens at 10:00 and takes its last visitor at 17:30.** Plan the museum in the late morning and the temple sites after, because Bunhwangsa stops at 17:00 in winter.
 
-> **🔥 Local tip:** Do not come on Monday Dec 14. The main indoor halls are closed that day for the quarterly check, and only the outdoor exhibits are open. Dec 5 is a Saturday and Dec 6 a Sunday, so both are normal days.
+> **🔥 Local tip:** The permanent galleries close on the second Monday of March, June, September and December. The grounds and outdoor exhibits stay open on those days, but choose another day if you want to see the indoor exhibits.
 
 ## 🏛️ Late morning: Gyeongju National Museum
 
@@ -65,7 +67,7 @@ The halls sit in separate buildings across a courtyard, so wear a coat that is e
 
 ## ☕ Lunch
 
-I could not verify a restaurant on the museum's own route, so I list none as a fixed stop. Hwangnidan and Gyo-dong have many options by a short taxi ride. Check the closing days when you choose. **확인 필요**: restaurant, price and queue.
+Hwangnidan and Gyo-dong have many places to eat and are a short taxi ride away. Check opening hours and menu prices before choosing.
 
 **What the museum's own pages say about the halls.** The Silla History Gallery covers Silla from 57 BC to 935 AD in four chronological sections, plus a hall on "Silla, the Land of Gold." The Silla Art Gallery shows about 700 pieces from the Three Kingdoms and Unified Silla periods in four rooms: Buddhist Art Rooms I and II on the first floor, and the Hwangnyongsa Room and the Kukeun Collection on the second. The Divine Bell of King Seongdeok (771) is listed as a permanent exhibit on the museum's English site, and the museum says it served as a model for later Korean bells. A separate Children's Museum is for families.
 
@@ -79,7 +81,7 @@ I could not verify a restaurant on the museum's own route, so I list none as a f
 
 **The Hwangnyongsa site is a huge open field where a giant temple once stood.** It has no set hours and is free, so it works after Bunhwangsa closes. Daylight ends around 17:20.
 
-The **Hwangnyongsa History and Culture Hall** next door is closed for a new second-floor exhibit. Gyeongju city plans a trial run in December and a formal reopening in January 2027 (city notice, Nov 23, 2026). Do not plan around it until you check. Its fee is **확인 필요**.
+The **Hwangnyongsa History and Culture Hall** next door is closed for a new second-floor exhibit. Gyeongju city plans a trial run in December and a formal reopening in January 2027 (city notice, Nov 23, 2026). Do not plan around it until you check. Check the admission fee before visiting.
 
 **What the Hwangnyongsa site is.** It is a Historic Site designated on Jan 21, 1963, covering 390,418 square meters, with the temple founded in 553 (the 14th year of King Jinheung), per the Korea Heritage Service. Because it is so large and flat, the foundation stones are what you see, so a short look at the museum's Hwangnyongsa Room first makes the field easier to read.
 
@@ -94,10 +96,10 @@ The **Hwangnyongsa History and Culture Hall** next door is closed for a new seco
 | Time | Stop | Cost (adult) |
 |---|---|---|
 | 10:30 | Gyeongju National Museum | free |
-| 13:30 | Lunch | 확인 필요 |
+| 13:30 | Lunch | Prices vary by restaurant |
 | 15:00 | Bunhwangsa | free |
 | 16:00 | Hwangnyongsa site | free |
-| 16:30 | History Hall (check status) | 확인 필요 |
+| 16:30 | History Hall (check status) | Check admission before visiting |
 
 {{< sticker kind="checklist" >}}
 
@@ -105,4 +107,10 @@ The **Hwangnyongsa History and Culture Hall** next door is closed for a new seco
 
 ## Sources
 
-Sources (checked December 2026): Gyeongju National Museum English site (gyeongju.museum.go.kr/eng, exhibitions); Korea Heritage Service (heritage.go.kr, Bunhwangsa pagoda and Hwangnyongsa site records).
+Source review: 4 December 2026.
+
+Gyeongju National Museum English site (gyeongju.museum.go.kr/eng, exhibitions); Korea Heritage Service (heritage.go.kr, Bunhwangsa pagoda and Hwangnyongsa site records).
+
+- [Gyeongju National Museum visitor information](https://gyeongju.museum.go.kr/kor/html/sub01/0101.html) (regular gallery and full museum closures).
+
+- Photo: [martinroell / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Korea-Gyeongju.National.Museum-02.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), cropped and resized.

@@ -1,6 +1,6 @@
 ---
 title: "순천 1박 2일: 순천만 노을, 국가정원 야간 산책, 낙안읍성"
-description: "순천만습지 갈대밭과 용산전망대 노을, 순천만국가정원 저녁 산책, 다음 날 아침 낙안읍성 초가마을까지. 클룩의 호텔 기트."
+description: "순천만습지 갈대밭과 용산전망대 노을, 순천만국가정원 저녁 산책, 다음 날 아침 낙안읍성 초가마을까지."
 date: 2026-12-04
 image: "images/photos/suncheon-bay-sunset-channel-01.webp"
 image_alt: "순천만 굽이치는 물길 위의 노을"

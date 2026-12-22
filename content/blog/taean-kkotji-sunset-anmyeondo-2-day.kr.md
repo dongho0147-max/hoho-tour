@@ -1,6 +1,6 @@
 ---
 title: "겨울 꽃지해수욕장 일몰: 시간, 물때, 안면도 느린 하루"
-description: "12월 꽃지해수욕장에 몇 시에 가야 하는지, 물때에 따라 할미·할아비바위까지 걸을 수 있는지, 12월 31일 저녁노을축제, 서울발 버스. 클룩의 안면도 블루씨펜션."
+description: "12월 꽃지해수욕장에 몇 시에 가야 하는지, 물때에 따라 할미·할아비바위까지 걸을 수 있는지, 12월 31일 저녁노을축제, 서울발 버스."
 date: 2026-12-04
 image: "images/photos/kkotji-sunset-01.webp"
 image_alt: "노을이 지는 바다 위에 선 꽃지의 두 바위"
@@ -72,7 +72,7 @@ map_note: "해변만 표시했습니다. 다른 장소는 확인된 좌표가 �
 
 ## 🧭 더 보기
 
-[태안 안면도 계국지와 노을](/kr/blog/taean-anmyeondo-gyeguk-ji-ssukkumi-sunset/)도 보세요.
+[태안 안면도 게국지와 노을](/kr/blog/taean-anmyeondo-gyeguk-ji-ssukkumi-sunset/)도 보세요.
 
 ## 출처
 

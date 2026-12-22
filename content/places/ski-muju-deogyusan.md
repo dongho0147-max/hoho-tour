@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "Muju Deogyusan Resort: Gondola, Lift Prices, Eojuk and Wine Cave"
-description: "Southern Korea's big ski area inside Deogyusan National Park: lift and gondola prices, Muju eojuk, the Bandiland and Muru Wine Cave sights. Checked 4 December 2026."
+description: "Southern Korea's big ski area inside Deogyusan National Park: lift and gondola prices, Muju eojuk, the Bandiland and Muru Wine Cave sights."
 type: attraction-item
 resort: "muju"
 bundle: "muju"
@@ -56,3 +56,5 @@ Muju Tourism Council fee page (undated):
 - Bus fare and times from Seoul (not confirmed).
 
 _Sources: mdysresort.com price, gondola, notice pages (read 4 Dec 2026); mujutour.co.kr tourist fee page; forourtour.com Muju restaurant list (blog, undated); VisitKorea winter Muju article (korean.visitkorea.or.kr, cotid=48835f81-b166-4c5b-84de-347e7e730ec5)._
+
+*The travel details were checked on 4 December 2026.*

@@ -1,6 +1,6 @@
 ---
 title: "Jeju Southwest in Winter: Yongmeori Coast, Moseulpo Yellowtail, Songaksan and Gapado"
-description: "A one-day southwest Jeju route in winter. Yongmeori Coast (tide rules), Sanbangsan hot spring, Moseulpo yellowtail restaurants with closing days, the Songaksan loop (summit closed) and the Gapado ferry, with fees and checked dates."
+description: "A winter day in southwest Jeju, from Yongmeori Coast and Sanbangsan Hot Spring to yellowtail in Moseulpo. Plan the Songaksan loop around the summit closure and check the Gapado ferry fare before you go."
 date: 2026-12-04
 prices_checked: "2026-12-04"
 image: "images/photos/jeju-sw-songaksan-01.webp"
@@ -54,8 +54,6 @@ faq:
     a: "It helps a lot, since the stops are spread along the coast. Bus and taxi fares for this stretch are not verified, so check a taxi app before you rely on them."
 ---
 Jeju's southwest tip is where the island runs out of land. Winter here means big wind, empty trails and the best yellowtail in Korea.
-
-Checked December 4, 2026. Anything I could not confirm is marked.
 
 {{< sticker kind="lets-go" >}}
 
@@ -123,3 +121,7 @@ Every adult needs original photo ID. Winter wind cancels sailings often, so call
 {{< sticker kind="checklist" >}}
 
 {{< tourbox >}}
+
+## Sources
+
+Source review: 4 December 2026. Source and fare caveats are noted at each stop.

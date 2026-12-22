@@ -4,6 +4,24 @@ Deployments go through the Cloudflare Deploy Hook, called by the reviewer
 (똘마니). There is no GitHub Actions workflow (`deploy.yml` is intentionally
 absent) and no one calls `wrangler` or the Cloudflare API from this repo.
 
+## Before any build for review or release (on the PR branch)
+
+Sweep all English guide source files for Korean editorial placeholders before
+running Hugo. Do not skip this step for a narrow change or preview. From the
+repository root:
+
+```sh
+rg -n --glob '*.md' --glob '!*.kr.md' '확인[[:space:]]*필요' content/blog
+```
+
+No matches is a pass (`rg` exits 1 on no matches; a tool error is not a pass).
+If an editorial placeholder is present, stop before the build. Verify the
+fact or replace the placeholder with plain English that says what the reader
+should check. Keep legitimate Korean names and quotations intact. Do not turn
+an unknown price, hour or travel time into a fact. After the build, repeat the
+check on the rendered English guides, including tables and FAQs, and record
+how many guides were scanned and how many matches remain (target: zero).
+
 ## Before merge (local, on the PR branch)
 
 1. `python3 scripts/validate-site.py` passes (build, H1, affiliate

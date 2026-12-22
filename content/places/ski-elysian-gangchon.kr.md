@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "엘리시안 강촌 스키장: 지하철 접근, 요금, 닭갈비, 구곡폭포"
-description: "경춘선으로 갈 수 있는 스키장. 패키지 요금, 셔틀버스, 강촌 닭갈비, 높이 50m 구곡폭포. 2026년 12월 4일 확인."
+description: "경춘선으로 갈 수 있는 스키장. 패키지 요금, 셔틀버스, 강촌 닭갈비, 높이 50m 구곡폭포."
 type: attraction-item
 resort: "elysian"
 bundle: "chuncheon"
@@ -47,3 +47,5 @@ stay_id: "chuncheon-elysian-gangchon-resort"
 - 닭갈비 가격.
 
 _출처: global.elysian.co.kr 셔틀·에센셜 패키지 페이지, 한국관광공사 (vcontsId=1596063), cuc.or.kr/gugok.do, tvmatzip.co.kr/guide/chuncheon/elysian-gangchon, Klook 호텔 94910._
+
+*이 글의 여행 정보는 2026년 12월 4일에 확인했어요.*

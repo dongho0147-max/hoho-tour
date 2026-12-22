@@ -14,21 +14,21 @@ stops:
     name_ko: "예당호 출렁다리"
     lat: 36.6385413
     lng: 126.8019006
-    note: "402 m suspension bridge, free"
+    note: "길이 402미터, 무료"
   - name: "Gongsanseong Fortress, Gongju"
     short: "Gongsanseong"
     short_ko: "공산성"
     name_ko: "공산성"
     lat: 36.4646455
     lng: 127.1249122
-    note: "UNESCO Baekje fortress above the river"
+    note: "금강이 내려다보이는 백제 산성, 유네스코 세계유산"
   - name: "Gungnamji Pond, Buyeo"
     short: "Gungnamji"
     short_ko: "궁남지"
     name_ko: "궁남지"
     lat: 36.2696047
     lng: 126.912228
-    note: "Oldest artificial pond in Korea, free, always open"
+    note: "우리나라에서 가장 오래된 인공 연못, 무료·상시 개방"
 map_note: "따로 가는 두 코스예요: 예산 하나, 공주와 부여를 잇는 백제 코스."
 ---
 충청도는 서울과 남쪽 사이에 있어요. 아래는 한 동선이 아니라 따로 가는 두 코스예요. 예산은 북서쪽에 있고, 공주와 부여는 옛 백제의 두 수도라 함께 묶어요. 서해안의 태안·안면도는 이 코스와 하루에 묶기 어려워서 [별도 가이드](/kr/blog/taean-anmyeondo-gyeguk-ji-ssukkumi-sunset/)로 뺐어요. 빵 도시 대전이 궁금하면 [대전 빵 가이드](/kr/blog/daejeon-bread-pilgrimage-seongsimdang-dcc/)를 따로 보세요.

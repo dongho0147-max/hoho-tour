@@ -1,6 +1,6 @@
 ---
 title: "Damyang in 2 Days: Bamboo Garden, Metasequoia Road and Soswaewon"
-description: "A Damyang trip built on official hours: Juknokwon bamboo garden, the Metasequoia Road, Gwanbangjerim and tteokgalbi in town, then Soswaewon garden, which closes at 17:00. Damyang Meta Pension on Klook."
+description: "A Damyang trip built on official hours: Juknokwon bamboo garden, the Metasequoia Road, Gwanbangjerim and tteokgalbi in town, then Soswaewon garden, which closes at 17:00."
 date: 2026-12-05
 image: "images/photos/soswaewon-jewolldang-01.webp"
 image_alt: "A garden pavilion among bare trees at Soswaewon"

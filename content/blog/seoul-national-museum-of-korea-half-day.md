@@ -1,6 +1,6 @@
 ---
 title: "National Museum of Korea: A Free Half Day in Yongsan, Seoul"
-description: "How to do the National Museum of Korea in half a day: free permanent galleries, the Pensive Bodhisattvas, the Gold Crown, Wednesday and Saturday night hours, and the December 2026 exhibitions. Hours and prices checked on the museum's own pages."
+description: "How to do the National Museum of Korea in half a day: free permanent galleries, the Pensive Bodhisattvas, the Gold Crown, Wednesday and Saturday night hours, and the December 2026 exhibitions."
 date: 2026-12-04
 image: "images/photos/nmk-main-building-01.webp"
 image_alt: "The main building of the National Museum of Korea and its front plaza in Yongsan"

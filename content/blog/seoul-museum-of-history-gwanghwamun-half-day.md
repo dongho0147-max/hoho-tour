@@ -1,6 +1,6 @@
 ---
 title: "Seoul Museum of History: A Free Half Day on 600 Years of Seoul near Gwanghwamun"
-description: "A visit guide to the Seoul Museum of History on the former Gyeonghuigung Palace site: free admission, hours, Friday late opening, Monday closure, subway exits, dumpling and kimchi stew lunch spots on Saemunan-ro and a hotel at Gwanghwamun Station. Checked against Visit Seoul in December 2026."
+description: "A visit guide to the Seoul Museum of History on the former Gyeonghuigung Palace site: free admission, hours, Friday late opening, Monday closure, subway exits, dumpling and kimchi stew lunch spots on Saemunan-ro and a hotel at Gwanghwamun Station."
 date: 2026-12-04
 image: "images/photos/seoul-museum-of-history-01.webp"
 image_alt: "Wide exterior of the Seoul Museum of History building and entrance plaza on Saemunan-ro"

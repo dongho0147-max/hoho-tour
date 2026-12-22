@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "Phoenix Snow Park in Pyeongchang: Slopes, Pass Prices, Memil Noodles and Hyoseok Village"
-description: "Phoenix Park opened first in Korea on 22 November 2026. The slope timetable to January, early-bird pass prices, a Bongpyeong buckwheat noodle stop and the Lee Hyo-seok Literature Museum. Checked 4 December 2026."
+description: "Phoenix Park opened first in Korea on 22 November 2026. The slope timetable to January, early-bird pass prices, a Bongpyeong buckwheat noodle stop and the Lee Hyo-seok Literature Museum."
 type: attraction-item
 resort: "phoenix"
 bundle: "pyeongchang-east"
@@ -65,3 +65,5 @@ I did not verify the drive time from Phoenix Park to Bongpyeong.
 - Museum fees on the official page.
 
 _Sources: phoenixhnr.co.kr notice 14515 (26 Nov 2026), early-bird page (board/event/100000047492); My Daily, 20 Nov 2026; hyoseok.net visitor guide; Siksin (siksinhot.com/theme/magazine/11937); Klook hotel 314895._
+
+*The travel details were checked on 4 December 2026.*

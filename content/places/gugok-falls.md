@@ -1,6 +1,6 @@
 ---
 title: "Gugok Falls: The Waterfall That Freezes, Entry and the Valley Walk"
-description: "Gugok Falls near Gangchon drops about 50 m over nine bends and freezes into an ice wall in winter. Entry 2,000 KRW, returned as a Chuncheon gift voucher. Hours, exemptions and the walk from Gangchon Station. Checked December 2026."
+description: "Gugok Falls near Gangchon drops about 50 m over nine bends and freezes into an ice wall in winter. Entry 2,000 KRW, returned as a Chuncheon gift voucher. Hours, exemptions and the walk from Gangchon Station."
 type: attraction-item
 bundle: "chuncheon"
 lastmod: 2026-12-08

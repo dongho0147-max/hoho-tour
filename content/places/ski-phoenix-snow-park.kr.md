@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "휘닉스 스노우파크 평창: 슬로프 일정, 이용권 요금, 막국수, 효석문화마을"
-description: "올겨울 국내 첫 개장한 휘닉스 파크. 1월까지 슬로프 개방 일정, 얼리버드 이용권 요금, 봉평 막국수, 이효석문학관. 2026년 12월 4일 확인."
+description: "올겨울 국내 첫 개장한 휘닉스 파크. 1월까지 슬로프 개방 일정, 얼리버드 이용권 요금, 봉평 막국수, 이효석문학관."
 type: attraction-item
 resort: "phoenix"
 bundle: "pyeongchang-east"
@@ -65,3 +65,5 @@ stay_id: "pyeongchang-phoenix-resort"
 - 문학관 요금 (공식 페이지).
 
 _출처: phoenixhnr.co.kr 공지 14515 (2026.11.26), 얼리버드 페이지 (board/event/100000047492), 마이데일리 2026.11.20, hyoseok.net 관람안내, 식신 (siksinhot.com/theme/magazine/11937), Klook 호텔 314895._
+
+*이 글의 여행 정보는 2026년 12월 4일에 확인했어요.*

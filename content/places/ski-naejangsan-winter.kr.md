@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "겨울 내장산: 눈길 산책, 케이블카, 무료 입장, 산채 한정식"
-description: "내장산에는 스키장이 없지만 정읍의 대표 겨울 산책지예요. 국립공원 무료 입장, 케이블카 11,000원, 짧은 눈길 코스, 산채 한정식. 2026년 12월 4일 확인."
+description: "내장산에는 스키장이 없지만 정읍의 대표 겨울 산책지예요. 국립공원 무료 입장, 케이블카 11,000원, 짧은 눈길 코스, 산채 한정식."
 type: attraction-item
 resort: null
 bundle: "jeonbuk-winter"
@@ -47,3 +47,5 @@ stay_id: null
 - 식당 가격.
 
 _출처: naejangsancablecar.com (요금 이미지), make2t.kr, wooyupost.com, jeongeup.go.kr 음식 페이지 (내장산명인관), sandogam.com, pwkor.com 탐방로 안내, Klook 내장산 페이지 (klook.com/en-US/destination/p50044975-naejangsan-national-park/), 한국스키장경영협회 목록 (wiseroute100.com 경유)._
+
+*이 글의 여행 정보는 2026년 12월 4일에 확인했어요.*
