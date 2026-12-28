@@ -24,6 +24,7 @@
 {{ $tDest := i18n "navDestinations" | default (cond $isKR "여행지" "Destinations") }}
 {{ $tItin := i18n "navItineraries" | default (cond $isKR "일정" "Itineraries") }}
 {{ $tTips := i18n "navTips" | default (cond $isKR "교통·팁" "Transport & Tips") }}
+{{ $tTipsShort := i18n "navTipsShort" | default (cond $isKR "교통" "Transport") }}
 {{ $tMap := i18n "navMap" | default (cond $isKR "지도" "Map") }}
 <header class="site" data-site-header>
 <div class="site__inner">
@@ -38,7 +39,7 @@
 <a href="{{ $destURL }}"{{ if or (in $here "/regions/") (in $here "/korea/") }} aria-current="page"{{ end }}>{{ $tDest }}</a>
 <a href="{{ $foodURL }}"{{ if eq $here $foodURL }} aria-current="page"{{ end }}>{{ i18n "food" }}</a>
 <a href="{{ $itinURL }}"{{ if eq $here $itinURL }} aria-current="page"{{ end }}>{{ $tItin }}</a>
-<a href="{{ $tipsURL }}"{{ if eq $here $tipsURL }} aria-current="page"{{ end }}>{{ $tTips }}</a>
+<a href="{{ $tipsURL }}"{{ if eq $here $tipsURL }} aria-current="page"{{ end }}><span class="nav__long">{{ $tTips }}</span><span class="nav__short">{{ $tTipsShort }}</span></a>
 <a href="{{ $mapURL }}"{{ if eq $here $mapURL }} aria-current="page"{{ end }}>{{ $tMap }}</a>
 <a href="{{ $aboutURL }}"{{ if eq $here $aboutURL }} aria-current="page"{{ end }}>{{ i18n "about" }}</a>
 </nav>
@@ -72,6 +73,19 @@
     var cur = nav && nav.querySelector('[aria-current="page"]');
     if (cur && nav.scrollWidth > nav.clientWidth) {
       nav.scrollLeft = Math.max(0, cur.offsetLeft - (nav.clientWidth - cur.offsetWidth) / 2);
+    }
+    /* 2026-12-13: toggle .has-more so the EN phone nav shows its right-edge
+       scroll fade only while more menu lies to the right. */
+    var syncNavHint = function () {
+      if (!nav) return;
+      var more = nav.scrollWidth > nav.clientWidth + 1 && nav.scrollLeft < nav.scrollWidth - nav.clientWidth - 1;
+      nav.classList.toggle("has-more", more);
+    };
+    if (nav) {
+      syncNavHint();
+      nav.addEventListener("scroll", syncNavHint, { passive: true });
+      window.addEventListener("resize", syncNavHint);
+      if (document.fonts && document.fonts.ready) { document.fonts.ready.then(syncNavHint).catch(function () {}); }
     }
   } catch (err) { /* Leave the plain header in place. */ }
 })();
