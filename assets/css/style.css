@@ -1369,3 +1369,10 @@ html .home-map--first .map-pin.is-selected text,html:not(.is-touch) .home-map--f
 .cap-credit .cap-full{display:none}
 .sources-fold .photo-credits{margin:.6rem 0 0}
 .sources-fold .photo-credits h3{font-size:.84rem;margin:.6rem 0 .2rem;color:#6b6459}
+
+/* PC readability option (approved 2026-12-28, item 3 of the PR #7~#10 package):
+   at 1080px and wider only, widen the article column 700 -> 780px and raise the
+   body text 17 -> 18px (line-height stays 1.7). Below 1080px nothing changes. */
+@media(min-width:1080px){
+  .post-body{max-width:780px;font-size:18px}
+}
