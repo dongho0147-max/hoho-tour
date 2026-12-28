@@ -131,7 +131,7 @@ It costs {{< pr "27,000 KRW" >}} round trip for adults, {{< pr "23,000 KRW" >}} 
 
 {{< aff href="https://www.klook.com/en-US/activity/96908-yongpyong-ski-tour/?aid=145455" text="Yongpyong one-day ski tour from Seoul on Klook" >}}
 
-{{< aff href="https://www.klook.com/en-AU/activity/99884-ski-lesson/?aid=145455" text="Alpensia ski and snowboard lesson (1 h 50 min) on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/99884-ski-lesson/?aid=145455" text="Alpensia ski and snowboard lesson (1 h 50 min) on Klook" >}}
 
 ## 🛏️ Where to stay: Holiday Inn Resort Alpensia
 

@@ -128,7 +128,7 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 {{< figure src="images/photos/daejeon-p13-02.webp" alt="성심당 진열대에 놓인 여러 종류의 빵" caption="성심당 진열대에 놓인 여러 종류의 빵이에요. 사진: Trainholic, CC BY-SA 4.0" >}}
 
-{{< aff href="https://www.klook.com/en-GB/activity/161041-daejeon-private-taxi-tour/?aid=145455" text="클룩에서 대전 프라이빗 택시 투어 보기 (한밭수목원·엑스포공원 코스)" >}}
+{{< aff href="https://www.klook.com/en-US/activity/161041-daejeon-private-taxi-tour/?aid=145455" text="클룩에서 대전 프라이빗 택시 투어 보기 (한밭수목원·엑스포공원 코스)" >}}
 
 ## ☕ 3코스: 소제동 카페, 숨 고르기
 
@@ -174,7 +174,7 @@ ITX나 무궁화호는 더 오래 걸리니 빵 투어 당일에는 KTX가 편�
 
 {{< figure src="images/photos/daejeon-naver-lit-tower-01.webp" alt="짙푸른 황혼 하늘 아래 둥근 분수 광장 위로 불이 켜진 탑이 솟은 모습" caption="짙푸른 황혼 하늘 아래 둥근 분수 광장 위로 불이 켜진 탑이 솟은 모습이에요. 사진: 네이버 블로그 yunsthinks79 (blog.naver.com/yunsthinks79/224436129347)" >}}
 
-{{< aff href="https://www.klook.com/activity/105340-daejeon-o-world-cherry-blossom-tulip-jangtaesan-recreational-forest/?aid=145455" text="클룩에서 대전 장태산숲·중앙시장 종일 투어 보기" >}}
+{{< aff href="https://www.klook.com/en-US/activity/105340-daejeon-o-world-cherry-blossom-tulip-jangtaesan-recreational-forest/?aid=145455" text="클룩에서 대전 장태산숲·중앙시장 종일 투어 보기" >}}
 
 ## 🛏️ 어디에 묵을까요?
 

@@ -98,7 +98,7 @@ Start at Cheongna Hill and walk the Modern Alley course 2, Daegu's signature his
 
 Gyesan Cathedral is the visual anchor of the walk, a red-brick church from the early 1900s that still holds Mass. The parish office is open 09:00 to 20:00 Tuesday to Friday, 09:00 to 20:30 on Saturdays, and 07:00 to 22:30 on Sundays, with a lunch break from 12:30 to 14:00; it is closed Mondays. The interior viewing hours for visitors are (unconfirmed); only the office hours are officially posted, and access can be limited during Mass, so keep quiet inside and check at the door.
 
-{{< aff href="https://www.klook.com/activity/111728-daegu-hop-on-hop-off-bus-tour-open-top/?aid=145455" text="Book the Daegu Hop-On Hop-Off Bus Tour on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/111728-daegu-hop-on-hop-off-bus-tour-open-top/?aid=145455" text="Book the Daegu Hop-On Hop-Off Bus Tour on Klook" >}}
 
 ## 🥟 Lunch and afternoon: Seomun Market
 

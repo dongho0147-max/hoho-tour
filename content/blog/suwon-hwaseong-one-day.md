@@ -96,7 +96,7 @@ Free guided tours with a cultural heritage guide leave from the guide offices at
 
 {{< figure src="images/photos/suwon-wall-night-commons-01.webp" alt="Hwaseong Fortress wall and pavilion lit up at night" caption="Hwaseong Fortress wall and pavilion lit up at night. Photo: Rtflakfizer, CC BY-SA 4.0 (Wikimedia Commons)" >}}
 
-{{< aff href="https://www.klook.com/en-CA/activity/202678-suwon-starfield-library-hwaseong-fortress-day-tour-with-night-view/?aid=145455" text="See the Suwon Hwaseong Fortress and Starfield Library night-view tour on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/202678-suwon-starfield-library-hwaseong-fortress-day-tour-with-night-view/?aid=145455" text="See the Suwon Hwaseong Fortress and Starfield Library night-view tour on Klook" >}}
 
 ## 🏯 What is inside Hwaseong Haenggung?
 
@@ -122,7 +122,7 @@ The trolley is a ride, not a substitute for walking. It shows you the fortress f
 
 > **🔥 Local tip:** The trolley has just 36 seats per run, and weekends sell out online. Book the day before on the Suwon City culture and tourism site, and get to the Yeonmudae office early to swap the booking for a paper ticket.
 
-{{< aff href="https://www.klook.com/en-HK/activity/107202-starfield-library-tour-suwon/?aid=145455" text="See the Starfield Library and Hwaseong Fortress guided tour on Klook" >}}
+{{< aff href="https://www.klook.com/en-US/activity/107202-starfield-library-tour-suwon/?aid=145455" text="See the Starfield Library and Hwaseong Fortress guided tour on Klook" >}}
 
 ## 🍖 What to order for dinner
 
