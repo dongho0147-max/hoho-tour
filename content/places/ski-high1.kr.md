@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "하이원리조트 정선: 슬로프, 케이블카, 곤드레밥, 숙소"
-description: "하이원 2026-27 리프트 요금, 케이블카, 스키장 도보 2분 콘도, 고한과 정선시장의 곤드레밥. 2026년 12월 4일 확인."
+description: "하이원 2026-27 리프트 요금, 케이블카, 스키장 도보 2분 콘도, 고한과 정선시장의 곤드레밥."
 type: attraction-item
 resort: "high1"
 bundle: "jeongseon"
@@ -61,3 +61,5 @@ stay_id: "jeongseon-high1-condominium"
 - 식당 휴무일 (장날에 바뀔 수 있어요).
 
 _출처: m.high1.com/ski/contents.do?key=750, high1.com 공지 bbsNo=85 nttNo=163273, 식신 정선 목록 (siksinhot.com/theme/magazine/10336, 10337), Klook 하이원 팰리스 호텔._
+
+*이 글의 여행 정보는 2026년 12월 4일에 확인했어요.*

@@ -48,8 +48,6 @@ faq:
 ---
 Haeundae gets the crowds. Songjeong, 15 minutes east, gets the waves. It is a long, quiet beach with surf shops, sea-view cafes and an old train line beside it.
 
-Checked on December 4, 2026. Items I could not confirm are marked.
-
 {{< sticker kind="lets-go" >}}
 
 ## 🏄 Why Songjeong
@@ -118,3 +116,7 @@ Walk to the east end of the beach. **Jukdo is a small pine islet joined to shore
 | 16:30 | Train or taxi back before dark |
 
 {{< sticker kind="checklist" >}}
+
+## Sources
+
+Source review: 4 December 2026. The transport notes distinguish secondary reports from fares and schedules to check before leaving.

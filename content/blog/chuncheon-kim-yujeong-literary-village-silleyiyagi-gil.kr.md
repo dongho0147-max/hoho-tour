@@ -92,4 +92,4 @@ faq:
 - 겨울 시간(한국관광공사): https://access.visitkorea.or.kr/cos/detail.do?cotId=92de0272-0151-4023-ae20-29351c2ab820
 - 열차 시간(2차 출처): https://train.virz.net/gyeongchun/station/gimyujeong/
 - 지하철(춘천시): https://www.chuncheon.go.kr/traffic/public-transport/subway/
-- 숙소: https://www.klook.com/en-US/hotels/detail/1325795-chuncheon-bella-residence-hotel/
+- 숙소: [Klook](https://www.klook.com/en-US/hotels/detail/1325795-chuncheon-bella-residence-hotel/?aid=145455)

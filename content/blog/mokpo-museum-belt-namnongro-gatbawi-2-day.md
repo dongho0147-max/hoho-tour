@@ -1,6 +1,6 @@
 ---
 title: "Mokpo Museum Belt: Namnong-ro, Gatbawi Museums and the Kim Dae-jung Memorial"
-description: "A Mokpo trip for museum lovers: the free Underwater Heritage Museum, Namnong Memorial, Literature Museum and Natural History Museum along Namnong-ro, then the Kim Dae-jung Nobel Peace Memorial and the old port. City-official hours and fees, Monday closures flagged. Shangria Beach Tourist Hotel on Klook."
+description: "A Mokpo trip for museum lovers: the free Underwater Heritage Museum, Namnong Memorial, Literature Museum and Natural History Museum along Namnong-ro, then the Kim Dae-jung Nobel Peace Memorial and the old port. City-official hours and fees, Monday closures flagged."
 date: 2026-12-05
 image: "images/photos/mokpo-gatbawi-gary4now-01.webp"
 image_alt: "The two Gatbawi rock formations on the Mokpo waterfront"

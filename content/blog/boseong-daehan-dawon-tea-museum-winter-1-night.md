@@ -1,6 +1,6 @@
 ---
 title: "Boseong Tea Fields in Winter: Daehan Dawon, the Tea Museum and a Night Without the Light Festival"
-description: "Boseong in winter, using official county pages: Daehan Dawon tea fields (4,000 KRW), the Korea Tea Museum (10:00 to 17:00, closed Mondays) and tea cutlet meals. The tea-field light festival is not planned for now. Danuri Pension on Klook."
+description: "Boseong in winter, using official county pages: Daehan Dawon tea fields (4,000 KRW), the Korea Tea Museum (10:00 to 17:00, closed Mondays) and tea cutlet meals. The tea-field light festival is not planned for now."
 date: 2026-12-05
 image: "images/photos/boseong-tea-hills-wide-01.webp"
 image_alt: "Terraced tea rows on a sunny hillside at Daehan Dawon"

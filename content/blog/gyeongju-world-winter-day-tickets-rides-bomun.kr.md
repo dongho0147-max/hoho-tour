@@ -32,6 +32,9 @@ faq:
     a: "역 앞 정류장에서 좌석버스 700, 710, 1150번을 타고 '경주월드·캘리포니아비치'에서 내려 걸어서 약 3분이에요. 시외버스터미널에서는 10번이나 16번으로 약 28분이에요."
   - q: "추운 날에도 큰 놀이기구가 운행하나요?"
     a: "항상은 아니에요. 강풍, 비, 추위에 멈출 수 있어요. 한 2차 자료는 영상 3도 안팎 이하에서 일부 코스터가 쉰다고 하지만 공식 사이트로 확인하지 못했어요. 운영 달력과 현장 안내를 확인하세요."
+image: "images/photos/gyeongju-world-rides-christophe95-01.webp"
+image_alt: "경주월드의 클라크와 드라켄 롤러코스터"
+image_credit: "Christophe95 / Wikimedia Commons, CC BY-SA 4.0, 크기 조정"
 ---
 경주는 사찰과 고분으로 유명하지만 진짜 놀이공원도 있어요. 입장권을 잘 고르고 일찍 가면 겨울에도 충분히 즐길 수 있어요.
 
@@ -97,3 +100,7 @@ faq:
 | 18:00 | 폐장 |
 
 {{< tourbox >}}
+
+## 출처
+
+- 사진: [Christophe95 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Klake_and_Draken.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), 크기 조정.

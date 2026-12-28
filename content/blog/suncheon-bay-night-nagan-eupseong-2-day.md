@@ -1,6 +1,6 @@
 ---
 title: "Suncheon in 2 Days: Suncheon Bay Sunset, Garden Night Walk and Nagan Folk Village"
-description: "A 2 day Suncheon plan: reed fields and the Yongsan sunset at Suncheon Bay Wetland, an evening in the National Garden, then Nagan Eupseong's thatched-roof village the next morning. Hotel Gite booked on Klook."
+description: "A 2 day Suncheon plan: reed fields and the Yongsan sunset at Suncheon Bay Wetland, an evening in the National Garden, then Nagan Eupseong's thatched-roof village the next morning."
 date: 2026-12-04
 image: "images/photos/suncheon-bay-sunset-channel-01.webp"
 image_alt: "Sunset over a winding water channel at Suncheon Bay"

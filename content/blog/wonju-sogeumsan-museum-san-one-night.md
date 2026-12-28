@@ -116,4 +116,4 @@ Skip Monday: both Sogeumsan and Museum SAN are closed. Skip very icy or windy da
 - Bus 52 abolished, merged into 57 (official notice): http://its.wonju.go.kr/center/noticeView.do?bdIdx=183
 - Bus times (secondary): https://ambigme24.tistory.com/1324
 - KTX stations (secondary): https://www.haniseoul.com/travels/korea/wonju-travel-guide-suspension-bridge-and-museum-san
-- Hotel: https://www.klook.com/en-US/hotels/detail/332806-oak-valley-valley-village/
+- Hotel: [Klook](https://www.klook.com/en-US/hotels/detail/332806-oak-valley-valley-village/?aid=145455)

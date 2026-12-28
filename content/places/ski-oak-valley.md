@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "Oak Valley Ski Resort in Wonju: Prices, Room-Guest Discount, Food and Sogeumsan"
-description: "Oak Valley's three-slope ski area near Seowonju IC, 2026-27 lift prices, the 50% room-guest discount, a Klook stay and the Sogeumsan Grand Valley bridges. Checked 4 December 2026."
+description: "Oak Valley has three slopes near Seowonju IC. Compare lift prices and the 50% room-guest discount, then add a walk over the Sogeumsan Grand Valley bridges."
 type: attraction-item
 resort: "oakvalley"
 bundle: "wonju"
@@ -52,3 +52,5 @@ New stay id. I could not check it against other teams' files, so please check it
 - Food prices.
 
 _Sources: oakvalley.co.kr charge-info, slope and notice pages; Klook hotel 332806; enewstoday.co.kr idxno=2498406; lightone.kr Sogeumsan guide; diningcode.com (Ganhyeon Donkatsu); ycjournal.co.kr 24 Nov 2026 and windsubok8.kr (secondary)._
+
+*The travel details were checked on 4 December 2026.*

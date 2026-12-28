@@ -1,6 +1,6 @@
 ---
 title: "Seoul Garosu-gil and Apgujeong Day: Sinsa, Dosan Park and Rodeo Street"
-description: "A one-day walk through Garosu-gil, Serosu-gil, Dosan Park, Cheongdam and Apgujeong Rodeo in Gangnam, with subway exits, hours, what each street is known for and a hotel at Apgujeong Station. Checked against official pages in December 2026."
+description: "A one-day walk through Garosu-gil, Serosu-gil, Dosan Park, Cheongdam and Apgujeong Rodeo in Gangnam, with subway exits, hours, what each street is known for and a hotel at Apgujeong Station."
 date: 2026-12-04
 image: "images/photos/seoul-garosugil-sign-01.webp"
 image_alt: "Tree-lined Garosu-gil street with cafes and shops on a bright day"

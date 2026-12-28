@@ -1,6 +1,6 @@
 ---
 title: "Busan in Two Bowls: Dwaeji Gukbap and Milmyeon"
-description: "Busan's two signature bowls, eaten the local way: milky dwaeji gukbap at Songjeong Samdae in Seomyeon and beef gukbap in Haeundae, plus cold milmyeon at Halmae Gaya in Nampo-dong and the original Naeho Naengmyeon. Prices, hours, and how to order, checked November 2026."
+description: "Busan's two signature bowls, eaten the local way: milky dwaeji gukbap at Songjeong Samdae in Seomyeon and beef gukbap in Haeundae, plus cold milmyeon at Halmae Gaya in Nampo-dong and the original Naeho Naengmyeon."
 date: 2026-11-18
 regions: ["busan"]
 themes: ["food-restaurants"]

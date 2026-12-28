@@ -106,4 +106,4 @@ The **LEGOLAND Korea Resort** (128 Hajungdo-gil) is about a 1-minute drive from 
 - 1-day ticket prices: https://www.legoland.kr/%ED%8B%B0%EC%BC%93%EC%9A%94%EA%B8%88%ED%95%A0%EC%9D%B8/%EC%9D%B4%EC%9A%A9%EC%9A%94%EA%B8%88/1%EC%9D%BC-%EC%9D%B4%EC%9A%A9%EA%B6%8C/
 - Directions and parking shuttles: https://www.legoland.kr/%EB%B0%A9%EB%AC%B8-%EC%A0%95%EB%B3%B4/%EB%B0%A9%EB%AC%B8-%EA%B3%84%ED%9A%8D/%EC%A3%BC%EC%B0%A8-%EC%98%A4%EC%8B%9C%EB%8A%94-%EA%B8%B8/
 - Legoland Korea (city): https://www.chuncheon.go.kr/tour/destination/all-tour/detail/?tourId=195
-- Hotel: https://www.klook.com/en-US/hotels/detail/958292-legoland-korea-resort/
+- Hotel: [Klook](https://www.klook.com/en-US/hotels/detail/958292-legoland-korea-resort/?aid=145455)

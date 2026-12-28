@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "무주 덕유산리조트: 곤돌라, 리프트 요금, 어죽, 머루와인동굴"
-description: "덕유산국립공원 안 남부 최대 스키장. 리프트·곤돌라 요금, 무주 어죽, 반디랜드와 머루와인동굴. 2026년 12월 4일 확인."
+description: "덕유산국립공원 안 남부 최대 스키장. 리프트·곤돌라 요금, 무주 어죽, 반디랜드와 머루와인동굴."
 type: attraction-item
 resort: "muju"
 bundle: "muju"
@@ -56,3 +56,5 @@ Klook에서 무주 덕유산 호텔 중 1박 요금이 표시된 곳을 찾지 �
 - 서울발 버스 요금과 시간 (미확인).
 
 _출처: mdysresort.com 요금·곤돌라·공지 페이지 (2026.12.4 확인), mujutour.co.kr 관광지요금, forourtour.com 무주 맛집 (블로그, 연도 미표기), 한국관광공사 겨울 무주 기사 (korean.visitkorea.or.kr, cotid=48835f81-b166-4c5b-84de-347e7e730ec5)._
+
+*이 글의 여행 정보는 2026년 12월 4일에 확인했어요.*

@@ -64,6 +64,13 @@ Last updated: 2026-11-28 (humanize pass added, Dongho).
   guessed. A guide written from research (not a visit) says how the
   information was checked in its footer note.
 
+### Guide and home card summaries
+
+- Let the last sentence help readers plan a route, timing, or budget.
+- Keep booking links, affiliate disclosures, source names and verification dates
+  in the guide, not in card summaries. Do not move pre-link disclosures below
+  the first article affiliate link.
+
 ### 2A. Humanize pass before shipping (Dongho, 2026-11-28)
 
 Method from the free open-source im-not-ai / Humanize KR skill

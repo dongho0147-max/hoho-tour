@@ -1,6 +1,6 @@
 ---
 title: "Gamjabat: Chuncheon's Potato Bread Cafe, Hours and What to Order"
-description: "Gamjabat in Sinbuk-eup is Chuncheon's best-known potato bread cafe: chewy tapioca and rice-flour skin, soft potato filling, cheese and garlic versions. Open 10:00-21:00, no closing day. Checked December 2026."
+description: "Gamjabat in Sinbuk-eup is Chuncheon's best-known potato bread cafe: chewy tapioca and rice-flour skin, soft potato filling, cheese and garlic versions. Open 10:00-21:00, no closing day."
 type: attraction-item
 bundle: "chuncheon"
 lastmod: 2026-12-08

@@ -38,8 +38,6 @@ faq:
 ---
 Yeongdo is an island of cliffs, ships and a lot of sky. Do the village in the morning, the museum in the afternoon.
 
-Checked December 4, 2026. Items I could not confirm are marked.
-
 {{< sticker kind="lets-go" >}}
 
 ## ⏰ Plan around Monday and the sun
@@ -102,4 +100,6 @@ Both stops are reached by bus from Nampo Station (Busan Metro Line 1, Exit 6).
 
 ## Sources
 
-Sources (checked December 2026): Yeongdo-gu tourism page for Huinnyeoul (yeongdo.go.kr/tour/01462/01469.web?amode=view&idx=2177), Visit Busan (visitbusan.net, Huinnyeoul and National Maritime Museum pages), National Maritime Museum official blog (m.blog.naver.com/museum4you/223955190817), Busan Tourism Organization x Blue Ribbon Survey (bluer.co.kr/magazine/384).
+Source review: 4 December 2026.
+
+Yeongdo-gu tourism page for Huinnyeoul (yeongdo.go.kr/tour/01462/01469.web?amode=view&idx=2177), Visit Busan (visitbusan.net, Huinnyeoul and National Maritime Museum pages), National Maritime Museum official blog (m.blog.naver.com/museum4you/223955190817), Busan Tourism Organization x Blue Ribbon Survey (bluer.co.kr/magazine/384).

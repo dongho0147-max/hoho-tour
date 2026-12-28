@@ -1,6 +1,6 @@
 ---
 title: "Korea Winter 2026-27: Ski Resorts and Snow Sledding from Seoul"
-description: "Which Korean ski resorts and sledding parks are open in winter 2026-27, how to get there from Seoul, lift ticket prices from official pages, and one premium resort stay at Mona Yongpyong. Checked 4 December 2026."
+description: "Which Korean ski resorts and sledding parks are open in winter 2026-27, how to get there from Seoul, lift ticket prices from official pages, and one premium resort stay at Mona Yongpyong."
 date: 2026-12-04
 lastmod: 2026-12-04
 image: "images/photos/winter-ski-hub-yongpyong-01.webp"

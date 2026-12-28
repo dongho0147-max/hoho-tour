@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "High1 Resort in Jeongseon: Slopes, Cable Cars, Gondre Rice and Where to Stay"
-description: "High1's 2026-27 lift prices, the cable cars, a condo stay 2 minutes from the lifts and gondre rice near Gohan and Jeongseon market. Checked 4 December 2026."
+description: "High1's 2026-27 lift prices, the cable cars, a condo stay 2 minutes from the lifts and gondre rice near Gohan and Jeongseon market."
 type: attraction-item
 resort: "high1"
 bundle: "jeongseon"
@@ -61,3 +61,5 @@ Prices from Siksin's Jeongseon lists (2026), secondary. Confirm locally.
 - Restaurant closing days (they shift on market days).
 
 _Sources: m.high1.com/ski/contents.do?key=750; high1.com notice bbsNo=85 nttNo=163273; Siksin lists (siksinhot.com/theme/magazine/10336 and 10337); Klook hotel page for High1 Palace._
+
+*The travel details were checked on 4 December 2026.*

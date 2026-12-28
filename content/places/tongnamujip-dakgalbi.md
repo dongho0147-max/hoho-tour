@@ -1,6 +1,6 @@
 ---
 title: "Tongnamujip Dakgalbi (Main Branch): Chuncheon's Most-Searched Dakgalbi Restaurant"
-description: "Tongnamujip Dakgalbi's main branch in Sinbuk-eup is on Chuncheon's official model restaurant list and topped a 2025 KTO navigation-search ranking of Chuncheon eateries. Address, phone and what to check. Checked December 2026."
+description: "Tongnamujip Dakgalbi's main branch in Sinbuk-eup is on Chuncheon's official model restaurant list and topped a 2025 KTO navigation-search ranking of Chuncheon eateries. Address, phone and what to check."
 type: attraction-item
 bundle: "chuncheon"
 lastmod: 2026-12-08

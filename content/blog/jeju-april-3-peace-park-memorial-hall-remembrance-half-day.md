@@ -36,8 +36,6 @@ faq:
 ---
 Jeju is known for its beaches. This is the place that shows the other side of its history, and it deserves a slow visit.
 
-Checked December 4, 2026. Items I could not confirm are marked.
-
 {{< sticker kind="lets-go" >}}
 
 ## 🕯️ Before you go
@@ -97,7 +95,7 @@ Take photos of the landscape if you wish. Do not photograph other visitors who a
 
 ## 🍚 Lunch near the park
 
-**Myeongdoam Saengisori** is a local restaurant at 241 Myeongnim-ro, on the road to the park and Jeolmul Forest. It serves a grilled fish set with black pork bulgogi and soybean stew. The grilled mackerel set starts at 15,000 won and the restaurant is open 08:30 to 19:30 (Jeju AI Hub, Nov 15, 2026). Check the hours before you go. **확인 필요**: the closing day and the queue.
+**Myeongdoam Saengisori** is a local restaurant at 241 Myeongnim-ro, on the road to the park and Jeolmul Forest. It serves a grilled fish set with black pork bulgogi and soybean stew. The grilled mackerel set starts at 15,000 won and the restaurant is open 08:30 to 19:30 (Jeju AI Hub, Nov 15, 2026). Check opening days and wait times before you go.
 
 ## 🚌 Getting there
 
@@ -121,4 +119,6 @@ The foundation's English visitor page gives two ways from Jeju Airport: bus 43-1
 
 ## Sources
 
-Sources (checked December 2026): Jeju 4·3 Peace Foundation, English site (jeju43peace.org: visitor information, exhibition rooms, memorial site pages); Visit Jeju (visitjeju.net, Jeju 4·3 Peace Park); Korea Tourism Organization (visitkorea.or.kr).
+Source review: 4 December 2026.
+
+Jeju 4·3 Peace Foundation, English site (jeju43peace.org: visitor information, exhibition rooms, memorial site pages); Visit Jeju (visitjeju.net, Jeju 4·3 Peace Park); Korea Tourism Organization (visitkorea.or.kr).

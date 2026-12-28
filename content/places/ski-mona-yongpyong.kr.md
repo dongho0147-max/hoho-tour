@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "모나 용평 스키장: 슬로프, 리프트 요금, 주변 맛집과 가볼 곳"
-description: "국내 최초 스키장 모나 용평의 2026-27 리프트 요금, 발왕산 케이블카, 횡계 막국수, 대관령양떼목장까지. 2026년 12월 4일 확인."
+description: "국내 최초 스키장 모나 용평의 2026-27 리프트 요금, 발왕산 케이블카, 횡계 막국수, 대관령양떼목장까지."
 type: attraction-item
 resort: "yongpyong"
 bundle: "pyeongchang"
@@ -58,3 +58,5 @@ stay_id: "pyeongchang-mona-yongpyong"
 - 식당 영업시간과 휴무일.
 
 _출처: yongpyong.co.kr 리프트 요금·곤돌라 페이지 (2026.12.4 확인), 한국관광공사 대관령양떼목장 (english.visitkorea.or.kr, vcontsId=102993), 식신 평창 막국수 TOP5 (siksinhot.com/theme/magazine/11937), dailyinfoload.com 대관령양떼목장 겨울 요금 (2차 자료)._
+
+*이 글의 여행 정보는 2026년 12월 4일에 확인했어요.*

@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "Mona Yongpyong Ski Resort: Slopes, Lift Prices, Nearby Food and Sights"
-description: "Korea's oldest ski resort in Pyeongchang: the 2026-27 lift prices, the Balwangsan cable car, memil noodles in Hoenggye and the Daegwallyeong sheep ranch. Checked 4 December 2026."
+description: "Korea's oldest ski resort in Pyeongchang: the 2026-27 lift prices, the Balwangsan cable car, memil noodles in Hoenggye and the Daegwallyeong sheep ranch."
 type: attraction-item
 resort: "yongpyong"
 bundle: "pyeongchang"
@@ -58,3 +58,5 @@ For the Woljeongsa fir forest, KTX times and the ski jump tower, use the [Pyeong
 - Restaurant hours and closing days.
 
 _Sources: yongpyong.co.kr lift price page and gondola page (read 4 Dec 2026); VisitKorea Daegwallyeong Yangtte Ranch (english.visitkorea.or.kr, vcontsId=102993); Siksin, Pyeongchang makguksu top 5 (siksinhot.com/theme/magazine/11937); dailyinfoload.com Daegwallyeong sheep farm winter fee and hours (secondary)._
+
+*The travel details were checked on 4 December 2026.*

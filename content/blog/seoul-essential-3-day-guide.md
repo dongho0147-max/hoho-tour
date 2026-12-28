@@ -140,7 +140,7 @@ For a first trip, stay near a subway station in one of these three areas. Myeong
 
 {{< aff href="https://www.klook.com/en-US/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=145455" text="Book the AREX express ticket on Klook" >}}
 
-If you pick Insadong, Ibis Ambassador Seoul Insadong is about 206,000 won a night for two adults on a winter weekday (Agoda rate via Roomrate, late November 2026, and it varies a lot by date). In Myeongdong, Lotte City Hotel Myeongdong was about 240,000 won for a twin room with tax in a 14 September 2026 price check, and quiet dates are cheaper.
+In Insadong, consider Ibis Ambassador Seoul Insadong. Rates vary by date, so compare the total including tax for your dates. In Myeongdong, Lotte City Hotel Myeongdong was about 240,000 won for a twin room with tax in a 14 September 2026 price check, and quiet dates are cheaper.
 
 ## 🏯 Day 1: Can you beat the crowds at the palace?
 
@@ -271,8 +271,6 @@ Back down from the tower, you are a short walk from Myeongdong's food street. Fo
 The old-school version of that dinner, beef soup at dawn and barbecue at night, is mapped out in [Seoul's old restaurants](/blog/seoul-old-restaurants-baekban-bbq/).
 
 {{< sticker kind="yum" >}}
-
-{{< aff href="https://www.klook.com/en-US/destination/c13-seoul/?aid=145455" text="Explore Seoul tours and tickets on Klook" >}}
 
 {{< premium-stay id="seoul-signiel" reason="A high-end hotel as a comfortable base in Seoul. Check current rates and rooms on Klook." >}}
 

@@ -116,4 +116,4 @@ faq:
 - 52번 폐지, 57번 통합(공식 공지): http://its.wonju.go.kr/center/noticeView.do?bdIdx=183
 - 버스 시간(2차 출처): https://ambigme24.tistory.com/1324
 - KTX 역 정보(2차 출처): https://www.haniseoul.com/travels/korea/wonju-travel-guide-suspension-bridge-and-museum-san
-- 숙소: https://www.klook.com/en-US/hotels/detail/332806-oak-valley-valley-village/
+- 숙소: [Klook](https://www.klook.com/en-US/hotels/detail/332806-oak-valley-valley-village/?aid=145455)

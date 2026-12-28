@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "오크밸리 스키장 원주: 요금, 객실 투숙객 할인, 맛집, 소금산"
-description: "서원주IC 가까운 3면 슬로프 오크밸리. 2026-27 리프트 요금, 객실 투숙객 50% 할인, Klook 숙소, 소금산 그랜드밸리. 2026년 12월 4일 확인."
+description: "서원주IC 가까운 오크밸리는 슬로프가 세 개예요. 리프트 요금과 투숙객 50% 할인을 비교하고 소금산 그랜드밸리 다리 산책도 곁들여 보세요."
 type: attraction-item
 resort: "oakvalley"
 bundle: "wonju"
@@ -52,3 +52,5 @@ stay_id: "oak-valley-valley-village"
 - 식당 가격.
 
 _출처: oakvalley.co.kr 요금·슬로프·공지 페이지, Klook 호텔 332806, enewstoday.co.kr idxno=2498406, lightone.kr 소금산 가이드, diningcode.com 간현돈까스, ycjournal.co.kr 2026.11.24와 windsubok8.kr (2차 자료)._
+
+*이 글의 여행 정보는 2026년 12월 4일에 확인했어요.*

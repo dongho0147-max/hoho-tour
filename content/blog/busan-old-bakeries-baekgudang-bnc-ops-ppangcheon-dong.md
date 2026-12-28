@@ -1,6 +1,6 @@
 ---
 title: "Busan Bakery Day: Baekgoodang, B&C, Ops and Ppangcheon-dong"
-description: "A one-day bread crawl in Busan: Baekgoodang in Jungang-dong, B&C in Nampo, then Ops and the bakery alley of Namcheon-dong near Gwangalli. Hours from Busan Jung-gu and Visit Busan, a pork soup lunch and a hotel by Gwangalli Beach. Checked in December 2026."
+description: "A one-day bread crawl in Busan: Baekgoodang in Jungang-dong, B&C in Nampo, then Ops and the bakery alley of Namcheon-dong near Gwangalli. Hours from Busan Jung-gu and Visit Busan, a pork soup lunch and a hotel by Gwangalli Beach."
 date: 2026-12-06
 image: "images/photos/busan-bakery-hero.webp"
 image_caption: "Pie manju, one of Baekgoodang's signature breads."

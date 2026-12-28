@@ -1,6 +1,6 @@
 ---
 title: "Gangjin in 2 Days: Goryeo Celadon Museum, Dasan Chodang and Baekryeonsa"
-description: "A two-day Gangjin trip built on official county data: the Goryeo Celadon Museum and its pottery workshop, then Dasan Museum, the Dasan Chodang hermitage and the 800 m path to Baekryeonsa. Hours, fees and Monday closures checked on 5 December 2026."
+description: "A two-day Gangjin trip built on official county data: the Goryeo Celadon Museum and its pottery workshop, then Dasan Museum, the Dasan Chodang hermitage and the 800 m path to Baekryeonsa."
 date: 2026-12-05
 image: "images/photos/baekryeonsa-temple-gate-01.webp"
 image_alt: "A temple gate framed by green trees on a sunny day"

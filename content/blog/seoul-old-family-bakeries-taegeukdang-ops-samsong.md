@@ -1,6 +1,6 @@
 ---
 title: "Seoul's Old Family Bakeries: Taegeukdang, Ops, Samsong and Lee Sung Dang in One Day"
-description: "A bakery day through Seoul's oldest family-run bakeries: Taegeukdang (1946), Ops Bakery, Samsong Bakery and Lee Sung Dang, with hours and subway exits from Visit Seoul, plus Jangchung-dong jokbal and naengmyeon nearby and a hotel by Dongdaemun. Checked in December 2026."
+description: "A bakery day through Seoul's oldest family-run bakeries: Taegeukdang (1946), Ops Bakery, Samsong Bakery and Lee Sung Dang, with hours and subway exits from Visit Seoul, plus Jangchung-dong jokbal and naengmyeon nearby and a hotel by Dongdaemun."
 date: 2026-12-04
 image: "images/photos/seoul-old-bakeries-01.webp"
 image_alt: "Wide exterior of the Taegeukdang bakery building on Dongho-ro in Jangchung-dong, Seoul"

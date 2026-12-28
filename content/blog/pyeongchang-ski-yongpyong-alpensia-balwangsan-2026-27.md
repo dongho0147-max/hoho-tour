@@ -1,6 +1,6 @@
 ---
 title: "Pyeongchang Ski Guide: Mona Yongpyong vs Alpensia, Lift Prices and Where to Sleep"
-description: "Which Pyeongchang ski resort to pick in winter 2026-27: Mona Yongpyong or Alpensia. Official lift prices, ski hours, the Balwangsan cable car, the Seoul ski bus, and a stay a 3-minute walk from the Alpensia slopes. Checked 4 December 2026."
+description: "Which Pyeongchang ski resort to pick in winter 2026-27: Mona Yongpyong or Alpensia. Official lift prices, ski hours, the Balwangsan cable car, the Seoul ski bus, and a stay a 3-minute walk from the Alpensia slopes."
 date: 2026-12-04
 lastmod: 2026-12-04
 image: "images/photos/pyeongchang-ski-alpensia-01.webp"

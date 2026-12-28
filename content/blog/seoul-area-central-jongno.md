@@ -1,6 +1,6 @@
 ---
 title: "Seoul Central: Two Jongno Days, Hanbok at the Palace, Namsan at Sunset"
-description: "Two days in central Seoul: Gyeongbokgung in hanbok, Bukchon, Insadong, Gwangjang Market and N Seoul Tower at sunset, with one lunch pick per day and where to sleep. Checked against official pages in November 2026."
+description: "Two days in central Seoul: Gyeongbokgung in hanbok, Bukchon, Insadong, Gwangjang Market and N Seoul Tower at sunset, with one lunch pick per day and where to sleep."
 date: 2026-11-29
 image: "images/photos/seoul-gyeonghoeru-01.webp"
 image_alt: "Gyeonghoeru Pavilion on its pond at Gyeongbokgung under a blue sky"

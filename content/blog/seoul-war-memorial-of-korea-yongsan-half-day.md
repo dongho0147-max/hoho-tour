@@ -1,6 +1,6 @@
 ---
 title: "War Memorial of Korea in Seoul: A Free Half Day in Yongsan"
-description: "A visit guide to the War Memorial of Korea in Yongsan: the six indoor halls, the outdoor equipment display, the Statue of Brothers, free admission, hours, Monday closure, subway exits at Samgakji Station and where to eat nearby. Checked against Visit Korea and Visit Seoul in December 2026."
+description: "A visit guide to the War Memorial of Korea in Yongsan: the six indoor halls, the outdoor equipment display, the Statue of Brothers, free admission, hours, Monday closure, subway exits at Samgakji Station and where to eat nearby."
 date: 2026-12-04
 image: "images/photos/warmemorial-hero-01.webp"
 image_caption: "The main building and front plaza, in late autumn."

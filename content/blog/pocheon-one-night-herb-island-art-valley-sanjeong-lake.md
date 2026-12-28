@@ -5,7 +5,7 @@ date: 2026-12-04
 image: "images/photos/pocheon-artvalley-01.webp"
 image_alt: "The granite quarry lake at Pocheon Art Valley"
 image_caption: "The old granite quarry lake at Pocheon Art Valley, seen from the lookout deck."
-image_credit: "User:Beeniru, 포천 아트밸리 beeniru 15.JPG (commons.wikimedia.org/wiki/File:포천_아트밸리_beeniru_15.JPG), CC BY-SA 3.0. Resized and converted to WebP."
+image_credit: "Beeniru / Wikimedia Commons, CC BY-SA 3.0"
 regions: ["pocheon"]
 themes: ["itineraries"]
 stops:
@@ -152,6 +152,8 @@ Skip Wednesday: Herb Island is closed. Skip it if you cannot drive and cannot pl
 | Day 2, noon | Dobongsan | Bus 1386 back to Seoul (about 2 hours) |
 
 ## Sources
+
+- Hero photo: [Beeniru / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%ED%8F%AC%EC%B2%9C_%EC%95%84%ED%8A%B8%EB%B0%B8%EB%A6%AC_beeniru_15.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Resized and converted to WebP.
 
 - Pocheon city, Bidulginang Falls page (pocheon.go.kr/ktour, resrceNo 217).
 - Korea Tourism Organization data via travel.makka.co.kr (Bidulginang, 25 Nov 2026), trip.happynowinfo.com (Forest Bakery), udy.co.kr and travel.makka.co.kr (Gomori691). Secondary sites, check hours.

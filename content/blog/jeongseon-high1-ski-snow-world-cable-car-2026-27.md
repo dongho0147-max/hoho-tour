@@ -1,7 +1,7 @@
 ---
 draft: true
 title: "High1 Ski Resort 2026-27: Lift Prices, Snow World, the Cable Cars and Where to Stay"
-description: "High1 in Jeongseon for winter 2026-27: official lift, rental and cable car prices, Snow World, the fact that the sledding park is closed this season, and a stay with a Klook rate. Checked 4 December 2026."
+description: "Plan a winter trip to High1 with lift, rental and cable car prices. Visit Snow World and skip the sledding park, which is closed this season."
 date: 2026-12-04
 lastmod: 2026-12-04
 image: "images/photos/jeongseon-high1-01.webp"
